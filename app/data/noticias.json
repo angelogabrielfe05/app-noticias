@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-11-28T15:17:31.785Z",
+  "geradoEm": "2026-11-28T17:31:48.098Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "2c0f4f5dd134",
+          "outrosIds": [],
+          "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a proposta do ministro Gilmar Mendes para barrar a aprovação de pautas-bomba pelo Congresso. Em junho, Mendes propôs que o STF estabeleça uma Súmula Vinculante para deixar claro a…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-28T15:33:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
         {
           "id": "1bf32c0cf8aa",
           "outrosIds": [],
@@ -38,23 +55,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "523f7d6c0b6b",
-          "outrosIds": [],
-          "titulo": "Interdição fraudulenta de idoso pode levar à perda de herança",
-          "resumo": "A luta por uma velhice mais digna ganhou mais um capítulo esta semana, com a aprovação de um projeto de Lei (PL) que impede o recebimento de herança por quem tiver promovido, de forma fraudulenta, processo contra pessoa idosa, alegando sua incapacidade civil, a chamada curatela abusiva. A proposta foi aprovada na…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-28T11:07:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FxxGOD8oNe6Vwg5zqdPFAtp0F1Vo%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fraf05776.jpg%3Fitok%3Dl8jZEXBX&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FxxGOD8oNe6Vwg5zqdPFAtp0F1Vo%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fraf05776.jpg%3Fitok%3Dl8jZEXBX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
         }
       ]
     },
@@ -147,7 +147,10 @@
         },
         {
           "id": "f0fb5333ab26",
-          "outrosIds": [],
+          "outrosIds": [
+            "d3dc55ac5808",
+            "5ac47f541929"
+          ],
           "titulo": "Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda",
           "resumo": "Escolhido por Lula vai enfrentar um cenário macroeconômico desfavorável, de crescimento mais baixo da economia, inflação ainda longe da meta e juros nas alturas The post Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/politica/ajuste-fiscal-endividamento-e-estatais-sao-desafios-de-novo-ministro-da-fazenda/",
@@ -266,23 +269,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "0596db4ec183",
-          "outrosIds": [],
-          "titulo": "O que são modelos de IA de código aberto?",
-          "resumo": "O que são modelos de IA de código aberto? As ferramentas de intelig&ecirc;ncia artificial mais conhecidas dispon&iacute;veis no mercado funcionam com c&oacute;digo fechado , como o ChatGPT, o Gemini e o Claude. Isso significa que as empresas respons&aacute;veis n&atilde;o divulgam o c&oacute;digo nem os…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T10:30:03.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "4eca7b7c190a",
           "outrosIds": [
             "0a54ef6ffac8",
@@ -303,6 +289,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "0596db4ec183",
+          "outrosIds": [],
+          "titulo": "O que são modelos de IA de código aberto?",
+          "resumo": "O que são modelos de IA de código aberto? As ferramentas de intelig&ecirc;ncia artificial mais conhecidas dispon&iacute;veis no mercado funcionam com c&oacute;digo fechado , como o ChatGPT, o Gemini e o Claude. Isso significa que as empresas respons&aacute;veis n&atilde;o divulgam o c&oacute;digo nem os…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-28T10:30:03.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "8ec90a1ec6d1",
@@ -450,15 +453,15 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 34,
+      "itens": 32,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ECONNRESET); fetch failed (ECONNRESET)"
     },
     {
       "id": "b3",
