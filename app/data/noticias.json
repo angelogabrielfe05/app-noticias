@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T18:17:26.709Z",
+  "geradoEm": "2026-11-28T21:17:22.123Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -37,7 +37,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
         },
         {
           "id": "93c0d8c460f1",
@@ -63,47 +63,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "c5a5904946d2",
-          "outrosIds": [
-            "f06b1fda06e5",
-            "0c711352d990",
-            "f2366146b9e6"
-          ],
-          "titulo": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
-          "resumo": "O dólar caiu quase 4% nesta sexta-feira (27) e fechou em R$ 5,51, após a confirmação de Luiz Carlos Trabuco no comando do Ministério da Fazenda no próximo governo de Luiz Inácio Lula da Silva. Na quinta sessão consecutiva de queda, a moeda americana acumulou recuo de pouco mais de 7% na semana, o maior desde outubro…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T22:47:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fl_XOQDzINzpO7ShpIRRVe-ToOXI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221207.jpg%3Fitok%3DfrxEmw7m&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fl_XOQDzINzpO7ShpIRRVe-ToOXI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221207.jpg%3Fitok%3DfrxEmw7m&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
-          "id": "7cfdd36aaa48",
-          "outrosIds": [],
-          "titulo": "Reforma Tributária: entenda regras que passam a valer a partir de 2027",
-          "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
-          "link": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-26T20:05:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Freforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1%2F%40%40download%2Fimage%2Freforma_tributa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Freforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1%2F%40%40download%2Fimage%2Freforma_tributa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "805899bfe789",
           "outrosIds": [
             "80e6429a6d2e",
@@ -127,6 +86,27 @@
           "pontos": 21
         },
         {
+          "id": "c326cdfb76ee",
+          "outrosIds": [
+            "2fdde46a2416"
+          ],
+          "titulo": "Desemprego cai no País e iguala menor patamar da série histórica",
+          "resumo": "A taxa de desocupação para o trimestre de agosto a outubro ficou em 5,1%, de acordo com o IBGE. A população ocupada chegou a 103,7 milhões, com estabilidade no trimestre",
+          "link": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-27T17:55:00.000Z",
+          "tambemEm": [
+            "IBGE"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fdesemprego-cai-no-pais-e-iguala-menor-patamar-da-serie%2F%40%40download%2Fimage%2Femprego.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fdesemprego-cai-no-pais-e-iguala-menor-patamar-da-serie%2F%40%40download%2Fimage%2Femprego.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
           "id": "f0fb5333ab26",
           "outrosIds": [
             "d3dc55ac5808",
@@ -147,21 +127,42 @@
           "pontos": 20
         },
         {
-          "id": "316ca75acb11",
-          "outrosIds": [],
-          "titulo": "Dólar recua para os R$ 5,7435 com IPCA-15 e expectativas sobre equipe econômica de Lula",
-          "resumo": "O dólar passou toda a sessão desta quarta-feira (25) em forte queda, estendendo as perdas da véspera. A divisa recuou para o nível dos R$ 5,70 após a divulgação da prévia da inflação e fechou em queda de 1,26%, a R$ 5,7435, no mercado à vista. O recuo da moeda frente ao real acompanhou o […]",
-          "link": "https://www.moneytimes.com.br/dolar-recua-para-os-r-57435-com-ipca-15-e-expectativas-sobre-equipe-economica-de-lula-davs/",
+          "id": "84cac3196fdb",
+          "outrosIds": [
+            "5f64f16021d8"
+          ],
+          "titulo": "S&P corta perspectiva da França para negativa por orçamento e política",
+          "resumo": "A S&P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco manteve o rating…",
+          "link": "https://www.moneytimes.com.br/sp-corta-perspectiva-da-franca-para-negativa-por-orcamento-e-politica/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-26T20:07:45.000Z",
+          "data": "2026-11-28T12:21:57.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
+        },
+        {
+          "id": "6d9b15bd76bb",
+          "outrosIds": [],
+          "titulo": "Bancada do PT na Câmara reafirma apoio a Lula e defende investimentos e redução dos juros",
+          "resumo": "A bancada do PT na Câmara dos Deputados divulgou nota nesta sexta-feira (27) em que defende a exclusão dos investimentos públicos dos limites do arcabouço fiscal, a redução das taxas de juros e a ampliação da tributação sobre os considerados “super-ricos”. O comunicado foi elaborado após seminário da bancada sobre…",
+          "link": "https://www.moneytimes.com.br/bancada-do-pt-na-camara-reafirma-apoio-a-lula-e-defende-investimentos-e-reducao-dos-juros/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T23:01:13.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F09%2Fimg-1160-e1788544131428.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F09%2Fimg-1160-e1788544131428.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 16
         }
       ]
     },
@@ -189,21 +190,21 @@
           "pontos": 26
         },
         {
-          "id": "9955fdc2e1e5",
+          "id": "2cbaa533347f",
           "outrosIds": [],
-          "titulo": "FII BTLG11 quer investir R$ 798,5 milhões em galpões com Mercado Livre entre os inquilinos; cotistas decidem",
-          "resumo": "O fundo imobiliário BTG Pactual Logística (BTLG11) propôs aos cotistas a aquisição de participações em dois empreendimentos logísticos localizados em Guarulhos (SP) e Londrina (PR), por aproximadamente R$ 798,5 milhões, além de um aumento do limite de capital autorizado para R$ 30 bilhões. As matérias foram…",
-          "link": "https://www.moneytimes.com.br/fii-btlg11-quer-investir-r-798-milhoes-em-galpoes-com-mercado-livre-entre-os-inquilinos-cotistas-decidem-igdl/",
-          "fonte": "Money Times",
+          "titulo": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
+          "resumo": "Segundo o Wall Street Journal, fundos de ações dos EUA receberam mais de US$ 450 bilhões em 2026, a caminho de um recorde. No Brasil, a pessoa física também ganhou espaço na B3, mas em proporção muito menor",
+          "link": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-27T18:53:19.000Z",
+          "data": "2026-11-28T17:34:48.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fai-insights-euy1ni0igbnv.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fai-insights-euy1ni0igbnv.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 23
         },
         {
           "id": "681e94f4d7bc",
@@ -227,6 +228,23 @@
           "pontos": 22
         },
         {
+          "id": "9955fdc2e1e5",
+          "outrosIds": [],
+          "titulo": "FII BTLG11 quer investir R$ 798,5 milhões em galpões com Mercado Livre entre os inquilinos; cotistas decidem",
+          "resumo": "O fundo imobiliário BTG Pactual Logística (BTLG11) propôs aos cotistas a aquisição de participações em dois empreendimentos logísticos localizados em Guarulhos (SP) e Londrina (PR), por aproximadamente R$ 798,5 milhões, além de um aumento do limite de capital autorizado para R$ 30 bilhões. As matérias foram…",
+          "link": "https://www.moneytimes.com.br/fii-btlg11-quer-investir-r-798-milhoes-em-galpoes-com-mercado-livre-entre-os-inquilinos-cotistas-decidem-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T18:53:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fai-insights-euy1ni0igbnv.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fai-insights-euy1ni0igbnv.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
           "id": "e862c410dc49",
           "outrosIds": [],
           "titulo": "Dividendo não é tudo: FIIs pagam todo mês, mas perdem para o CDI, diz estudo; entenda o que pesa contra os fundos na B3",
@@ -242,23 +260,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fai-insights-K3nyJjRMYsRO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "1cdb6b21949c",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário amplia participação em complexo logístico em SP; IFIX emenda terceira alta",
-          "resumo": "O fundo imobiliário Pátria Log (HGLG11) anunciou, por meio de fato relevante, que concluiu a aquisição de uma participação de 12,59% de um galpão logístico localizado em Itupeva, no interior de São Paulo, por R$ 31,3 milhões. Segundo o comunicado, a fração corresponde a 6,5 mil metros quadrados (m²) do empreendimento…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-amplia-participacao-em-complexo-logistico-em-sp-ifix-emenda-terceira-alta-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-27T10:59:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     },
@@ -267,24 +268,19 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "4eca7b7c190a",
-          "outrosIds": [
-            "0a54ef6ffac8",
-            "099532dfc1e4"
-          ],
-          "titulo": "A era do Google acabou? Como a IA está mudando as compras online",
-          "resumo": "Está cada vez mais comum pedir ajuda a IAs como ChatGPT, Claude e Gemini para escolher produtos; entenda os limites e vantagens dessa mudança O post A era do Google acabou? Como a IA está mudando as compras online apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/27/pro/entenda-como-a-ia-esta-mudando-as-compras-online-e-se-a-era-do-google-acabou/",
-          "fonte": "Olhar Digital",
+          "id": "8f15a597761f",
+          "outrosIds": [],
+          "titulo": "Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang",
+          "resumo": "Documentos de empréstimos e órgãos reguladores apontam racks e servidores restritos em Xangai, em meio à pressão de Washington contra o mercado paralelo de semicondutores The post Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/chips-de-ia-blackwell-da-nvidia-aparecem-em-data-center-chines-ligado-a-alice-huang/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-27T19:28:44.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
+          "data": "2026-11-28T20:26:01.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -317,7 +313,29 @@
           "data": "2026-11-28T06:53:36.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 23
+          "pontos": 22
+        },
+        {
+          "id": "4eca7b7c190a",
+          "outrosIds": [
+            "0a54ef6ffac8",
+            "099532dfc1e4"
+          ],
+          "titulo": "A era do Google acabou? Como a IA está mudando as compras online",
+          "resumo": "Está cada vez mais comum pedir ajuda a IAs como ChatGPT, Claude e Gemini para escolher produtos; entenda os limites e vantagens dessa mudança O post A era do Google acabou? Como a IA está mudando as compras online apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/11/27/pro/entenda-como-a-ia-esta-mudando-as-compras-online-e-se-a-era-do-google-acabou/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T19:28:44.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "5360715184c2",
@@ -336,28 +354,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "f7450ecc7d21",
-          "outrosIds": [
-            "e2757cbeb59f",
-            "d4e8c23b04d0",
-            "ca5fef376277"
-          ],
-          "titulo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini",
-          "resumo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini O Google trabalha em tr&ecirc;s novidades para o Modo IA de seu buscador que j&aacute; est&atilde;o presentes no Gemini. A ferramenta ganhar&aacute; uma biblioteca de conte&uacute;dos gerados pela intelig&ecirc;ncia artificial (IA), al&eacute;m…",
-          "link": "https://canaltech.com.br/internet-e-redes-sociais/google-prepara-novidades-para-o-modo-ia-ficar-mais-parecido-com-o-gemini/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-27T20:02:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     }
@@ -451,7 +448,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 32,
+      "itens": 29,
       "erro": null
     },
     {
@@ -563,7 +560,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 22,
+      "itens": 18,
       "erro": null
     }
   ]
