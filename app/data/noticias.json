@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T23:39:32.908Z",
+  "geradoEm": "2026-11-29T00:17:23.881Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -556,14 +556,14 @@
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
       "ok": true,
-      "itens": 99,
+      "itens": 100,
       "erro": null
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 22,
+      "itens": 18,
       "erro": null
     }
   ]
