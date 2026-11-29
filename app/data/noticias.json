@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T17:49:29.731Z",
+  "geradoEm": "2026-11-29T18:17:22.750Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -63,40 +63,6 @@
           "pontos": 19
         },
         {
-          "id": "c326cdfb76ee",
-          "outrosIds": [],
-          "titulo": "Desemprego cai no País e iguala menor patamar da série histórica",
-          "resumo": "A taxa de desocupação para o trimestre de agosto a outubro ficou em 5,1%, de acordo com o IBGE. A população ocupada chegou a 103,7 milhões, com estabilidade no trimestre",
-          "link": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T17:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fdesemprego-cai-no-pais-e-iguala-menor-patamar-da-serie%2F%40%40download%2Fimage%2Femprego.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fdesemprego-cai-no-pais-e-iguala-menor-patamar-da-serie%2F%40%40download%2Fimage%2Femprego.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "805899bfe789",
-          "outrosIds": [],
-          "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
-          "resumo": "Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões",
-          "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T18:16:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
-        },
-        {
           "id": "499c45f71591",
           "outrosIds": [],
           "titulo": "Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’",
@@ -127,6 +93,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
+        },
+        {
+          "id": "4dfa3e564af8",
+          "outrosIds": [],
+          "titulo": "Tesouro Direto: Prefixados e títulos atrelados à inflação ganham espaço entre investidores",
+          "resumo": "Os títulos públicos prefixados e os atrelados à inflação ganharam espaço na carteira de novos investimentos dos brasileiros em outubro. Embora ainda sejam os preferidos dos investidores do Tesouro Direto, os papéis vinculados à taxa Selic passaram a responder por menos da metade das aplicações no mês, ante 57,5% em…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/tesouro-direto/noticia/2026/11/27/tesouro-direto-prefixados-e-titulos-atrelados-a-inflacao-ganham-espaco-entre-investidores.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T19:36:09.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_bn_l2YllatgxD22VMS_7V1NXmU%3D%2F2140x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fn%2F0%2FEghc4iSXudfXwIvLLaAA%2Fgettyimages-183865137.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_bn_l2YllatgxD22VMS_7V1NXmU%3D%2F2140x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fn%2F0%2FEghc4iSXudfXwIvLLaAA%2Fgettyimages-183865137.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
         }
@@ -228,6 +211,26 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "cbe433cc35e5",
+          "outrosIds": [
+            "5360715184c2",
+            "76adee562045"
+          ],
+          "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
+          "resumo": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T17:55:33.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "8ec90a1ec6d1",
           "outrosIds": [],
           "titulo": "CEO da Anthropic teria sugerido usar games para acalmar ‘desempregados pela IA'",
@@ -289,23 +292,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "4eca7b7c190a",
-          "outrosIds": [],
-          "titulo": "A era do Google acabou? Como a IA está mudando as compras online",
-          "resumo": "Está cada vez mais comum pedir ajuda a IAs como ChatGPT, Claude e Gemini para escolher produtos; entenda os limites e vantagens dessa mudança O post A era do Google acabou? Como a IA está mudando as compras online apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/27/pro/entenda-como-a-ia-esta-mudando-as-compras-online-e-se-a-era-do-google-acabou/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-27T19:28:44.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -401,7 +387,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 20,
+      "itens": 19,
       "erro": null
     },
     {
@@ -506,14 +492,14 @@
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
       "ok": true,
-      "itens": 100,
+      "itens": 99,
       "erro": null
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 17,
+      "itens": 15,
       "erro": null
     }
   ]
