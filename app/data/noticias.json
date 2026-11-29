@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T15:17:24.102Z",
+  "geradoEm": "2026-11-29T17:49:29.731Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
         },
         {
           "id": "1bf32c0cf8aa",
@@ -63,44 +63,6 @@
           "pontos": 19
         },
         {
-          "id": "805899bfe789",
-          "outrosIds": [
-            "80e6429a6d2e"
-          ],
-          "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
-          "resumo": "Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões",
-          "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T18:16:00.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
-        },
-        {
-          "id": "d3dc55ac5808",
-          "outrosIds": [],
-          "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
-          "resumo": "Integrantes do Ministério da Fazenda afirmam que a transição com Trabuco será alinhada ao atual ministro, Dario Durigan The post Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/ceron-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T16:39:44.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
           "id": "c326cdfb76ee",
           "outrosIds": [],
           "titulo": "Desemprego cai no País e iguala menor patamar da série histórica",
@@ -118,6 +80,23 @@
           "pontos": 18
         },
         {
+          "id": "805899bfe789",
+          "outrosIds": [],
+          "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
+          "resumo": "Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões",
+          "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-27T18:16:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 17
+        },
+        {
           "id": "499c45f71591",
           "outrosIds": [],
           "titulo": "Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’",
@@ -131,6 +110,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flula-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flula-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
+        },
+        {
+          "id": "d3dc55ac5808",
+          "outrosIds": [],
+          "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+          "resumo": "Integrantes do Ministério da Fazenda afirmam que a transição com Trabuco será alinhada ao atual ministro, Dario Durigan The post Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/ceron-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-28T16:39:44.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
         }
@@ -175,23 +171,6 @@
           "pontos": 24
         },
         {
-          "id": "2cbaa533347f",
-          "outrosIds": [],
-          "titulo": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
-          "resumo": "Segundo o Wall Street Journal, fundos de ações dos EUA receberam mais de US$ 450 bilhões em 2026, a caminho de um recorde. No Brasil, a pessoa física também ganhou espaço na B3, mas em proporção muito menor",
-          "link": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T17:34:48.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
           "id": "9955fdc2e1e5",
           "outrosIds": [],
           "titulo": "FII BTLG11 quer investir R$ 798,5 milhões em galpões com Mercado Livre entre os inquilinos; cotistas decidem",
@@ -209,21 +188,38 @@
           "pontos": 20
         },
         {
-          "id": "e862c410dc49",
+          "id": "caba55ee78ff",
           "outrosIds": [],
-          "titulo": "Dividendo não é tudo: FIIs pagam todo mês, mas perdem para o CDI, diz estudo; entenda o que pesa contra os fundos na B3",
-          "resumo": "Levantamento da Nexa Finance mostra que o IFIX registrou retorno anualizado de 8,4% desde 2010, abaixo dos 9,9% do CDI The post Dividendo não é tudo: FIIs pagam todo mês, mas perdem para o CDI, diz estudo; entenda o que pesa contra os fundos na B3 appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendo-nao-e-tudo-fiis-pagam-todo-mes-mas-perdem-para-o-cdi-entenda-o-que-pesa-contra-os-fundos-na-b3-igdl/",
+          "titulo": "Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques?",
+          "resumo": "Efeito Trabuco e dados de inflação geram otimismo no Ibovespa; entenda o que aconteceu e quais são as ações beneficiadas The post Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bom-humor-na-bolsa-leva-vamos-vamo3-a-disparar-33-nesta-semana-embraer-embj3-fica-na-lanterna-quais-foram-os-destaques-giov/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-27T17:35:00.000Z",
+          "data": "2026-11-29T16:05:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fai-insights-K3nyJjRMYsRO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fai-insights-K3nyJjRMYsRO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fbrasil-ibovespa-economia-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fbrasil-ibovespa-economia-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 19
+        },
+        {
+          "id": "63cf084411d2",
+          "outrosIds": [],
+          "titulo": "O plano da Panobianco para fazer pressão à Smart Fit, Ibovespa em alta e demissões nos bancos: confira as mais lidas da semana",
+          "resumo": "As perspectivas para as ações do Banco do Brasil (BBAS3) e as estratégias da Amazon também estão entre as matérias que bombaram The post O plano da Panobianco para fazer pressão à Smart Fit, Ibovespa em alta e demissões nos bancos: confira as mais lidas da semana appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/economia/o-plano-da-panobianco-para-fazer-pressao-a-smart-fit-ibovespa-em-alta-e-demissoes-nos-bancos-confira-as-mais-lidas-da-semana-giov/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T14:15:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2FGemini_Generated_Image_w2my2dw2my2dw2my.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2FGemini_Generated_Image_w2my2dw2my2dw2my.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         }
       ]
     },
@@ -281,9 +277,7 @@
         },
         {
           "id": "f7450ecc7d21",
-          "outrosIds": [
-            "e2757cbeb59f"
-          ],
+          "outrosIds": [],
           "titulo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini",
           "resumo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini O Google trabalha em tr&ecirc;s novidades para o Modo IA de seu buscador que j&aacute; est&atilde;o presentes no Gemini. A ferramenta ganhar&aacute; uma biblioteca de conte&uacute;dos gerados pela intelig&ecirc;ncia artificial (IA), al&eacute;m…",
           "link": "https://canaltech.com.br/internet-e-redes-sociais/google-prepara-novidades-para-o-modo-ia-ficar-mais-parecido-com-o-gemini/",
@@ -407,7 +401,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 21,
+      "itens": 20,
       "erro": null
     },
     {
@@ -519,7 +513,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 15,
+      "itens": 17,
       "erro": null
     }
   ]
