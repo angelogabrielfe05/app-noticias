@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T00:17:23.881Z",
+  "geradoEm": "2026-11-29T03:17:33.630Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -144,7 +144,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 17
         },
         {
           "id": "4dfa3e564af8",
@@ -204,6 +204,27 @@
           "pontos": 22
         },
         {
+          "id": "681e94f4d7bc",
+          "outrosIds": [
+            "31428a06e3b1"
+          ],
+          "titulo": "Depois da renovação, a separação: FII embolsa R$ 14 milhões com venda de agência do Banco do Brasil (BBAS3)",
+          "resumo": "Fundo imobiliário vende imóvel em SP e estima lucro de R$ 0,23 por cota; instituição financeira segue como principal inquilina do portfólio The post Depois da renovação, a separação: FII embolsa R$ 14 milhões com venda de agência do Banco do Brasil (BBAS3) appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/depois-da-renovacao-a-separacao-fii-embolsa-r-14-milhoes-com-venda-de-agencia-do-banco-do-brasil-bbas3-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T13:24:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F05%2Fimagem-gerada-por-IA-de-uma-agencia-do-banco-do-brasil-com-o-sol-vindo-por-tras.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F05%2Fimagem-gerada-por-IA-de-uma-agencia-do-banco-do-brasil-com-o-sol-vindo-por-tras.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "65a717d7aa50",
           "outrosIds": [
             "0a5c85d059f1",
@@ -224,28 +245,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "681e94f4d7bc",
-          "outrosIds": [
-            "31428a06e3b1"
-          ],
-          "titulo": "Depois da renovação, a separação: FII embolsa R$ 14 milhões com venda de agência do Banco do Brasil (BBAS3)",
-          "resumo": "Fundo imobiliário vende imóvel em SP e estima lucro de R$ 0,23 por cota; instituição financeira segue como principal inquilina do portfólio The post Depois da renovação, a separação: FII embolsa R$ 14 milhões com venda de agência do Banco do Brasil (BBAS3) appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/depois-da-renovacao-a-separacao-fii-embolsa-r-14-milhoes-com-venda-de-agencia-do-banco-do-brasil-bbas3-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-27T13:24:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F05%2Fimagem-gerada-por-IA-de-uma-agencia-do-banco-do-brasil-com-o-sol-vindo-por-tras.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F05%2Fimagem-gerada-por-IA-de-uma-agencia-do-banco-do-brasil-com-o-sol-vindo-por-tras.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "9955fdc2e1e5",
@@ -271,6 +271,20 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "8ec90a1ec6d1",
+          "outrosIds": [],
+          "titulo": "CEO da Anthropic teria sugerido usar games para acalmar ‘desempregados pela IA'",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN29NM1BLcFd2UlhxS2F2NWUxS2NobWlqQm1lQ2VMTV9RcmxlVnVPbEF3TnFoRmxOWWE2ODkzbDNzQzBITkFONVdtMDNpaTZMRzB5U3VQZDZBbXhxYm1JZ09sN2s5TFlBR2FnTzR4cEhMVG12RHlNVVhrYS10RDVFbC10OFpubGQ0eWdGVTZLU05vX3lEQ3JadFRVY2NtcXNsemxzNE5WZWY5MzZYXzF5SnE1Q080bGRLTzZDWDZEcTFGRnR4VjJ3RzVqaHJiTlM4bDM5VGE3aEVRcnJCUkJF?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T01:49:52.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
+        },
+        {
           "id": "8f15a597761f",
           "outrosIds": [],
           "titulo": "Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang",
@@ -285,7 +299,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "0596db4ec183",
@@ -302,20 +316,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F57JgxeVzA8rnqg1bnTlkIgzHqPE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F9b3955bb-660f-4211-8b6a-2877fb890301.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "8ec90a1ec6d1",
-          "outrosIds": [],
-          "titulo": "CEO da Anthropic teria sugerido usar games para acalmar ‘desempregados pela IA'",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN29NM1BLcFd2UlhxS2F2NWUxS2NobWlqQm1lQ2VMTV9RcmxlVnVPbEF3TnFoRmxOWWE2ODkzbDNzQzBITkFONVdtMDNpaTZMRzB5U3VQZDZBbXhxYm1JZ09sN2s5TFlBR2FnTzR4cEhMVG12RHlNVVhrYS10RDVFbC10OFpubGQ0eWdGVTZLU05vX3lEQ3JadFRVY2NtcXNsemxzNE5WZWY5MzZYXzF5SnE1Q080bGRLTzZDWDZEcTFGRnR4VjJ3RzVqaHJiTlM4bDM5VGE3aEVRcnJCUkJF?oc=5",
-          "fonte": "Estadão",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T06:53:36.000Z",
-          "tambemEm": [],
-          "foto": null,
           "pontos": 22
         },
         {
@@ -357,7 +357,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     }
@@ -451,15 +451,15 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 28,
+      "itens": 31,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ECONNRESET); fetch failed (ECONNRESET)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -563,7 +563,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 18,
+      "itens": 20,
       "erro": null
     }
   ]
