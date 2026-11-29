@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T06:17:28.535Z",
+  "geradoEm": "2026-11-29T09:17:23.735Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -108,9 +108,7 @@
         },
         {
           "id": "d3dc55ac5808",
-          "outrosIds": [
-            "5ac47f541929"
-          ],
+          "outrosIds": [],
           "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
           "resumo": "Integrantes do Ministério da Fazenda afirmam que a transição com Trabuco será alinhada ao atual ministro, Dario Durigan The post Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/economia/ceron-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
@@ -282,7 +280,7 @@
           "data": "2026-11-29T01:49:52.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "8f15a597761f",
@@ -299,7 +297,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "0596db4ec183",
@@ -451,7 +449,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 31,
+      "itens": 28,
       "erro": null
     },
     {
@@ -563,7 +561,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 16,
+      "itens": 19,
       "erro": null
     }
   ]
