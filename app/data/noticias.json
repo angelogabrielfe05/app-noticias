@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T03:17:33.630Z",
+  "geradoEm": "2026-11-29T06:17:28.535Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkScZImAJx1yttMFiP8F9QAFDgb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_161019893.jpg%3Fitok%3DHNZVWKoe&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "1bf32c0cf8aa",
@@ -123,7 +123,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-25T130048Z_1_LYNXMPEM1O0PE_RTROPTP_4_BRAZIL-ECONOMY-TREASURY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         },
         {
           "id": "84cac3196fdb",
@@ -187,23 +187,6 @@
           "pontos": 24
         },
         {
-          "id": "2cbaa533347f",
-          "outrosIds": [],
-          "titulo": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
-          "resumo": "Segundo o Wall Street Journal, fundos de ações dos EUA receberam mais de US$ 450 bilhões em 2026, a caminho de um recorde. No Brasil, a pessoa física também ganhou espaço na B3, mas em proporção muito menor",
-          "link": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T17:34:48.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "681e94f4d7bc",
           "outrosIds": [
             "31428a06e3b1"
@@ -223,6 +206,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F05%2Fimagem-gerada-por-IA-de-uma-agencia-do-banco-do-brasil-com-o-sol-vindo-por-tras.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "2cbaa533347f",
+          "outrosIds": [],
+          "titulo": "Americanos nunca estiveram tão expostos à bolsa, e queda das ações de IA põe esse dinheiro à prova",
+          "resumo": "Segundo o Wall Street Journal, fundos de ações dos EUA receberam mais de US$ 450 bilhões em 2026, a caminho de um recorde. No Brasil, a pessoa física também ganhou espaço na B3, mas em proporção muito menor",
+          "link": "https://exame.com/invest/mercados/americanos-nunca-estiveram-tao-expostos-a-bolsa-e-queda-das-acoes-de-ia-poe-esse-dinheiro-a-prova/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-28T17:34:48.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         },
         {
           "id": "65a717d7aa50",
@@ -457,9 +457,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ECONNRESET); fetch failed (ECONNRESET)"
     },
     {
       "id": "b3",
@@ -563,7 +563,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 20,
+      "itens": 16,
       "erro": null
     }
   ]
