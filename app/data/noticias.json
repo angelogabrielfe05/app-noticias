@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T12:17:26.900Z",
+  "geradoEm": "2026-11-29T15:17:24.102Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -38,23 +38,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "93c0d8c460f1",
-          "outrosIds": [],
-          "titulo": "Sancionada lei que atualiza ECA para garantir educação básica obrigatória",
-          "resumo": "O Estatuto da Criança e do Adolescente (ECA) passa a prever expressamente a oferta obrigatória e gratuita da educação básica dos 4 aos 17 anos de idade, além de assegurar o acesso gratuito a jovens e adultos que não tiveram a oportunidade de estudar na idade adequada. A medida consta da Lei 15.555, sancionada pelo…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/sancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T14:43:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     },
@@ -63,10 +46,26 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "37946919b70c",
+          "outrosIds": [],
+          "titulo": "PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica",
+          "resumo": "A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica para o Produto…",
+          "link": "https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T14:45:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fbrasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fbrasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
           "id": "805899bfe789",
           "outrosIds": [
-            "80e6429a6d2e",
-            "7fbca097eb8c"
+            "80e6429a6d2e"
           ],
           "titulo": "Governo Central registra superávit primário de R$ 52,3 bilhões em outubro",
           "resumo": "Conforme o Tesouro Nacional, resultado superou a mediana das expectativas do Prisma Fiscal do Ministério da Fazenda, que apontava superávit de R$ 43,4 bilhões",
@@ -76,14 +75,13 @@
           "categoria": "oficial",
           "data": "2026-11-27T18:16:00.000Z",
           "tambemEm": [
-            "Agência Brasil",
-            "Money Times"
+            "Agência Brasil"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro%2F%40%40download%2Fimage%2Fsuper.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 19
         },
         {
           "id": "d3dc55ac5808",
@@ -120,40 +118,19 @@
           "pontos": 18
         },
         {
-          "id": "84cac3196fdb",
-          "outrosIds": [
-            "5f64f16021d8"
-          ],
-          "titulo": "S&P corta perspectiva da França para negativa por orçamento e política",
-          "resumo": "A S&P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco manteve o rating…",
-          "link": "https://www.moneytimes.com.br/sp-corta-perspectiva-da-franca-para-negativa-por-orcamento-e-politica/",
+          "id": "499c45f71591",
+          "outrosIds": [],
+          "titulo": "Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’",
+          "resumo": "O presidente Luiz Inácio Lula da Silva reiterou neste domingo, 29, que quer aumentar a taxa de investimento do Brasil, para acima de 20% do Produto Interno Bruto (PIB). Hoje a taxa está ao redor de 16% do PIB. Lula afirmou que pretende fazer o País crescer e ressaltou o investimento em educação. “Sem educação […]",
+          "link": "https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-28T12:21:57.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
-        },
-        {
-          "id": "4dfa3e564af8",
-          "outrosIds": [],
-          "titulo": "Tesouro Direto: Prefixados e títulos atrelados à inflação ganham espaço entre investidores",
-          "resumo": "Os títulos públicos prefixados e os atrelados à inflação ganharam espaço na carteira de novos investimentos dos brasileiros em outubro. Embora ainda sejam os preferidos dos investidores do Tesouro Direto, os papéis vinculados à taxa Selic passaram a responder por menos da metade das aplicações no mês, ante 57,5% em…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/tesouro-direto/noticia/2026/11/27/tesouro-direto-prefixados-e-titulos-atrelados-a-inflacao-ganham-espaco-entre-investidores.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-27T19:36:09.000Z",
+          "data": "2026-11-29T13:26:05.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_bn_l2YllatgxD22VMS_7V1NXmU%3D%2F2140x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fn%2F0%2FEghc4iSXudfXwIvLLaAA%2Fgettyimages-183865137.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_bn_l2YllatgxD22VMS_7V1NXmU%3D%2F2140x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fn%2F0%2FEghc4iSXudfXwIvLLaAA%2Fgettyimages-183865137.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flula-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flula-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
         }
@@ -163,6 +140,23 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "1a8fca17adbf",
+          "outrosIds": [],
+          "titulo": "Dividendos: Ágora aposta em elétrica e mais 4 ações para lucrar agora",
+          "resumo": "A Ágora Investimentos manteve sua Carteira Dividendos inalterada para dezembro. O portfólio segue composto por cinco ações com perfil mais defensivo e foco na previsibilidade da geração de caixa e da distribuição de proventos. Segundo a corretora, a carteira tem expectativa de retorno médio via dividendos de 8,6% nos…",
+          "link": "https://www.moneytimes.com.br/dividendos-agora-aposta-em-eletrica-com-retornos-generosos-e-mais-4-acoes-para-lucrar-agora/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T14:33:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "e5f1f88a9c73",
           "outrosIds": [],
@@ -194,29 +188,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F05%2Fwall_street.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "65a717d7aa50",
-          "outrosIds": [
-            "0a5c85d059f1",
-            "7f40eb9c51c7"
-          ],
-          "titulo": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
-          "resumo": "O Ibovespa (IBOV) encerrou a semana com alta de 6,1%, aos 176.573 pontos, em meio à melhora da percepção de risco fiscal com a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda e a divulgação de dados de inflação abaixo das expectativas. Em dólares, o desempenho do principal índice da bolsa brasileira foi…",
-          "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T13:22:23.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         },
@@ -272,7 +243,7 @@
           "data": "2026-11-29T01:49:52.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "8f15a597761f",
@@ -290,25 +261,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "5360715184c2",
-          "outrosIds": [
-            "76adee562045"
-          ],
-          "titulo": "IA estaria próxima de quebrar criptografia e expor dados de bancos e governos",
-          "resumo": "Laboratórios de inteligência artificial podem estar guardando descobertas que colocam em risco os sistemas de criptografia globais O post IA estaria próxima de quebrar criptografia e expor dados de bancos e governos apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/ia-estaria-proxima-de-quebrar-criptografia-e-expor-dados-de-bancos-e-governos/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T12:54:59.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         },
         {
           "id": "0596db4ec183",
@@ -330,8 +282,7 @@
         {
           "id": "f7450ecc7d21",
           "outrosIds": [
-            "e2757cbeb59f",
-            "d4e8c23b04d0"
+            "e2757cbeb59f"
           ],
           "titulo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini",
           "resumo": "Google prepara novidades para o Modo IA ficar mais parecido com o Gemini O Google trabalha em tr&ecirc;s novidades para o Modo IA de seu buscador que j&aacute; est&atilde;o presentes no Gemini. A ferramenta ganhar&aacute; uma biblioteca de conte&uacute;dos gerados pela intelig&ecirc;ncia artificial (IA), al&eacute;m…",
@@ -344,6 +295,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FyW9REiEKTE0RqRVvH6ZsEaqJuKE%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Ff2f8d9f9-0d53-416f-8f60-3ff5701e1cf5.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "4eca7b7c190a",
+          "outrosIds": [],
+          "titulo": "A era do Google acabou? Como a IA está mudando as compras online",
+          "resumo": "Está cada vez mais comum pedir ajuda a IAs como ChatGPT, Claude e Gemini para escolher produtos; entenda os limites e vantagens dessa mudança O post A era do Google acabou? Como a IA está mudando as compras online apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/11/27/pro/entenda-como-a-ia-esta-mudando-as-compras-online-e-se-a-era-do-google-acabou/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-27T19:28:44.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-ChatGPT-e-Google-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -439,7 +407,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 23,
+      "itens": 21,
       "erro": null
     },
     {
@@ -551,7 +519,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 19,
+      "itens": 15,
       "erro": null
     }
   ]
