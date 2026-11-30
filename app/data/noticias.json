@@ -1,26 +1,47 @@
 {
-  "geradoEm": "2026-11-30T18:17:26.558Z",
+  "geradoEm": "2026-11-30T21:17:25.227Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "f7171087edd4",
+          "id": "e990a892e4bc",
           "outrosIds": [],
-          "titulo": "Sancionada lei que cria campanha contra o câncer ginecológico",
-          "resumo": "O presidente Lula sancionou a criação da campanha Setembro em Flor, que será realizada anualmente, no mês de setembro, para conscientizar a população sobre a prevenção e o diagnóstico precoce dos cânceres ginecológicos. A medida está prevista na Lei 15.557, de 27 de novembro de 2026, que institui a campanha e…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico",
+          "titulo": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
+          "resumo": "O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Proposta de Emenda à Constituição (PEC) 1/2025 prevê que os…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-11-30T12:43:54.000Z",
+          "data": "2026-11-30T20:09:23.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fsancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico%2F20261103_01853cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fsancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico%2F20261103_01853cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 30
+        },
+        {
+          "id": "e5ce26e80419",
+          "outrosIds": [
+            "f7171087edd4"
+          ],
+          "titulo": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
+          "resumo": "Objetivo da campanha Setembro em Flor é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas",
+          "link": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T19:58:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "1c4945e322f4",
@@ -40,6 +61,23 @@
           "pontos": 23
         },
         {
+          "id": "ee6feb509dce",
+          "outrosIds": [],
+          "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
+          "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Dino seguiu integralmente o voto do relator do caso, ministro…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T19:25:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
           "id": "fb6ba9fb5097",
           "outrosIds": [],
           "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
@@ -55,40 +93,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXKOLBqw4TE_jQL8ZNKwYhjgYKlk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fimg_e1094-1_1.jpg%3Fitok%3DVL-asVhm&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "1352e8de985c",
-          "outrosIds": [],
-          "titulo": "Comissão especial adia votação de parecer sobre redução da maioridade penal para quarta-feira",
-          "resumo": "Renato Araújo / Câmara dos Deputados Uma das audiências públicas realizadas pela comissão para discutir o tema A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição que reduz a maioridade penal para 16 anos (PEC 32/15) adiou para quarta-feira (2) a reunião para discutir e votar o…",
-          "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T16:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "da49fe9007df",
-          "outrosIds": [],
-          "titulo": "Anvisa aprova primeira semaglutida sintética para perda de peso",
-          "resumo": "Produto também é indicado para tratamento de diabetes e de esteato-hepatite",
-          "link": "https://agenciagov.ebc.com.br/noticias/202611/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T12:51:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fanvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso%2F%40%40download%2Fimage%2Fimage-523-1605e71329e6ed9dc751774601ba6f66.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fanvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso%2F%40%40download%2Fimage%2Fimage-523-1605e71329e6ed9dc751774601ba6f66.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         }
       ]
     },
@@ -118,7 +122,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "e15804732c7f",
@@ -132,7 +136,7 @@
           "data": "2026-11-30T13:00:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "0511464b9a04",
@@ -166,7 +170,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "2fd038b0a0e9",
@@ -185,7 +189,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -208,7 +212,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "9376287507a1",
@@ -266,20 +270,17 @@
           "pontos": 24
         },
         {
-          "id": "a21f23e0247a",
+          "id": "18893be2e123",
           "outrosIds": [],
-          "titulo": "Por que a Caixa Seguridade (CXSE3) segue pagando dividendos em meio à tempestade? ‘Não precisamos reter lucro para cobrir questões pontuais’, diz CEO",
-          "resumo": "Enquanto ações como Banco do Brasil (BBAS3) são obrigadas a reter parte do lucro para reforçar o capital por questões operacionais, a Caixa Seguridade (CXSE3) passa longe desse cenário. Pelo menos na visão do CEO da companhia, Gustavo Portella, que conversou com o Money Times. “O que o mercado tem enxergado é um…",
-          "link": "https://www.moneytimes.com.br/por-que-a-caixa-seguridade-cxse3-segue-pagando-dividendos-em-meio-a-tempestade-nao-precisamos-reter-lucro-para-cobrir-questoes-pontuais-diz-ceo/",
-          "fonte": "Money Times",
+          "titulo": "O que está acontecendo com a Natura (NATU3)? Santander corta preço-alvo em 54% e ações lideram perdas do Ibovespa",
+          "resumo": "Banco avalia que o mercado ainda subestima os problemas da companhia de cosméticos e não vê uma recuperação significativa The post O que está acontecendo com a Natura (NATU3)? Santander corta preço-alvo em 54% e ações lideram perdas do Ibovespa appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/o-que-esta-acontecendo-com-a-natura-natu3-santander-corta-preco-alvo-em-54-e-acoes-lideram-perdas-do-ibovespa-jcav/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T10:00:00.000Z",
+          "data": "2026-11-30T18:50:38.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fcaixa-seguridade-cxse3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fcaixa-seguridade-cxse3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "foto": null,
           "pontos": 23
         }
       ]
@@ -289,24 +290,66 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "5e694a5127da",
+          "id": "db7471c646c3",
           "outrosIds": [
             "a3b616c5c49e",
+            "5e694a5127da",
             "e5bd27d424e1"
           ],
-          "titulo": "Anthropic impõe espera de 14 dias para evitar que IA acelere o próprio desenvolvimento",
+          "titulo": "Anthropic pausa desenvolvimento de modelos de IA para evitar automelhoria",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUGhlLUJLaXZzSW4wMDhiU0RlZTg0UGdGNHhhT0oyVlhFVGNkV25hbUJGalhudjc0WU1jWEt5N242MndkUXc0c2JKZWN6Q01Udi11eG8zOTFrTEF0Y1BQSGpIV2VaZElrSFFBNWo2dTk1V3JZRFV0Nk53RkVUOWJxYlVXaW5hS0cyS2hDcnEwQ1J2M3RtUmEta1BydFl6dmZDNmpFYVBwYzZDUEdGQU5zS2U5SVdYZGQxNU0waWlweEh1aW1mYTFJNk14RU9UNHl6STh2OU1vT2ZHcDDSAeoBQVVfeXFMTVJQbVdQUjJWc2hnckJleHNKX2ZtdXZVMndQN3REOUU5TmpYblhzQXVoUV95MWVqdTJ0Z0tXQllNNWFjUTRpUnhwWnhRQTBabUhlYUQ0eV9Wcjg1SS1ILXVodzVLa180MEhwVkRWX2xZOGNvYTU0dkYwV3JuNkNBVGFEVDBRWGJYTEJXOUZTNTI4WUxNVFl3RnM3bDE0UzNDRkNnaXFxckZldTNoR280a3VBbVFPbTVfcGIwYTdPNXB3VW1VNXpRMTlXLVhrRlZIQjFMVEQyT3BKaVdQRDJsTnFGU3J6UXFUTDJR?oc=5",
-          "fonte": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVXlUSHBCdEhFYUN3OHJMaFhNakptaWVZSGMtcmdHOF9IZzZfR3JkdHdSNjJzN1BDUVBpbGhVQzAtc09xV2FVVWJra3dZMFpRdngxQ3JnYjQ0MHRPQkhjR1ZLWkFXRmFEZXJiOHI0RjJFX2dXbkV5MElFREZZbmt6ckxCQmIzd1dYNXU3dmpMSE5JckQ3Z0g4WDVSdW85SjVHa3hCbWxlemJWeWxqWEhTaWd6WFgtZXhrSmYxWWdHWElQTVE2a3ByOGhmOTlHTzd3MnJhOEhuNDPSAd4BQVVfeXFMTUxEZ3dKZGhaTVhycjVVRXpoVWRPVWljeHJfWTFFZGlOQVJqeDY0R21mY1lhUUg5OE01RlAwMWx6R0xfcWkzRy1oSVpnamsxclRQUVZWTDQ4cFVWQWxuZ0VqMHBXWU9QNFBFMWgyQ1RjNjhYTzRIYTNoaDY3cGc3LWsxMnBfZ3AyOEphNlhGWTFMNTZzWWs3U29oOWpNWEwxbjFlbUpUSlVxTi12aWdzbW5jNXlhSzhpLWRWRTVIcUlBVzNFMEpRZ2RvQllnMHZlOUxTR2s5UV9hMkpoNXl3?oc=5",
+          "fonte": "Correio Braziliense",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T16:16:54.000Z",
+          "data": "2026-11-30T18:30:00.000Z",
           "tambemEm": [
+            "G1",
             "UOL",
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 30
+        },
+        {
+          "id": "dbf587531026",
+          "outrosIds": [
+            "ae0934a7ae4b"
+          ],
+          "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+          "resumo": "Mudança foi registrada no OpenRouter, plataforma que reúne modelos de IA. Lançamento do Gemini 4 Neon pode ter impulsionado IAs do Google. Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+          "link": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T18:54:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "b919ee298c84",
+          "outrosIds": [
+            "5f556e8b1bd9"
+          ],
+          "titulo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais",
+          "resumo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais A Apple anunciou nesta segunda-feira (30) acordos comerciais com ve&iacute;culos de imprensa como CNN, BBC, The Guardian e The Washington Post para utilizar conte&uacute;dos jornal&iacute;sticos nas respostas da Siri AI, nova…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/ia-da-siri-vai-comecar-a-dar-noticias-em-tempo-real-apos-acordo-da-apple-com-jornais/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T20:07:00.000Z",
+          "tambemEm": [
+            "Tecnoblog"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FSsySc4diiLbKnt3Qchgo2n1MD9c%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe69ad77b-5bc6-4c4b-be5b-939a3e2ae48c.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FSsySc4diiLbKnt3Qchgo2n1MD9c%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe69ad77b-5bc6-4c4b-be5b-939a3e2ae48c.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "28bb5328af2f",
@@ -324,23 +367,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "2f43d9802719",
-          "outrosIds": [],
-          "titulo": "4 anos de ChatGPT: o que a IA faz hoje parecia impossível em 2022",
-          "resumo": "Em quatro anos, o ChatGPT ganhou voz, passou a pensar antes de responder e hoje usa seu computador por você; relembre a trajetória da IA O post 4 anos de ChatGPT: o que a IA faz hoje parecia impossível em 2022 apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/4-anos-de-chatgpt-o-que-a-ia-faz-hoje-parecia-impossivel-em-2022/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T07:17:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Pessoa-acessando-o-ChatGPT-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Pessoa-acessando-o-ChatGPT-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -360,23 +386,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Faplicativos-escritorio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "5809a46bae8a",
-          "outrosIds": [],
-          "titulo": "Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
-          "resumo": "Skills falsas do Claude Code espalham malware que rouba senhas no Windows Criminosos est&atilde;o distribuindo vers&otilde;es falsas de Skills do Claude Code e de outros assistentes de programa&ccedil;&atilde;o com intelig&ecirc;ncia artificial (IA) para infectar computadores Windows. As extens&otilde;es maliciosas…",
-          "link": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T15:58:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     }
@@ -554,7 +563,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1430,
+      "itens": 1433,
       "erro": null
     },
     {
@@ -582,7 +591,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 15,
+      "itens": 21,
       "erro": null
     }
   ]
