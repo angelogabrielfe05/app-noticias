@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T08:18:37.703Z",
+  "geradoEm": "2026-11-30T09:17:26.623Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -38,23 +38,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9H6zpS3mZhkMUAjvGFGP_sFxigg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F04%2F09%2F780fa474-5854-41f4-9502-dc65d01e640a.jpeg%3Fitok%3Dc6rpw1AH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 17
-        },
-        {
-          "id": "eea6d3f990ac",
-          "outrosIds": [],
-          "titulo": "Morre aos 74 anos o deputado Eunício Oliveira, ex-senador e ex-presidente do Congresso Nacional",
-          "resumo": "Presidente da Câmara, Hugo Motta, destaca trajetória política do deputado e decreta luto oficial de três dias",
-          "link": "https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T03:15:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -211,19 +194,19 @@
           "pontos": 17
         },
         {
-          "id": "65a717d7aa50",
+          "id": "3f47580335c5",
           "outrosIds": [],
-          "titulo": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
-          "resumo": "O Ibovespa (IBOV) encerrou a semana com alta de 6,1%, aos 176.573 pontos, em meio à melhora da percepção de risco fiscal com a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda e a divulgação de dados de inflação abaixo das expectativas. Em dólares, o desempenho do principal índice da bolsa brasileira foi…",
-          "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
-          "fonte": "Money Times",
+          "titulo": "Dow Jones Futuro sobe no início de semana marcada por dados de emprego nos EUA",
+          "resumo": "Os números serão importantes para calibrar as expectativas em relação à trajetória dos juros pelo Fed The post Dow Jones Futuro sobe no início de semana marcada por dados de emprego nos EUA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-no-inicio-de-semana-marcada-por-dados-de-emprego-nos-eua/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-28T13:22:23.000Z",
+          "data": "2026-11-30T08:35:47.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-day-trade-2-1-1-1-2-1-1-1-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 15
         }
@@ -251,23 +234,6 @@
           "pontos": 24
         },
         {
-          "id": "9237d7a91bdb",
-          "outrosIds": [],
-          "titulo": "Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços",
-          "resumo": "Desenvolvido por pesquisadores da ETH Zurique e da Apple, o cão-robô usa GPT-4 e sensores para escolher rotas, mas ainda depende de internet O post Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T21:02:08.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fanymal-d-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fanymal-d-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "4c8bcc1cd218",
           "outrosIds": [],
           "titulo": "Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027",
@@ -281,6 +247,26 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F04%2F2025-04-07T162813Z_1198011266_RC23TDARQSFA_RTRMADP_3_USA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F04%2F2025-04-07T162813Z_1198011266_RC23TDARQSFA_RTRMADP_3_USA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "cbe433cc35e5",
+          "outrosIds": [
+            "5360715184c2",
+            "76adee562045"
+          ],
+          "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
+          "resumo": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-29T17:55:33.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -519,7 +505,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 8,
+      "itens": 7,
       "erro": null
     }
   ]
