@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-11-30T12:17:27.342Z",
+  "geradoEm": "2026-11-30T15:17:25.882Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
-      "janelaHoras": 96,
+      "janelaHoras": 48,
       "itens": [
+        {
+          "id": "f7171087edd4",
+          "outrosIds": [],
+          "titulo": "Sancionada lei que cria campanha contra o câncer ginecológico",
+          "resumo": "O presidente Lula sancionou a criação da campanha Setembro em Flor, que será realizada anualmente, no mês de setembro, para conscientizar a população sobre a prevenção e o diagnóstico precoce dos cânceres ginecológicos. A medida está prevista na Lei 15.557, de 27 de novembro de 2026, que institui a campanha e…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T12:43:54.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fsancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico%2F20261103_01853cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fsancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico%2F20261103_01853cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "2c0f4f5dd134",
           "outrosIds": [],
@@ -23,53 +40,53 @@
           "pontos": 23
         },
         {
-          "id": "1bf32c0cf8aa",
+          "id": "da49fe9007df",
           "outrosIds": [],
-          "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-          "resumo": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ) ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões. “A fim de resguardar a higidez do devido processo orçamentário e…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-          "fonte": "Agência Brasil",
+          "titulo": "Anvisa aprova primeira semaglutida sintética para perda de peso",
+          "resumo": "Produto também é indicado para tratamento de diabetes e de esteato-hepatite",
+          "link": "https://agenciagov.ebc.com.br/noticias/202611/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-11-27T20:41:00.000Z",
+          "data": "2026-11-30T12:51:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fanvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso%2F%40%40download%2Fimage%2Fimage-523-1605e71329e6ed9dc751774601ba6f66.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fanvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso%2F%40%40download%2Fimage%2Fimage-523-1605e71329e6ed9dc751774601ba6f66.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 16
         },
         {
-          "id": "93c0d8c460f1",
+          "id": "ea1914f888cb",
           "outrosIds": [],
-          "titulo": "Sancionada lei que atualiza ECA para garantir educação básica obrigatória",
-          "resumo": "O Estatuto da Criança e do Adolescente (ECA) passa a prever expressamente a oferta obrigatória e gratuita da educação básica dos 4 aos 17 anos de idade, além de assegurar o acesso gratuito a jovens e adultos que não tiveram a oportunidade de estudar na idade adequada. A medida consta da Lei 15.555, sancionada pelo…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/sancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-27T14:43:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "f0d6f4409a38",
-          "outrosIds": [],
-          "titulo": "Câmara aprova acordo de cooperação jurídica entre Brasil e Guiana em processos civis",
-          "resumo": "Texto segue para análise do Senado",
-          "link": "https://www.camara.leg.br/noticias/1323254-camara-aprova-acordo-de-cooperacao-juridica-entre-brasil-e-guiana-em-processos-civis",
+          "titulo": "Lula lamenta morte de Eunício Oliveira, que foi ministro das Comunicações no seu primeiro mandato",
+          "resumo": "Presidente da República diz que os dois buscaram atuar em conjunto em prol do país",
+          "link": "https://www.camara.leg.br/noticias/1324002-lula-lamenta-morte-de-eunicio-oliveira-que-foi-ministro-das-comunicacoes-no-seu-primeiro-mandato",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-11-26T14:49:00.000Z",
+          "data": "2026-11-30T13:48:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
+        },
+        {
+          "id": "aff7f1a87d25",
+          "outrosIds": [],
+          "titulo": "Governo Federal lança painel de monitoramento de risco da dengue",
+          "resumo": "Ferramenta do Ministério da Saúde permite identificar áreas de maior risco de transmissão dentro dos municípios e orientar ações de prevenção e controle do Aedes aegypti",
+          "link": "https://agenciagov.ebc.com.br/noticias/202611/governo-federal-lanca-painel-de-estratificacao-de-risco-da-dengue",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T13:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-federal-lanca-painel-de-estratificacao-de-risco-da-dengue%2F%40%40download%2Fimage%2F3c55fdb2-67cf-4415-b3b6-3d3a4dad45b1.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202611%2Fgoverno-federal-lanca-painel-de-estratificacao-de-risco-da-dengue%2F%40%40download%2Fimage%2F3c55fdb2-67cf-4415-b3b6-3d3a4dad45b1.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 15
         }
@@ -79,6 +96,44 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "0915c90d8f8b",
+          "outrosIds": [
+            "a09168c17b1f",
+            "c575ec37607d",
+            "b82cf9c798d3"
+          ],
+          "titulo": "Mercado eleva projeções de inflação e dólar para 2026",
+          "resumo": "Analistas do mercado financeiro elevaram as projeções para a inflação e para o dólar em 2026, de acordo com o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC). A pesquisa reúne estimativas de instituições financeiras para os principais indicadores da economia. A previsão para o Índice Nacional…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T12:44:00.000Z",
+          "tambemEm": [
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 34
+        },
+        {
+          "id": "e15804732c7f",
+          "outrosIds": [],
+          "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbm5TajlHejdVbF8zelMteDdQYjlxbHQwYTRiOVdxd2ZXdlJmNUJYUW00MnZENXRMZXQtUzFVVDJSb1d6OEtQbkhUaVF6VEFWNDJNaElVWl85MVVmMjVHVE5QdkdJRlgxVnlHZ21aNGJUajBqcWlQQjdCdjVWN05IdjF6ZjFYXzlSeXJUZ0lOSzRVT3pYbm01ck8zUXk5VVdKcXd1cDJJeWVORGV6V05rRkNhYlJmbnQ4dHhmQzY2SUktOGEwVEhOX01YMTF2ZWFnMVI5bHJNVS1mUjNCLVBBVUlwcUZGcTZkcUE?oc=5",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T13:00:00.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 30
+        },
         {
           "id": "0511464b9a04",
           "outrosIds": [],
@@ -97,26 +152,21 @@
           "pontos": 30
         },
         {
-          "id": "a09168c17b1f",
-          "outrosIds": [
-            "c575ec37607d",
-            "b82cf9c798d3"
-          ],
-          "titulo": "Boletim Focus: projeção de inflação sobe e mercado vê dólar mais alto",
-          "resumo": "A expectativa dos economistas para a inflação, o dólar e os juros de longo prazo voltou a subir, enquanto a previsão para o crescimento da economia brasileira em 2027 caiu para abaixo de 1%, segundo o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC). As revisões aparecem no primeiro relatório…",
-          "link": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/11/30/boletim-focus-projecao-de-inflacao-sobe-e-mercado-ve-dolar-mais-alto.ghtml",
-          "fonte": "Valor Investe",
+          "id": "8b6931871dcc",
+          "outrosIds": [],
+          "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
+          "resumo": "Dívida Bruta do Governo Geral (DBGG) mostrou alta de 0,8 ponto percentual em outubro, chegando a 83,7% do PIB — o nível mais alto desde março de 2021 The post Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T11:56:44.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "data": "2026-11-30T14:38:20.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F2JiNe0V9rM4jjFQAXzWBPJOCJ4k%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fi%2Fh%2FlQ3YIrR5GiDr652aDkPA%2Fdolar-getty-images.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F2JiNe0V9rM4jjFQAXzWBPJOCJ4k%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fi%2Fh%2FlQ3YIrR5GiDr652aDkPA%2Fdolar-getty-images.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 24
         },
         {
           "id": "2fd038b0a0e9",
@@ -135,41 +185,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "de4aa6ebeb80",
-          "outrosIds": [],
-          "titulo": "PEC fiscal, equipe de Lula e Caged testam alívio pós-Trabuco",
-          "resumo": "A semana começa em clima mais leve nos mercados após a confirmação, na semana passada, de Luiz Carlos Trabuco para chefiar o Ministério da Fazenda a partir de 2027. O nome do presidente do Conselho do Bradesco foi bem recebido nas últimas sessões por ser visto como mais alinhado ao setor financeiro, alimentando a…",
-          "link": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/11/30/pec-fiscal-equipe-de-lula-e-caged-testam-alivio-pos-trabuco.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T10:39:15.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmqqrvlbklCK2_z8j9Wtz2mA5zbc%3D%2F2000x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FB%2FV%2FTsw7KYTF2fwE6wV5D73A%2Fgettyimages-2149034588.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmqqrvlbklCK2_z8j9Wtz2mA5zbc%3D%2F2000x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FB%2FV%2FTsw7KYTF2fwE6wV5D73A%2Fgettyimages-2149034588.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "ff13d284ea67",
-          "outrosIds": [],
-          "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
-          "resumo": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T20:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg%3Ffit%3D800%252C533%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg%3Ffit%3D800%252C533%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "pontos": 23
         }
       ]
     },
@@ -177,6 +193,40 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ff595d024107",
+          "outrosIds": [],
+          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
+          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T14:53:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "0e928982d4d9",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário divulga projeção de dividendos até março de 2027; veja valor por cota",
+          "resumo": "O fundo imobiliário Suno Energias Limpas (SNEL11) apresentou uma estimativa de distribuição (guidance) de rendimentos de, no mínimo, R$ 0,10 por cota para os próximos meses. O comunicado foi divulgado pela Suno, gestora do FII. A projeção contempla os pagamentos referentes aos meses de novembro e dezembro de 2026,…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-divulga-projecao-de-dividendos-ate-marco-de-2027-veja-valor-por-cota-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T14:11:55.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "a21f23e0247a",
           "outrosIds": [],
@@ -193,40 +243,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fcaixa-seguridade-cxse3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "1a8fca17adbf",
-          "outrosIds": [],
-          "titulo": "Dividendos: Ágora aposta em elétrica e mais 4 ações para lucrar agora",
-          "resumo": "A Ágora Investimentos manteve sua Carteira Dividendos inalterada para dezembro. O portfólio segue composto por cinco ações com perfil mais defensivo e foco na previsibilidade da geração de caixa e da distribuição de proventos. Segundo a corretora, a carteira tem expectativa de retorno médio via dividendos de 8,6% nos…",
-          "link": "https://www.moneytimes.com.br/dividendos-agora-aposta-em-eletrica-com-retornos-generosos-e-mais-4-acoes-para-lucrar-agora/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T14:33:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "a0082a9e7c8c",
-          "outrosIds": [],
-          "titulo": "Refinaria de Dangote capta US$ 2 bilhões em maior IPO da história da África",
-          "resumo": "Oferta de ações superou a demanda inicial e atraiu mais de 3,6 milhões de investidores; papéis começam a ser negociados nesta terça-feira na Bolsa de Lagos",
-          "link": "https://exame.com/invest/mercados/refinaria-de-dangote-capta-us-2-bilhoes-em-maior-ipo-da-historia-da-africa/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T09:13:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         },
         {
           "id": "2cbaa533347f",
@@ -246,21 +262,21 @@
           "pontos": 19
         },
         {
-          "id": "caba55ee78ff",
+          "id": "a0082a9e7c8c",
           "outrosIds": [],
-          "titulo": "Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques?",
-          "resumo": "Efeito Trabuco e dados de inflação geram otimismo no Ibovespa; entenda o que aconteceu e quais são as ações beneficiadas The post Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bom-humor-na-bolsa-leva-vamos-vamo3-a-disparar-33-nesta-semana-embraer-embj3-fica-na-lanterna-quais-foram-os-destaques-giov/",
-          "fonte": "Seu Dinheiro",
+          "titulo": "Refinaria de Dangote capta US$ 2 bilhões em maior IPO da história da África",
+          "resumo": "Oferta de ações superou a demanda inicial e atraiu mais de 3,6 milhões de investidores; papéis começam a ser negociados nesta terça-feira na Bolsa de Lagos",
+          "link": "https://exame.com/invest/mercados/refinaria-de-dangote-capta-us-2-bilhoes-em-maior-ipo-da-historia-da-africa/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-29T16:05:00.000Z",
+          "data": "2026-11-30T09:13:05.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fbrasil-ibovespa-economia-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fbrasil-ibovespa-economia-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 17
+          "pontos": 18
         }
       ]
     },
@@ -268,6 +284,39 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "28bb5328af2f",
+          "outrosIds": [
+            "b4f64f0cfddf"
+          ],
+          "titulo": "Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte",
+          "resumo": "As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T15:11:13.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "7d2d26393aba",
+          "outrosIds": [],
+          "titulo": "Dona do Claude adia treinamento da próxima geração de IA para reforçar segurança",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEdhY2hvZUNycUExUnZJYV9JeTBlaFdhT2p5LUdvQ1hVYnNrZFlqQlA5Z1E2N0s2d0hXUE55Z1pMZTdZOF9ETUs0OUJqTlF5UFNhbW5ROHZUemJKaDRTZUpFYzN5TWNLcGJLalExdUJLOUxEd2JMd1RFZVZ3T1M3a2tEYmhiTFk4LXc?oc=5",
+          "fonte": "Exame",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T14:33:14.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
+        },
         {
           "id": "2f43d9802719",
           "outrosIds": [],
@@ -283,30 +332,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Pessoa-acessando-o-ChatGPT-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Pessoa-acessando-o-ChatGPT-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "4c8bcc1cd218",
+          "id": "c15ffb1cfc4c",
           "outrosIds": [],
-          "titulo": "Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027",
-          "resumo": "Inteligência artificial, petróleo, juros altos e guerra comercial estão entre as principais ameaças mapeadas por grandes gestoras e bancos para o próximo ano The post Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/",
+          "titulo": "Nvidia reforça controle sobre chips de IA após preocupação com desvio para a China",
+          "resumo": "Empresa exigirá informações adicionais de provedores de nuvem no exterior e criará três cargos de alto escalão ligados diretamente ao CEO, em meio ao escrutínio sobre o possível desvio de chips avançados para a China The post Nvidia reforça controle sobre chips de IA após preocupação com desvio para a China appeared…",
+          "link": "https://www.infomoney.com.br/business/nvidia-reforca-controle-sobre-chips-de-ia-apos-preocupacao-com-desvio-para-a-china/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-29T19:11:38.000Z",
+          "data": "2026-11-30T15:04:16.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F04%2F2025-04-07T162813Z_1198011266_RC23TDARQSFA_RTRMADP_3_USA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F04%2F2025-04-07T162813Z_1198011266_RC23TDARQSFA_RTRMADP_3_USA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F476965948-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F476965948-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
         {
           "id": "cbe433cc35e5",
-          "outrosIds": [
-            "5360715184c2"
-          ],
+          "outrosIds": [],
           "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
           "resumo": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital .",
           "link": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
@@ -318,37 +365,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgoogle_modo_ia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "8ec90a1ec6d1",
-          "outrosIds": [],
-          "titulo": "CEO da Anthropic teria sugerido usar games para acalmar ‘desempregados pela IA'",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN29NM1BLcFd2UlhxS2F2NWUxS2NobWlqQm1lQ2VMTV9RcmxlVnVPbEF3TnFoRmxOWWE2ODkzbDNzQzBITkFONVdtMDNpaTZMRzB5U3VQZDZBbXhxYm1JZ09sN2s5TFlBR2FnTzR4cEhMVG12RHlNVVhrYS10RDVFbC10OFpubGQ0eWdGVTZLU05vX3lEQ3JadFRVY2NtcXNsemxzNE5WZWY5MzZYXzF5SnE1Q080bGRLTzZDWDZEcTFGRnR4VjJ3RzVqaHJiTlM4bDM5VGE3aEVRcnJCUkJF?oc=5",
-          "fonte": "Estadão",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T01:49:52.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 20
-        },
-        {
-          "id": "8f15a597761f",
-          "outrosIds": [],
-          "titulo": "Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang",
-          "resumo": "Documentos de empréstimos e órgãos reguladores apontam racks e servidores restritos em Xangai, em meio à pressão de Washington contra o mercado paralelo de semicondutores The post Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/chips-de-ia-blackwell-da-nvidia-aparecem-em-data-center-chines-ligado-a-alice-huang/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T20:26:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-10T164409Z_1_LYNXNPEMA91PF_RTROPTP_4_NVIDIA-PROBE-CEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -444,7 +460,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 16,
+      "itens": 11,
       "erro": null
     },
     {
@@ -556,7 +572,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 7,
+      "itens": 10,
       "erro": null
     }
   ]
