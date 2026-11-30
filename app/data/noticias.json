@@ -1,9 +1,9 @@
 {
-  "geradoEm": "2026-11-30T09:17:26.623Z",
+  "geradoEm": "2026-11-30T12:17:27.342Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
-      "janelaHoras": 48,
+      "janelaHoras": 96,
       "itens": [
         {
           "id": "2c0f4f5dd134",
@@ -23,21 +23,55 @@
           "pontos": 23
         },
         {
-          "id": "e993471ca183",
+          "id": "1bf32c0cf8aa",
           "outrosIds": [],
-          "titulo": "PF prende investigado em 11ª fase da Operação Compliance Zero",
-          "resumo": "A Polícia Federal cumpriu nesse sábado (28) um mandado de prisão preventiva durante a 11ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes envolvendo o Banco Master. A medida foi autorizada pelo presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, após o descumprimento de…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+          "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
+          "resumo": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ) ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões. “A fim de resguardar a higidez do devido processo orçamentário e…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-11-29T18:20:00.000Z",
+          "data": "2026-11-27T20:41:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9H6zpS3mZhkMUAjvGFGP_sFxigg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F04%2F09%2F780fa474-5854-41f4-9502-dc65d01e640a.jpeg%3Fitok%3Dc6rpw1AH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9H6zpS3mZhkMUAjvGFGP_sFxigg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F04%2F09%2F780fa474-5854-41f4-9502-dc65d01e640a.jpeg%3Fitok%3Dc6rpw1AH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fw4rPIWA4fdhmfrfcvs6EfaB_bPE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F09%2F54776974910_27f774db1d_o.jpg%3Fitok%3DduUdnejI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 17
+          "pontos": 23
+        },
+        {
+          "id": "93c0d8c460f1",
+          "outrosIds": [],
+          "titulo": "Sancionada lei que atualiza ECA para garantir educação básica obrigatória",
+          "resumo": "O Estatuto da Criança e do Adolescente (ECA) passa a prever expressamente a oferta obrigatória e gratuita da educação básica dos 4 aos 17 anos de idade, além de assegurar o acesso gratuito a jovens e adultos que não tiveram a oportunidade de estudar na idade adequada. A medida consta da Lei 15.555, sancionada pelo…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/sancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-27T14:43:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F27%2Fsancionada-lei-que-atualiza-eca-para-garantir-educacao-basica-obrigatoria%2Fsala_de_aula_04.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "f0d6f4409a38",
+          "outrosIds": [],
+          "titulo": "Câmara aprova acordo de cooperação jurídica entre Brasil e Guiana em processos civis",
+          "resumo": "Texto segue para análise do Senado",
+          "link": "https://www.camara.leg.br/noticias/1323254-camara-aprova-acordo-de-cooperacao-juridica-entre-brasil-e-guiana-em-processos-civis",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-26T14:49:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -45,6 +79,45 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "0511464b9a04",
+          "outrosIds": [],
+          "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+          "resumo": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos anteriores. O pagamento será feito ao longo do dia.…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T10:18:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "a09168c17b1f",
+          "outrosIds": [
+            "c575ec37607d",
+            "b82cf9c798d3"
+          ],
+          "titulo": "Boletim Focus: projeção de inflação sobe e mercado vê dólar mais alto",
+          "resumo": "A expectativa dos economistas para a inflação, o dólar e os juros de longo prazo voltou a subir, enquanto a previsão para o crescimento da economia brasileira em 2027 caiu para abaixo de 1%, segundo o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC). As revisões aparecem no primeiro relatório…",
+          "link": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/11/30/boletim-focus-projecao-de-inflacao-sobe-e-mercado-ve-dolar-mais-alto.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T11:56:44.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F2JiNe0V9rM4jjFQAXzWBPJOCJ4k%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fi%2Fh%2FlQ3YIrR5GiDr652aDkPA%2Fdolar-getty-images.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F2JiNe0V9rM4jjFQAXzWBPJOCJ4k%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fi%2Fh%2FlQ3YIrR5GiDr652aDkPA%2Fdolar-getty-images.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
         {
           "id": "2fd038b0a0e9",
           "outrosIds": [
@@ -65,6 +138,23 @@
           "pontos": 24
         },
         {
+          "id": "de4aa6ebeb80",
+          "outrosIds": [],
+          "titulo": "PEC fiscal, equipe de Lula e Caged testam alívio pós-Trabuco",
+          "resumo": "A semana começa em clima mais leve nos mercados após a confirmação, na semana passada, de Luiz Carlos Trabuco para chefiar o Ministério da Fazenda a partir de 2027. O nome do presidente do Conselho do Bradesco foi bem recebido nas últimas sessões por ser visto como mais alinhado ao setor financeiro, alimentando a…",
+          "link": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/11/30/pec-fiscal-equipe-de-lula-e-caged-testam-alivio-pos-trabuco.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T10:39:15.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmqqrvlbklCK2_z8j9Wtz2mA5zbc%3D%2F2000x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FB%2FV%2FTsw7KYTF2fwE6wV5D73A%2Fgettyimages-2149034588.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmqqrvlbklCK2_z8j9Wtz2mA5zbc%3D%2F2000x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FB%2FV%2FTsw7KYTF2fwE6wV5D73A%2Fgettyimages-2149034588.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
+        },
+        {
           "id": "ff13d284ea67",
           "outrosIds": [],
           "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
@@ -80,44 +170,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-12T124607Z_1_LYNXMPEK8B0I9_RTROPTP_3_USA-ECONOMY-JOBS.jpg%3Ffit%3D800%252C533%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
-        },
-        {
-          "id": "37946919b70c",
-          "outrosIds": [],
-          "titulo": "PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica",
-          "resumo": "A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica para o Produto…",
-          "link": "https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T14:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fbrasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fbrasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
-        },
-        {
-          "id": "84cac3196fdb",
-          "outrosIds": [
-            "5f64f16021d8"
-          ],
-          "titulo": "S&P corta perspectiva da França para negativa por orçamento e política",
-          "resumo": "A S&P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco manteve o rating…",
-          "link": "https://www.moneytimes.com.br/sp-corta-perspectiva-da-franca-para-negativa-por-orcamento-e-politica/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-28T12:21:57.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Ffranca-45.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -125,6 +177,23 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "a21f23e0247a",
+          "outrosIds": [],
+          "titulo": "Por que a Caixa Seguridade (CXSE3) segue pagando dividendos em meio à tempestade? ‘Não precisamos reter lucro para cobrir questões pontuais’, diz CEO",
+          "resumo": "Enquanto ações como Banco do Brasil (BBAS3) são obrigadas a reter parte do lucro para reforçar o capital por questões operacionais, a Caixa Seguridade (CXSE3) passa longe desse cenário. Pelo menos na visão do CEO da companhia, Gustavo Portella, que conversou com o Money Times. “O que o mercado tem enxergado é um…",
+          "link": "https://www.moneytimes.com.br/por-que-a-caixa-seguridade-cxse3-segue-pagando-dividendos-em-meio-a-tempestade-nao-precisamos-reter-lucro-para-cobrir-questoes-pontuais-diz-ceo/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T10:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fcaixa-seguridade-cxse3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fcaixa-seguridade-cxse3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "1a8fca17adbf",
           "outrosIds": [],
@@ -141,6 +210,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "a0082a9e7c8c",
+          "outrosIds": [],
+          "titulo": "Refinaria de Dangote capta US$ 2 bilhões em maior IPO da história da África",
+          "resumo": "Oferta de ações superou a demanda inicial e atraiu mais de 3,6 milhões de investidores; papéis começam a ser negociados nesta terça-feira na Bolsa de Lagos",
+          "link": "https://exame.com/invest/mercados/refinaria-de-dangote-capta-us-2-bilhoes-em-maior-ipo-da-historia-da-africa/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T09:13:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F08%2F12115991625_783dd6495e_o.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         },
         {
           "id": "2cbaa533347f",
@@ -175,40 +261,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fbrasil-ibovespa-economia-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 17
-        },
-        {
-          "id": "63cf084411d2",
-          "outrosIds": [],
-          "titulo": "O plano da Panobianco para fazer pressão à Smart Fit, Ibovespa em alta e demissões nos bancos: confira as mais lidas da semana",
-          "resumo": "As perspectivas para as ações do Banco do Brasil (BBAS3) e as estratégias da Amazon também estão entre as matérias que bombaram The post O plano da Panobianco para fazer pressão à Smart Fit, Ibovespa em alta e demissões nos bancos: confira as mais lidas da semana appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/economia/o-plano-da-panobianco-para-fazer-pressao-a-smart-fit-ibovespa-em-alta-e-demissoes-nos-bancos-confira-as-mais-lidas-da-semana-giov/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-29T14:15:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2FGemini_Generated_Image_w2my2dw2my2dw2my.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2FGemini_Generated_Image_w2my2dw2my2dw2my.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
-        },
-        {
-          "id": "3f47580335c5",
-          "outrosIds": [],
-          "titulo": "Dow Jones Futuro sobe no início de semana marcada por dados de emprego nos EUA",
-          "resumo": "Os números serão importantes para calibrar as expectativas em relação à trajetória dos juros pelo Fed The post Dow Jones Futuro sobe no início de semana marcada por dados de emprego nos EUA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-no-inicio-de-semana-marcada-por-dados-de-emprego-nos-eua/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T08:35:47.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -253,8 +305,7 @@
         {
           "id": "cbe433cc35e5",
           "outrosIds": [
-            "5360715184c2",
-            "76adee562045"
+            "5360715184c2"
           ],
           "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
           "resumo": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador O post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital .",
@@ -393,7 +444,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 16,
       "erro": null
     },
     {
