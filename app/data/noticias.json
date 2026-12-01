@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T09:17:31.056Z",
+  "geradoEm": "2026-12-01T12:17:26.712Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -61,27 +61,6 @@
           "pontos": 21
         },
         {
-          "id": "4fd995950eff",
-          "outrosIds": [
-            "e4a3d414d4a5"
-          ],
-          "titulo": "Alckmin vai comandar o Ministério da Segurança Pública",
-          "resumo": "O vice-presidente da República, Geraldo Alckmin, será o ministro da pasta da Segurança Pública, a ser criada no próximo mandato do presidente Luiz Inácio Lula da Silva, cujo início será em 5 de janeiro. Lula convidou Alckmin na tarde desta segunda-feira (30), em reunião no Palácio do Planalto. Lula defende a criação…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T22:45:00.000Z",
-          "tambemEm": [
-            "Agência Gov"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWQtfVTLgIOhpEENeXA1cJ1GZNdk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fpzzb7392.jpg%3Fitok%3DrYFU2mmI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWQtfVTLgIOhpEENeXA1cJ1GZNdk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fpzzb7392.jpg%3Fitok%3DrYFU2mmI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
-        },
-        {
           "id": "ee6feb509dce",
           "outrosIds": [],
           "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
@@ -95,6 +74,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
+          "id": "fb6ba9fb5097",
+          "outrosIds": [],
+          "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
+          "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças Armadas. Dino destacou dados do Instituto Nacional de Pesquisas…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T16:27:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXKOLBqw4TE_jQL8ZNKwYhjgYKlk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fimg_e1094-1_1.jpg%3Fitok%3DVL-asVhm&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXKOLBqw4TE_jQL8ZNKwYhjgYKlk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fimg_e1094-1_1.jpg%3Fitok%3DVL-asVhm&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -157,7 +153,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "8b6931871dcc",
@@ -177,21 +173,19 @@
           "pontos": 22
         },
         {
-          "id": "2fd038b0a0e9",
-          "outrosIds": [
-            "599ac7c13c9b"
-          ],
-          "titulo": "Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora",
-          "resumo": "Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/",
+          "id": "3ebd47479731",
+          "outrosIds": [],
+          "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
+          "resumo": "Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T08:00:00.000Z",
+          "data": "2026-12-01T11:43:13.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-19T155042Z_1974888651_RC21ROAPXSMK_RTRMADP_3_BRAZIL-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-19T155042Z_1974888651_RC21ROAPXSMK_RTRMADP_3_BRAZIL-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -256,45 +250,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30184155%2Fibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30184155%2Fibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
-          "id": "867ae5114567",
-          "outrosIds": [
-            "dda0c59607e4"
-          ],
-          "titulo": "Ações castigadas pelos juros dão a volta por cima em novembro; veja maiores altas do Ibovespa",
-          "resumo": "Em um mês marcado por fortes turbulências nos mercados financeiros, as ações de empresas que mais sofrem com os juros elevados no Brasil deram a volta por cima. Entre as dez maiores altas do Ibovespa, principal índice da bolsa brasileira, em novembro, predominam papéis de companhias ligadas ao consumo doméstico e…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/11/30/acoes-castigadas-pelos-juros-dao-a-volta-por-cima-em-novembro-veja-maiores-altas-do-ibovespa.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T21:52:49.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJm38asSCVmmAMPRIy-IYhtCHMIk%3D%2F2175x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2023%2FV%2FP%2FSzUPxPS3ukkMxwoUM9vg%2Fgettyimages-1091245836-1-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJm38asSCVmmAMPRIy-IYhtCHMIk%3D%2F2175x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2023%2FV%2FP%2FSzUPxPS3ukkMxwoUM9vg%2Fgettyimages-1091245836-1-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "579071e85910",
+          "id": "b044000da52b",
           "outrosIds": [],
-          "titulo": "Petrobras, Ultrapar e Gerdau pagam dividendos em dezembro; veja a agenda",
-          "resumo": "Bancos abrem a agenda com JCP neste dia 1º; Ultrapar paga R$ 1 por ação no dia 3 The post Petrobras, Ultrapar e Gerdau pagam dividendos em dezembro; veja a agenda appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/petrobras-ultrapar-e-gerdau-pagam-dividendos-em-dezembro-veja-a-agenda/",
-          "fonte": "InfoMoney",
+          "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
+          "resumo": "A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo da carteira atual…",
+          "link": "https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T08:00:00.000Z",
+          "data": "2026-12-01T11:12:47.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FAcoes-de-Gerdau-GGBR4-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg%3Ffit%3D1252%252C701%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FAcoes-de-Gerdau-GGBR4-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg%3Ffit%3D1252%252C701%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-2-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-2-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
+        },
+        {
+          "id": "b59c05024f6f",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário se desfaz de imóveis, encerra exposição ao Grupo Mateus e lucra R$ 92 milhões; IFIX sobe em novembro",
+          "resumo": "O Guardian Real Estate (GARE11) concluiu a primeira etapa da venda de um portfólio de imóveis ao Riza Renda Imobiliária Master, fundo imobiliário gerido pela Riza Real Estate, em uma operação que movimentou R$ 392 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o negócio envolveu quatro…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-se-desfaz-de-quatro-imoveis-encerra-exposicao-ao-grupo-mateus-e-lucra-r-92-milhoes-ifix-sobe-em-novembro-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T11:05:10.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     },
@@ -331,7 +321,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "21cf5af4f8fb",
@@ -355,7 +345,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "5d1996ec2ef3",
@@ -374,7 +364,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FGhwoHoSBvi99hLjpS7Npuodz8qg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F921c1328-0b0f-4c8d-a7fb-5515adbccec1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FGhwoHoSBvi99hLjpS7Npuodz8qg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F921c1328-0b0f-4c8d-a7fb-5515adbccec1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "dbf587531026",
@@ -618,7 +608,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 27,
+      "itens": 29,
       "erro": null
     }
   ]
