@@ -1,10 +1,54 @@
 {
-  "geradoEm": "2026-12-01T18:17:24.492Z",
+  "geradoEm": "2026-12-01T21:17:24.886Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "99f3cbdc8d82",
+          "outrosIds": [
+            "cadd21c334c7",
+            "4fd995950eff"
+          ],
+          "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+          "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
+          "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T20:35:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Brasil"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 34
+        },
+        {
+          "id": "22469720c644",
+          "outrosIds": [
+            "9ea423381889"
+          ],
+          "titulo": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
+          "resumo": "O texto já está em vigor, mas precisa ser aprovado por deputados e senadores para virar lei",
+          "link": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T18:48:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
         {
           "id": "e990a892e4bc",
           "outrosIds": [],
@@ -20,7 +64,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "c5b2d22ada4d",
@@ -38,27 +82,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "e5ce26e80419",
-          "outrosIds": [
-            "f7171087edd4"
-          ],
-          "titulo": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
-          "resumo": "Objetivo da campanha Setembro em Flor é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas",
-          "link": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T19:58:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -82,23 +105,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "1c4945e322f4",
-          "outrosIds": [],
-          "titulo": "Nova lei atualiza ECA para garantir educação básica obrigatória",
-          "resumo": "A medida adequa as regras do ECA ao que já estabelece a Constituição",
-          "link": "https://www.camara.leg.br/noticias/1323921-nova-lei-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T18:04:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -178,7 +184,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "8b6931871dcc",
@@ -205,9 +211,7 @@
       "itens": [
         {
           "id": "334ff350b51c",
-          "outrosIds": [
-            "b044000da52b"
-          ],
+          "outrosIds": [],
           "titulo": "Primeira prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com 78 ativos",
           "resumo": "ITUB3 e MOVI3 aparecem entre as novidades; bolsa também divulga a primeira prévia de outros 40 indicadores",
           "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/primeira-previa-da-carteira-do-ibovespa-b3-que-entra-em-vigor-em-janeiro-conta-com-78-ativos/",
@@ -215,14 +219,37 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-01T17:57:39.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 30
+        },
+        {
+          "id": "6a1fdf87d632",
+          "outrosIds": [
+            "1279ac8c32ce",
+            "23c8d971420b",
+            "4622156151e1"
+          ],
+          "titulo": "Ação do Banco do Brasil lidera ganhos do Ibovespa com especulações sobre sucessão de Tarciana",
+          "resumo": "Paulo Caffarelli e Alexandre Abreu estão entre os nomes cotados para substituir Tarciana Medeiros, em meio à pressão por mudanças após o balanço do terceiro trimestre",
+          "link": "https://exame.com/invest/mercados/acao-do-banco-do-brasil-lidera-ganhos-do-ibovespa-com-especulacoes-sobre-sucessao-de-tarciana/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T17:51:52.000Z",
+          "tambemEm": [
+            "Money Times",
+            "InfoMoney",
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
         },
         {
           "id": "26b7ee4a8cfe",
@@ -265,38 +292,25 @@
           "pontos": 26
         },
         {
-          "id": "1e6989759942",
-          "outrosIds": [],
-          "titulo": "ETFs do S&P 500 atraem mais investidores que os do Ibovespa, mas recebem menos dinheiro",
-          "resumo": "Os ETFs que acompanham o S&P 500 já concentram 16% dos investidores do mercado brasileiro de fundos de índice, segundo levantamento da Anbima. É o dobro da participação dos ETFs atrelados ao Ibovespa, que respondem por 8% dos cotistas. Quando a análise passa do número de investidores para o volume de recursos, porém,…",
-          "link": "https://www.moneytimes.com.br/etfs-do-sp-500-atraem-mais-investidores-que-os-do-ibovespa-mas-recebem-menos-dinheiro-mlim/",
+          "id": "b59c05024f6f",
+          "outrosIds": [
+            "dcc552e5ace0"
+          ],
+          "titulo": "Fundo imobiliário se desfaz de imóveis, encerra exposição ao Grupo Mateus e lucra R$ 92 milhões; IFIX sobe em novembro",
+          "resumo": "O Guardian Real Estate (GARE11) concluiu a primeira etapa da venda de um portfólio de imóveis ao Riza Renda Imobiliária Master, fundo imobiliário gerido pela Riza Real Estate, em uma operação que movimentou R$ 392 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o negócio envolveu quatro…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-se-desfaz-de-quatro-imoveis-encerra-exposicao-ao-grupo-mateus-e-lucra-r-92-milhoes-ifix-sobe-em-novembro-igdl/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T13:51:58.000Z",
-          "tambemEm": [],
+          "data": "2026-12-01T11:05:10.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "0cef7e0e2995",
-          "outrosIds": [],
-          "titulo": "Ibovespa aos 244 mil pontos em 2027? BB revela o que pode destravar uma alta de até 37% da bolsa",
-          "resumo": "O Ibovespa (IBOV) pode alcançar até 244 mil pontos ao final de 2027, o que representa um potencial de valorização de 36,8% em relação ao fechamento de novembro, no cenário mais otimista traçado pelo BB Investimentos. Com o encerramento da temporada de balanços do terceiro trimestre de 2026 (3T26), o banco apresentou…",
-          "link": "https://www.moneytimes.com.br/ibovespa-aos-244-mil-pontos-em-2027-bb-revela-o-que-pode-destravar-uma-alta-de-ate-37-da-bolsa/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T13:45:30.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fibovespa-ibov-acoes-mercados-7.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fibovespa-ibov-acoes-mercados-7.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 25
         }
       ]
     },
@@ -332,7 +346,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "8639d4dee578",
@@ -354,7 +368,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "a7f956776f57",
+          "outrosIds": [],
+          "titulo": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
+          "resumo": "Dona do ChatGPT já reduziu a meta de captação de US$ 30 bilhões para US$ 20 bilhões, mas ainda enfrenta resistência de investidores The post Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/startups-apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T21:08:13.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "21cf5af4f8fb",
@@ -381,38 +412,19 @@
           "pontos": 24
         },
         {
-          "id": "574d73863e27",
+          "id": "8aa79507f72c",
           "outrosIds": [],
-          "titulo": "OpenAI and AWS expand partnership at re:Invent",
-          "resumo": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-          "link": "https://openai.com/index/openai-aws-reinvent-2026",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-01T16:30:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3LqS85T7rW62goNRkfPevN%2Ff46756085ee4c5f743e775af131f55de%2Fopenai-and-aws-expand-partnership-at-re-invent-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3LqS85T7rW62goNRkfPevN%2Ff46756085ee4c5f743e775af131f55de%2Fopenai-and-aws-expand-partnership-at-re-invent-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "5d1996ec2ef3",
-          "outrosIds": [
-            "471b852215a7"
-          ],
-          "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
-          "resumo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China A Anthropic adiou em pelo menos seis semanas o pr&eacute;-treinamento de seu pr&oacute;ximo modelo de intelig&ecirc;ncia artificial (IA). A desenvolvedora do Claude pretende utilizar o per&iacute;odo para refor&ccedil;ar a seguran&ccedil;a…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/anthropic-adia-treino-de-proxima-ia-por-temor-de-roubo-de-tecnologia-pela-china/",
+          "titulo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas",
+          "resumo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas A Meta abriu as encomendas do Muse Charm , um pequeno dispositivo que funciona como uma esp&eacute;cie de &ldquo;Tamagotchi de intelig&ecirc;ncia artificial&rdquo;. O aparelho foi desenvolvido para dar acesso r&aacute;pido ao agente pessoal Muse, com um…",
+          "link": "https://canaltech.com.br/produtos/meta-lanca-tamagotchi-de-ia-com-5g-gratis-e-bateria-de-24-horas/",
           "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T22:02:00.000Z",
+          "data": "2026-12-01T20:18:40.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FGhwoHoSBvi99hLjpS7Npuodz8qg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F921c1328-0b0f-4c8d-a7fb-5515adbccec1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FGhwoHoSBvi99hLjpS7Npuodz8qg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F921c1328-0b0f-4c8d-a7fb-5515adbccec1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEqPf-THbo5C6ixv4HX8KIOgP1AY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F02576464-6d37-4f64-aa9f-a382d75f59fd.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEqPf-THbo5C6ixv4HX8KIOgP1AY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F02576464-6d37-4f64-aa9f-a382d75f59fd.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -508,14 +520,14 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 7,
+      "itens": 10,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 19,
+      "itens": 20,
       "erro": null
     },
     {
@@ -620,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 37,
       "erro": null
     }
   ]
