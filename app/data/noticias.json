@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T15:17:25.383Z",
+  "geradoEm": "2026-12-01T18:17:24.492Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -63,6 +63,27 @@
           "pontos": 24
         },
         {
+          "id": "f57511c6da20",
+          "outrosIds": [
+            "eea6d3f990ac"
+          ],
+          "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
+          "resumo": "O presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, e o presidente da República, Luiz Inácio Lula da Silva, participaram nesta terça-feira (1º) do velório do ex-presidente do Senado Eunício Oliveira (MDB-CE), realizado no Salão Negro do Congresso Nacional. Eunício morreu no…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T17:24:19.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "1c4945e322f4",
           "outrosIds": [],
           "titulo": "Nova lei atualiza ECA para garantir educação básica obrigatória",
@@ -76,23 +97,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "fb6ba9fb5097",
-          "outrosIds": [],
-          "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
-          "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças Armadas. Dino destacou dados do Instituto Nacional de Pesquisas…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T16:27:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXKOLBqw4TE_jQL8ZNKwYhjgYKlk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fimg_e1094-1_1.jpg%3Fitok%3DVL-asVhm&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXKOLBqw4TE_jQL8ZNKwYhjgYKlk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fimg_e1094-1_1.jpg%3Fitok%3DVL-asVhm&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -158,21 +162,23 @@
           "pontos": 26
         },
         {
-          "id": "3ebd47479731",
-          "outrosIds": [],
-          "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
-          "resumo": "Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T11:43:13.000Z",
+          "id": "7ce5bdb8cca4",
+          "outrosIds": [
+            "9512b604dcad"
+          ],
+          "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+          "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da Receita Federal, Robinson Barreirinhas, para discutir a…",
+          "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T15:12:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-19T155042Z_1974888651_RC21ROAPXSMK_RTRMADP_3_BRAZIL-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-19T155042Z_1974888651_RC21ROAPXSMK_RTRMADP_3_BRAZIL-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 21
         },
         {
           "id": "8b6931871dcc",
@@ -198,27 +204,25 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "eb0eb80ac35d",
+          "id": "334ff350b51c",
           "outrosIds": [
-            "b044000da52b",
-            "b40ce120ef34"
+            "b044000da52b"
           ],
-          "titulo": "Ibovespa de cara nova em 2027: veja as duas ações que podem entrar no principal índice da bolsa brasileira",
-          "resumo": "Primeira prévia da B3 para a carteira de janeiro a abril de 2027 também aponta mudanças na participação de gigantes como Vale, Itaú e Petrobras The post Ibovespa de cara nova em 2027: veja as duas ações que podem entrar no principal índice da bolsa brasileira appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-de-cara-nova-em-2027-veja-as-duas-acoes-que-podem-entrar-no-principal-indice-da-bolsa-brasileira/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T12:59:00.000Z",
+          "titulo": "Primeira prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com 78 ativos",
+          "resumo": "ITUB3 e MOVI3 aparecem entre as novidades; bolsa também divulga a primeira prévia de outros 40 indicadores",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/primeira-previa-da-carteira-do-ibovespa-b3-que-entra-em-vigor-em-janeiro-conta-com-78-ativos/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T17:57:39.000Z",
           "tambemEm": [
-            "Money Times",
-            "Valor Investe"
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F03%2FEspaco-B3-da-B3-B3SA3-operadora-da-bolsa-brasileira.-Foto-Divulgacao-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F03%2FEspaco-B3-da-B3-B3SA3-operadora-da-bolsa-brasileira.-Foto-Divulgacao-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 32
         },
         {
           "id": "26b7ee4a8cfe",
@@ -261,23 +265,6 @@
           "pontos": 26
         },
         {
-          "id": "ff595d024107",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T14:53:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "1e6989759942",
           "outrosIds": [],
           "titulo": "ETFs do S&P 500 atraem mais investidores que os do Ibovespa, mas recebem menos dinheiro",
@@ -291,6 +278,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "0cef7e0e2995",
+          "outrosIds": [],
+          "titulo": "Ibovespa aos 244 mil pontos em 2027? BB revela o que pode destravar uma alta de até 37% da bolsa",
+          "resumo": "O Ibovespa (IBOV) pode alcançar até 244 mil pontos ao final de 2027, o que representa um potencial de valorização de 36,8% em relação ao fechamento de novembro, no cenário mais otimista traçado pelo BB Investimentos. Com o encerramento da temporada de balanços do terceiro trimestre de 2026 (3T26), o banco apresentou…",
+          "link": "https://www.moneytimes.com.br/ibovespa-aos-244-mil-pontos-em-2027-bb-revela-o-que-pode-destravar-uma-alta-de-ate-37-da-bolsa/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T13:45:30.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fibovespa-ibov-acoes-mercados-7.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fibovespa-ibov-acoes-mercados-7.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -377,6 +381,23 @@
           "pontos": 24
         },
         {
+          "id": "574d73863e27",
+          "outrosIds": [],
+          "titulo": "OpenAI and AWS expand partnership at re:Invent",
+          "resumo": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-01T16:30:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3LqS85T7rW62goNRkfPevN%2Ff46756085ee4c5f743e775af131f55de%2Fopenai-and-aws-expand-partnership-at-re-invent-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3LqS85T7rW62goNRkfPevN%2Ff46756085ee4c5f743e775af131f55de%2Fopenai-and-aws-expand-partnership-at-re-invent-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "5d1996ec2ef3",
           "outrosIds": [
             "471b852215a7"
@@ -394,23 +415,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FGhwoHoSBvi99hLjpS7Npuodz8qg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F921c1328-0b0f-4c8d-a7fb-5515adbccec1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "121a85f6d121",
-          "outrosIds": [],
-          "titulo": "Amazon lança pacote de escritório com IA para disputar espaço com Microsoft e Google",
-          "resumo": "Os novos Quick Docs, Sheets e Slides permitem que agentes de IA atualizem arquivos, comentem e sugiram mudanças em projetos de empresas O post Amazon lança pacote de escritório com IA para disputar espaço com Microsoft e Google apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/30/pro/amazon-lanca-pacote-de-escritorio-com-ia-para-disputar-espaco-com-microsoft-e-google/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T16:29:34.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Faplicativos-escritorio.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Faplicativos-escritorio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     }
@@ -511,7 +515,7 @@
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 17,
+      "itens": 19,
       "erro": null
     },
     {
@@ -588,7 +592,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1433,
+      "itens": 1434,
       "erro": null
     },
     {
@@ -616,7 +620,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 38,
       "erro": null
     }
   ]
