@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T06:17:24.667Z",
+  "geradoEm": "2026-12-01T09:17:31.056Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "e5ce26e80419",
@@ -41,7 +41,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "1c4945e322f4",
@@ -61,23 +61,6 @@
           "pontos": 21
         },
         {
-          "id": "ee6feb509dce",
-          "outrosIds": [],
-          "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
-          "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Dino seguiu integralmente o voto do relator do caso, ministro…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T19:25:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "4fd995950eff",
           "outrosIds": [
             "e4a3d414d4a5"
@@ -95,6 +78,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWQtfVTLgIOhpEENeXA1cJ1GZNdk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fpzzb7392.jpg%3Fitok%3DrYFU2mmI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWQtfVTLgIOhpEENeXA1cJ1GZNdk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F13%2Fpzzb7392.jpg%3Fitok%3DrYFU2mmI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
+          "id": "ee6feb509dce",
+          "outrosIds": [],
+          "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
+          "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Dino seguiu integralmente o voto do relator do caso, ministro…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T19:25:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -193,7 +193,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -202,10 +202,25 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "ff595d024107",
+          "outrosIds": [],
+          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
+          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T14:53:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "26b7ee4a8cfe",
           "outrosIds": [
-            "8fdecaa3289a",
-            "9ed38e04e9f8",
             "9376287507a1",
             "0e928982d4d9"
           ],
@@ -224,24 +239,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "ff595d024107",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T14:53:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "eb29454678d7",
@@ -282,21 +280,19 @@
           "pontos": 25
         },
         {
-          "id": "18b898b742d3",
-          "outrosIds": [
-            "d6522569ab2b"
-          ],
-          "titulo": "Equatorial (EQTL3) aprova JCP de R$ 289 milhões; confira quem tem direito",
-          "resumo": "A Equatorial (EQTL3) aprovou a distribuição de R$ 288,9 milhões em juros sobre capital próprio (JCP), equivalente a R$ 0,23 por ação, desconsideradas as ações em tesouraria. Terão direito ao provento os investidores com posição acionária ao fim do pregão de 3 de dezembro de 2026. A partir de 4 de dezembro, as ações…",
-          "link": "https://www.moneytimes.com.br/equatorial-eqtl3-aprova-jcp-de-r-289-milhoes-confira-quem-tem-direito/",
-          "fonte": "Money Times",
+          "id": "579071e85910",
+          "outrosIds": [],
+          "titulo": "Petrobras, Ultrapar e Gerdau pagam dividendos em dezembro; veja a agenda",
+          "resumo": "Bancos abrem a agenda com JCP neste dia 1º; Ultrapar paga R$ 1 por ação no dia 3 The post Petrobras, Ultrapar e Gerdau pagam dividendos em dezembro; veja a agenda appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/petrobras-ultrapar-e-gerdau-pagam-dividendos-em-dezembro-veja-a-agenda/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T22:25:52.000Z",
+          "data": "2026-12-01T08:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fenergia-eletrica-equatorial-eqtl3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fenergia-eletrica-equatorial-eqtl3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FAcoes-de-Gerdau-GGBR4-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg%3Ffit%3D1252%252C701%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FAcoes-de-Gerdau-GGBR4-Imagem-gerada-com-uso-de-Inteligencia-Artificial-Bruno-Nadai.jpeg%3Ffit%3D1252%252C701%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         }
@@ -309,6 +305,7 @@
         {
           "id": "de0845df938d",
           "outrosIds": [
+            "b1f56a4aba39",
             "9b09a6c38355",
             "f9e45a759f4b",
             "37dd51b45734",
@@ -396,26 +393,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
-          "id": "b919ee298c84",
+          "id": "28bb5328af2f",
           "outrosIds": [
-            "5f556e8b1bd9"
+            "b4f64f0cfddf"
           ],
-          "titulo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais",
-          "resumo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais A Apple anunciou nesta segunda-feira (30) acordos comerciais com ve&iacute;culos de imprensa como CNN, BBC, The Guardian e The Washington Post para utilizar conte&uacute;dos jornal&iacute;sticos nas respostas da Siri AI, nova…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/ia-da-siri-vai-comecar-a-dar-noticias-em-tempo-real-apos-acordo-da-apple-com-jornais/",
-          "fonte": "Canaltech",
+          "titulo": "Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte",
+          "resumo": "As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T20:07:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
+          "data": "2026-11-30T15:11:13.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FSsySc4diiLbKnt3Qchgo2n1MD9c%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe69ad77b-5bc6-4c4b-be5b-939a3e2ae48c.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FSsySc4diiLbKnt3Qchgo2n1MD9c%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe69ad77b-5bc6-4c4b-be5b-939a3e2ae48c.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -623,7 +618,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 26,
+      "itens": 27,
       "erro": null
     }
   ]

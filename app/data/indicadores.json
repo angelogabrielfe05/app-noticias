@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T06:17:24.667Z",
+  "geradoEm": "2026-12-01T09:17:31.056Z",
   "paineis": {
     "economia": [
       {
@@ -16,8 +16,8 @@
           "data": "2026-09-16"
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-01T03:17:26.760Z",
-        "desatualizado": true
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
+        "desatualizado": false
       },
       {
         "id": "ipca12m",
@@ -33,7 +33,7 @@
           "valor": 4.58
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       },
       {
@@ -50,7 +50,7 @@
           "valor": 5.543
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       },
       {
@@ -67,7 +67,7 @@
           "referencia": "1º tri 2026"
         },
         "fonte": "IBGE",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       }
     ],
@@ -86,7 +86,7 @@
           "valor": 176573.35
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       },
       {
@@ -103,7 +103,7 @@
           "valor": 13.65
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       },
       {
@@ -120,7 +120,7 @@
           "valor": 3664.06
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       },
       {
@@ -137,7 +137,7 @@
           "valor": 7297.49
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-01T06:17:24.667Z",
+        "atualizadoEm": "2026-12-01T09:17:31.056Z",
         "desatualizado": false
       }
     ]
