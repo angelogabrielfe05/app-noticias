@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T12:17:26.712Z",
+  "geradoEm": "2026-12-01T15:17:25.383Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -21,6 +21,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F11%2F30%2Fpec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta%2F20261126_00873cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
+        },
+        {
+          "id": "c5b2d22ada4d",
+          "outrosIds": [
+            "ee6feb509dce"
+          ],
+          "titulo": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
+          "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu, por unanimidade, manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Prevaleceu o voto do relator do caso, ministro Alexandre de Moraes, que já havia se…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T13:05:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "e5ce26e80419",
@@ -59,23 +78,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "ee6feb509dce",
-          "outrosIds": [],
-          "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
-          "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Dino seguiu integralmente o voto do relator do caso, ministro…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T19:25:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FVMe-Xwm0o9tRFDVsIvV3Q89I_1g%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F24%2F0d7a7271.jpg%3Fitok%3DfeW8gITg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         },
         {
           "id": "fb6ba9fb5097",
@@ -122,7 +124,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 30
         },
         {
           "id": "e15804732c7f",
@@ -136,7 +138,7 @@
           "data": "2026-11-30T13:00:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "0511464b9a04",
@@ -156,23 +158,6 @@
           "pontos": 26
         },
         {
-          "id": "8b6931871dcc",
-          "outrosIds": [],
-          "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
-          "resumo": "Dívida Bruta do Governo Geral (DBGG) mostrou alta de 0,8 ponto percentual em outubro, chegando a 83,7% do PIB — o nível mais alto desde março de 2021 The post Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T14:38:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "3ebd47479731",
           "outrosIds": [],
           "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
@@ -188,6 +173,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-19T155042Z_1974888651_RC21ROAPXSMK_RTRMADP_3_BRAZIL-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "8b6931871dcc",
+          "outrosIds": [],
+          "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
+          "resumo": "Dívida Bruta do Governo Geral (DBGG) mostrou alta de 0,8 ponto percentual em outubro, chegando a 83,7% do PIB — o nível mais alto desde março de 2021 The post Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-11-30T14:38:20.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -196,19 +198,25 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "ff595d024107",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T14:53:56.000Z",
-          "tambemEm": [],
+          "id": "eb0eb80ac35d",
+          "outrosIds": [
+            "b044000da52b",
+            "b40ce120ef34"
+          ],
+          "titulo": "Ibovespa de cara nova em 2027: veja as duas ações que podem entrar no principal índice da bolsa brasileira",
+          "resumo": "Primeira prévia da B3 para a carteira de janeiro a abril de 2027 também aponta mudanças na participação de gigantes como Vale, Itaú e Petrobras The post Ibovespa de cara nova em 2027: veja as duas ações que podem entrar no principal índice da bolsa brasileira appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-de-cara-nova-em-2027-veja-as-duas-acoes-que-podem-entrar-no-principal-indice-da-bolsa-brasileira/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T12:59:00.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Valor Investe"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F03%2FEspaco-B3-da-B3-B3SA3-operadora-da-bolsa-brasileira.-Foto-Divulgacao-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F03%2FEspaco-B3-da-B3-B3SA3-operadora-da-bolsa-brasileira.-Foto-Divulgacao-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
         },
@@ -233,7 +241,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "eb29454678d7",
@@ -253,36 +261,36 @@
           "pontos": 26
         },
         {
-          "id": "b044000da52b",
+          "id": "ff595d024107",
           "outrosIds": [],
-          "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
-          "resumo": "A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo da carteira atual…",
-          "link": "https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T11:12:47.000Z",
+          "titulo": "Dividendos dos FIIs: confira o calendário de pagamento da primeira semana de dezembro",
+          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T14:53:56.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-2-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-2-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
-          "id": "b59c05024f6f",
+          "id": "1e6989759942",
           "outrosIds": [],
-          "titulo": "Fundo imobiliário se desfaz de imóveis, encerra exposição ao Grupo Mateus e lucra R$ 92 milhões; IFIX sobe em novembro",
-          "resumo": "O Guardian Real Estate (GARE11) concluiu a primeira etapa da venda de um portfólio de imóveis ao Riza Renda Imobiliária Master, fundo imobiliário gerido pela Riza Real Estate, em uma operação que movimentou R$ 392 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o negócio envolveu quatro…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-se-desfaz-de-quatro-imoveis-encerra-exposicao-ao-grupo-mateus-e-lucra-r-92-milhoes-ifix-sobe-em-novembro-igdl/",
+          "titulo": "ETFs do S&P 500 atraem mais investidores que os do Ibovespa, mas recebem menos dinheiro",
+          "resumo": "Os ETFs que acompanham o S&P 500 já concentram 16% dos investidores do mercado brasileiro de fundos de índice, segundo levantamento da Anbima. É o dobro da participação dos ETFs atrelados ao Ibovespa, que respondem por 8% dos cotistas. Quando a análise passa do número de investidores para o volume de recursos, porém,…",
+          "link": "https://www.moneytimes.com.br/etfs-do-sp-500-atraem-mais-investidores-que-os-do-ibovespa-mas-recebem-menos-dinheiro-mlim/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T11:05:10.000Z",
+          "data": "2026-12-01T13:51:58.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fdolar-estrangeiros.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -293,9 +301,8 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "de0845df938d",
+          "id": "da5ab4477d36",
           "outrosIds": [
-            "b1f56a4aba39",
             "9b09a6c38355",
             "f9e45a759f4b",
             "37dd51b45734",
@@ -305,13 +312,13 @@
             "7d2d26393aba",
             "7d3f3badd8a3"
           ],
-          "titulo": "Anthropic adia lançamento de seu próximo LLM para janeiro",
+          "titulo": "Anthropic adia treinamento de seu mais recente modelo de IA devido a preocupações com a segurança",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkVXBMbkpma3FxQzBpQVBfWGdoSDVEMERVYnpKbFJINXp6aFVTMlpwLXhzcC1NdmZHWVg4NkdKZXRVR2l0ZHVpYUZ0UDVJVTNYZk1tVGlDZ2tqLXY3c0dlMW0wck9kQVhhbFRDNnZXWlJEajBxak0wNF9qWQ?oc=5",
-          "fonte": "Mobile Time",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNekRRWHNKS28tejRqN21tUWU3b0c2cmFmcWVCcV9ybGRFU1QwU3NIRy1VU0pvVnhWVzFRR2hnNVpHVHhqeThtYnpiczByekgzcGNxMWlTajc4WmhIQlZqNldsNEZyMDZaZVowdnJRUlJrbTNGTmZycGxvOHZOeGV2NEpQQi1oU3NsbnQ0SWRNMi01Ym9ELVFCV2tQMnZLNzJkaXdQTnlfMWVBclBXLVZURUVFSlBSNzBzN0JXTFRacFp5c0hkeTlrSTJ6a1JYeDZkWmN3TXdtUzZSbHZ2MzVDRExrbWhlTXdTS3dJ0gH6AUFVX3lxTE1XczMtekJkZzRjcjd6SnVfWHZaNjJTcklQLUxoaHRiQU9hbGRVRUFDVUdXVFlvbkJqblRpcl90d1VOLVdqWmZJUmh5VTJkMlF5eWt5TVR5ckUweE9sajBGel9PS0lYNkg0aWdFakJqWHZsREpfOVB6MjRFX2U5OHZWdWt0dTRBaVpnc1AxOHltRWZaZDdWSEt0TEhzOExpaDAxVUMzR25qWm9QLXdtRC0xOHl0NFpwUUxkR0VHZVd5ZGRsOU9lX19HZjNHZTQzd05GeWw2em1KZVM4eGZ0b1ZmSUV3WXMzcklnZEkwWFREeFFIdmdOUWtuOXc?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T22:03:04.000Z",
+          "data": "2026-12-01T12:31:48.000Z",
           "tambemEm": [
             "Tecnoblog",
             "IT Forum",
@@ -321,7 +328,29 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 30
+        },
+        {
+          "id": "8639d4dee578",
+          "outrosIds": [
+            "dbf587531026",
+            "ae0934a7ae4b"
+          ],
+          "titulo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs",
+          "resumo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs O Gemini ganhou espa&ccedil;o entre desenvolvedores de software e fez com que o Google superasse a Anthropic (Claude) e a OpenAI (ChatGPT) em gastos com modelos de intelig&ecirc;ncia artificial (IA) no OpenRouter. &Eacute; a primeira vez em…",
+          "link": "https://canaltech.com.br/mercado/gemini-ultrapassa-claude-e-chatgpt-para-ser-a-nova-ia-queridinha-dos-devs/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T14:00:00.000Z",
+          "tambemEm": [
+            "Tecnoblog"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "21cf5af4f8fb",
@@ -367,42 +396,21 @@
           "pontos": 22
         },
         {
-          "id": "dbf587531026",
-          "outrosIds": [
-            "ae0934a7ae4b"
-          ],
-          "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-          "resumo": "Mudança foi registrada no OpenRouter, plataforma que reúne modelos de IA. Lançamento do Gemini 4 Neon pode ter impulsionado IAs do Google. Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-          "link": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
-          "fonte": "Tecnoblog",
+          "id": "121a85f6d121",
+          "outrosIds": [],
+          "titulo": "Amazon lança pacote de escritório com IA para disputar espaço com Microsoft e Google",
+          "resumo": "Os novos Quick Docs, Sheets e Slides permitem que agentes de IA atualizem arquivos, comentem e sugiram mudanças em projetos de empresas O post Amazon lança pacote de escritório com IA para disputar espaço com Microsoft e Google apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/11/30/pro/amazon-lanca-pacote-de-escritorio-com-ia-para-disputar-espaco-com-microsoft-e-google/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-11-30T18:54:40.000Z",
+          "data": "2026-11-30T16:29:34.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F06%2Fcapas-google-gemini-2026-3-1536x864.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Faplicativos-escritorio.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Faplicativos-escritorio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "28bb5328af2f",
-          "outrosIds": [
-            "b4f64f0cfddf"
-          ],
-          "titulo": "Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte",
-          "resumo": "As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Ações dos EUA sobem com recuperação do setor de IA; Anthropic sobe forte appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T15:11:13.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     }
@@ -496,15 +504,15 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 6,
+      "itens": 7,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ECONNRESET); fetch failed (ECONNRESET)"
+      "ok": true,
+      "itens": 17,
+      "erro": null
     },
     {
       "id": "b3",
@@ -608,7 +616,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 31,
       "erro": null
     }
   ]
