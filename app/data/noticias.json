@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T15:17:24.662Z",
+  "geradoEm": "2026-12-02T18:17:28.135Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -68,19 +68,21 @@
           "pontos": 26
         },
         {
-          "id": "7cc80c88e43a",
-          "outrosIds": [],
-          "titulo": "Vai a Plenário PEC que integra orçamento a planejamento de longo prazo",
-          "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (2) proposta de emenda à Constituição para alinhar o plano plurianual aos objetivos do planejamento do desenvolvimento nacional de longo prazo. Os senadores também aprovaram requerimento para que a matéria tramite em calendário especial no Plenário.…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/vai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo",
+          "id": "043f4e93a022",
+          "outrosIds": [
+            "7cc80c88e43a"
+          ],
+          "titulo": "Qualidade do ar como direito constitucional segue para Plenário",
+          "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (2) proposta de emenda à Constituição que inclui o direito à qualidade do ar entre os direitos e garantias fundamentais. O texto segue para análise do Plenário do Senado. Primeira signatária da PEC 7/2021, a senadora Mara Gabrilli (PSD-SP) afirmou…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/qualidade-do-ar-como-direito-constitucional-segue-para-plenario",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-02T14:25:35.000Z",
+          "data": "2026-12-02T16:59:52.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fvai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo%2F20261202_00297sc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fvai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo%2F20261202_00297sc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fqualidade-do-ar-como-direito-constitucional-segue-para-plenario%2F20261202_00044sc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fqualidade-do-ar-como-direito-constitucional-segue-para-plenario%2F20261202_00044sc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -99,7 +101,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -111,9 +113,12 @@
           "id": "993998959e0e",
           "outrosIds": [
             "8ad61caf83b2",
-            "c2c87ac6ae10"
+            "c2c87ac6ae10",
+            "a9b7f64ad398",
+            "32eee00492d9",
+            "5262f17fb234"
           ],
-          "titulo": "PIB avança 1,9% no acumulado do ano até setembro",
+          "titulo": "Indústria sobe no terceiro trimestre e PIB avança 1,9% no acumulado até setembro",
           "resumo": "Frente ao terceiro trimestre de 2025, a economia cresceu 1,1%, a vigésima terceira alta seguida nessa comparação. PIB recuou 0,4% no terceiro trimestre deste ano em relação ao trimestre anterior. Dados foram divulgados nesta quarta-feira (2) pelo IBGE",
           "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
           "fonte": "Agência Gov",
@@ -121,6 +126,7 @@
           "categoria": "oficial",
           "data": "2026-12-02T12:49:00.000Z",
           "tambemEm": [
+            "IBGE",
             "Agência Brasil",
             "Valor Investe"
           ],
@@ -128,7 +134,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 35
         },
         {
           "id": "a99b5a5a790b",
@@ -145,23 +151,20 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fprograma-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2Fd699bb82-c3c5-498e-8fc7-7b708c97d2f1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fprograma-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2Fd699bb82-c3c5-498e-8fc7-7b708c97d2f1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
-          "id": "70489b141a60",
+          "id": "ef4a3a9ad6f0",
           "outrosIds": [],
-          "titulo": "Imposto de Renda 2027: ainda dá tempo de reduzir imposto a pagar com previdência privada",
-          "resumo": "Quem pretende reduzir o valor do Imposto de Renda a pagar ou engordar a restituição em 2027 tem pouco mais de um mês para lançar mão de uma estratégia que combina planejamento tributário e financeiro: investir em previdência privada. As contribuições feitas em planos do tipo PGBL (Plano Gerador de Benefício Livre)…",
-          "link": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/02/imposto-de-renda-2027-ainda-da-tempo-de-reduzir-imposto-a-pagar-com-previdencia-privada.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T09:59:30.000Z",
+          "titulo": "Áudio - Ricardo Moraes, Coordenador de Contas Nacionais (PIB 3º tri 2026)",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdmNNeHI1cG50RnFBUDZrOElrNWNuR1lPdFNJZkN4ZWJHZ3hLdE1JWk9lVGljV01Db2ZJZkNsR2pYbzVwUDBGSXZHZk1QZkxlLVVzSWFzX1FjdGRWbUk2TlVGdlp4UXpRbmRrQThtLTIyRm84TXlNbU14cW5TbUhCMDlHZ2lsak9VdmdlM2YwRDUzYmpOaVg3X1FCRTIyc0JBZE1J?oc=5",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T15:13:23.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "foto": null,
           "pontos": 22
         },
         {
@@ -186,23 +189,19 @@
           "pontos": 22
         },
         {
-          "id": "3e0419f2b099",
-          "outrosIds": [
-            "9f93b99a6ddb"
-          ],
-          "titulo": "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões",
-          "resumo": "A incidência dos juros da dívida pública fez a Dívida Pública Federal (DPF) subir em outubro. Segundo números divulgados nesta segunda-feira (30) pelo Tesouro Nacional, a DPF passou de R$ 9,383 trilhões em setembro para R$ 9,501 trilhões no mês passado, alta de 1,25%. Essa é a primeira vez que a DPF ultrapassa os R$…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T19:00:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "id": "70489b141a60",
+          "outrosIds": [],
+          "titulo": "Imposto de Renda 2027: ainda dá tempo de reduzir imposto a pagar com previdência privada",
+          "resumo": "Quem pretende reduzir o valor do Imposto de Renda a pagar ou engordar a restituição em 2027 tem pouco mais de um mês para lançar mão de uma estratégia que combina planejamento tributário e financeiro: investir em previdência privada. As contribuições feitas em planos do tipo PGBL (Plano Gerador de Benefício Livre)…",
+          "link": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/02/imposto-de-renda-2027-ainda-da-tempo-de-reduzir-imposto-a-pagar-com-previdencia-privada.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T09:59:30.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FoxAuNxzh_XQsvn8Y6I-mk3f2dVQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_dinheiro_mcajr_2904223669.jpg%3Fitok%3DJU2MIMHf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FoxAuNxzh_XQsvn8Y6I-mk3f2dVQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_dinheiro_mcajr_2904223669.jpg%3Fitok%3DJU2MIMHf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         }
@@ -212,6 +211,46 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "4d2cef97ddc3",
+          "outrosIds": [
+            "b66692aaa945"
+          ],
+          "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
+          "resumo": "Fundo imobiliário se desfaz de imóvel que já abrigou os Correios e prepara renovação de portfólio The post Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T14:18:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "8995eca00c1c",
+          "outrosIds": [
+            "eb29454678d7"
+          ],
+          "titulo": "Ibovespa B3 recua 2,08%, de olho em medidas fiscais; dólar vai a R$ 5,58",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (1º) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T21:54:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
         {
           "id": "334ff350b51c",
           "outrosIds": [],
@@ -227,7 +266,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "6a1fdf87d632",
@@ -252,44 +291,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "4d2cef97ddc3",
-          "outrosIds": [
-            "b66692aaa945"
-          ],
-          "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
-          "resumo": "Fundo imobiliário se desfaz de imóvel que já abrigou os Correios e prepara renovação de portfólio The post Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T14:18:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "93021eea003f",
-          "outrosIds": [],
-          "titulo": "Mercados hoje: investidores repercutem queda do PIB no terceiro trimestre",
-          "resumo": "PIB recuou 0,4% no terceiro trimestre de 2026, na comparação com os três meses anteriores",
-          "link": "https://borainvestir.b3.com.br/noticias/mercados-hoje-investidores-repercutem-queda-do-pib-no-terceiro-trimestre/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-02T12:22:45.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13093519%2Fmilhoes-brasileiros-dois-anos-se-mercado-financeiro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13093519%2Fmilhoes-brasileiros-dois-anos-se-mercado-financeiro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 26
         },
         {
@@ -311,7 +312,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         }
       ]
     },
@@ -320,10 +321,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "3f28597a3762",
+          "outrosIds": [],
+          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-02T18:04:54.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 27
+        },
+        {
           "id": "a8cd1f1d3cce",
           "outrosIds": [
-            "95a3da838814",
-            "121a85f6d121"
+            "95a3da838814"
           ],
           "titulo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude",
           "resumo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude A Amazon anunciou, nesta ter&ccedil;a-feira (1&ordm;), o Ergo, seu primeiro modelo de intelig&ecirc;ncia artificial de pesos abertos (open weights). Apresentada durante o AWS re:Invent 2026, em Las Vegas, a novidade chega para competir com os…",
@@ -346,10 +360,10 @@
           "outrosIds": [
             "9b09a6c38355",
             "f9e45a759f4b",
+            "57d4c91196a1",
             "37dd51b45734",
             "024bbfee1bab",
-            "ab8e00a34e00",
-            "61281afbec95"
+            "ab8e00a34e00"
           ],
           "titulo": "Anthropic adia treinamento de seu mais recente modelo de IA devido a preocupações com a segurança",
           "resumo": "",
@@ -361,8 +375,7 @@
           "tambemEm": [
             "Tecnoblog",
             "IT Forum",
-            "UOL Economia",
-            "O GLOBO"
+            "UOL Economia"
           ],
           "foto": null,
           "pontos": 26
@@ -403,28 +416,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "8639d4dee578",
-          "outrosIds": [
-            "dbf587531026",
-            "ae0934a7ae4b"
-          ],
-          "titulo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs",
-          "resumo": "Gemini ultrapassa Claude e ChatGPT para ser a nova IA \"queridinha\" dos devs O Gemini ganhou espa&ccedil;o entre desenvolvedores de software e fez com que o Google superasse a Anthropic (Claude) e a OpenAI (ChatGPT) em gastos com modelos de intelig&ecirc;ncia artificial (IA) no OpenRouter. &Eacute; a primeira vez em…",
-          "link": "https://canaltech.com.br/mercado/gemini-ultrapassa-claude-e-chatgpt-para-ser-a-nova-ia-queridinha-dos-devs/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T14:00:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -520,7 +511,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 12,
+      "itens": 15,
       "erro": null
     },
     {
@@ -632,7 +623,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 39,
       "erro": null
     }
   ]
