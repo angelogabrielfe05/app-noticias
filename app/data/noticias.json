@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T09:17:33.508Z",
+  "geradoEm": "2026-12-02T12:17:33.417Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,6 +8,7 @@
         {
           "id": "99f3cbdc8d82",
           "outrosIds": [
+            "8ce76237cb42",
             "cadd21c334c7",
             "4fd995950eff"
           ],
@@ -86,21 +87,21 @@
           "pontos": 23
         },
         {
-          "id": "f57511c6da20",
+          "id": "b9c533506c2f",
           "outrosIds": [],
-          "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
-          "resumo": "O presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, e o presidente da República, Luiz Inácio Lula da Silva, participaram nesta terça-feira (1º) do velório do ex-presidente do Senado Eunício Oliveira (MDB-CE), realizado no Salão Negro do Congresso Nacional. Eunício morreu no…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
-          "fonte": "Agência Senado",
+          "titulo": "STF faz evento para reunir demandas de pessoas com deficiência",
+          "resumo": "O Supremo Tribunal Federal (STF) promove um evento, nesta quinta-feira (3), Dia da Pessoa com Deficiência, e também na sexta (4), a fim reunir demandas, experiências e sugestões para acessibilidade, inclusão e efetivação de direitos. A iniciativa é batizada de “STF Escuta”. A programação, que deve ocorrer à tarde nos…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-01T17:24:19.000Z",
+          "data": "2026-12-02T10:28:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 22
         }
       ]
     },
@@ -109,11 +110,26 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "a99b5a5a790b",
+          "outrosIds": [],
+          "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+          "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé.",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T10:41:31.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fprograma-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2Fd699bb82-c3c5-498e-8fc7-7b708c97d2f1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fprograma-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2Fd699bb82-c3c5-498e-8fc7-7b708c97d2f1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
           "id": "0915c90d8f8b",
           "outrosIds": [
-            "a09168c17b1f",
-            "c575ec37607d",
-            "b82cf9c798d3"
+            "fd51af3d5b85"
           ],
           "titulo": "Mercado eleva projeções de inflação e dólar para 2026",
           "resumo": "Analistas do mercado financeiro elevaram as projeções para a inflação e para o dólar em 2026, de acordo com o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC). A pesquisa reúne estimativas de instituições financeiras para os principais indicadores da economia. A previsão para o Índice Nacional…",
@@ -123,14 +139,13 @@
           "categoria": "oficial",
           "data": "2026-11-30T12:44:00.000Z",
           "tambemEm": [
-            "Valor Investe",
-            "Money Times"
+            "Valor Investe"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
           "id": "e15804732c7f",
@@ -147,57 +162,42 @@
           "pontos": 26
         },
         {
-          "id": "0511464b9a04",
+          "id": "70489b141a60",
           "outrosIds": [],
-          "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
-          "resumo": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos anteriores. O pagamento será feito ao longo do dia.…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+          "titulo": "Imposto de Renda 2027: ainda dá tempo de reduzir imposto a pagar com previdência privada",
+          "resumo": "Quem pretende reduzir o valor do Imposto de Renda a pagar ou engordar a restituição em 2027 tem pouco mais de um mês para lançar mão de uma estratégia que combina planejamento tributário e financeiro: investir em previdência privada. As contribuições feitas em planos do tipo PGBL (Plano Gerador de Benefício Livre)…",
+          "link": "https://valorinveste.globo.com/produtos/previdencia-privada/noticia/2026/12/02/imposto-de-renda-2027-ainda-da-tempo-de-reduzir-imposto-a-pagar-com-previdencia-privada.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T09:59:30.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FHuXwxseNCIfPha7-kOGtoQ_BKmk%3D%2F1996x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FL%2FP%2FTBewItRYC0up0EfDOANw%2Fbala.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "f4c5eef3555d",
+          "outrosIds": [
+            "ccd196489b17"
+          ],
+          "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+          "resumo": "Um estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) prevê que o fenômeno El Niño reduza o Produto Interno Bruto (PIB) brasileiro em até 1,1%, com uma perda de R$ 143 bilhões. Os principais riscos envolvem chuvas intensas e concentradas, temperaturas elevadas e períodos de estiagem . Os números,…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-11-30T10:18:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "8b6931871dcc",
-          "outrosIds": [],
-          "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
-          "resumo": "Dívida Bruta do Governo Geral (DBGG) mostrou alta de 0,8 ponto percentual em outubro, chegando a 83,7% do PIB — o nível mais alto desde março de 2021 The post Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T14:38:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1401574850-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "7ce5bdb8cca4",
-          "outrosIds": [
-            "9512b604dcad"
+          "data": "2026-12-01T22:47:00.000Z",
+          "tambemEm": [
+            "Money Times"
           ],
-          "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
-          "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da Receita Federal, Robinson Barreirinhas, para discutir a…",
-          "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-01T15:12:00.000Z",
-          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FZLAMtYqv0WsgFm8bqRySSJ495k0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb7883.jpg%3Fitok%3DfMpT5P56&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FZLAMtYqv0WsgFm8bqRySSJ495k0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb7883.jpg%3Fitok%3DfMpT5P56&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 22
         }
       ]
     },
@@ -205,6 +205,29 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "70dafcdb3eb1",
+          "outrosIds": [
+            "11c43ff7f2c8",
+            "1544c8c155f2"
+          ],
+          "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
+          "resumo": "A economia brasileira recua 0,4% no terceiro trimestre de 2026 na comparação com o trimestre anterior. No acumulado de quatro trimestres, o PIB teve expansão de 2%. Na comparação com o mesmo período do ano passado, o Produto Interno Bruto (PIB) – conjunto dos bens e serviços produzidos no país apresenta alta de 1,1%.…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T12:04:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F65efX1FpdaVpPN9IDTPKG3Md_TU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fportos_paranagua_0603201001.jpg%3Fitok%3DuoqkA5Pr&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F65efX1FpdaVpPN9IDTPKG3Md_TU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fportos_paranagua_0603201001.jpg%3Fitok%3DuoqkA5Pr&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
         {
           "id": "334ff350b51c",
           "outrosIds": [],
@@ -248,67 +271,46 @@
           "pontos": 28
         },
         {
-          "id": "8995eca00c1c",
+          "id": "5e46f71772c3",
           "outrosIds": [
-            "eb29454678d7"
+            "579071e85910"
           ],
-          "titulo": "Ibovespa B3 recua 2,08%, de olho em medidas fiscais; dólar vai a R$ 5,58",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (1º) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-01T21:54:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
-          "id": "b59c05024f6f",
-          "outrosIds": [
-            "dcc552e5ace0"
-          ],
-          "titulo": "Fundo imobiliário se desfaz de imóveis, encerra exposição ao Grupo Mateus e lucra R$ 92 milhões; IFIX sobe em novembro",
-          "resumo": "O Guardian Real Estate (GARE11) concluiu a primeira etapa da venda de um portfólio de imóveis ao Riza Renda Imobiliária Master, fundo imobiliário gerido pela Riza Real Estate, em uma operação que movimentou R$ 392 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o negócio envolveu quatro…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-se-desfaz-de-quatro-imoveis-encerra-exposicao-ao-grupo-mateus-e-lucra-r-92-milhoes-ifix-sobe-em-novembro-igdl/",
+          "titulo": "Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques",
+          "resumo": "Petrobras (PETR4), Itaú (ITUB4), Gerdau (GGBR4), Bradesco (BBDC4) e CPFL Energia (CPFE3) são algumas das empresas da bolsa brasileira (B3) que pagarão dividendos ou juros sobre o capital próprio (JCP) em dezembro. O levantamento realizado pelo Money Times apresenta o cronograma completo, com os valores a serem…",
+          "link": "https://www.moneytimes.com.br/dividendos-jcp-dezembro-petrobras-petr4-itau-itub4-gerdau-ggbr4-mlem/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T11:05:10.000Z",
+          "data": "2026-12-02T11:34:03.000Z",
           "tambemEm": [
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
-          "id": "26b7ee4a8cfe",
+          "id": "6ee5503c10b3",
           "outrosIds": [
-            "9376287507a1",
-            "0e928982d4d9"
+            "a4f0398f4163"
           ],
-          "titulo": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
-          "resumo": "Os rendimentos distribuídos pelo fundo imobiliário são isentos de Imposto de Renda para pessoas físicas. The post FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
-          "fonte": "InfoMoney",
+          "titulo": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
+          "resumo": "Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipulada pelo Banco…",
+          "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T00:35:05.000Z",
+          "data": "2026-12-02T10:13:03.000Z",
           "tambemEm": [
-            "Seu Dinheiro",
-            "Money Times"
+            "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2FDividendos-ou-juros-sobre-capital-proprio.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fbrasil-inflacao-ipca-itau.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fbrasil-inflacao-ipca-itau.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         }
       ]
     },
@@ -518,14 +520,14 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 10,
+      "itens": 12,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 20,
+      "itens": 24,
       "erro": null
     },
     {
@@ -630,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 36,
       "erro": null
     }
   ]
