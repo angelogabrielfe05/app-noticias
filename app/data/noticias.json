@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T12:17:33.417Z",
+  "geradoEm": "2026-12-02T15:07:34.311Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -68,23 +68,21 @@
           "pontos": 26
         },
         {
-          "id": "c5b2d22ada4d",
-          "outrosIds": [
-            "ee6feb509dce"
-          ],
-          "titulo": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
-          "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu, por unanimidade, manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Prevaleceu o voto do relator do caso, ministro Alexandre de Moraes, que já havia se…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
-          "fonte": "Agência Brasil",
+          "id": "7cc80c88e43a",
+          "outrosIds": [],
+          "titulo": "Vai a Plenário PEC que integra orçamento a planejamento de longo prazo",
+          "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (2) proposta de emenda à Constituição para alinhar o plano plurianual aos objetivos do planejamento do desenvolvimento nacional de longo prazo. Os senadores também aprovaram requerimento para que a matéria tramite em calendário especial no Plenário.…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/vai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-01T13:05:00.000Z",
+          "data": "2026-12-02T14:25:35.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fvai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo%2F20261202_00297sc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fvai-a-plenario-pec-que-integra-orcamento-a-planejamento-de-longo-prazo%2F20261202_00297sc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         },
         {
           "id": "b9c533506c2f",
@@ -110,6 +108,29 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "993998959e0e",
+          "outrosIds": [
+            "8ad61caf83b2",
+            "c2c87ac6ae10"
+          ],
+          "titulo": "PIB avança 1,9% no acumulado do ano até setembro",
+          "resumo": "Frente ao terceiro trimestre de 2025, a economia cresceu 1,1%, a vigésima terceira alta seguida nessa comparação. PIB recuou 0,4% no terceiro trimestre deste ano em relação ao trimestre anterior. Dados foram divulgados nesta quarta-feira (2) pelo IBGE",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T12:49:00.000Z",
+          "tambemEm": [
+            "Agência Brasil",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 33
+        },
+        {
           "id": "a99b5a5a790b",
           "outrosIds": [],
           "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
@@ -125,41 +146,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fprograma-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2Fd699bb82-c3c5-498e-8fc7-7b708c97d2f1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
-        },
-        {
-          "id": "0915c90d8f8b",
-          "outrosIds": [
-            "fd51af3d5b85"
-          ],
-          "titulo": "Mercado eleva projeções de inflação e dólar para 2026",
-          "resumo": "Analistas do mercado financeiro elevaram as projeções para a inflação e para o dólar em 2026, de acordo com o Boletim Focus divulgado nesta segunda-feira (30) pelo Banco Central (BC). A pesquisa reúne estimativas de instituições financeiras para os principais indicadores da economia. A previsão para o Índice Nacional…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T12:44:00.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "e15804732c7f",
-          "outrosIds": [],
-          "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbm5TajlHejdVbF8zelMteDdQYjlxbHQwYTRiOVdxd2ZXdlJmNUJYUW00MnZENXRMZXQtUzFVVDJSb1d6OEtQbkhUaVF6VEFWNDJNaElVWl85MVVmMjVHVE5QdkdJRlgxVnlHZ21aNGJUajBqcWlQQjdCdjVWN05IdjF6ZjFYXzlSeXJUZ0lOSzRVT3pYbm01ck8zUXk5VVdKcXd1cDJJeWVORGV6V05rRkNhYlJmbnQ4dHhmQzY2SUktOGEwVEhOX01YMTF2ZWFnMVI5bHJNVS1mUjNCLVBBVUlwcUZGcTZkcUE?oc=5",
-          "fonte": "IBGE",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T13:00:00.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 26
         },
         {
           "id": "70489b141a60",
@@ -198,6 +184,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FZLAMtYqv0WsgFm8bqRySSJ495k0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb7883.jpg%3Fitok%3DfMpT5P56&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "3e0419f2b099",
+          "outrosIds": [
+            "9f93b99a6ddb"
+          ],
+          "titulo": "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões",
+          "resumo": "A incidência dos juros da dívida pública fez a Dívida Pública Federal (DPF) subir em outubro. Segundo números divulgados nesta segunda-feira (30) pelo Tesouro Nacional, a DPF passou de R$ 9,383 trilhões em setembro para R$ 9,501 trilhões no mês passado, alta de 1,25%. Essa é a primeira vez que a DPF ultrapassa os R$…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/divida-publica-sobe-125-em-outubro-e-chega-r-95-trilhoes",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-11-30T19:00:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FoxAuNxzh_XQsvn8Y6I-mk3f2dVQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_dinheiro_mcajr_2904223669.jpg%3Fitok%3DJU2MIMHf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FoxAuNxzh_XQsvn8Y6I-mk3f2dVQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_dinheiro_mcajr_2904223669.jpg%3Fitok%3DJU2MIMHf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         }
       ]
     },
@@ -205,29 +212,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "70dafcdb3eb1",
-          "outrosIds": [
-            "11c43ff7f2c8",
-            "1544c8c155f2"
-          ],
-          "titulo": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE",
-          "resumo": "A economia brasileira recua 0,4% no terceiro trimestre de 2026 na comparação com o trimestre anterior. No acumulado de quatro trimestres, o PIB teve expansão de 2%. Na comparação com o mesmo período do ano passado, o Produto Interno Bruto (PIB) – conjunto dos bens e serviços produzidos no país apresenta alta de 1,1%.…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-02T12:04:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F65efX1FpdaVpPN9IDTPKG3Md_TU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fportos_paranagua_0603201001.jpg%3Fitok%3DuoqkA5Pr&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F65efX1FpdaVpPN9IDTPKG3Md_TU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fportos_paranagua_0603201001.jpg%3Fitok%3DuoqkA5Pr&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "334ff350b51c",
           "outrosIds": [],
@@ -271,6 +255,44 @@
           "pontos": 28
         },
         {
+          "id": "4d2cef97ddc3",
+          "outrosIds": [
+            "b66692aaa945"
+          ],
+          "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
+          "resumo": "Fundo imobiliário se desfaz de imóvel que já abrigou os Correios e prepara renovação de portfólio The post Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T14:18:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "93021eea003f",
+          "outrosIds": [],
+          "titulo": "Mercados hoje: investidores repercutem queda do PIB no terceiro trimestre",
+          "resumo": "PIB recuou 0,4% no terceiro trimestre de 2026, na comparação com os três meses anteriores",
+          "link": "https://borainvestir.b3.com.br/noticias/mercados-hoje-investidores-repercutem-queda-do-pib-no-terceiro-trimestre/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T12:22:45.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13093519%2Fmilhoes-brasileiros-dois-anos-se-mercado-financeiro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13093519%2Fmilhoes-brasileiros-dois-anos-se-mercado-financeiro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "5e46f71772c3",
           "outrosIds": [
             "579071e85910"
@@ -290,27 +312,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
-        },
-        {
-          "id": "6ee5503c10b3",
-          "outrosIds": [
-            "a4f0398f4163"
-          ],
-          "titulo": "Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)",
-          "resumo": "Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipulada pelo Banco…",
-          "link": "https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T10:13:03.000Z",
-          "tambemEm": [
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fbrasil-inflacao-ipca-itau.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fbrasil-inflacao-ipca-itau.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
         }
       ]
     },
@@ -319,6 +320,28 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "a8cd1f1d3cce",
+          "outrosIds": [
+            "95a3da838814",
+            "121a85f6d121"
+          ],
+          "titulo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude",
+          "resumo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude A Amazon anunciou, nesta ter&ccedil;a-feira (1&ordm;), o Ergo, seu primeiro modelo de intelig&ecirc;ncia artificial de pesos abertos (open weights). Apresentada durante o AWS re:Invent 2026, em Las Vegas, a novidade chega para competir com os…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/amazon-lanca-ergo-sua-1-ia-de-pesos-abertos-para-competir-com-gpt-e-claude/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T14:03:00.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "da5ab4477d36",
           "outrosIds": [
             "9b09a6c38355",
@@ -326,9 +349,7 @@
             "37dd51b45734",
             "024bbfee1bab",
             "ab8e00a34e00",
-            "61281afbec95",
-            "7d2d26393aba",
-            "7d3f3badd8a3"
+            "61281afbec95"
           ],
           "titulo": "Anthropic adia treinamento de seu mais recente modelo de IA devido a preocupações com a segurança",
           "resumo": "",
@@ -341,12 +362,49 @@
             "Tecnoblog",
             "IT Forum",
             "UOL Economia",
-            "O GLOBO",
-            "Exame",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "O GLOBO"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 26
+        },
+        {
+          "id": "1b763639a110",
+          "outrosIds": [
+            "5cea00b411ad",
+            "56afea4ca94a"
+          ],
+          "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
+          "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, analisa se a IA já é capaz de quebrar a criptografia global O post Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora? apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T01:21:17.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "a7f956776f57",
+          "outrosIds": [
+            "7c5091b4b28f"
+          ],
+          "titulo": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
+          "resumo": "Dona do ChatGPT já reduziu a meta de captação de US$ 30 bilhões para US$ 20 bilhões, mas ainda enfrenta resistência de investidores The post Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/startups-apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-01T21:08:13.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "8639d4dee578",
@@ -367,64 +425,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXAOrgsji2e7AefNCBBeIUjBzpms%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "1b763639a110",
-          "outrosIds": [
-            "5cea00b411ad",
-            "56afea4ca94a"
-          ],
-          "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
-          "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, analisa se a IA já é capaz de quebrar a criptografia global O post Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora? apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T01:21:17.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "0dd9a4dd04ab",
-          "outrosIds": [
-            "011a800b1c16"
-          ],
-          "titulo": "Após 4 anos de ChatGPT, estamos mais inteligentes ou só mais dependentes da IA?",
-          "resumo": "O ChatGPT provavelmente faz parte da sua rotina. Mas a IA te deixou mais produtivo ou mais preguiçoso? Confira dicas de especialistas O post Após 4 anos de ChatGPT, estamos mais inteligentes ou só mais dependentes da IA? apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/apos-4-anos-de-chatgpt-estamos-mais-inteligentes-ou-so-mais-dependentes-da-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T07:03:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Impactos-do-uso-de-ChatGPT-no-cerebro-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Impactos-do-uso-de-ChatGPT-no-cerebro-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "a7f956776f57",
-          "outrosIds": [
-            "7c5091b4b28f"
-          ],
-          "titulo": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
-          "resumo": "Dona do ChatGPT já reduziu a meta de captação de US$ 30 bilhões para US$ 20 bilhões, mas ainda enfrenta resistência de investidores The post Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/startups-apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-01T21:08:13.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -527,7 +527,7 @@
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 24,
+      "itens": 25,
       "erro": null
     },
     {
@@ -604,7 +604,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1434,
+      "itens": 1435,
       "erro": null
     },
     {
@@ -632,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 35,
       "erro": null
     }
   ]
