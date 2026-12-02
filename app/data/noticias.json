@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T06:17:24.577Z",
+  "geradoEm": "2026-12-02T09:17:33.508Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -26,7 +26,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 32
         },
         {
           "id": "22469720c644",
@@ -47,7 +47,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "e990a892e4bc",
@@ -86,19 +86,19 @@
           "pontos": 23
         },
         {
-          "id": "586539052793",
+          "id": "f57511c6da20",
           "outrosIds": [],
-          "titulo": "Gonet pede à PF complemento de relatórios sobre ministros e Master",
-          "resumo": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que os relatórios sobre a relação dos ministros da Corte com o ex-banqueiro Daniel Vorcaro sejam complementados pela Polícia Federal (PF). Dono do antigo Banco Master, Vorcaro está preso…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gonet-pede-pf-complemento-de-relatorios-sobre-ministros-e-master",
-          "fonte": "Agência Brasil",
+          "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
+          "resumo": "O presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, e o presidente da República, Luiz Inácio Lula da Silva, participaram nesta terça-feira (1º) do velório do ex-presidente do Senado Eunício Oliveira (MDB-CE), realizado no Salão Negro do Congresso Nacional. Eunício morreu no…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-01T19:14:00.000Z",
+          "data": "2026-12-01T17:24:19.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FQZC9tiTf3QGTqkDfNjte2nq_yl0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F12%2F09%2F54972770217_96631972f9_o.jpg%3Fitok%3Dw6pq40sW&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FQZC9tiTf3QGTqkDfNjte2nq_yl0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F12%2F09%2F54972770217_96631972f9_o.jpg%3Fitok%3Dw6pq40sW&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -181,21 +181,23 @@
           "pontos": 20
         },
         {
-          "id": "2fd038b0a0e9",
-          "outrosIds": [],
-          "titulo": "Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora",
-          "resumo": "Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T08:00:00.000Z",
+          "id": "7ce5bdb8cca4",
+          "outrosIds": [
+            "9512b604dcad"
+          ],
+          "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+          "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da Receita Federal, Robinson Barreirinhas, para discutir a…",
+          "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T15:12:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-e9Wg7U04Nl0-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 19
         }
       ]
     },
@@ -345,26 +347,6 @@
           "pontos": 28
         },
         {
-          "id": "1b763639a110",
-          "outrosIds": [
-            "5cea00b411ad",
-            "56afea4ca94a"
-          ],
-          "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
-          "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, analisa se a IA já é capaz de quebrar a criptografia global O post Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora? apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T01:21:17.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "8639d4dee578",
           "outrosIds": [
             "dbf587531026",
@@ -387,6 +369,45 @@
           "pontos": 24
         },
         {
+          "id": "1b763639a110",
+          "outrosIds": [
+            "5cea00b411ad",
+            "56afea4ca94a"
+          ],
+          "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
+          "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, analisa se a IA já é capaz de quebrar a criptografia global O post Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora? apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T01:21:17.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2Fcriptografia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "0dd9a4dd04ab",
+          "outrosIds": [
+            "011a800b1c16"
+          ],
+          "titulo": "Após 4 anos de ChatGPT, estamos mais inteligentes ou só mais dependentes da IA?",
+          "resumo": "O ChatGPT provavelmente faz parte da sua rotina. Mas a IA te deixou mais produtivo ou mais preguiçoso? Confira dicas de especialistas O post Após 4 anos de ChatGPT, estamos mais inteligentes ou só mais dependentes da IA? apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/apos-4-anos-de-chatgpt-estamos-mais-inteligentes-ou-so-mais-dependentes-da-ia/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T07:03:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Impactos-do-uso-de-ChatGPT-no-cerebro-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Impactos-do-uso-de-ChatGPT-no-cerebro-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "a7f956776f57",
           "outrosIds": [
             "7c5091b4b28f"
@@ -402,30 +423,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F11%2F2025-11-18T144700Z_1_LYNXMPELAH0RR_RTROPTP_4_TECH-INTERRUPCAO-X-CHATGPT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "21cf5af4f8fb",
-          "outrosIds": [
-            "9780242da54f",
-            "a3b616c5c49e",
-            "e5bd27d424e1",
-            "453e92fa7f55"
-          ],
-          "titulo": "OpenAI segue Anthropic e propõe limites para avanço da IA",
-          "resumo": "OpenAI propõe limites progressivos para a superinteligência artificial e defende padrões de segurança para modelos avançados O post OpenAI segue Anthropic e propõe limites para avanço da IA apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/openai-segue-anthropic-e-propoe-limites-para-avanco-da-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T21:36:04.000Z",
-          "tambemEm": [
-            "UOL"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -521,7 +518,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 10,
       "erro": null
     },
     {
@@ -633,7 +630,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 37,
       "erro": null
     }
   ]
