@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T21:17:24.886Z",
+  "geradoEm": "2026-12-02T00:17:38.209Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -104,7 +104,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F01%2Fvelorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso%2F20261201_01731e-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -224,7 +224,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F03130151%2Fprimeira-previa-da-carteira-do-ibovespa-b3-para-janeiro-de-2025-tem-entrada-da-marcopolo-pomo4-e-saida-de-duas-empresas.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "6a1fdf87d632",
@@ -249,7 +249,26 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
+        },
+        {
+          "id": "8995eca00c1c",
+          "outrosIds": [
+            "eb29454678d7"
+          ],
+          "titulo": "Ibovespa B3 recua 2,08%, de olho em medidas fiscais; dólar vai a R$ 5,58",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (1º) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T21:54:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "26b7ee4a8cfe",
@@ -275,42 +294,27 @@
           "pontos": 26
         },
         {
-          "id": "eb29454678d7",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 sobe e fecha novembro com valorização de 6,21%; dólar vai a R$ 5,56",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (30) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-11-30T21:42:53.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30184155%2Fibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30184155%2Fibovespa-b3-sobe-e-fecha-novembro-com-valorizacao-de-621-dolar-vai-a-r-556.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "b59c05024f6f",
+          "id": "4405bcf38e6b",
           "outrosIds": [
-            "dcc552e5ace0"
+            "d1465d8eaf64",
+            "24b080ad04ae",
+            "a05877ef460d"
           ],
-          "titulo": "Fundo imobiliário se desfaz de imóveis, encerra exposição ao Grupo Mateus e lucra R$ 92 milhões; IFIX sobe em novembro",
-          "resumo": "O Guardian Real Estate (GARE11) concluiu a primeira etapa da venda de um portfólio de imóveis ao Riza Renda Imobiliária Master, fundo imobiliário gerido pela Riza Real Estate, em uma operação que movimentou R$ 392 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o negócio envolveu quatro…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-se-desfaz-de-quatro-imoveis-encerra-exposicao-ao-grupo-mateus-e-lucra-r-92-milhoes-ifix-sobe-em-novembro-igdl/",
-          "fonte": "Money Times",
+          "titulo": "Apostar na queda das debêntures é a próxima fase do crédito privado? O ‘short selling’ de renda fixa já está entre nós",
+          "resumo": "Venda a descoberto de títulos privados começa a sair do papel no Brasil e pode abrir caminho para estratégias mais sofisticadas, melhor formação de preços e maior liquidez The post Apostar na queda das debêntures é a próxima fase do crédito privado? O ‘short selling’ de renda fixa já está entre nós appeared first on…",
+          "link": "https://www.seudinheiro.com/2026/renda-fixa/apostar-na-queda-das-debentures-short-selling-de-renda-fixa-mlim/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T11:05:10.000Z",
+          "data": "2026-12-01T22:05:00.000Z",
           "tambemEm": [
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F11%2Fgrupo-mateus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F11%2Ftesouro-ipca-queda-titulos-publicos-investimentos-CAPA-SD.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F11%2Ftesouro-ipca-queda-titulos-publicos-investimentos-CAPA-SD.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -372,7 +376,9 @@
         },
         {
           "id": "a7f956776f57",
-          "outrosIds": [],
+          "outrosIds": [
+            "7c5091b4b28f"
+          ],
           "titulo": "Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B",
           "resumo": "Dona do ChatGPT já reduziu a meta de captação de US$ 30 bilhões para US$ 20 bilhões, mas ainda enfrenta resistência de investidores The post Startups: Após IPO da Anthropic, OpenAI enfrenta dificuldades para captar US$ 20B appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/business/startups-apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/",
@@ -388,28 +394,21 @@
           "pontos": 24
         },
         {
-          "id": "21cf5af4f8fb",
-          "outrosIds": [
-            "9780242da54f",
-            "a3b616c5c49e",
-            "e5bd27d424e1",
-            "453e92fa7f55"
-          ],
-          "titulo": "OpenAI segue Anthropic e propõe limites para avanço da IA",
-          "resumo": "OpenAI propõe limites progressivos para a superinteligência artificial e defende padrões de segurança para modelos avançados O post OpenAI segue Anthropic e propõe limites para avanço da IA apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/openai-segue-anthropic-e-propoe-limites-para-avanco-da-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-11-30T21:36:04.000Z",
-          "tambemEm": [
-            "UOL"
-          ],
+          "id": "4b4e6c0ac0f5",
+          "outrosIds": [],
+          "titulo": "AGU inaugura novo datacenter e avança em soberania digital e IA",
+          "resumo": "Infraestrutura permite que a AGU desenvolva e opere soluções tecnológicas com maior independência em relação às grandes plataformas de tecnologia",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/agu-inaugura-novo-data-center-e-avanca-em-soberania-digital-e-inteligencia-artificial",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-01T21:04:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2Fopenai-e1776162556695.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fagu-inaugura-novo-data-center-e-avanca-em-soberania-digital-e-inteligencia-artificial%2F%40%40download%2Fimage%2Fagu.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fagu-inaugura-novo-data-center-e-avanca-em-soberania-digital-e-inteligencia-artificial%2F%40%40download%2Fimage%2Fagu.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
         },
         {
           "id": "8aa79507f72c",
@@ -520,7 +519,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 10,
+      "itens": 11,
       "erro": null
     },
     {
@@ -632,7 +631,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 39,
       "erro": null
     }
   ]
