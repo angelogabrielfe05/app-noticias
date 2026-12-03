@@ -1,33 +1,35 @@
 {
-  "geradoEm": "2026-12-02T21:17:28.717Z",
+  "geradoEm": "2026-12-03T00:17:23.965Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "99f3cbdc8d82",
+          "id": "295a2c824179",
           "outrosIds": [
-            "8ce76237cb42",
-            "cadd21c334c7",
-            "4fd995950eff"
+            "9bec0831dd30",
+            "043f4e93a022",
+            "9601e49db4cb",
+            "7cc80c88e43a",
+            "99f3cbdc8d82",
+            "cadd21c334c7"
           ],
-          "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
-          "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
-          "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
-          "fonte": "Agência Câmara",
+          "titulo": "Aprovada PEC que amplia autonomia do DF na segurança pública",
+          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) uma proposta de emenda à Constituição (PEC) que altera as competências da União sobre as forças de segurança do Distrito Federal, dando mais autonomia ao governo do DF na gestão de suas polícias e do corpo de bombeiros militar. O texto também inclui expressamente o…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-01T20:35:00.000Z",
+          "data": "2026-12-02T22:17:18.000Z",
           "tambemEm": [
-            "Agência Senado",
-            "Agência Brasil"
+            "Agência Câmara"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 32
         },
         {
           "id": "22469720c644",
@@ -51,40 +53,38 @@
           "pontos": 25
         },
         {
-          "id": "043f4e93a022",
-          "outrosIds": [
-            "7cc80c88e43a"
-          ],
-          "titulo": "Qualidade do ar como direito constitucional segue para Plenário",
-          "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (2) proposta de emenda à Constituição que inclui o direito à qualidade do ar entre os direitos e garantias fundamentais. O texto segue para análise do Plenário do Senado. Primeira signatária da PEC 7/2021, a senadora Mara Gabrilli (PSD-SP) afirmou…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/qualidade-do-ar-como-direito-constitucional-segue-para-plenario",
+          "id": "3f7eaa9a4144",
+          "outrosIds": [],
+          "titulo": "Proibição de alterações no texto da Bíblia segue para sanção",
+          "resumo": "Publicações apresentadas como Bíblia Sagrada não poderão ter o texto alterado, adaptado, editado, cortado ou acrescido. A proibição está em projeto aprovado nesta quarta-feira (2) pelo Plenário do Senado, que segue para sanção presidencial (PL 4.606/2019). A proposta é do deputado Pastor Sargento Isidório (Avante-BA),…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-02T16:59:52.000Z",
+          "data": "2026-12-02T23:22:30.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fqualidade-do-ar-como-direito-constitucional-segue-para-plenario%2F20261202_00044sc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fqualidade-do-ar-como-direito-constitucional-segue-para-plenario%2F20261202_00044sc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fproibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao%2F20261202_05450t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fproibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao%2F20261202_05450t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "b9c533506c2f",
+          "id": "26fca4d93f71",
           "outrosIds": [],
-          "titulo": "STF faz evento para reunir demandas de pessoas com deficiência",
-          "resumo": "O Supremo Tribunal Federal (STF) promove um evento, nesta quinta-feira (3), Dia da Pessoa com Deficiência, e também na sexta (4), a fim reunir demandas, experiências e sugestões para acessibilidade, inclusão e efetivação de direitos. A iniciativa é batizada de “STF Escuta”. A programação, que deve ocorrer à tarde nos…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
-          "fonte": "Agência Brasil",
+          "titulo": "Câmara aprova transporte gratuito para estudantes de baixa renda nos dias de provas do Enem",
+          "resumo": "Projeto de lei será enviado ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-nos-dias-de-provas-do-enem",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-02T10:28:00.000Z",
+          "data": "2026-12-02T22:21:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4Mxtv_-15ge2887g3kVUo6FSfwg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F09%2F21%2Fparada_pcd_11.jpg%3Fitok%3DIbJLqCKH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 23
         },
         {
           "id": "c5b2d22ada4d",
@@ -109,33 +109,6 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "993998959e0e",
-          "outrosIds": [
-            "8ad61caf83b2",
-            "c2c87ac6ae10",
-            "a9b7f64ad398",
-            "32eee00492d9",
-            "5262f17fb234"
-          ],
-          "titulo": "Indústria sobe no terceiro trimestre e PIB avança 1,9% no acumulado até setembro",
-          "resumo": "Frente ao terceiro trimestre de 2025, a economia cresceu 1,1%, a vigésima terceira alta seguida nessa comparação. PIB recuou 0,4% no terceiro trimestre deste ano em relação ao trimestre anterior. Dados foram divulgados nesta quarta-feira (2) pelo IBGE",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-02T12:49:00.000Z",
-          "tambemEm": [
-            "IBGE",
-            "Agência Brasil",
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 34
-        },
         {
           "id": "b16fd1f37754",
           "outrosIds": [
@@ -213,6 +186,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtG14puPlB2d3UUs_G8Iu1_uFxyk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6197.jpg%3Fitok%3DToERZels&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "4ad5b0d85e27",
+          "outrosIds": [],
+          "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+          "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T19:49:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fcongresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027%2F20261202_02845cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fcongresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027%2F20261202_02845cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         }
       ]
     },
@@ -221,23 +211,38 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8995eca00c1c",
+          "id": "603cbe08e90a",
           "outrosIds": [
-            "eb29454678d7"
+            "ca992962106e",
+            "1e56b98ead17",
+            "93021eea003f",
+            "11c43ff7f2c8",
+            "70dafcdb3eb1",
+            "1544c8c155f2",
+            "6ee5503c10b3",
+            "a4f0398f4163",
+            "8995eca00c1c",
+            "eeabe491618b",
+            "24b080ad04ae"
           ],
-          "titulo": "Ibovespa B3 recua 2,08%, de olho em medidas fiscais; dólar vai a R$ 5,58",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (1º) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558/",
+          "titulo": "Ibovespa B3 recua 1,15%, com queda do PIB no terceiro trimestre; dólar fica em R$ 5,58",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (2) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-01T21:54:19.000Z",
-          "tambemEm": [],
+          "data": "2026-12-02T22:04:09.000Z",
+          "tambemEm": [
+            "Agência Brasil",
+            "Money Times",
+            "Exame Invest",
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F01185239%2Fibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 36
         },
         {
           "id": "334ff350b51c",
@@ -321,7 +326,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -329,20 +334,6 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "3f28597a3762",
-          "outrosIds": [],
-          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T18:09:54.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 27
-        },
         {
           "id": "240c95a2e90f",
           "outrosIds": [
@@ -363,6 +354,20 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 26
+        },
+        {
+          "id": "3f28597a3762",
+          "outrosIds": [],
+          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-02T18:09:54.000Z",
+          "tambemEm": [],
+          "foto": null,
           "pontos": 26
         },
         {
@@ -387,37 +392,40 @@
           "pontos": 25
         },
         {
-          "id": "8be579437729",
-          "outrosIds": [],
-          "titulo": "OpenAI libera agentes pessoais do ChatGPT para mais assinantes; veja novidades",
-          "resumo": "Novidade inclui usuários do plano Plus, empresas com contratos Enterprise e pessoas localizadas na Europa O post OpenAI libera agentes pessoais do ChatGPT para mais assinantes; veja novidades apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/openai-libera-agentes-pessoais-do-chatgpt-para-mais-assinantes-veja-novidades/",
-          "fonte": "Olhar Digital",
+          "id": "a7ba952ed867",
+          "outrosIds": [
+            "574d73863e27"
+          ],
+          "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "fonte": "OpenAI (blog oficial)",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T18:41:54.000Z",
+          "categoria": "empresa",
+          "data": "2026-12-02T01:05:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Fopenai_dots-e1795552993524.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Fopenai_dots-e1795552993524.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 25
         },
         {
-          "id": "2ea407dbea56",
-          "outrosIds": [
-            "f730aa37087a"
-          ],
-          "titulo": "Wall Street prolonga recuperação com ações de IA e disparada da Anthropic; payroll fica no radar",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSXpGXzVHNHd4WHA2cjJCdUtIT0NiVkVXOHV6T1VZZGZKaEdZZ0YweFFtN1E5eGZFU2pZeDN1RUYwbUtsbzYxalpRc1JwcUNmSXd2YWs5Y0U1bUlJYkRiNUlqbWFDYTZVdEF0MnhNNkZrWkZmR0ljT2RCbko5WDZuNkc3RW04VXVYbGx6WXdxeW9yUndUa0FveHBrbUxYYWdjOS0zUS12QmRJeHJWcWxfMHhTYmpUMzVfZzFXWVVnRnFWVlRTNFlFb2M5ZW9xV1RjOTFURU1sZ2l2bFBHSjRN?oc=5",
-          "fonte": "Estadão",
+          "id": "3323aa2828df",
+          "outrosIds": [],
+          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
+          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-02T13:33:29.000Z",
+          "data": "2026-12-02T21:18:19.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 23
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     }
@@ -511,7 +519,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 16,
+      "itens": 15,
       "erro": null
     },
     {
@@ -595,7 +603,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1436,
+      "itens": 1437,
       "erro": null
     },
     {
@@ -623,7 +631,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 39,
       "erro": null
     }
   ]
