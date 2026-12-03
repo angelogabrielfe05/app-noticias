@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T03:17:25.444Z",
+  "geradoEm": "2026-12-03T06:17:31.031Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -29,7 +29,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "73248eeb5dab",
@@ -247,7 +247,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 36
+          "pontos": 35
         },
         {
           "id": "334ff350b51c",
@@ -340,20 +340,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "3f28597a3762",
-          "outrosIds": [],
-          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T18:09:54.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 26
-        },
-        {
           "id": "240c95a2e90f",
           "outrosIds": [
             "8db1524d1dd9",
@@ -376,21 +362,18 @@
           "pontos": 25
         },
         {
-          "id": "3323aa2828df",
+          "id": "3f28597a3762",
           "outrosIds": [],
-          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
-          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
-          "fonte": "InfoMoney",
+          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T21:18:19.000Z",
+          "categoria": "empresa",
+          "data": "2026-12-02T18:09:54.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "foto": null,
+          "pontos": 25
         },
         {
           "id": "a8cd1f1d3cce",
@@ -412,6 +395,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "3323aa2828df",
+          "outrosIds": [],
+          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
+          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T21:18:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "8be579437729",
@@ -522,7 +522,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 16,
       "erro": null
     },
     {
@@ -549,9 +549,9 @@
     {
       "id": "moneytimes",
       "nome": "Money Times",
-      "ok": false,
-      "itens": 0,
-      "erro": "tempo esgotado"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "valor-investe",
@@ -606,7 +606,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1440,
+      "itens": 1441,
       "erro": null
     },
     {

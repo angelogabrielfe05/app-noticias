@@ -1,5 +1,16 @@
 [
   {
+    "titulo": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+    "resumo": "",
+    "data": "2026-12-03T03:24:45.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Câmara aprova prioridade maior no Minha Casa, Minha Vida para famílias de crianças com câncer",
     "link": "https://www.camara.leg.br/noticias/1325414-camara-aprova-prioridade-maior-no-minha-casa-minha-vida-para-familias-de-criancas-com-cancer",
     "resumo": "Projeto será enviado ao Senado",
@@ -4079,6 +4090,16 @@
     "fonteId": "google-news-claude",
     "fonte": "Forbes Brasil",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "data": "2026-12-02T08:00:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "openai",
+    "fonte": "OpenAI (blog oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
