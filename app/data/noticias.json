@@ -1,35 +1,35 @@
 {
-  "geradoEm": "2026-12-03T09:17:25.950Z",
+  "geradoEm": "2026-12-03T12:17:24.021Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "295a2c824179",
+          "id": "99f3cbdc8d82",
           "outrosIds": [
-            "9bec0831dd30",
+            "295a2c824179",
             "043f4e93a022",
             "9601e49db4cb",
             "7cc80c88e43a",
-            "99f3cbdc8d82",
+            "8ce76237cb42",
             "cadd21c334c7"
           ],
-          "titulo": "Aprovada PEC que amplia autonomia do DF na segurança pública",
-          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) uma proposta de emenda à Constituição (PEC) que altera as competências da União sobre as forças de segurança do Distrito Federal, dando mais autonomia ao governo do DF na gestão de suas polícias e do corpo de bombeiros militar. O texto também inclui expressamente o…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica",
-          "fonte": "Agência Senado",
+          "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+          "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
+          "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-02T22:17:18.000Z",
+          "data": "2026-12-03T11:14:00.000Z",
           "tambemEm": [
-            "Agência Câmara"
+            "Agência Senado"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Faprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica%2F20261202_03707t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 32
         },
         {
           "id": "73248eeb5dab",
@@ -90,23 +90,21 @@
           "pontos": 25
         },
         {
-          "id": "dda66ea96fff",
-          "outrosIds": [
-            "8bb548398d8b"
-          ],
-          "titulo": "Câmara aprova regime de urgência para 16 projetos de lei",
-          "resumo": "Propostas poderão ser votadas diretamente no Plenário",
-          "link": "https://www.camara.leg.br/noticias/1325275-camara-aprova-regime-de-urgencia-para-16-projetos-de-lei",
-          "fonte": "Agência Câmara",
+          "id": "6ff66bd809f4",
+          "outrosIds": [],
+          "titulo": "Tratamentos no SUS poderão incluir equoterapia",
+          "resumo": "A autorização para a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS) foi aprovada pelo Plenário do Senado nesta quarta-feira (2). O projeto de lei que prevê essa autorização (PL 3.446/2019), originado na Câmara dos Deputados, permite que o Ministério da Saúde inclua a prática na…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/tratamentos-no-sus-poderao-incluir-equoterapia",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T01:40:00.000Z",
+          "data": "2026-12-03T00:56:20.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Ftratamentos-no-sus-poderao-incluir-equoterapia%2F20261202_03581t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Ftratamentos-no-sus-poderao-incluir-equoterapia%2F20261202_03581t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -187,21 +185,19 @@
           "pontos": 23
         },
         {
-          "id": "d55b1b6ce2bd",
-          "outrosIds": [
-            "09f6d00ae408"
-          ],
-          "titulo": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
-          "resumo": "Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central The post Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+          "id": "b8a17129f1ee",
+          "outrosIds": [],
+          "titulo": "Reforma tributária: governo muda regras de notas fiscais e créditos para 2027",
+          "resumo": "Novas normas atingem bancos, imobiliárias, cooperativas e produtores rurais; Fazenda afirma que alterações não aumentam a carga tributária The post Reforma tributária: governo muda regras de notas fiscais e créditos para 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-02T20:30:25.000Z",
+          "data": "2026-12-03T11:53:33.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fadam-nir-wTO6MWpMrJk-unsplash.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fadam-nir-wTO6MWpMrJk-unsplash.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fnota-fiscal-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fnota-fiscal-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -243,7 +239,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 35
+          "pontos": 34
         },
         {
           "id": "334ff350b51c",
@@ -288,6 +284,23 @@
           "pontos": 26
         },
         {
+          "id": "0e3f3baa4c57",
+          "outrosIds": [],
+          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
+          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T11:22:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "c1c273bffa89",
           "outrosIds": [],
           "titulo": "Empresas brasileiras lideram América Latina com US$ 7,2 bi em dividendos no 3º tri",
@@ -303,27 +316,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "4d2cef97ddc3",
-          "outrosIds": [
-            "b66692aaa945"
-          ],
-          "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
-          "resumo": "Fundo imobiliário se desfaz de imóvel que já abrigou os Correios e prepara renovação de portfólio The post Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T14:18:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -334,6 +326,7 @@
         {
           "id": "1fdddc828d79",
           "outrosIds": [
+            "e833c9324885",
             "246cd6e7a66b",
             "090157a39241",
             "378aa3c09274"
@@ -410,19 +403,21 @@
           "pontos": 24
         },
         {
-          "id": "3323aa2828df",
-          "outrosIds": [],
-          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
-          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
-          "fonte": "InfoMoney",
+          "id": "a7ba952ed867",
+          "outrosIds": [
+            "574d73863e27"
+          ],
+          "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "fonte": "OpenAI (blog oficial)",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T21:18:19.000Z",
+          "categoria": "empresa",
+          "data": "2026-12-02T01:05:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         }
@@ -518,7 +513,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 16,
       "erro": null
     },
     {
