@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T12:17:24.021Z",
+  "geradoEm": "2026-12-03T15:17:34.596Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -32,6 +32,23 @@
           "pontos": 32
         },
         {
+          "id": "1737dd92f77a",
+          "outrosIds": [],
+          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
+          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T14:06:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "73248eeb5dab",
           "outrosIds": [
             "58a3c6ba2a0f",
@@ -49,7 +66,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
+        },
+        {
+          "id": "8830b8c209ad",
+          "outrosIds": [],
+          "titulo": "Promulgada emenda constitucional que fortalece a segurança pública e o combate ao crime organizado",
+          "resumo": "Texto amplia a integração entre os entes federativos",
+          "link": "https://www.camara.leg.br/noticias/1325576-promulgada-emenda-constitucional-que-fortalece-a-seguranca-publica-e-o-combate-ao-crime-organizado",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T15:03:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "8883473cf260",
@@ -66,45 +100,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "22469720c644",
-          "outrosIds": [
-            "9ea423381889"
-          ],
-          "titulo": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
-          "resumo": "O texto já está em vigor, mas precisa ser aprovado por deputados e senadores para virar lei",
-          "link": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-01T18:48:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "6ff66bd809f4",
-          "outrosIds": [],
-          "titulo": "Tratamentos no SUS poderão incluir equoterapia",
-          "resumo": "A autorização para a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS) foi aprovada pelo Plenário do Senado nesta quarta-feira (2). O projeto de lei que prevê essa autorização (PL 3.446/2019), originado na Câmara dos Deputados, permite que o Ministério da Saúde inclua a prática na…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/tratamentos-no-sus-poderao-incluir-equoterapia",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T00:56:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Ftratamentos-no-sus-poderao-incluir-equoterapia%2F20261202_03581t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Ftratamentos-no-sus-poderao-incluir-equoterapia%2F20261202_03581t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 24
         }
       ]
     },
@@ -112,6 +108,23 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "4721f2f9c9b8",
+          "outrosIds": [],
+          "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
+          "resumo": "Medida oferece mais segurança na adaptação das sociedades cooperativas às novas regras da Reforma Tributária do Consumo e valerá para o ano-calendário de 2027.",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T13:12:16.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "b16fd1f37754",
           "outrosIds": [
@@ -165,23 +178,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "e2be1f8e3066",
-          "outrosIds": [],
-          "titulo": "PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê?",
-          "resumo": "Retração da economia maior que a esperada reforçou apostas de queda dos juros, mas preocupações com o fiscal e com os lucros das empresas falaram mais alto The post PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê? appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/pib-fraco-traria-uma-boa-noticia-para-bolsa-mas-nao-foi-o-que-aconteceu-entenda/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2FCaptura-de-tela-2026-06-30-153647.png%3Ffit%3D860%252C606%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2FCaptura-de-tela-2026-06-30-153647.png%3Ffit%3D860%252C606%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 23
         },
         {
@@ -217,7 +213,6 @@
             "70dafcdb3eb1",
             "1544c8c155f2",
             "6ee5503c10b3",
-            "a4f0398f4163",
             "8995eca00c1c",
             "eeabe491618b",
             "24b080ad04ae"
@@ -232,7 +227,6 @@
           "tambemEm": [
             "Agência Brasil",
             "Money Times",
-            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
@@ -259,29 +253,46 @@
           "pontos": 26
         },
         {
-          "id": "6a1fdf87d632",
+          "id": "1ad060bd0c12",
           "outrosIds": [
-            "1279ac8c32ce",
-            "23c8d971420b",
-            "4622156151e1"
+            "a060678f3663"
           ],
-          "titulo": "Ação do Banco do Brasil lidera ganhos do Ibovespa com especulações sobre sucessão de Tarciana",
-          "resumo": "Paulo Caffarelli e Alexandre Abreu estão entre os nomes cotados para substituir Tarciana Medeiros, em meio à pressão por mudanças após o balanço do terceiro trimestre",
-          "link": "https://exame.com/invest/mercados/acao-do-banco-do-brasil-lidera-ganhos-do-ibovespa-com-especulacoes-sobre-sucessao-de-tarciana/",
-          "fonte": "Exame Invest",
+          "titulo": "Dividendos e recompra de ações: Iguatemi (IGTI11) projeta remunerar acionistas em até R$ 650 milhões até 2028",
+          "resumo": "A Iguatemi (IGTI11) divulgou nesta quinta-feira (3) suas estimativas de remuneração aos acionistas para os próximos dois anos. A companhia prevê destinar entre R$ 250 milhões e R$ 300 milhões aos investidores em 2027. Para 2028, a projeção fica entre R$ 300 milhões e R$ 350 milhões. Somados, os valores indicam uma…",
+          "link": "https://www.moneytimes.com.br/dividendos-e-recompra-de-acoes-iguatemi-igti11-projeta-remunerar-acionistas-em-ate-r-650-milhoes-ate-2028/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-01T17:51:52.000Z",
+          "data": "2026-12-03T11:43:30.000Z",
           "tambemEm": [
-            "Money Times",
-            "InfoMoney",
             "Seu Dinheiro"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2024%2F02%2Fbb_tarciana-e1707490746255.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "1949e769ccbe",
+          "outrosIds": [
+            "d9580c3d2be9"
+          ],
+          "titulo": "Fundo imobiliário pode ter imóvel desapropriado pelo governo do RJ; veja impacto no patrimônio",
+          "resumo": "O governo do estado do Rio de Janeiro declarou de utilidade pública, para fins de desapropriação, o Edifício Pátio Mauá, imóvel pertencente ao fundo imobiliário Patria Properties (RBRP11). Em fato relevante divulgado ao mercado, o FII informou que o ativo, localizado na região central da capital fluminense, poderá ser…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-pode-ter-imovel-desapropriado-pelo-governo-do-rj-veja-impacto-no-patrimonio-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T11:05:46.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fdesapropriacao-imagem-feita-por-ia-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fdesapropriacao-imagem-feita-por-ia-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "0e3f3baa4c57",
@@ -299,23 +310,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "c1c273bffa89",
-          "outrosIds": [],
-          "titulo": "Empresas brasileiras lideram América Latina com US$ 7,2 bi em dividendos no 3º tri",
-          "resumo": "Empresas brasileiras responderam por dois terços do total distribuído na região, segundo a Janus Henderson, com destaque para a Vale; país também liderou as recompras The post Empresas brasileiras lideram América Latina com US$ 7,2 bi em dividendos no 3º tri appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/brasil-paga-us-72-bi-em-dividendos-no-3o-tri-e-lidera-america-latina/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -326,10 +320,8 @@
         {
           "id": "1fdddc828d79",
           "outrosIds": [
-            "e833c9324885",
-            "246cd6e7a66b",
-            "090157a39241",
-            "378aa3c09274"
+            "9fdd2c8b60f1",
+            "246cd6e7a66b"
           ],
           "titulo": "OpenAI, Anthropic e Google divulgam apelo por criptografia pós-quântica",
           "resumo": "",
@@ -339,11 +331,11 @@
           "categoria": "imprensa",
           "data": "2026-12-03T06:45:17.000Z",
           "tambemEm": [
-            "Tecnoblog",
-            "UOL"
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+            "Tecnoblog"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "3f28597a3762",
@@ -362,6 +354,9 @@
         {
           "id": "240c95a2e90f",
           "outrosIds": [
+            "c4bb9728d08e",
+            "6a19c91dfe15",
+            "ca7da7fe72d3",
             "8db1524d1dd9",
             "dd2aff422e69"
           ],
@@ -378,27 +373,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "a8cd1f1d3cce",
-          "outrosIds": [
-            "95a3da838814"
-          ],
-          "titulo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude",
-          "resumo": "Amazon lança Ergo, sua 1ª IA de pesos abertos para competir com GPT e Claude A Amazon anunciou, nesta ter&ccedil;a-feira (1&ordm;), o Ergo, seu primeiro modelo de intelig&ecirc;ncia artificial de pesos abertos (open weights). Apresentada durante o AWS re:Invent 2026, em Las Vegas, a novidade chega para competir com os…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/amazon-lanca-ergo-sua-1-ia-de-pesos-abertos-para-competir-com-gpt-e-claude/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T14:03:00.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -420,6 +394,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "e795ed3c2b04",
+          "outrosIds": [],
+          "titulo": "IA vai colocar Bitcoin em risco? Entenda alerta que está abalando mercado cripto",
+          "resumo": "A inteligência artificial (IA), que tem revolucionado diversos segmentos da economia e movimentado bilhões de dólares no mercado financeiro, passou a ser motivo de preocupação para os investidores de criptomoedas. Descobertas feitas por empresas que desenvolvem essa tecnologia levantaram dúvidas sobre a segurança de…",
+          "link": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/03/ia-vai-colocar-bitcoin-em-risco-entenda-alerta-que-esta-abalando-mercado-cripto.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T14:28:58.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FjYFQAb5pv6S6lpay9DmCW4RxtR4%3D%2F1999x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fi%2Fk%2FdPBZceTniw8I2Uox6YLA%2Fgettyimages-1082046488-2-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FjYFQAb5pv6S6lpay9DmCW4RxtR4%3D%2F1999x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fi%2Fk%2FdPBZceTniw8I2Uox6YLA%2Fgettyimages-1082046488-2-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     }
@@ -513,14 +504,14 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 16,
+      "itens": 15,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 26,
+      "itens": 27,
       "erro": null
     },
     {
@@ -597,7 +588,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1441,
+      "itens": 1442,
       "erro": null
     },
     {
@@ -625,7 +616,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 40,
       "erro": null
     }
   ]
