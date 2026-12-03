@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T15:17:34.596Z",
+  "geradoEm": "2026-12-03T17:17:47.546Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,12 +8,17 @@
         {
           "id": "99f3cbdc8d82",
           "outrosIds": [
+            "30616c14e75d",
+            "fc045c5ddb47",
+            "4754439fafc7",
+            "8830b8c209ad",
             "295a2c824179",
             "043f4e93a022",
             "9601e49db4cb",
             "7cc80c88e43a",
             "8ce76237cb42",
-            "cadd21c334c7"
+            "cadd21c334c7",
+            "f57511c6da20"
           ],
           "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
           "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
@@ -23,13 +28,14 @@
           "categoria": "oficial",
           "data": "2026-12-03T11:14:00.000Z",
           "tambemEm": [
-            "Agência Senado"
+            "Agência Senado",
+            "Agência Brasil"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 33
         },
         {
           "id": "1737dd92f77a",
@@ -69,15 +75,15 @@
           "pontos": 28
         },
         {
-          "id": "8830b8c209ad",
+          "id": "e1892aaab4b9",
           "outrosIds": [],
-          "titulo": "Promulgada emenda constitucional que fortalece a segurança pública e o combate ao crime organizado",
-          "resumo": "Texto amplia a integração entre os entes federativos",
-          "link": "https://www.camara.leg.br/noticias/1325576-promulgada-emenda-constitucional-que-fortalece-a-seguranca-publica-e-o-combate-ao-crime-organizado",
+          "titulo": "Congresso analisa medida provisória que abre crédito de R$ 11 bilhões para subsídios ao diesel",
+          "resumo": "Governo já editou onze medidas provisórias de crédito extraordinário este ano para minimizar os impactos da guerra no Oriente Médio",
+          "link": "https://www.camara.leg.br/noticias/1325601-congresso-analisa-medida-provisoria-que-abre-credito-de-r-11-bilhoes-para-subsidios-ao-diesel",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T15:03:00.000Z",
+          "data": "2026-12-03T16:23:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -214,8 +220,7 @@
             "1544c8c155f2",
             "6ee5503c10b3",
             "8995eca00c1c",
-            "eeabe491618b",
-            "24b080ad04ae"
+            "eeabe491618b"
           ],
           "titulo": "Ibovespa B3 recua 1,15%, com queda do PIB no terceiro trimestre; dólar fica em R$ 5,58",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (2) e o que movimentou os ativos",
@@ -274,6 +279,23 @@
           "pontos": 25
         },
         {
+          "id": "0e3f3baa4c57",
+          "outrosIds": [],
+          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
+          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T11:22:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "1949e769ccbe",
           "outrosIds": [
             "d9580c3d2be9"
@@ -292,23 +314,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fdesapropriacao-imagem-feita-por-ia-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fdesapropriacao-imagem-feita-por-ia-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "0e3f3baa4c57",
-          "outrosIds": [],
-          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
-          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T11:22:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 24
         }
       ]
@@ -318,24 +323,46 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "1fdddc828d79",
+          "id": "96bd83275fd5",
           "outrosIds": [
-            "9fdd2c8b60f1",
-            "246cd6e7a66b"
+            "63c4d98a7d43",
+            "9e8d0913f47d"
           ],
-          "titulo": "OpenAI, Anthropic e Google divulgam apelo por criptografia pós-quântica",
+          "titulo": "Anthropic abrirá laboratório de IA na Índia para trabalhar com o governo",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3dpSlhHeXRCQnc3Q09Hand5dXFvdGVzT3FuX2l1U3UyUVl2dkVlWldBYmNYbUhIMUUySHNQMllZMk1WcnVYVHFIWWpBOThEUVdfNWU0VmVkRjV3WFMxdmNPRXJ0X0t0Y0E2NE5xb2pTQ3FEZzExbEVMWDh4RDBicm1OUmlPNEFPRmJHbU8xcmlVVEtnM2ZwMjdpWXB2Zy1OYThTTGdJYmRvMXRCSFh0QWpXQQ?oc=5",
-          "fonte": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTlQZWtZQm1CeDlLajBJNVNLaFd0UUNJMng0Y0tIU3A0QjZYOExYV0t1Y1g1X21EVUlQZnRTcmxDOHZVVy00WnVObVVGaTdIMldTaVVCTllaQzh5VFFOUGdJc1JNS2RqbS1INThxQUpseHVWbEZUM1lHSVlyRlJsS0lkUkxTX0ZLdnM4bWpNM1JzZ3IwQm5FckM2YXBGMHkxRkszSnZGdXAwYTZPNDJ2UzNMTFJGWkUxUHFHTDV4MDRlRk9vYWxJUWNB0gHYAUFVX3lxTFBlb0lXOEozSFQyODdzeG5WZ2d6UHN0bHU5d2RTRFJIdkJqdFp0eEVkczVrVjlDUHdnb0dKTTV3RG1Dd2RySVNzNktlRGNEZURTUVZiUDZQZmFnajZ1UDM4c0tSTm1qWXdFTEtrUXNwTHU2dHU1U1g0aHpZUVBTV2kwX2o0VTdITnNIVFlIbTN1LXU1YkxmczJCR3A2ei1vOFc4WUZtRkJsbXdSeHN0RFdEUVF3Q2ttYmVPM2F4akUtZDcyQW4wS1p5alQ3VHBBaGEwMVJfNXJYVQ?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-03T06:45:17.000Z",
+          "data": "2026-12-03T15:13:24.000Z",
           "tambemEm": [
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-            "Tecnoblog"
+            "Forbes Brasil",
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 27
+          "pontos": 28
+        },
+        {
+          "id": "07f9b92da053",
+          "outrosIds": [
+            "62638d0f6bbe",
+            "94e7f8c0d0c4"
+          ],
+          "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
+          "resumo": "Após o aviso de gigantes como Google, Microsoft e OpenAI, especialistas pedem que empresas acelerem a adoção de criptografia pós-quântica para se proteger de futuras ameaças ligadas à inteligência artificial The post IA ameaça criptografia? Especialistas recomendam ação, não pânico appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T15:24:37.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "3f28597a3762",
@@ -378,9 +405,7 @@
         },
         {
           "id": "a7ba952ed867",
-          "outrosIds": [
-            "574d73863e27"
-          ],
+          "outrosIds": [],
           "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
           "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
           "link": "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -394,23 +419,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "e795ed3c2b04",
-          "outrosIds": [],
-          "titulo": "IA vai colocar Bitcoin em risco? Entenda alerta que está abalando mercado cripto",
-          "resumo": "A inteligência artificial (IA), que tem revolucionado diversos segmentos da economia e movimentado bilhões de dólares no mercado financeiro, passou a ser motivo de preocupação para os investidores de criptomoedas. Descobertas feitas por empresas que desenvolvem essa tecnologia levantaram dúvidas sobre a segurança de…",
-          "link": "https://valorinveste.globo.com/mercados/cripto/noticia/2026/12/03/ia-vai-colocar-bitcoin-em-risco-entenda-alerta-que-esta-abalando-mercado-cripto.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T14:28:58.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FjYFQAb5pv6S6lpay9DmCW4RxtR4%3D%2F1999x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fi%2Fk%2FdPBZceTniw8I2Uox6YLA%2Fgettyimages-1082046488-2-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FjYFQAb5pv6S6lpay9DmCW4RxtR4%3D%2F1999x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2Fi%2Fk%2FdPBZceTniw8I2Uox6YLA%2Fgettyimages-1082046488-2-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -504,7 +512,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 16,
       "erro": null
     },
     {
