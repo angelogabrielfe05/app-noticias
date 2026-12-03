@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T18:17:30.125Z",
+  "geradoEm": "2026-12-03T21:17:24.799Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -16,8 +16,7 @@
             "043f4e93a022",
             "9601e49db4cb",
             "7cc80c88e43a",
-            "8ce76237cb42",
-            "cadd21c334c7"
+            "8ce76237cb42"
           ],
           "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
           "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
@@ -37,21 +36,30 @@
           "pontos": 33
         },
         {
-          "id": "1737dd92f77a",
-          "outrosIds": [],
-          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
-          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
-          "fonte": "Agência Senado",
+          "id": "de4455247001",
+          "outrosIds": [
+            "f3e8f9915fae",
+            "6e719267070c",
+            "edfe15fde6e4",
+            "195439e3f242",
+            "dda66ea96fff",
+            "8bb548398d8b"
+          ],
+          "titulo": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
+          "resumo": "Kayo Magalhães/Câmara dos Deputados Projeto está em votação no Plenário A Câmara dos Deputados aprovou o texto-base da proposta para regular mecanismos de garantia de concorrência no mercado digital. Essa atribuição será dada a uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade). A…",
+          "link": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T14:06:40.000Z",
-          "tambemEm": [],
+          "data": "2026-12-03T20:15:00.000Z",
+          "tambemEm": [
+            "Agência Brasil"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 32
         },
         {
           "id": "73248eeb5dab",
@@ -74,24 +82,21 @@
           "pontos": 28
         },
         {
-          "id": "edfe15fde6e4",
-          "outrosIds": [
-            "dda66ea96fff",
-            "8bb548398d8b"
-          ],
-          "titulo": "Câmara aprova regime de urgência para três projetos de lei; acompanhe",
-          "resumo": "Kayo Magalhães/Câmara dos Deputados Plenário da Câmara dos Deputados A Câmara dos Deputados aprovou nesta quinta-feira (3) o regime de urgência para três propostas. Os projetos com urgência podem ser votados diretamente no Plenário, sem passar antes pelas comissões da Câmara. Confira as propostas que passam a tramitar…",
-          "link": "https://www.camara.leg.br/noticias/1325659-camara-aprova-regime-de-urgencia-para-tres-projetos-de-lei-acompanhe",
-          "fonte": "Agência Câmara",
+          "id": "1737dd92f77a",
+          "outrosIds": [],
+          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
+          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T18:09:00.000Z",
+          "data": "2026-12-03T14:06:40.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 27
         },
         {
           "id": "8883473cf260",
@@ -131,7 +136,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "b16fd1f37754",
@@ -152,7 +157,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
           "id": "16f97df5e0e6",
@@ -169,24 +174,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fmf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F72b2ee4e-aede-455e-af87-e25f432e4e63.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fmf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F72b2ee4e-aede-455e-af87-e25f432e4e63.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "a164b582c1d7",
-          "outrosIds": [],
-          "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos",
-          "resumo": "Os investidores estrangeiros, as entidades de previdência e os pequenos investidores adotam estratégias distintas na hora de aplicar recursos em títulos públicos. Enquanto os primeiros concentram seus recursos em papéis com rentabilidade prefixada, as entidades de previdência privilegiam aqueles que oferecem proteção…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/03/prefixados-ipca-ou-selic-veja-como-grandes-investidores-aplicam-em-titulos-publicos.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 26
         },
         {
           "id": "47795b76f2fe",
@@ -209,6 +197,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Flula-alcolumbre-motta-politica-05.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "a164b582c1d7",
+          "outrosIds": [],
+          "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos",
+          "resumo": "Os investidores estrangeiros, as entidades de previdência e os pequenos investidores adotam estratégias distintas na hora de aplicar recursos em títulos públicos. Enquanto os primeiros concentram seus recursos em papéis com rentabilidade prefixada, as entidades de previdência privilegiam aqueles que oferecem proteção…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/03/prefixados-ipca-ou-selic-veja-como-grandes-investidores-aplicam-em-titulos-publicos.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -226,8 +231,8 @@
             "70dafcdb3eb1",
             "1544c8c155f2",
             "6ee5503c10b3",
-            "8995eca00c1c",
-            "eeabe491618b"
+            "a4f0398f4163",
+            "8995eca00c1c"
           ],
           "titulo": "Ibovespa B3 recua 1,15%, com queda do PIB no terceiro trimestre; dólar fica em R$ 5,58",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (2) e o que movimentou os ativos",
@@ -239,6 +244,7 @@
           "tambemEm": [
             "Agência Brasil",
             "Money Times",
+            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
@@ -246,6 +252,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 34
+        },
+        {
+          "id": "d042a64d7e5a",
+          "outrosIds": [
+            "c1c273bffa89"
+          ],
+          "titulo": "Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26",
+          "resumo": "Empresa foi beneficiada pelo desempenho favorável do mercado de commodities e elevou em 7,1% os proventos pagos por ação The post Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26 appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/economia/vale-vale3-ajuda-brasil-a-liderar-distribuicao-de-dividendos-na-america-latina-no-3t26-mlem/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T19:01:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "28e4a9a3d5a3",
@@ -301,23 +328,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fw68P841togeIKtbwxKdO1IKMtGQ%3D%2F2202x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FF%2Fe%2FK13aTEQRqFdXB9I0c3Yw%2Fgettyimages-1436038027.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "0e3f3baa4c57",
-          "outrosIds": [],
-          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
-          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T11:22:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     },
@@ -329,6 +339,7 @@
           "id": "96bd83275fd5",
           "outrosIds": [
             "63c4d98a7d43",
+            "d0ac6e0be2d8",
             "9e8d0913f47d"
           ],
           "titulo": "Anthropic abrirá laboratório de IA na Índia para trabalhar com o governo",
@@ -343,7 +354,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "07f9b92da053",
@@ -368,33 +379,10 @@
           "pontos": 26
         },
         {
-          "id": "240c95a2e90f",
-          "outrosIds": [
-            "c4bb9728d08e",
-            "6a19c91dfe15",
-            "ca7da7fe72d3",
-            "8db1524d1dd9",
-            "dd2aff422e69"
-          ],
-          "titulo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
-          "resumo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a libera&ccedil;&atilde;o gratuita do Tasks (Tarefas) do Gemini no Brasil . O agente de intelig&ecirc;ncia artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-02T21:01:00.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "bbcf717f9eec",
-          "outrosIds": [],
+          "outrosIds": [
+            "cc1f9018dde7"
+          ],
           "titulo": "Introducing mid-conversation instructions in the Gemini API",
           "resumo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
@@ -418,6 +406,23 @@
           "data": "2026-12-02T18:09:54.000Z",
           "tambemEm": [],
           "foto": null,
+          "pontos": 23
+        },
+        {
+          "id": "a7ba952ed867",
+          "outrosIds": [],
+          "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-02T01:05:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 23
         }
       ]
@@ -455,9 +460,9 @@
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "readTagExp returned undefined at position 7737. Context: \"m-sessao-especial</link>\n            <description><p\">O Senado realizou nesta quinta-feira (3) uma s\""
     },
     {
       "id": "stf",
@@ -596,7 +601,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1443,
+      "itens": 1444,
       "erro": null
     },
     {
@@ -624,7 +629,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 37,
       "erro": null
     }
   ]
