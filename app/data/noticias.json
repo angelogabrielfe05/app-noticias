@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T00:17:23.965Z",
+  "geradoEm": "2026-12-03T03:17:25.444Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -32,6 +32,43 @@
           "pontos": 32
         },
         {
+          "id": "73248eeb5dab",
+          "outrosIds": [
+            "58a3c6ba2a0f",
+            "249354c91759"
+          ],
+          "titulo": "Senado aprova crédito de R$ 925 milhões para enfrentar impactos do El Niño",
+          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (2) a medida provisória que abre crédito extraordinário de R$ 925 milhões para ações de abastecimento e segurança alimentar destinadas a enfrentar os impactos do El Niño em 2026 e 2027 (MP 1.384/2026). Já aprovada pela Câmara dos Deputados, a segue para promulgação.…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/senado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T01:12:26.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "8883473cf260",
+          "outrosIds": [],
+          "titulo": "PEC da reparação é prioridade da bancada negra em 2027",
+          "resumo": "A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação. A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo. A PEC 27/2024 cria o…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T00:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "22469720c644",
           "outrosIds": [
             "9ea423381889"
@@ -53,55 +90,23 @@
           "pontos": 25
         },
         {
-          "id": "3f7eaa9a4144",
-          "outrosIds": [],
-          "titulo": "Proibição de alterações no texto da Bíblia segue para sanção",
-          "resumo": "Publicações apresentadas como Bíblia Sagrada não poderão ter o texto alterado, adaptado, editado, cortado ou acrescido. A proibição está em projeto aprovado nesta quarta-feira (2) pelo Plenário do Senado, que segue para sanção presidencial (PL 4.606/2019). A proposta é do deputado Pastor Sargento Isidório (Avante-BA),…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-02T23:22:30.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fproibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao%2F20261202_05450t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fproibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao%2F20261202_05450t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "26fca4d93f71",
-          "outrosIds": [],
-          "titulo": "Câmara aprova transporte gratuito para estudantes de baixa renda nos dias de provas do Enem",
-          "resumo": "Projeto de lei será enviado ao Senado",
-          "link": "https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-nos-dias-de-provas-do-enem",
+          "id": "dda66ea96fff",
+          "outrosIds": [
+            "8bb548398d8b"
+          ],
+          "titulo": "Câmara aprova regime de urgência para 16 projetos de lei",
+          "resumo": "Propostas poderão ser votadas diretamente no Plenário",
+          "link": "https://www.camara.leg.br/noticias/1325275-camara-aprova-regime-de-urgencia-para-16-projetos-de-lei",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-02T22:21:00.000Z",
+          "data": "2026-12-03T01:40:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "c5b2d22ada4d",
-          "outrosIds": [],
-          "titulo": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
-          "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu, por unanimidade, manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro. Prevaleceu o voto do relator do caso, ministro Alexandre de Moraes, que já havia se…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-01T13:05:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWzdWZ5Di1qifhqnxvJi-5_ecDr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F25%2F0d4a6236.jpg%3Fitok%3DL148hQ-O&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
+          "pontos": 24
         }
       ]
     },
@@ -128,7 +133,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "16f97df5e0e6",
@@ -145,7 +150,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fmf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F72b2ee4e-aede-455e-af87-e25f432e4e63.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fmf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F72b2ee4e-aede-455e-af87-e25f432e4e63.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "d55b1b6ce2bd",
@@ -164,7 +169,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fadam-nir-wTO6MWpMrJk-unsplash.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fadam-nir-wTO6MWpMrJk-unsplash.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "aaa07263c4c5",
@@ -185,7 +190,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtG14puPlB2d3UUs_G8Iu1_uFxyk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6197.jpg%3Fitok%3DToERZels&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtG14puPlB2d3UUs_G8Iu1_uFxyk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6197.jpg%3Fitok%3DToERZels&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "4ad5b0d85e27",
@@ -202,7 +207,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fcongresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027%2F20261202_02845cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fcongresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027%2F20261202_02845cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -305,7 +310,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8Rogqdwxrq98.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "5e46f71772c3",
@@ -335,6 +340,20 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "3f28597a3762",
+          "outrosIds": [],
+          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-02T18:09:54.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 26
+        },
+        {
           "id": "240c95a2e90f",
           "outrosIds": [
             "8db1524d1dd9",
@@ -354,21 +373,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
-          "id": "3f28597a3762",
+          "id": "3323aa2828df",
           "outrosIds": [],
-          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
-          "fonte": "Anthropic (site oficial)",
+          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
+          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
+          "fonte": "InfoMoney",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T18:09:54.000Z",
+          "categoria": "imprensa",
+          "data": "2026-12-02T21:18:19.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 26
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "a8cd1f1d3cce",
@@ -389,43 +411,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FxbrDzBDTXsYJhrul17TDC5Hv2Z0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0d77a73f-58b7-42bc-a35d-56aafe65c66a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
-          "id": "a7ba952ed867",
-          "outrosIds": [
-            "574d73863e27"
-          ],
-          "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T01:05:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "3323aa2828df",
+          "id": "8be579437729",
           "outrosIds": [],
-          "titulo": "Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira",
-          "resumo": "Autoridades afirmam que OpenAI e outras desenvolvedoras podem entrar no radar da regulação à medida que IA ganha espaço no sistema financeiro The post Reguladores europeus avaliam colocar empresas de IA sob supervisão financeira appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/reguladores-europeus-avaliam-colocar-empresas-de-ia-sob-supervisao-financeira/",
-          "fonte": "InfoMoney",
+          "titulo": "OpenAI libera agentes pessoais do ChatGPT para mais assinantes; veja novidades",
+          "resumo": "Novidade inclui usuários do plano Plus, empresas com contratos Enterprise e pessoas localizadas na Europa O post OpenAI libera agentes pessoais do ChatGPT para mais assinantes; veja novidades apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/openai-libera-agentes-pessoais-do-chatgpt-para-mais-assinantes-veja-novidades/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-02T21:18:19.000Z",
+          "data": "2026-12-02T18:41:54.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Fopenai_dots-e1795552993524.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Fopenai_dots-e1795552993524.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -546,9 +549,9 @@
     {
       "id": "moneytimes",
       "nome": "Money Times",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "tempo esgotado"
     },
     {
       "id": "valor-investe",
@@ -603,7 +606,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1437,
+      "itens": 1440,
       "erro": null
     },
     {
@@ -631,7 +634,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 33,
       "erro": null
     }
   ]
