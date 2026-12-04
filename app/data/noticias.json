@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T03:17:23.841Z",
+  "geradoEm": "2026-12-04T06:17:24.115Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -178,23 +178,6 @@
           "pontos": 26
         },
         {
-          "id": "cc5b8d927657",
-          "outrosIds": [],
-          "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
-          "resumo": "O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo. A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69. Notícias relacionadas: Governo anuncia auxílio ao setor aéreo com crédito de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T22:56:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "a164b582c1d7",
           "outrosIds": [],
           "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos",
@@ -210,6 +193,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "cc5b8d927657",
+          "outrosIds": [],
+          "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
+          "resumo": "O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo. A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69. Notícias relacionadas: Governo anuncia auxílio ao setor aéreo com crédito de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T22:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         }
       ]
     },
@@ -227,8 +227,7 @@
             "11c43ff7f2c8",
             "70dafcdb3eb1",
             "1544c8c155f2",
-            "6ee5503c10b3",
-            "a4f0398f4163"
+            "6ee5503c10b3"
           ],
           "titulo": "Ibovespa B3 recua 1,15%, com queda do PIB no terceiro trimestre; dólar fica em R$ 5,58",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (2) e o que movimentou os ativos",
@@ -240,7 +239,6 @@
           "tambemEm": [
             "Agência Brasil",
             "Money Times",
-            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
@@ -285,39 +283,43 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "28e4a9a3d5a3",
-          "outrosIds": [],
-          "titulo": "Investidores brasileiros ganham US$ 7,2 bi em dividendos no 3º trimestre; veja campeã de proventos",
-          "resumo": "O Brasil foi o 13º país que mais distribuiu dividendos no terceiro trimestre de 2026 (3T26). Ao todo, foram pagos US$ 7,2 bilhões por aqui, segundo o Índice Global de Dividendos e Recompras da Janus Henderson, que reúne dados de 1.500 companhias de todo o mundo. O número representa uma alta de 26,3% na base […]",
-          "link": "https://www.moneytimes.com.br/brasil-distribuiu-us-72-bilhoes-em-dividendos-no-3o-trimestre-veja-a-empresa-que-mais-pagou-seus-acionistas-mlem/",
+          "id": "1ad060bd0c12",
+          "outrosIds": [
+            "a060678f3663"
+          ],
+          "titulo": "Dividendos e recompra de ações: Iguatemi (IGTI11) projeta remunerar acionistas em até R$ 650 milhões até 2028",
+          "resumo": "A Iguatemi (IGTI11) divulgou nesta quinta-feira (3) suas estimativas de remuneração aos acionistas para os próximos dois anos. A companhia prevê destinar entre R$ 250 milhões e R$ 300 milhões aos investidores em 2027. Para 2028, a projeção fica entre R$ 300 milhões e R$ 350 milhões. Somados, os valores indicam uma…",
+          "link": "https://www.moneytimes.com.br/dividendos-e-recompra-de-acoes-iguatemi-igti11-projeta-remunerar-acionistas-em-ate-r-650-milhoes-ate-2028/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-03T18:15:22.000Z",
-          "tambemEm": [],
+          "data": "2026-12-03T11:43:30.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fdividendos-carteira.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
         {
-          "id": "6736d3b311fb",
+          "id": "0e3f3baa4c57",
           "outrosIds": [],
-          "titulo": "Dividendos crescem no Brasil quase 4 vezes mais que a média mundial; veja setores de destaque",
-          "resumo": "As grandes empresas brasileiras têm ampliado a distribuição de dividendos aos acionistas em ritmo bem superior ao de suas pares internacionais. No terceiro trimestre, os pagamentos no Brasil somaram US$ 7,2 bilhões, com crescimento de 26,3% na comparação com igual período do ano passado, descontados os efeitos das…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/03/dividendos-crescem-no-brasil-quase-4-vezes-mais-que-a-media-mundial-veja-setores-de-destaque.ghtml",
-          "fonte": "Valor Investe",
+          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
+          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-03T16:47:53.000Z",
+          "data": "2026-12-03T11:22:46.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fw68P841togeIKtbwxKdO1IKMtGQ%3D%2F2202x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FF%2Fe%2FK13aTEQRqFdXB9I0c3Yw%2Fgettyimages-1436038027.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fw68P841togeIKtbwxKdO1IKMtGQ%3D%2F2202x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FF%2Fe%2FK13aTEQRqFdXB9I0c3Yw%2Fgettyimages-1436038027.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -369,7 +371,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "3f28597a3762",
@@ -386,6 +388,31 @@
           "pontos": 23
         },
         {
+          "id": "240c95a2e90f",
+          "outrosIds": [
+            "c4bb9728d08e",
+            "6a19c91dfe15",
+            "ca7da7fe72d3",
+            "8db1524d1dd9",
+            "dd2aff422e69"
+          ],
+          "titulo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+          "resumo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a libera&ccedil;&atilde;o gratuita do Tasks (Tarefas) do Gemini no Brasil . O agente de intelig&ecirc;ncia artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-02T21:01:00.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "94433d10d204",
           "outrosIds": [],
           "titulo": "Quase metade dos posts do LinkedIn é feita com IA, aponta estudo",
@@ -400,23 +427,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "bbcf717f9eec",
-          "outrosIds": [
-            "cc1f9018dde7"
-          ],
-          "titulo": "Introducing mid-conversation instructions in the Gemini API",
-          "resumo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
-          "fonte": "Google (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-03T18:00:00.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 22
+          "pontos": 21
         }
       ]
     }
@@ -622,7 +633,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 37,
       "erro": null
     }
   ]
