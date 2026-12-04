@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T15:17:22.983Z",
+  "geradoEm": "2026-12-04T18:17:33.469Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -13,9 +13,7 @@
             "fc045c5ddb47",
             "4754439fafc7",
             "8830b8c209ad",
-            "295a2c824179",
-            "043f4e93a022",
-            "9601e49db4cb"
+            "295a2c824179"
           ],
           "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
           "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
@@ -174,34 +172,39 @@
           "pontos": 26
         },
         {
-          "id": "f1d391047685",
+          "id": "a9ca87422ac2",
           "outrosIds": [],
-          "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
-          "resumo": "O Itaú BBA atualizou suas projeções macroeconômicas para 2027 e manteve a perspectiva de um cenário de estagflação para o Brasil, caracterizado pela combinação de baixo crescimento econômico e inflação elevada. Em relatório divulgado nesta sexta-feira (4), o banco reduziu sua estimativa para o Índice Nacional de…",
-          "link": "https://www.moneytimes.com.br/selic-em-1375-e-inflacao-em-6-itau-bba-revisa-projecoes-para-2027-jcav/",
+          "titulo": "Efeito Trabuco tem limites: XP vê dívida pública acima de 90% do PIB e medidas fiscais insuficientes",
+          "resumo": "Os sinais de pragmatismo na montagem da equipe econômica do próximo governo do presidente Luiz Inácio Lula da Silva (PT), que terá Luiz Carlos Trabuco à frente do Ministério da Fazenda, ajudaram a reduzir a percepção de risco do Brasil. No entanto, a melhora do sentimento do mercado ainda não é suficiente para mudar…",
+          "link": "https://www.moneytimes.com.br/efeito-trabuco-tem-limites-xp-ve-divida-publica-acima-de-90-do-pib-e-medidas-fiscais-insuficientes/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T13:20:14.000Z",
+          "data": "2026-12-04T18:00:53.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fselic-juros-economia-brasil.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fselic-juros-economia-brasil.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "d35cf98198bf",
-          "outrosIds": [],
-          "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
-          "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a divulgação só deve acontecer na próxima…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
-          "fonte": "Valor Investe",
+          "id": "463b4404e172",
+          "outrosIds": [
+            "d436024614de"
+          ],
+          "titulo": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
+          "resumo": "Corte de 78 mil vagas nos dados de setembro e outubro e a desaceleração salarial enfraquecem apostas de aperto monetário em 2027, mas pressão dos preços sustenta alta de 0,25 p.p. na próxima semana The post Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T11:17:50.000Z",
+          "data": "2026-12-04T16:49:01.000Z",
           "tambemEm": [],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FPayroll.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FPayroll.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         }
       ]
@@ -255,19 +258,23 @@
           "pontos": 24
         },
         {
-          "id": "eecc9d64938d",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário anuncia pagamento de R$ 5,88 por cota; IFIX volta a cair",
-          "resumo": "O fundo imobiliário RB Capital Desenvolvimento Residencial IV (RBIR11) anunciou que fará uma amortização extraordinária de capital de R$ 9 milhões, equivalente a R$ 5,88 por cota. Segundo fato relevante divulgado ao mercado, terão direito ao recebimento os investidores que estavam posicionados no FII em 30 de outubro…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-anuncia-pagamento-de-r-588-por-cota-ifix-volta-a-cair-igdl/",
+          "id": "0a6fdaf824c8",
+          "outrosIds": [
+            "17c904ddd7ae"
+          ],
+          "titulo": "Suzano (SUZB3) aprova R$ 1,1 bilhão em JCP; veja quem tem direito",
+          "resumo": "A Suzano (SUZB3) anunciou nesta quinta-feira (3) a aprovação do pagamento de R$ 1,1 bilhão em juros sobre capital próprio (JCP) aos seus acionistas, conforme decisão do conselho de administração da companhia. O valor bruto da distribuição corresponde a R$ 0,89408308 por ação ordinária, desconsideradas as ações…",
+          "link": "https://www.moneytimes.com.br/suzano-suzb3-aprova-r-11-bilhao-em-jcp-saiba-quando-receber-pads/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T10:40:14.000Z",
-          "tambemEm": [],
+          "data": "2026-12-03T22:05:21.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -293,25 +300,21 @@
           "pontos": 24
         },
         {
-          "id": "2c25792c984c",
-          "outrosIds": [
-            "a95b006f5a11",
-            "8dd75312b00c",
-            "92df5796ebfe"
-          ],
-          "titulo": "Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral",
-          "resumo": "Já a fraqueza ​do relatório de empregos nos ​EUA em novembro ajudou a amenizar algumas preocupações sobre ‌futuros aumentos ​na taxa de juros The post Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T14:54:23.000Z",
+          "id": "1aa67f19145e",
+          "outrosIds": [],
+          "titulo": "Negociação eletrônica de ativos de crédito privado ganha tração na B3",
+          "resumo": "Mais de 1,4 mil ativos receberam ofertas no Trademate desde julho, com presença crescente de debêntures, CRIs e CRAs",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/negociacao-eletronica-de-ativos-de-credito-privado-ganha-tracao-na-b3/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T17:31:52.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-21T212232Z_1_LYNXNPEL0K0ZC_RTROPTP_4_WALLST-ABRE.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-21T212232Z_1_LYNXNPEL0K0ZC_RTROPTP_4_WALLST-ABRE.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F26133758%2Fcreditoprivado.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F26133758%2Fcreditoprivado.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -342,6 +345,23 @@
           ],
           "foto": null,
           "pontos": 26
+        },
+        {
+          "id": "5f638345ae6c",
+          "outrosIds": [],
+          "titulo": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
+          "resumo": "Goldman Sachs vê risco para receitas publicitárias com avanço de agentes de inteligência artificial na descoberta de produtos The post Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T17:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg%3Ffit%3D3720%252C2451%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg%3Ffit%3D3720%252C2451%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "0450326eff50",
@@ -375,44 +395,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "07f9b92da053",
-          "outrosIds": [
-            "e65fa0e3ea60",
-            "62638d0f6bbe",
-            "94e7f8c0d0c4"
-          ],
-          "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
-          "resumo": "Após o aviso de gigantes como Google, Microsoft e OpenAI, especialistas pedem que empresas acelerem a adoção de criptografia pós-quântica para se proteger de futuras ameaças ligadas à inteligência artificial The post IA ameaça criptografia? Especialistas recomendam ação, não pânico appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T15:24:37.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "3f28597a3762",
-          "outrosIds": [],
-          "titulo": "Wellbeing and AI use: a study of 2,000 Claude users",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T18:09:54.000Z",
-          "tambemEm": [],
-          "foto": null,
           "pontos": 23
+        },
+        {
+          "id": "45f94cb665aa",
+          "outrosIds": [],
+          "titulo": "Comissão aprova uso de inteligência artificial na agricultura familiar para aumentar produtividade",
+          "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
+          "link": "https://www.camara.leg.br/noticias/1325977-comissao-aprova-uso-de-inteligencia-artificial-na-agricultura-familiar-para-aumentar-produtividade",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T16:25:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     }
@@ -449,9 +449,9 @@
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "readTagExp returned undefined at position 30964. Context: \"m-sessao-especial</link>\n            <description><p\">O Senado realizou nesta quinta-feira (3) uma s\""
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -506,14 +506,14 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 22,
+      "itens": 24,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 28,
+      "itens": 29,
       "erro": null
     },
     {
@@ -590,7 +590,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1444,
+      "itens": 1445,
       "erro": null
     },
     {
@@ -618,7 +618,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 31,
       "erro": null
     }
   ]
