@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T20:48:49.688Z",
+  "geradoEm": "2026-12-04T21:17:35.053Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -118,6 +118,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "dbd4948df16e",
+          "outrosIds": [],
+          "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+          "resumo": "",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T20:55:59.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "4721f2f9c9b8",
           "outrosIds": [
             "39f29eb9234f"
@@ -135,6 +152,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "5d100f57b505",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs",
+          "resumo": "Por outro lado, um ajuste considerado insuficiente poderá fazer a moeda brasileira voltar a incorporar um prêmio de risco mais elevado The post Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/dolar-ajuste-fiscal-crivel-no-brasil-pode-fazer-moeda-cair-a-r-545-aponta-goldman-sachs/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T20:56:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fdolar-e-real.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fdolar-e-real.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "a9ca87422ac2",
@@ -171,37 +205,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FPayroll.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "f1d391047685",
-          "outrosIds": [],
-          "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
-          "resumo": "O Itaú BBA atualizou suas projeções macroeconômicas para 2027 e manteve a perspectiva de um cenário de estagflação para o Brasil, caracterizado pela combinação de baixo crescimento econômico e inflação elevada. Em relatório divulgado nesta sexta-feira (4), o banco reduziu sua estimativa para o Índice Nacional de…",
-          "link": "https://www.moneytimes.com.br/selic-em-1375-e-inflacao-em-6-itau-bba-revisa-projecoes-para-2027-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T13:20:14.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "d35cf98198bf",
-          "outrosIds": [],
-          "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
-          "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a divulgação só deve acontecer na próxima…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T11:17:50.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 23
         }
       ]
     },
@@ -235,6 +238,27 @@
           "pontos": 30
         },
         {
+          "id": "0a6fdaf824c8",
+          "outrosIds": [
+            "17c904ddd7ae"
+          ],
+          "titulo": "Suzano (SUZB3) aprova R$ 1,1 bilhão em JCP; veja quem tem direito",
+          "resumo": "A Suzano (SUZB3) anunciou nesta quinta-feira (3) a aprovação do pagamento de R$ 1,1 bilhão em juros sobre capital próprio (JCP) aos seus acionistas, conforme decisão do conselho de administração da companhia. O valor bruto da distribuição corresponde a R$ 0,89408308 por ação ordinária, desconsideradas as ações…",
+          "link": "https://www.moneytimes.com.br/suzano-suzb3-aprova-r-11-bilhao-em-jcp-saiba-quando-receber-pads/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T22:05:21.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "2c25792c984c",
           "outrosIds": [
             "fa94f806e054",
@@ -255,28 +279,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-21T212232Z_1_LYNXNPEL0K0ZC_RTROPTP_4_WALLST-ABRE.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F01%2F2025-01-21T212232Z_1_LYNXNPEL0K0ZC_RTROPTP_4_WALLST-ABRE.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "0a6fdaf824c8",
-          "outrosIds": [
-            "17c904ddd7ae"
-          ],
-          "titulo": "Suzano (SUZB3) aprova R$ 1,1 bilhão em JCP; veja quem tem direito",
-          "resumo": "A Suzano (SUZB3) anunciou nesta quinta-feira (3) a aprovação do pagamento de R$ 1,1 bilhão em juros sobre capital próprio (JCP) aos seus acionistas, conforme decisão do conselho de administração da companhia. O valor bruto da distribuição corresponde a R$ 0,89408308 por ação ordinária, desconsideradas as ações…",
-          "link": "https://www.moneytimes.com.br/suzano-suzb3-aprova-r-11-bilhao-em-jcp-saiba-quando-receber-pads/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T22:05:21.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "0707ce9fcd4c",
@@ -343,23 +346,6 @@
           "pontos": 26
         },
         {
-          "id": "5f638345ae6c",
-          "outrosIds": [],
-          "titulo": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
-          "resumo": "Goldman Sachs vê risco para receitas publicitárias com avanço de agentes de inteligência artificial na descoberta de produtos The post Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T17:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg%3Ffit%3D3720%252C2451%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg%3Ffit%3D3720%252C2451%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "0450326eff50",
           "outrosIds": [],
           "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
@@ -407,6 +393,25 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "ed71ce1c2faa",
+          "outrosIds": [
+            "b9a53e39b255"
+          ],
+          "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
+          "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -509,7 +514,7 @@
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 29,
+      "itens": 30,
       "erro": null
     },
     {
