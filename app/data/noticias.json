@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T09:17:30.119Z",
+  "geradoEm": "2026-12-04T12:17:26.823Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,6 +8,7 @@
         {
           "id": "99f3cbdc8d82",
           "outrosIds": [
+            "1da9cbcc78f6",
             "30616c14e75d",
             "fc045c5ddb47",
             "4754439fafc7",
@@ -15,8 +16,7 @@
             "295a2c824179",
             "043f4e93a022",
             "9601e49db4cb",
-            "7cc80c88e43a",
-            "8ce76237cb42"
+            "7cc80c88e43a"
           ],
           "titulo": "PEC da Segurança Pública será promulgada nesta quinta-feira",
           "resumo": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
@@ -27,7 +27,8 @@
           "data": "2026-12-03T11:14:00.000Z",
           "tambemEm": [
             "Agência Senado",
-            "Agência Brasil"
+            "Agência Brasil",
+            "Agência Gov"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -98,19 +99,19 @@
           "pontos": 26
         },
         {
-          "id": "8883473cf260",
+          "id": "6e14bfc49529",
           "outrosIds": [],
-          "titulo": "PEC da reparação é prioridade da bancada negra em 2027",
-          "resumo": "A bancada negra na Câmara dos Deputados deve priorizar no próximo ano a articulação em torno da aprovação da Proposta de Emenda Constitucional 27/2024 , conhecida como PEC da Reparação. A declaração é da deputada Dandara Tonantzin (PT-MG), coordenadora da Frente Parlamentar Mista Antirracismo. A PEC 27/2024 cria o…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-          "fonte": "Agência Brasil",
+          "titulo": "Projeto do Governo Federal que regula concorrência das big techs é aprovado na Câmara",
+          "resumo": "Projeto é dedicado à regulamentação da concorrência em mercados digitais. Estudo do Ministério da Fazenda estima que medida pode gerar mais de R$ 15 bilhões por ano em benefícios para as empresas e à população",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/de-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T00:56:00.000Z",
+          "data": "2026-12-04T01:21:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fde-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados%2F%40%40download%2Fimage%2Ff4386afd-d1bb-4379-bb77-1e203c6b8c42.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fde-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados%2F%40%40download%2Fimage%2Ff4386afd-d1bb-4379-bb77-1e203c6b8c42.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -120,6 +121,29 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "993998959e0e",
+          "outrosIds": [
+            "8ad61caf83b2",
+            "c2c87ac6ae10"
+          ],
+          "titulo": "Indústria sobe no terceiro trimestre e PIB avança 1,9% no acumulado até setembro",
+          "resumo": "Frente ao terceiro trimestre de 2025, a economia cresceu 1,1%, a vigésima terceira alta seguida nessa comparação. PIB recuou 0,4% no terceiro trimestre deste ano em relação ao trimestre anterior. Dados foram divulgados nesta quarta-feira (2) pelo IBGE",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-02T12:49:00.000Z",
+          "tambemEm": [
+            "Agência Brasil",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fpib-avanca-1-9-no-acumulado-do-ano-ate-setembro%2F%40%40download%2Fimage%2Fpibcapa2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
         {
           "id": "4721f2f9c9b8",
           "outrosIds": [
@@ -136,27 +160,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "b16fd1f37754",
-          "outrosIds": [
-            "a99b5a5a790b"
-          ],
-          "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
-          "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de ato conjunto da Receita e do CGIBS publicado…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-02T19:41:00.000Z",
-          "tambemEm": [
-            "Receita Federal"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
         },
@@ -178,43 +181,35 @@
           "pontos": 26
         },
         {
-          "id": "cc5b8d927657",
+          "id": "b16fd1f37754",
           "outrosIds": [],
-          "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
-          "resumo": "O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo. A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69. Notícias relacionadas: Governo anuncia auxílio ao setor aéreo com crédito de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+          "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+          "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de ato conjunto da Receita e do CGIBS publicado…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T22:56:00.000Z",
+          "data": "2026-12-02T19:41:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 26
         },
         {
-          "id": "47795b76f2fe",
-          "outrosIds": [
-            "c00332cb04f9",
-            "fff576433372"
-          ],
-          "titulo": "Lula, Alcolumbre e Motta fazem acordo para anunciar ajuste fiscal na sexta-feira",
-          "resumo": "Expectativa é que governo apresenta proposta de PEC e projeto de lei sobre o tema The post Lula, Alcolumbre e Motta fazem acordo para anunciar ajuste fiscal na sexta-feira appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/",
-          "fonte": "InfoMoney",
+          "id": "d35cf98198bf",
+          "outrosIds": [],
+          "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
+          "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a divulgação só deve acontecer na próxima…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-03T17:42:06.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Flula-alcolumbre-motta-politica-05.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Flula-alcolumbre-motta-politica-05.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "data": "2026-12-04T11:17:50.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
         }
       ]
     },
@@ -225,14 +220,11 @@
         {
           "id": "603cbe08e90a",
           "outrosIds": [
+            "f9229eb38087",
             "89cef3bf5b41",
             "ca992962106e",
             "1e56b98ead17",
-            "93021eea003f",
-            "11c43ff7f2c8",
-            "70dafcdb3eb1",
-            "1544c8c155f2",
-            "6ee5503c10b3"
+            "93021eea003f"
           ],
           "titulo": "Ibovespa B3 recua 1,15%, com queda do PIB no terceiro trimestre; dólar fica em R$ 5,58",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (2) e o que movimentou os ativos",
@@ -242,15 +234,30 @@
           "categoria": "oficial",
           "data": "2026-12-02T22:04:09.000Z",
           "tambemEm": [
-            "Agência Brasil",
-            "Money Times",
-            "InfoMoney"
+            "Money Times"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F02190138%2Fibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 28
+        },
+        {
+          "id": "eecc9d64938d",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário anuncia pagamento de R$ 5,88 por cota; IFIX volta a cair",
+          "resumo": "O fundo imobiliário RB Capital Desenvolvimento Residencial IV (RBIR11) anunciou que fará uma amortização extraordinária de capital de R$ 9 milhões, equivalente a R$ 5,88 por cota. Segundo fato relevante divulgado ao mercado, terão direito ao recebimento os investidores que estavam posicionados no FII em 30 de outubro…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-anuncia-pagamento-de-r-588-por-cota-ifix-volta-a-cair-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T10:40:14.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "b4dc54c1d6e8",
@@ -291,38 +298,21 @@
           "pontos": 24
         },
         {
-          "id": "0a6fdaf824c8",
+          "id": "6736d3b311fb",
           "outrosIds": [],
-          "titulo": "Suzano (SUZB3) aprova R$ 1,1 bilhão em JCP; veja quem tem direito",
-          "resumo": "A Suzano (SUZB3) anunciou nesta quinta-feira (3) a aprovação do pagamento de R$ 1,1 bilhão em juros sobre capital próprio (JCP) aos seus acionistas, conforme decisão do conselho de administração da companhia. O valor bruto da distribuição corresponde a R$ 0,89408308 por ação ordinária, desconsideradas as ações…",
-          "link": "https://www.moneytimes.com.br/suzano-suzb3-aprova-r-11-bilhao-em-jcp-saiba-quando-receber-pads/",
-          "fonte": "Money Times",
+          "titulo": "Dividendos crescem no Brasil quase 4 vezes mais que a média mundial; veja setores de destaque",
+          "resumo": "As grandes empresas brasileiras têm ampliado a distribuição de dividendos aos acionistas em ritmo bem superior ao de suas pares internacionais. No terceiro trimestre, os pagamentos no Brasil somaram US$ 7,2 bilhões, com crescimento de 26,3% na comparação com igual período do ano passado, descontados os efeitos das…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/03/dividendos-crescem-no-brasil-quase-4-vezes-mais-que-a-media-mundial-veja-setores-de-destaque.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-03T22:05:21.000Z",
+          "data": "2026-12-03T16:47:53.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fw68P841togeIKtbwxKdO1IKMtGQ%3D%2F2202x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FF%2Fe%2FK13aTEQRqFdXB9I0c3Yw%2Fgettyimages-1436038027.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fw68P841togeIKtbwxKdO1IKMtGQ%3D%2F2202x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FF%2Fe%2FK13aTEQRqFdXB9I0c3Yw%2Fgettyimages-1436038027.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "0e3f3baa4c57",
-          "outrosIds": [],
-          "titulo": "Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA",
-          "resumo": "Investidores aguardam informações sobre um novo pacote de ajuste fiscal depois de recuo maior que esperado do PIB na passagem do segundo para o terceiro trimestre The post Tanto faz o preço: Ibovespa reage a negociações sobre novo pacote fiscal às vésperas de payroll nos EUA appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/colunistas/tanto-faz-preco-ibovespa-reage-negociacoes-sobre-ajuste-fiscal-payroll-rsgp/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T11:22:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -352,6 +342,23 @@
           "pontos": 26
         },
         {
+          "id": "03333c13b61d",
+          "outrosIds": [],
+          "titulo": "O alerta sobre a desaceleração da OpenAI que alimentou a venda global de ações de IA",
+          "resumo": "O crescimento da OpenAI estagnou desde o final do terceiro trimestre, informou o Wall Street Journal, citando fontes familiarizadas com o assunto The post O alerta sobre a desaceleração da OpenAI que alimentou a venda global de ações de IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T11:13:54.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "ed71ce1c2faa",
           "outrosIds": [
             "b9a53e39b255"
@@ -367,29 +374,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "07f9b92da053",
-          "outrosIds": [
-            "e65fa0e3ea60",
-            "62638d0f6bbe",
-            "94e7f8c0d0c4"
-          ],
-          "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
-          "resumo": "Após o aviso de gigantes como Google, Microsoft e OpenAI, especialistas pedem que empresas acelerem a adoção de criptografia pós-quântica para se proteger de futuras ameaças ligadas à inteligência artificial The post IA ameaça criptografia? Especialistas recomendam ação, não pânico appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T15:24:37.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -469,7 +453,7 @@
       "nome": "Agência Senado",
       "ok": false,
       "itens": 0,
-      "erro": "readTagExp returned undefined at position 7737. Context: \"m-sessao-especial</link>\n            <description><p\">O Senado realizou nesta quinta-feira (3) uma s\""
+      "erro": "readTagExp returned undefined at position 11736. Context: \"m-sessao-especial</link>\n            <description><p\">O Senado realizou nesta quinta-feira (3) uma s\""
     },
     {
       "id": "stf",
@@ -636,7 +620,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 36,
       "erro": null
     }
   ]
