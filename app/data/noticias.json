@@ -1,35 +1,10 @@
 {
-  "geradoEm": "2026-12-04T00:17:27.433Z",
+  "geradoEm": "2026-12-04T03:17:23.841Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "de4455247001",
-          "outrosIds": [
-            "f3e8f9915fae",
-            "6e719267070c",
-            "edfe15fde6e4",
-            "dda66ea96fff",
-            "8bb548398d8b"
-          ],
-          "titulo": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
-          "resumo": "Kayo Magalhães/Câmara dos Deputados Projeto está em votação no Plenário A Câmara dos Deputados aprovou o texto-base da proposta para regular mecanismos de garantia de concorrência no mercado digital. Essa atribuição será dada a uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade). A…",
-          "link": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T20:15:00.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "99f3cbdc8d82",
           "outrosIds": [
@@ -61,6 +36,48 @@
           "pontos": 32
         },
         {
+          "id": "de4455247001",
+          "outrosIds": [
+            "f3e8f9915fae",
+            "6e719267070c",
+            "edfe15fde6e4",
+            "dda66ea96fff",
+            "8bb548398d8b"
+          ],
+          "titulo": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
+          "resumo": "Kayo Magalhães/Câmara dos Deputados Projeto está em votação no Plenário A Câmara dos Deputados aprovou o texto-base da proposta para regular mecanismos de garantia de concorrência no mercado digital. Essa atribuição será dada a uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade). A…",
+          "link": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T20:15:00.000Z",
+          "tambemEm": [
+            "Agência Brasil"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 31
+        },
+        {
+          "id": "1737dd92f77a",
+          "outrosIds": [],
+          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
+          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-03T14:06:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "73248eeb5dab",
           "outrosIds": [
             "58a3c6ba2a0f",
@@ -78,24 +95,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F02%2Fsenado-aprova-credito-de-r-925-milhoes-para-enfrentar-impactos-do-el-nino%2F20261202_03472t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "1737dd92f77a",
-          "outrosIds": [],
-          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
-          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T14:06:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "8883473cf260",
@@ -112,7 +112,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj9hj4uySo_JQcmJa5GtHQ8h3tsc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fsancao-lei-cotas_mcamgo_abr_13112023-6.jpg%3Fitok%3DC-RuPQIw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
         }
       ]
     },
@@ -137,7 +137,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "b16fd1f37754",
@@ -268,7 +268,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "0a6fdaf824c8",
@@ -346,11 +346,12 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "07f9b92da053",
           "outrosIds": [
+            "e65fa0e3ea60",
             "62638d0f6bbe",
             "94e7f8c0d0c4"
           ],
@@ -385,23 +386,6 @@
           "pontos": 23
         },
         {
-          "id": "a7ba952ed867",
-          "outrosIds": [],
-          "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-02T01:05:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F17cVvR9c9ngp0cAHLQkWQW%2F51d77b4b54aca84dcbc0e8b4f41c111d%2Fopenai-salesforce-partnership-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "94433d10d204",
           "outrosIds": [],
           "titulo": "Quase metade dos posts do LinkedIn é feita com IA, aponta estudo",
@@ -416,6 +400,22 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 22
+        },
+        {
+          "id": "bbcf717f9eec",
+          "outrosIds": [
+            "cc1f9018dde7"
+          ],
+          "titulo": "Introducing mid-conversation instructions in the Gemini API",
+          "resumo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+          "fonte": "Google (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-03T18:00:00.000Z",
+          "tambemEm": [],
+          "foto": null,
           "pontos": 22
         }
       ]
