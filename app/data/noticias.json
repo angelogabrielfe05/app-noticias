@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T06:17:24.115Z",
+  "geradoEm": "2026-12-04T09:17:30.119Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -58,7 +58,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "1737dd92f77a",
@@ -178,23 +178,6 @@
           "pontos": 26
         },
         {
-          "id": "a164b582c1d7",
-          "outrosIds": [],
-          "titulo": "Prefixados, IPCA ou Selic? Veja como grandes investidores aplicam em títulos públicos",
-          "resumo": "Os investidores estrangeiros, as entidades de previdência e os pequenos investidores adotam estratégias distintas na hora de aplicar recursos em títulos públicos. Enquanto os primeiros concentram seus recursos em papéis com rentabilidade prefixada, as entidades de previdência privilegiam aqueles que oferecem proteção…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/03/prefixados-ipca-ou-selic-veja-como-grandes-investidores-aplicam-em-titulos-publicos.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FJUO7OILWMSd3FcDAq66sYN6QXVk%3D%2F1868x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FU%2FE%2FAFBXTeTCA7plYNzDM3nQ%2Fgettyimages-186124178.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "cc5b8d927657",
           "outrosIds": [],
           "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
@@ -210,6 +193,28 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
+        },
+        {
+          "id": "47795b76f2fe",
+          "outrosIds": [
+            "c00332cb04f9",
+            "fff576433372"
+          ],
+          "titulo": "Lula, Alcolumbre e Motta fazem acordo para anunciar ajuste fiscal na sexta-feira",
+          "resumo": "Expectativa é que governo apresenta proposta de PEC e projeto de lei sobre o tema The post Lula, Alcolumbre e Motta fazem acordo para anunciar ajuste fiscal na sexta-feira appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/lula-alcolumbre-e-motta-fazem-acordo-para-anunciar-ajuste-fiscal-na-sexta-feira/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-03T17:42:06.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Flula-alcolumbre-motta-politica-05.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Flula-alcolumbre-motta-politica-05.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -248,6 +253,23 @@
           "pontos": 32
         },
         {
+          "id": "b4dc54c1d6e8",
+          "outrosIds": [],
+          "titulo": "Tempo real: Ibovespa fica à mercê de Wall Street com payroll",
+          "resumo": "Resumo: O Ibovespa (IBOV) fica à mercê de Wall Street, e reage ao relatório oficial de empregos, o payroll, dos Estados Unidos de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
+          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "d042a64d7e5a",
           "outrosIds": [
             "c1c273bffa89"
@@ -266,7 +288,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fagenda-calendario-dividendos-jcp-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "0a6fdaf824c8",
@@ -282,27 +304,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fsuzano-suzb3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "1ad060bd0c12",
-          "outrosIds": [
-            "a060678f3663"
-          ],
-          "titulo": "Dividendos e recompra de ações: Iguatemi (IGTI11) projeta remunerar acionistas em até R$ 650 milhões até 2028",
-          "resumo": "A Iguatemi (IGTI11) divulgou nesta quinta-feira (3) suas estimativas de remuneração aos acionistas para os próximos dois anos. A companhia prevê destinar entre R$ 250 milhões e R$ 300 milhões aos investidores em 2027. Para 2028, a projeção fica entre R$ 300 milhões e R$ 350 milhões. Somados, os valores indicam uma…",
-          "link": "https://www.moneytimes.com.br/dividendos-e-recompra-de-acoes-iguatemi-igti11-projeta-remunerar-acionistas-em-ate-r-650-milhoes-ate-2028/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T11:43:30.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Figuatemi.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -349,6 +350,25 @@
           ],
           "foto": null,
           "pontos": 26
+        },
+        {
+          "id": "ed71ce1c2faa",
+          "outrosIds": [
+            "b9a53e39b255"
+          ],
+          "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
+          "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "07f9b92da053",
@@ -411,23 +431,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FK7MGesuTuho3vxUmAk3Q31s9fsM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fbdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "94433d10d204",
-          "outrosIds": [],
-          "titulo": "Quase metade dos posts do LinkedIn é feita com IA, aponta estudo",
-          "resumo": "Conteúdo gerado por inteligência artificial seguiu em alta mesmo após a plataforma intensificar medidas contra publicações consideradas de baixa qualidade The post Quase metade dos posts do LinkedIn é feita com IA, aponta estudo appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/carreira/quase-metade-dos-posts-do-linkedin-e-feita-com-ia-aponta-estudo/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T22:01:08.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477462922.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     }
@@ -633,7 +636,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 38,
       "erro": null
     }
   ]
