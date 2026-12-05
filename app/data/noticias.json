@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T11:55:39.837Z",
+  "geradoEm": "2026-12-05T12:17:26.783Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -209,8 +209,7 @@
             "1f00ffdcb7ee",
             "a95b006f5a11",
             "89cef3bf5b41",
-            "4bb357bed324",
-            "8dd75312b00c"
+            "4bb357bed324"
           ],
           "titulo": "Ibovespa B3 recua e fecha semana com -3,56%, à espera do pacote fiscal; dólar vai a R$ 5,70",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (4) e o que movimentou os ativos",
@@ -512,7 +511,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 23,
+      "itens": 21,
       "erro": null
     },
     {
