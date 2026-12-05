@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T15:17:22.496Z",
+  "geradoEm": "2026-12-05T18:17:23.812Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -9,8 +9,7 @@
           "id": "de4455247001",
           "outrosIds": [
             "f3e8f9915fae",
-            "6e719267070c",
-            "edfe15fde6e4"
+            "6e719267070c"
           ],
           "titulo": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
           "resumo": "Kayo Magalhães/Câmara dos Deputados Projeto está em votação no Plenário A Câmara dos Deputados aprovou o texto-base da proposta para regular mecanismos de garantia de concorrência no mercado digital. Essa atribuição será dada a uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade). A…",
@@ -30,7 +29,9 @@
         },
         {
           "id": "30499301dbfc",
-          "outrosIds": [],
+          "outrosIds": [
+            "8f3eab97218d"
+          ],
           "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
           "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia. Os ministros Dias…",
           "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
@@ -46,44 +47,38 @@
           "pontos": 25
         },
         {
-          "id": "4754439fafc7",
-          "outrosIds": [
-            "129d565eee21",
-            "30616c14e75d",
-            "fc045c5ddb47"
-          ],
-          "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
-          "resumo": "O Congresso Nacional promulgou, nesta quinta-feira (3), a Emenda Constitucional nº 142 que cria um novo pacto entre municípios, estados, Distrito Federal e União para combater o crime organizado. A mudança ainda endurece regras para chefes de facções e milícias. De autoria do Executivo, a mudança é uma das apostas do…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
+          "id": "4c632c5a7f27",
+          "outrosIds": [],
+          "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+          "resumo": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha,…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T16:04:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "data": "2026-12-04T23:06:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
         },
         {
-          "id": "e1892aaab4b9",
+          "id": "77b1fc858367",
           "outrosIds": [],
-          "titulo": "Congresso analisa medida provisória que abre crédito de R$ 11 bilhões para subsídios ao diesel",
-          "resumo": "Governo já editou onze medidas provisórias de crédito extraordinário este ano para minimizar os impactos da guerra no Oriente Médio",
-          "link": "https://www.camara.leg.br/noticias/1325601-congresso-analisa-medida-provisoria-que-abre-credito-de-r-11-bilhoes-para-subsidios-ao-diesel",
+          "titulo": "Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995",
+          "resumo": "Cada jogadora receberá R$ 500 mil; projeto de lei segue para sanção presidencial",
+          "link": "https://www.camara.leg.br/noticias/1325801-camara-aprova-premio-para-jogadoras-da-selecao-feminina-de-futebol-participante-da-copa-de-1995",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T16:23:00.000Z",
+          "data": "2026-12-03T21:19:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 22
         },
         {
           "id": "6e14bfc49529",
@@ -157,45 +152,37 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fselic-juros-economia-brasil.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fselic-juros-economia-brasil.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
-          "id": "8ad3b15c62ef",
+          "id": "f1d391047685",
           "outrosIds": [],
-          "titulo": "Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas",
-          "resumo": "A gestão De la Espriella diz que, sem o ajuste, o governo poderia enfrentar um déficit de 9,4% do PIB em 2027 The post Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/colombia-governo-espriella-avanca-com-imposto-de-40-sobre-lucro-de-grandes-empresas/",
-          "fonte": "InfoMoney",
+          "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
+          "resumo": "O Itaú BBA atualizou suas projeções macroeconômicas para 2027 e manteve a perspectiva de um cenário de estagflação para o Brasil, caracterizado pela combinação de baixo crescimento econômico e inflação elevada. Em relatório divulgado nesta sexta-feira (4), o banco reduziu sua estimativa para o Índice Nacional de…",
+          "link": "https://www.moneytimes.com.br/selic-em-1375-e-inflacao-em-6-itau-bba-revisa-projecoes-para-2027-jcav/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T18:00:19.000Z",
+          "data": "2026-12-04T13:20:14.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
         {
-          "id": "178ca84713cb",
-          "outrosIds": [
-            "abfa46684cba",
-            "47795b76f2fe"
-          ],
-          "titulo": "Segunda etapa do ajuste fiscal deve ser anunciada na segunda (7), indicam assessores da Câmara",
-          "resumo": "O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas serão adotadas.…",
-          "link": "https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/",
-          "fonte": "Money Times",
+          "id": "d35cf98198bf",
+          "outrosIds": [],
+          "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
+          "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a divulgação só deve acontecer na próxima…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T16:45:14.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2F2026-12-03t191611z-1-lynxmpemb21x7-rtroptp-4-brazil-politics-scaled-e1796373437910.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2F2026-12-03t191611z-1-lynxmpemb21x7-rtroptp-4-brazil-politics-scaled-e1796373437910.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "data": "2026-12-04T11:17:50.000Z",
+          "tambemEm": [],
+          "foto": null,
           "pontos": 20
         }
       ]
@@ -256,25 +243,6 @@
           "pontos": 25
         },
         {
-          "id": "0a41255c6c48",
-          "outrosIds": [
-            "78f0f9b2d262"
-          ],
-          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
-          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-05T11:30:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "c60f913690f6",
           "outrosIds": [
             "b4dc54c1d6e8"
@@ -294,6 +262,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "0a41255c6c48",
+          "outrosIds": [
+            "78f0f9b2d262"
+          ],
+          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
+          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
+          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T11:30:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "8f3b36a372e8",
@@ -325,6 +312,24 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "42eb8bcdd74f",
+          "outrosIds": [
+            "819f28e69b8a"
+          ],
+          "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-05T17:26:01.000Z",
+          "tambemEm": [
+            "OpenAI (blog oficial)"
+          ],
+          "foto": null,
+          "pontos": 29
+        },
+        {
           "id": "dee06ac4509d",
           "outrosIds": [
             "c0f209d9186c",
@@ -345,21 +350,38 @@
           "pontos": 26
         },
         {
-          "id": "45f94cb665aa",
+          "id": "fd4f4a286a40",
           "outrosIds": [],
-          "titulo": "Comissão aprova uso de inteligência artificial na agricultura familiar para aumentar produtividade",
-          "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
-          "link": "https://www.camara.leg.br/noticias/1325977-comissao-aprova-uso-de-inteligencia-artificial-na-agricultura-familiar-para-aumentar-produtividade",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-04T16:25:00.000Z",
+          "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
+          "resumo": "O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado O post Investidor da Anthropic alerta que IA pode extinguir a humanidade apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T17:35:22.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 24
+        },
+        {
+          "id": "863a7e989cdb",
+          "outrosIds": [],
+          "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+          "resumo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira s&atilde;o duas solu&ccedil;&otilde;es da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem fun&ccedil;&otilde;es espec&iacute;ficas, existem diferen&ccedil;as entre ambos os assistentes de…",
+          "link": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T16:30:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F_XOfADzkWPzuKBkTmijqbaswcQw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F7239dc48-5e74-4af3-814a-3690aa753d1a.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F_XOfADzkWPzuKBkTmijqbaswcQw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F7239dc48-5e74-4af3-814a-3690aa753d1a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "0450326eff50",
@@ -375,44 +397,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "03333c13b61d",
-          "outrosIds": [
-            "2c25792c984c"
-          ],
-          "titulo": "O alerta sobre a desaceleração da OpenAI que alimentou a venda global de ações de IA",
-          "resumo": "O crescimento da OpenAI estagnou desde o final do terceiro trimestre, informou o Wall Street Journal, citando fontes familiarizadas com o assunto The post O alerta sobre a desaceleração da OpenAI que alimentou a venda global de ações de IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T11:13:54.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "ed71ce1c2faa",
-          "outrosIds": [
-            "b9a53e39b255"
-          ],
-          "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
-          "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -458,9 +442,9 @@
     {
       "id": "stf",
       "nome": "STF",
-      "ok": false,
-      "itens": 0,
-      "erro": "tempo esgotado"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "agencia-brasil-politica",
@@ -592,7 +576,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1446,
+      "itens": 1447,
       "erro": null
     },
     {
@@ -620,7 +604,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 35,
       "erro": null
     }
   ]
