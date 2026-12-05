@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T12:17:26.783Z",
+  "geradoEm": "2026-12-05T15:17:22.496Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -29,31 +29,6 @@
           "pontos": 28
         },
         {
-          "id": "4754439fafc7",
-          "outrosIds": [
-            "129d565eee21",
-            "30616c14e75d",
-            "fc045c5ddb47",
-            "8830b8c209ad"
-          ],
-          "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
-          "resumo": "O Congresso Nacional promulgou, nesta quinta-feira (3), a Emenda Constitucional nº 142 que cria um novo pacto entre municípios, estados, Distrito Federal e União para combater o crime organizado. A mudança ainda endurece regras para chefes de facções e milícias. De autoria do Executivo, a mudança é uma das apostas do…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T16:04:00.000Z",
-          "tambemEm": [
-            "Agência Câmara",
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
           "id": "30499301dbfc",
           "outrosIds": [],
           "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
@@ -71,38 +46,61 @@
           "pontos": 25
         },
         {
-          "id": "1737dd92f77a",
-          "outrosIds": [],
-          "titulo": "Sancionada com vetos ampliação do acesso ao adicional de fronteira",
-          "resumo": "Servidores da Agência Brasileira de Inteligência (Abin), analistas técnicos do Poder Executivo em exercício na Polícia Federal (PF), na Polícia Rodoviária Federal (PRF) ou na Receita Federal, além de integrantes da carreira de Auditoria Federal de Finanças e Controle, poderão receber adicional de fronteira quando…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/sancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira",
-          "fonte": "Agência Senado",
+          "id": "4754439fafc7",
+          "outrosIds": [
+            "129d565eee21",
+            "30616c14e75d",
+            "fc045c5ddb47"
+          ],
+          "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
+          "resumo": "O Congresso Nacional promulgou, nesta quinta-feira (3), a Emenda Constitucional nº 142 que cria um novo pacto entre municípios, estados, Distrito Federal e União para combater o crime organizado. A mudança ainda endurece regras para chefes de facções e milícias. De autoria do Executivo, a mudança é uma das apostas do…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T14:06:40.000Z",
-          "tambemEm": [],
+          "data": "2026-12-03T16:04:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F03%2Fsancionada-com-vetos-ampliacao-do-acesso-ao-adicional-de-fronteira%2Ffronteira_brasil-peru_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNowryN7zHPrDchyEOCeJVcJBpQk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade.jpg%3Fitok%3DIGwod6lh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 25
         },
         {
-          "id": "c5fff345a83b",
+          "id": "e1892aaab4b9",
           "outrosIds": [],
-          "titulo": "Câmara inicia sessão de votações desta sexta-feira; acompanhe",
-          "resumo": "Thiago Cristino / Câmara dos Deputados Sessão deliberativa do Plenário A Câmara dos Deputados iniciou a sessão deliberativa desta sexta-feira (4). Os deputados analisam neste momento a Proposta de Emenda à Constituição (PEC) 34/24 , da deputada Laura Carneiro (PSD-RJ) e outros parlamentares . O texto procura garantir…",
-          "link": "https://www.camara.leg.br/noticias/1326046-camara-inicia-sessao-de-votacoes-desta-sexta-feira-acompanhe",
+          "titulo": "Congresso analisa medida provisória que abre crédito de R$ 11 bilhões para subsídios ao diesel",
+          "resumo": "Governo já editou onze medidas provisórias de crédito extraordinário este ano para minimizar os impactos da guerra no Oriente Médio",
+          "link": "https://www.camara.leg.br/noticias/1325601-congresso-analisa-medida-provisoria-que-abre-credito-de-r-11-bilhoes-para-subsidios-ao-diesel",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-04T14:38:00.000Z",
+          "data": "2026-12-03T16:23:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
+        },
+        {
+          "id": "6e14bfc49529",
+          "outrosIds": [],
+          "titulo": "Projeto do Governo Federal que regula concorrência das big techs é aprovado na Câmara",
+          "resumo": "Projeto é dedicado à regulamentação da concorrência em mercados digitais. Estudo do Ministério da Fazenda estima que medida pode gerar mais de R$ 15 bilhões por ano em benefícios para as empresas e à população",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/de-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T01:21:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fde-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados%2F%40%40download%2Fimage%2Ff4386afd-d1bb-4379-bb77-1e203c6b8c42.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fde-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados%2F%40%40download%2Fimage%2Ff4386afd-d1bb-4379-bb77-1e203c6b8c42.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         }
       ]
     },
@@ -124,25 +122,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "4721f2f9c9b8",
-          "outrosIds": [
-            "39f29eb9234f"
-          ],
-          "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
-          "resumo": "Medida oferece mais segurança na adaptação das sociedades cooperativas às novas regras da Reforma Tributária do Consumo e valerá para o ano-calendário de 2027.",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T13:12:16.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs%2Freforma-tributaria-consumo.png%2F%40%40images%2F1b2f30d5-42ca-418a-b3f7-337998cecec9.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -181,21 +160,43 @@
           "pontos": 22
         },
         {
-          "id": "f1d391047685",
+          "id": "8ad3b15c62ef",
           "outrosIds": [],
-          "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
-          "resumo": "O Itaú BBA atualizou suas projeções macroeconômicas para 2027 e manteve a perspectiva de um cenário de estagflação para o Brasil, caracterizado pela combinação de baixo crescimento econômico e inflação elevada. Em relatório divulgado nesta sexta-feira (4), o banco reduziu sua estimativa para o Índice Nacional de…",
-          "link": "https://www.moneytimes.com.br/selic-em-1375-e-inflacao-em-6-itau-bba-revisa-projecoes-para-2027-jcav/",
+          "titulo": "Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas",
+          "resumo": "A gestão De la Espriella diz que, sem o ajuste, o governo poderia enfrentar um déficit de 9,4% do PIB em 2027 The post Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/colombia-governo-espriella-avanca-com-imposto-de-40-sobre-lucro-de-grandes-empresas/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T18:00:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "178ca84713cb",
+          "outrosIds": [
+            "abfa46684cba",
+            "47795b76f2fe"
+          ],
+          "titulo": "Segunda etapa do ajuste fiscal deve ser anunciada na segunda (7), indicam assessores da Câmara",
+          "resumo": "O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas serão adotadas.…",
+          "link": "https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T13:20:14.000Z",
-          "tambemEm": [],
+          "data": "2026-12-04T16:45:14.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2F2026-12-03t191611z-1-lynxmpemb21x7-rtroptp-4-brazil-politics-scaled-e1796373437910.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2F2026-12-03t191611z-1-lynxmpemb21x7-rtroptp-4-brazil-politics-scaled-e1796373437910.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -344,46 +345,6 @@
           "pontos": 26
         },
         {
-          "id": "0450326eff50",
-          "outrosIds": [],
-          "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
-          "resumo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida O Google lan&ccedil;ou os novos modelos Gemini 4 Live e Gemini 4 Live Translate , usados em conversas por voz com o assistente de IA. A nova gera&ccedil;&atilde;o est&aacute; mais r&aacute;pida para responder e evita aquele sil&ecirc;ncio…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T14:08:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "07f9b92da053",
-          "outrosIds": [
-            "e65fa0e3ea60",
-            "62638d0f6bbe",
-            "94e7f8c0d0c4"
-          ],
-          "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
-          "resumo": "Após o aviso de gigantes como Google, Microsoft e OpenAI, especialistas pedem que empresas acelerem a adoção de criptografia pós-quântica para se proteger de futuras ameaças ligadas à inteligência artificial The post IA ameaça criptografia? Especialistas recomendam ação, não pânico appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-03T15:24:37.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "45f94cb665aa",
           "outrosIds": [],
           "titulo": "Comissão aprova uso de inteligência artificial na agricultura familiar para aumentar produtividade",
@@ -397,6 +358,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "0450326eff50",
+          "outrosIds": [],
+          "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
+          "resumo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida O Google lan&ccedil;ou os novos modelos Gemini 4 Live e Gemini 4 Live Translate , usados em conversas por voz com o assistente de IA. A nova gera&ccedil;&atilde;o est&aacute; mais r&aacute;pida para responder e evita aquele sil&ecirc;ncio…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T14:08:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -416,6 +394,25 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-04-080548.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "ed71ce1c2faa",
+          "outrosIds": [
+            "b9a53e39b255"
+          ],
+          "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
+          "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-04T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -461,9 +458,9 @@
     {
       "id": "stf",
       "nome": "STF",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "tempo esgotado"
     },
     {
       "id": "agencia-brasil-politica",
@@ -511,7 +508,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 21,
+      "itens": 19,
       "erro": null
     },
     {
@@ -623,7 +620,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 33,
       "erro": null
     }
   ]
