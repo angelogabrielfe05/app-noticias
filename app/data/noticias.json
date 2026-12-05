@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T06:17:22.570Z",
+  "geradoEm": "2026-12-05T09:17:23.091Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -69,7 +69,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "4c632c5a7f27",
@@ -126,7 +126,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "4721f2f9c9b8",
@@ -162,7 +162,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fdolar-e-real.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fdolar-e-real.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "a9ca87422ac2",
@@ -380,21 +380,25 @@
           "pontos": 22
         },
         {
-          "id": "ed71ce1c2faa",
+          "id": "07f9b92da053",
           "outrosIds": [
-            "b9a53e39b255"
+            "e65fa0e3ea60",
+            "62638d0f6bbe",
+            "94e7f8c0d0c4"
           ],
-          "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
-          "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
+          "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
+          "resumo": "Após o aviso de gigantes como Google, Microsoft e OpenAI, especialistas pedem que empresas acelerem a adoção de criptografia pós-quântica para se proteger de futuras ameaças ligadas à inteligência artificial The post IA ameaça criptografia? Especialistas recomendam ação, não pânico appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T08:00:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-03T15:24:37.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2F2024-11-22T160657Z_515738084_RC2Y40A2KSR5_RTRMADP_3_ANTHROPIC-FUNDING.jpg%3Ffit%3D4000%252C2472%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-03T140957Z_1_LYNXMPEMB21AW_RTROPTP_4_AI-ENCRYPTION.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -619,7 +623,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
