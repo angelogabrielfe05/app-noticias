@@ -1,51 +1,10 @@
 {
-  "geradoEm": "2026-12-05T18:17:23.812Z",
+  "geradoEm": "2026-12-05T20:27:52.488Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "de4455247001",
-          "outrosIds": [
-            "f3e8f9915fae",
-            "6e719267070c"
-          ],
-          "titulo": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
-          "resumo": "Kayo Magalhães/Câmara dos Deputados Projeto está em votação no Plenário A Câmara dos Deputados aprovou o texto-base da proposta para regular mecanismos de garantia de concorrência no mercado digital. Essa atribuição será dada a uma superintendência a ser criada no Conselho Administrativo de Defesa Econômica (Cade). A…",
-          "link": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-03T20:15:00.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "30499301dbfc",
-          "outrosIds": [
-            "8f3eab97218d"
-          ],
-          "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
-          "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia. Os ministros Dias…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-04T19:14:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
         {
           "id": "4c632c5a7f27",
           "outrosIds": [],
@@ -60,6 +19,26 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "30499301dbfc",
+          "outrosIds": [
+            "8061b9d35b26",
+            "8f3eab97218d"
+          ],
+          "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
+          "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria. Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia. Os ministros Dias…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T19:14:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -79,6 +58,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "c5fff345a83b",
+          "outrosIds": [],
+          "titulo": "Câmara inicia sessão de votações desta sexta-feira; acompanhe",
+          "resumo": "Thiago Cristino / Câmara dos Deputados Sessão deliberativa do Plenário A Câmara dos Deputados iniciou a sessão deliberativa desta sexta-feira (4). Os deputados analisam neste momento a Proposta de Emenda à Constituição (PEC) 34/24 , da deputada Laura Carneiro (PSD-RJ) e outros parlamentares . O texto procura garantir…",
+          "link": "https://www.camara.leg.br/noticias/1326046-camara-inicia-sessao-de-votacoes-desta-sexta-feira-acompanhe",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T14:38:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         },
         {
           "id": "6e14bfc49529",
@@ -330,24 +326,39 @@
           "pontos": 29
         },
         {
-          "id": "dee06ac4509d",
+          "id": "28192c305b93",
           "outrosIds": [
-            "c0f209d9186c",
-            "5ddb5e56740c"
+            "18d2db22245f"
           ],
-          "titulo": "Sistemas da Anthropic e da OpenAI são vulneráveis a hackers ligados ao governo chinês, informa FT",
+          "titulo": "OpenAI e Anthropic confirmam descoberta de falhas na criptografia da internet",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUTJpX2gyRGhyU1QtVmVYQ21ZRVk1YzZWd3RnYWVsS2RlZl9fS3ZNSG12cTBQbFhlQ0E2R0x0R3hWUkgtSWRnN1BzTFRqcDhEMU1pQm5FZ0pyaEtmVnZOZFVRTTkzMVZwVXBQVkxLZEd2cnNJMDhfRHBjMUNJWjY4SkNJTlR4a0tZTHRFZk85WVM3VThxLWdMMWRRRE94NHhISThfUGEwaUwyclZGRUppdmZfem5OTVdaN3hIUnlaRmVCYlNYVmcwYWhfam1Wc09TTG1tQ3FLbzRoMWh2dDI0NWxuekdLZmxlbTVCV0pHYkpYVXNJclhyZ9IB-AFBVV95cUxPUTJpX2gyRGhyU1QtVmVYQ21ZRVk1YzZWd3RnYWVsS2RlZl9fS3ZNSG12cTBQbFhlQ0E2R0x0R3hWUkgtSWRnN1BzTFRqcDhEMU1pQm5FZ0pyaEtmVnZOZFVRTTkzMVZwVXBQVkxLZEd2cnNJMDhfRHBjMUNJWjY4SkNJTlR4a0tZTHRFZk85WVM3VThxLWdMMWRRRE94NHhISThfUGEwaUwyclZGRUppdmZfem5OTVdaN3hIUnlaRmVCYlNYVmcwYWhfam1Wc09TTG1tQ3FLbzRoMWh2dDI0NWxuekdLZmxlbTVCV0pHYkpYVXNJclhyZw?oc=5",
-          "fonte": "Valor Econômico",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlAzYjhHVURYdUMzVzU3aDc0aDFwNDY3RVdGV2x1WjhualJMZ1BQU28zX2lxYWZ4ZTNSQ19KeVFUc2t6cEtvTUh4MUNJY3J3SjQ3YmdPVlAzQUxFT1Q0cU5FUldCSXhodlB6QmZUSk14RWZqZ0tNMGNMNmE2elk3SElTZlZodDBIa1l4aTZoOWgtNDBGa21LYW9IVEtVZHBfcEt1VzhBcTBFcDNMaVQ4cjBaMVJQUi15ak9jaw?oc=5",
+          "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T21:22:12.000Z",
+          "data": "2026-12-05T18:59:05.000Z",
           "tambemEm": [
-            "Terra",
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
           "pontos": 26
+        },
+        {
+          "id": "c1f97692fd2a",
+          "outrosIds": [],
+          "titulo": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
+          "resumo": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T19:00:25.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "fd4f4a286a40",
@@ -382,23 +393,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F_XOfADzkWPzuKBkTmijqbaswcQw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F7239dc48-5e74-4af3-814a-3690aa753d1a.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "0450326eff50",
-          "outrosIds": [],
-          "titulo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida",
-          "resumo": "Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida O Google lan&ccedil;ou os novos modelos Gemini 4 Live e Gemini 4 Live Translate , usados em conversas por voz com o assistente de IA. A nova gera&ccedil;&atilde;o est&aacute; mais r&aacute;pida para responder e evita aquele sil&ecirc;ncio…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T14:08:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F0fqGhz-iV_SnIv-5H2DhHpNZdKg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F28865af5-183c-4792-88c9-9a57317f5712.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     }
