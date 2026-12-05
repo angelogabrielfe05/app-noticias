@@ -11,6 +11,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "SÍNTESE DE INDICADORES SOCIAIS Uma análise das condições de vida da população brasileira",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcE45LU9mWk9WTnp6R01rdlI5bGcyRUZUX0w0OEZDRGN1TjA5V05sMnVRY05qV21YR2ZYN0JkdVVOdFNFeTZpMU1aRFJTTGsxVlpEU3NuSldpcFNTNkNwSWpGM3kzWVpyeHdvWnlOMmdfOGxhZk83VnhfTmVhUS1acUQteXZBV2psRDROU0FzNXpsbkx3XzhNTUl4SVpDcE9UZVUxd21R?oc=5",
+    "resumo": "",
+    "data": "2026-12-05T01:22:25.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4)",
     "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/",
     "resumo": "O prêmio estimado para este concurso era de R$ 1,7 milhão. The post Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4) appeared first on InfoMoney .",
@@ -3120,6 +3131,17 @@
     "imagemFeed": "https://tl.ctcdn.com.br/AmJgxycw29NX7Vz3x1N55Vo_K0c=/1200x675/smart/filters:format(webp):quality(85)/3ddd37aa-22cf-48ad-ad8f-7796a3432eb4.jpg",
     "fonteId": "canaltech",
     "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Bitcoin hoje: criptomoeda atinge mínima em dois anos por temores sobre criptografia por IA",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XZUJSa1F1WnhRX1FnNExVcUpNMlk0Nkw1Z1NYX0lBRWM0MHUxN21xMFRFQ2YxTFhZU2Rka1Y4Mzl1b0gzdG0tLUdhZzdqNi10cEl3cGQzM0J1TzR1T011VjZCMNIBaEFVX3lxTFAwTldTUnZqdmZfODN1SDZqdzBEelBpSDJiUHFGMHpCcEE2TEtDRFdGWG8tbk5aMGVWYmwzV3VZSTFReVY2LW5hd0tpbEpwa0F5cVhQdUE4M1psZURKRWYwenk4djh3V3Jh?oc=5",
+    "resumo": "",
+    "data": "2026-12-04T09:43:44.000Z",
+    "origem": "BBC",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "BBC",
     "categoria": "imprensa"
   },
   {
@@ -15361,57 +15383,6 @@
     "imagemFeed": null,
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Veja quais empresas da bolsa vão pagar dividendos em dezembro",
-    "link": "https://exame.com/invest/mercados/veja-quais-empresas-da-bolsa-vao-pagar-dividendos-em-dezembro/",
-    "resumo": "Bradesco e Itaú abrem o calendário em 1º de dezembro, enquanto Petrobras concentra pagamentos na segunda quinzena do mês; confira todas as empresas",
-    "data": "2026-12-01T05:00:58.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "INSS paga quem recebe acima de um salário mínimo nesta terça, 1º; veja quem",
-    "link": "https://exame.com/invest/minhas-financas/inss-paga-quem-recebe-acima-de-um-salario-minimo-nesta-terca-1o-veja-quem/",
-    "resumo": "Beneficiários podem consultar a data e o valor do depósito pelo Meu INSS ou pela Central 135",
-    "data": "2026-12-01T05:00:49.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa fecha em baixa de 2% sem sinais concretos de Trabuco; dólar vai a R$ 5,58",
-    "link": "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/",
-    "resumo": "As bolsas de Nova York encerraram o pregão em alta, em movimento contrário ao mercado brasileiro",
-    "data": "2026-12-01T05:00:26.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "'Pós-quântica': Anthropic relata avanços em criptografia em meio a temores sobre riscos aos dados",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQjNrWHNGY2NPejdzVkJUWjBLeDBVRVBHLUlpTHZfOUpyUjI5bDhYendGdFZ0eFduaFV6eGtPMC1qcFRHUXhuSm9VVDdET2tPSGxvSlRlS1hXXzRQd2ZiUkhJeVp0aDJOSXlMNWN3cnZpRUkwWXJoUmdRSG1RMkl1azVGVEY0Sll6Qm4wdmlObGpkVFkxVnhiY09SaFl0N1M3QVpLdXVndWUxRERSWXZLSzltNzgwakJqV3V3NkJMMXl4a090azV4amI2RU9QYi1IT0NpODlPTlJRbG4tYU5xbGpMaUxubndrLWhjcVRuM2pzSTZ2eHhn0gGGAkFVX3lxTFBSV2Z2OUtMaUlSdlFYTF9mTmZHMzhkLVBmbnpwQmlIYmNodGxHQV8xUGR5aEVVT0lJdUpXcHFHVi1pODFpaVRSME84TFlETHVLMDJPaDZwSmNob2NTMjllTzVvbjlWSkVaZkZPRlhYSzFENjNEQmllUXNxZy1yOGVfQ3RNZk1GZnZDRURwMEpCYzZ2eFh3MUxvNDdTSzJQc3hGNFdVeDF3UVMySEt6RjRMMDE3cEFuU2xXY1lOdVR2MmZBX3I3cmJYT1o1OGFJelprT3VRSHhvV3NyN2h5ajVDRmNPdFFmdndPdWp1QzVSTnprNklDZG0zNk1EbmhrdTFFZ1ViaEE?oc=5",
-    "resumo": "",
-    "data": "2026-12-01T03:55:25.000Z",
-    "origem": "O GLOBO",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "O GLOBO",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Globo e BTG querem transformar sua fatura em doação: entenda o Efeito 1%",
-    "link": "https://www.seudinheiro.com/2026/empresas/globo-e-btg-querem-transformar-sua-fatura-em-doacao-entenda-o-efeito-1/",
-    "resumo": "Iniciativa lançada no Dia de Doar permitirá que clientes destinem automaticamente parte dos gastos do cartão a organizações sociais de todo o Brasil The post Globo e BTG querem transformar sua fatura em doação: entenda o Efeito 1% appeared first on Seu Dinheiro .",
-    "data": "2026-12-01T03:30:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
     "categoria": "imprensa"
   }
 ]
