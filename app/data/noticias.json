@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T11:51:31.357Z",
+  "geradoEm": "2026-12-06T12:17:31.333Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -75,6 +75,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F04%2Flei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol%2Fselecao_feminina_futebol_05.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
+        },
+        {
+          "id": "ca59b9c922c1",
+          "outrosIds": [],
+          "titulo": "Câmara aprova inclusão da primeira infância como prioridade na Constituição",
+          "resumo": "Texto ainda será analisado pelo Senado",
+          "link": "https://www.camara.leg.br/noticias/1326129-camara-aprova-inclusao-da-primeira-infancia-como-prioridade-na-constituicao",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T16:14:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -82,6 +99,23 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "5fb9234b6acb",
+          "outrosIds": [],
+          "titulo": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027",
+          "resumo": "Demanda doméstica cresce no menor ritmo desde 2021, mas choques de oferta e incertezas fiscais preocupam economistas e limitam espaço para a redução dos juros The post PIB fraco e inflação resistente: o dilema do Banco Central para 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/economia-fraca-inflacao-cortes-selic-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T11:56:34.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "dbd4948df16e",
           "outrosIds": [],
@@ -98,6 +132,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "a8b386dd86bf",
+          "outrosIds": [],
+          "titulo": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
+          "resumo": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retração conjunta do…",
+          "link": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T11:55:53.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercados-juros-economia-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercados-juros-economia-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "5d100f57b505",
@@ -132,40 +183,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fselic-juros-economia-brasil.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "f1d391047685",
-          "outrosIds": [],
-          "titulo": "Selic em 13,75% e inflação em 6%: Itaú BBA revisa projeções para 2027",
-          "resumo": "O Itaú BBA atualizou suas projeções macroeconômicas para 2027 e manteve a perspectiva de um cenário de estagflação para o Brasil, caracterizado pela combinação de baixo crescimento econômico e inflação elevada. Em relatório divulgado nesta sexta-feira (4), o banco reduziu sua estimativa para o Índice Nacional de…",
-          "link": "https://www.moneytimes.com.br/selic-em-1375-e-inflacao-em-6-itau-bba-revisa-projecoes-para-2027-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T13:20:14.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Freal-moeda-renda-fixa-economia-macroeconomia-brasil-e1796390221803.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "8ad3b15c62ef",
-          "outrosIds": [],
-          "titulo": "Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas",
-          "resumo": "A gestão De la Espriella diz que, sem o ajuste, o governo poderia enfrentar um déficit de 9,4% do PIB em 2027 The post Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/colombia-governo-espriella-avanca-com-imposto-de-40-sobre-lucro-de-grandes-empresas/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T18:00:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
         }
       ]
     },
@@ -474,7 +491,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 16,
       "erro": null
     },
     {
@@ -586,7 +603,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 34,
       "erro": null
     }
   ]
