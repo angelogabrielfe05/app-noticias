@@ -1,27 +1,10 @@
 {
-  "geradoEm": "2026-12-05T21:17:21.272Z",
+  "geradoEm": "2026-12-06T00:17:20.570Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "4c632c5a7f27",
-          "outrosIds": [],
-          "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-          "resumo": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros Sebastião Reis Júnior, Estela Aranha,…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-04T23:06:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FdzJNL6hblvrerwIrTrpbLNxFdr0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F09%2F_mg_9753-7.jpg%3Fitok%3Dtql-TLGM&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
         {
           "id": "30499301dbfc",
           "outrosIds": [
@@ -43,19 +26,19 @@
           "pontos": 23
         },
         {
-          "id": "77b1fc858367",
+          "id": "d9c55d870809",
           "outrosIds": [],
-          "titulo": "Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995",
-          "resumo": "Cada jogadora receberá R$ 500 mil; projeto de lei segue para sanção presidencial",
-          "link": "https://www.camara.leg.br/noticias/1325801-camara-aprova-premio-para-jogadoras-da-selecao-feminina-de-futebol-participante-da-copa-de-1995",
-          "fonte": "Agência Câmara",
+          "titulo": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+          "resumo": "O Pacto Pela Democracia - coalizão que reúne dezenas de organizações da sociedade civil – vê risco ao processo democrático do Brasil em função do julgamento da Lei da Dosimetria pelo Supremo Tribunal Federal (STF). A coalizão de entidades pediu que a Corte mantenha a responsabilização dos condenados por tentativa de…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-03T21:19:00.000Z",
+          "data": "2026-12-04T14:20:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FUowExu1UT_XEuCHzIRP-N3B0XoU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fatos_golpistas_52.jpg%3Fitok%3DJfw8q2aJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FUowExu1UT_XEuCHzIRP-N3B0XoU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fatos_golpistas_52.jpg%3Fitok%3DJfw8q2aJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -92,6 +75,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fde-autoria-do-governo-federal-projeto-que-regulamenta-concorrencia-de-mercados-digitais-e-aprovado-na-camara-dos-deputados%2F%40%40download%2Fimage%2Ff4386afd-d1bb-4379-bb77-1e203c6b8c42.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
+        },
+        {
+          "id": "1215f940b7cc",
+          "outrosIds": [],
+          "titulo": "Lei flexibiliza férias escolares durante Copa Feminina de Futebol",
+          "resumo": "Os sistemas de ensino poderão ajustar o calendário escolar para adequar as férias à Copa do Mundo Feminina, que será realizada no Brasil de 24 de junho a 25 de julho. A possibilidade está prevista em lei sancionada pelo presidente da República, Luiz Inácio Lula da Silva, e publicada nesta sexta-feira (4) no Diário…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-04T13:04:48.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F04%2Flei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol%2Fselecao_feminina_futebol_05.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F04%2Flei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol%2Fselecao_feminina_futebol_05.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
         }
       ]
     },
@@ -191,9 +191,7 @@
           "id": "eb53b7434c8d",
           "outrosIds": [
             "1f00ffdcb7ee",
-            "a95b006f5a11",
-            "89cef3bf5b41",
-            "4bb357bed324"
+            "a95b006f5a11"
           ],
           "titulo": "Ibovespa B3 recua e fecha semana com -3,56%, à espera do pacote fiscal; dólar vai a R$ 5,70",
           "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (4) e o que movimentou os ativos",
@@ -204,14 +202,13 @@
           "data": "2026-12-04T21:42:59.000Z",
           "tambemEm": [
             "Agência Brasil",
-            "InfoMoney",
-            "Money Times"
+            "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F04184212%2Fibovespa-b3-recua-e-fecha-semana-com-356-a-espera-do-pacote-fiscal-dolar-vai-r-570.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F04184212%2Fibovespa-b3-recua-e-fecha-semana-com-356-a-espera-do-pacote-fiscal-dolar-vai-r-570.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 28
         },
         {
           "id": "3eeaae3ebf0a",
@@ -236,7 +233,26 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2lcy7vxQ0NJSHyJVj_G_LxdS8y4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Findustry-1752876.jpg%3Fitok%3D0ck_QfUC&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2lcy7vxQ0NJSHyJVj_G_LxdS8y4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Findustry-1752876.jpg%3Fitok%3D0ck_QfUC&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
+        },
+        {
+          "id": "0a41255c6c48",
+          "outrosIds": [
+            "78f0f9b2d262"
+          ],
+          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
+          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
+          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T11:30:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "c60f913690f6",
@@ -257,26 +273,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "0a41255c6c48",
-          "outrosIds": [
-            "78f0f9b2d262"
-          ],
-          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
-          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-05T11:30:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "8f3b36a372e8",
@@ -299,7 +296,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fcasas-bahia-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fcasas-bahia-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -323,7 +320,7 @@
             "OpenAI (blog oficial)"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "28192c305b93",
@@ -345,7 +342,9 @@
         },
         {
           "id": "7e9a2a60f360",
-          "outrosIds": [],
+          "outrosIds": [
+            "436805bda049"
+          ],
           "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
           "resumo": "Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
@@ -392,7 +391,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
