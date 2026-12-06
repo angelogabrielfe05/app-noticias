@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T06:17:25.585Z",
+  "geradoEm": "2026-12-06T09:17:21.477Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -239,9 +239,7 @@
         },
         {
           "id": "c60f913690f6",
-          "outrosIds": [
-            "b4dc54c1d6e8"
-          ],
+          "outrosIds": [],
           "titulo": "Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa",
           "resumo": "O payroll era o dado mais aguardado da semana, mas acabou ofuscado por outros fatores que reacenderam novos temores em Wall Street The post Nem payroll, nem Fed: o vilão que derrubou Wall Street foi outro — e também pressionou o Ibovespa appeared first on Seu Dinheiro .",
           "link": "https://www.seudinheiro.com/2026/bolsa-dolar/wall-street-4-12-26-lils/",
@@ -249,14 +247,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-04T22:33:50.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "8f3b36a372e8",
@@ -288,6 +284,24 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "42eb8bcdd74f",
+          "outrosIds": [
+            "819f28e69b8a"
+          ],
+          "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-05T17:26:01.000Z",
+          "tambemEm": [
+            "OpenAI (blog oficial)"
+          ],
+          "foto": null,
+          "pontos": 27
+        },
+        {
           "id": "25d5ddb41645",
           "outrosIds": [
             "1625fa3ab95d",
@@ -306,25 +320,7 @@
             "CNN Brasil"
           ],
           "foto": null,
-          "pontos": 27
-        },
-        {
-          "id": "42eb8bcdd74f",
-          "outrosIds": [
-            "819f28e69b8a"
-          ],
-          "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-05T17:26:01.000Z",
-          "tambemEm": [
-            "OpenAI (blog oficial)"
-          ],
-          "foto": null,
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "7e9a2a60f360",
@@ -344,7 +340,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "c1f97692fd2a",
@@ -361,7 +357,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "fd4f4a286a40",
@@ -584,7 +580,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
