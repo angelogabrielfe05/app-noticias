@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T02:19:51.354Z",
+  "geradoEm": "2026-12-06T03:17:25.110Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -309,7 +309,8 @@
           "id": "25d5ddb41645",
           "outrosIds": [
             "1625fa3ab95d",
-            "139fb16d1b63"
+            "139fb16d1b63",
+            "3dffff668100"
           ],
           "titulo": "Anthropic e OpenAI prometem acelerar avanços em criptografia para prevenir ataques",
           "resumo": "",
@@ -319,15 +320,17 @@
           "categoria": "imprensa",
           "data": "2026-12-05T20:30:04.000Z",
           "tambemEm": [
-            "Valor Econômico"
+            "Valor Econômico",
+            "CNN Brasil"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 27
         },
         {
           "id": "7e9a2a60f360",
           "outrosIds": [
-            "436805bda049"
+            "436805bda049",
+            "2b5e6b860054"
           ],
           "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
           "resumo": "Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .",
@@ -341,7 +344,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "c1f97692fd2a",
@@ -581,7 +584,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
