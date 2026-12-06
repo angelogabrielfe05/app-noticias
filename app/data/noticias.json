@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T18:17:22.179Z",
+  "geradoEm": "2026-12-06T20:28:58.886Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,8 +8,7 @@
         {
           "id": "0fbaaa88bd18",
           "outrosIds": [
-            "8f3eab97218d",
-            "30499301dbfc"
+            "8f3eab97218d"
           ],
           "titulo": "STF forma maioria a favor da Lei da Dosimetria",
           "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria . A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023 , incluindo o ex-presidente Jair Bolsonaro . A maioria foi formada após o voto do ministro Flávio Dino, que acompanhou,…",
@@ -182,6 +181,29 @@
           "pontos": 28
         },
         {
+          "id": "20b012fee612",
+          "outrosIds": [
+            "42dc6e19d8f3",
+            "df38ea20077c"
+          ],
+          "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+          "resumo": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T18:44:45.000Z",
+          "tambemEm": [
+            "Seu Dinheiro",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "3eeaae3ebf0a",
           "outrosIds": [
             "7db24d875e46",
@@ -241,28 +263,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "b4b0e4bf4fef",
-          "outrosIds": [
-            "ebee728ef918",
-            "a85c26e9e71c"
-          ],
-          "titulo": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
-          "resumo": "Mesmo diante da perspectiva de baixo crescimento econômico e juros elevados, gestor destaca oito empresas com preços atrativos e explica os ajustes na carteira após as eleições The post Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T11:08:00.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -293,7 +293,7 @@
             "CNN Brasil"
           ],
           "foto": null,
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "42eb8bcdd74f",
@@ -312,6 +312,23 @@
           ],
           "foto": null,
           "pontos": 25
+        },
+        {
+          "id": "f86076ef1c31",
+          "outrosIds": [],
+          "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+          "resumo": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T19:21:59.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "2b07b970b046",
@@ -346,26 +363,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "7e9a2a60f360",
-          "outrosIds": [
-            "436805bda049",
-            "2b5e6b860054"
-          ],
-          "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
-          "resumo": "Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-05T20:51:30.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -459,7 +456,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 9,
       "erro": null
     },
     {
@@ -571,7 +568,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 30,
       "erro": null
     }
   ]
