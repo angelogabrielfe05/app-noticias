@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T20:28:58.886Z",
+  "geradoEm": "2026-12-06T21:17:32.081Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -79,24 +79,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fagenda-indicadores-economia-inflacao-juros-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fagenda-indicadores-economia-inflacao-juros-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "dbd4948df16e",
-          "outrosIds": [],
-          "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
-          "resumo": "",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-04T20:55:59.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria%2Frtv-banner-site.png%2F%40%40images%2F0954ffcd-b10b-4701-b9a3-293a73db726e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "5fb9234b6acb",
@@ -134,9 +117,7 @@
         },
         {
           "id": "c18f59899b3a",
-          "outrosIds": [
-            "ae5200672425"
-          ],
+          "outrosIds": [],
           "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
           "resumo": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
@@ -207,8 +188,7 @@
           "id": "3eeaae3ebf0a",
           "outrosIds": [
             "7db24d875e46",
-            "2f742fbe9a04",
-            "66afc0cbbf88"
+            "2f742fbe9a04"
           ],
           "titulo": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
           "resumo": "A B3 e o Ministério da Fazenda iniciaram estudos técnicos para estruturar o mercado regulado de carbono no Brasil. A parceria foi formalizada nesta sexta-feira (4), em São Paulo, por meio de um Acordo de Cooperação Técnica entre a bolsa brasileira e a Secretaria Extraordinária do Mercado de Carbono (SEMC). Com duração…",
@@ -218,7 +198,6 @@
           "categoria": "oficial",
           "data": "2026-12-04T21:49:00.000Z",
           "tambemEm": [
-            "B3 Bora Investir",
             "Valor Investe",
             "Seu Dinheiro"
           ],
@@ -226,7 +205,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2lcy7vxQ0NJSHyJVj_G_LxdS8y4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Findustry-1752876.jpg%3Fitok%3D0ck_QfUC&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2lcy7vxQ0NJSHyJVj_G_LxdS8y4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Findustry-1752876.jpg%3Fitok%3D0ck_QfUC&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 21
         },
         {
           "id": "0a41255c6c48",
@@ -568,7 +547,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 30,
+      "itens": 31,
       "erro": null
     }
   ]
