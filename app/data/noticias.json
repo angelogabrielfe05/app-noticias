@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T03:17:25.110Z",
+  "geradoEm": "2026-12-06T06:17:25.585Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -288,24 +288,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "42eb8bcdd74f",
-          "outrosIds": [
-            "819f28e69b8a"
-          ],
-          "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-05T17:26:01.000Z",
-          "tambemEm": [
-            "OpenAI (blog oficial)"
-          ],
-          "foto": null,
-          "pontos": 28
-        },
-        {
           "id": "25d5ddb41645",
           "outrosIds": [
             "1625fa3ab95d",
@@ -322,6 +304,24 @@
           "tambemEm": [
             "Valor Econômico",
             "CNN Brasil"
+          ],
+          "foto": null,
+          "pontos": 27
+        },
+        {
+          "id": "42eb8bcdd74f",
+          "outrosIds": [
+            "819f28e69b8a"
+          ],
+          "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-05T17:26:01.000Z",
+          "tambemEm": [
+            "OpenAI (blog oficial)"
           ],
           "foto": null,
           "pontos": 27
@@ -378,7 +378,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -584,7 +584,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 33,
       "erro": null
     }
   ]
