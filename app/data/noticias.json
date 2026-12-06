@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T09:17:21.477Z",
+  "geradoEm": "2026-12-06T11:51:31.357Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -151,18 +151,21 @@
           "pontos": 20
         },
         {
-          "id": "d35cf98198bf",
+          "id": "8ad3b15c62ef",
           "outrosIds": [],
-          "titulo": "Investidor aguarda ajuste fiscal e relatório de emprego dos EUA, com OpenAI no radar",
-          "resumo": "Os investidores aguardam a divulgação da proposta de ajuste fiscal do governo. O presidente Luiz Inácio Lula da Silva indicou que o anúncio ocorreria nesta sexta-feira, conforme fontes ligadas à cúpula do Congresso ouvidas pelo Valor. Porém, líderes do governo afirmaram que a divulgação só deve acontecer na próxima…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/04/investidor-aguarda-ajuste-fiscal-e-relatorio-de-emprego-dos-eua-com-openai-no-radar.ghtml",
-          "fonte": "Valor Investe",
+          "titulo": "Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas",
+          "resumo": "A gestão De la Espriella diz que, sem o ajuste, o governo poderia enfrentar um déficit de 9,4% do PIB em 2027 The post Colômbia: governo Espriella avança com imposto de 40% sobre lucro de grandes empresas appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/colombia-governo-espriella-avanca-com-imposto-de-40-sobre-lucro-de-grandes-empresas/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-04T11:17:50.000Z",
+          "data": "2026-12-04T18:00:19.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 20
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-08-07T221138Z_1641111850_RC2WTMA8ZHCT_RTRMADP_3_COLOMBIA-POLITICS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
         }
       ]
     },
@@ -219,6 +222,28 @@
           "pontos": 23
         },
         {
+          "id": "b4b0e4bf4fef",
+          "outrosIds": [
+            "ebee728ef918",
+            "a85c26e9e71c"
+          ],
+          "titulo": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
+          "resumo": "Mesmo diante da perspectiva de baixo crescimento econômico e juros elevados, gestor destaca oito empresas com preços atrativos e explica os ajustes na carteira após as eleições The post Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T11:08:00.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
           "id": "0a41255c6c48",
           "outrosIds": [
             "78f0f9b2d262"
@@ -235,7 +260,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "c60f913690f6",
@@ -251,29 +276,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2019%2F10%2Fshutterstock_45426892.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "8f3b36a372e8",
-          "outrosIds": [
-            "86f80c712a48",
-            "e75ca81d4d22"
-          ],
-          "titulo": "Casas Bahia (BHIA3) adia divulgação do balanço do 3T26 em meio à recuperação judicial",
-          "resumo": "O Grupo Casas Bahia (BHIA3) informou nesta sexta-feira (4) o adiamento da divulgação de suas demonstrações financeiras referentes ao terceiro trimestre de 2026 (3T26). Segundo comunicado ao mercado, a varejista, que está em recuperação judicial, postergou a divulgação dos resultados do dia 10 de dezembro para 18 de…",
-          "link": "https://www.moneytimes.com.br/casas-bahia-bhia3-adia-divulgacao-do-balanco-do-3t26-em-meio-a-recuperacao-judicial-pads/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-04T22:07:42.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fcasas-bahia-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fcasas-bahia-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -323,6 +325,44 @@
           "pontos": 26
         },
         {
+          "id": "95200e81dd53",
+          "outrosIds": [],
+          "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+          "resumo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer O Claude Design &eacute; uma ferramenta para criar artes, elementos gr&aacute;ficos e outros ativos visuais dentro da IA da Anthropic. Prompts simples podem ser transformados em arquivos prontos e edit&aacute;veis sem a necessidade de usar um aplicativo…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-06T10:30:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "fd4f4a286a40",
+          "outrosIds": [
+            "e27a0b8ec249"
+          ],
+          "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
+          "resumo": "O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado O post Investidor da Anthropic alerta que IA pode extinguir a humanidade apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T17:35:22.000Z",
+          "tambemEm": [
+            "Terra"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "7e9a2a60f360",
           "outrosIds": [
             "436805bda049",
@@ -339,40 +379,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-05T231429Z_578240804_RC2UFZ9XMMP0_RTRMADP_3_OPENAI-ROGUE-AGENTS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "c1f97692fd2a",
-          "outrosIds": [],
-          "titulo": "OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet",
-          "resumo": "IAs ainda não lançadas das empresas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post OpenAI e Anthropic admitem que suas IAs acharam brechas na proteção da internet apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/05/seguranca/openai-e-anthropic-admitem-que-suas-ias-acharam-brechas-na-protecao-da-internet/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-05T19:00:25.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2Faltman-amodei.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "fd4f4a286a40",
-          "outrosIds": [],
-          "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
-          "resumo": "O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado O post Investidor da Anthropic alerta que IA pode extinguir a humanidade apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-05T17:35:22.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -468,7 +474,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 19,
+      "itens": 18,
       "erro": null
     },
     {
@@ -580,7 +586,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 35,
       "erro": null
     }
   ]
