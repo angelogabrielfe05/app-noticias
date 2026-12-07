@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-12-07T18:17:26.244Z",
+  "geradoEm": "2026-12-07T21:17:23.451Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "aa45c712e16b",
+          "outrosIds": [],
+          "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
+          "resumo": "O governo federal terá R$ 924,9 milhões para formar estoques públicos de alimentos e distribuir comida a famílias em situação de insegurança alimentar, como forma de enfrentar os efeitos do fenômeno climático El Niño em 2026 e 2027. A Lei 15.568, de 2026, foi promulgada pelo presidente do Senado e do Congresso…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:34:59.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "5af757449646",
           "outrosIds": [],
@@ -23,21 +40,21 @@
           "pontos": 30
         },
         {
-          "id": "6ffe9a2b70b7",
+          "id": "e437ebefe5ce",
           "outrosIds": [],
-          "titulo": "Promulgada lei que liberou R$ 360 milhões para socorro a desastres",
-          "resumo": "Foi publicada no Diário Oficial da União desta segunda-feira (7) a lei que abre crédito extraordinário de R$ 360 milhões para o Ministério da Integração e do Desenvolvimento Regional. O dinheiro vai socorrer cidades e moradores atingidos neste ano por chuvas intensas, enxurradas, seca e outros desastres naturais. A…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/promulgada-lei-que-liberou-r-360-milhoes-para-socorro-a-desastres",
-          "fonte": "Agência Senado",
+          "titulo": "Governo Federal regulamenta Lei Geral do Turismo para maior segurança jurídica",
+          "resumo": "Publicado nesta segunda-feira (07/12), o Decreto nº 13.197 detalha etapas do Cadastur e estabelece referências para a segmentação turística, trazendo mais clareza e transparência para o setor",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T18:05:29.000Z",
+          "data": "2026-12-07T19:53:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fpromulgada-lei-que-liberou-r-360-milhoes-para-socorro-a-desastres%2F20261202_04102jp-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fpromulgada-lei-que-liberou-r-360-milhoes-para-socorro-a-desastres%2F20261202_04102jp-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
         },
         {
           "id": "0fbaaa88bd18",
@@ -57,38 +74,21 @@
           "pontos": 23
         },
         {
-          "id": "8061b9d35b26",
+          "id": "4985458387c1",
           "outrosIds": [],
-          "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
-          "resumo": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024 , de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do ministro Alexandre de Moraes, neste sábado (5). O processo relatado pelo ministro…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-05T18:27:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBdb__dxU4vMaK13VzIAK19MBVIg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_110220193064df.jpg%3Fitok%3DscWc2Q-R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBdb__dxU4vMaK13VzIAK19MBVIg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_110220193064df.jpg%3Fitok%3DscWc2Q-R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "4eb1fb3a94bd",
-          "outrosIds": [],
-          "titulo": "Lei cria Semana Nacional de Educação Cidadã, a ser celebrada em agosto",
-          "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
-          "link": "https://www.camara.leg.br/noticias/1325862-lei-cria-semana-nacional-de-educacao-cidada-a-ser-celebrada-em-agosto",
+          "titulo": "Medida provisória recria Ministério da Segurança Pública",
+          "resumo": "Nova pasta assume o comando da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Penal Federal e vai coordenar o Sistema Único de Segurança Pública",
+          "link": "https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T15:06:00.000Z",
+          "data": "2026-12-07T20:19:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 22
         }
       ]
     },
@@ -96,6 +96,49 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "aae46737389c",
+          "outrosIds": [
+            "d71e96d2b27b",
+            "6e191d61d4a1",
+            "8b91578b9c08",
+            "69483003cdc8",
+            "b0e8de51221f",
+            "c18f59899b3a"
+          ],
+          "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+          "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano está sendo anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:40:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
+          "id": "1ae4d5db7e7e",
+          "outrosIds": [],
+          "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+          "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:15:33.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "9481d043bb64",
           "outrosIds": [],
@@ -111,28 +154,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
-          "id": "69483003cdc8",
-          "outrosIds": [
-            "76e0c5f21836"
-          ],
-          "titulo": "Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal",
-          "resumo": "O governo federal prevê anunciar às 15h uma nova etapa do plano de equilíbrio das contas públicas e ampliação dos investimentos The post Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-expectativa-por-anuncio-de-medidas-de-ajuste-fiscal/",
-          "fonte": "InfoMoney",
+          "id": "1c5959f2c5fb",
+          "outrosIds": [],
+          "titulo": "O ajuste fiscal chegou à porteira: o que muda para o agro no plano do governo",
+          "resumo": "O pacote de medidas anunciado pelo governo para reforçar o equilíbrio das contas públicas até 2030 atingiu diretamente o agronegócio. Entre as propostas apresentadas estão a inclusão da renda agrícola de pessoas físicas no chamado Imposto de Renda sobre altas rendas e a tributação de títulos atualmente isentos,…",
+          "link": "https://www.moneytimes.com.br/o-ajuste-fiscal-chegou-a-porteira-o-que-muda-para-o-agro-no-plano-do-governo-pads/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T12:14:24.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "data": "2026-12-07T20:02:07.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fagronegocio-credito.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fagronegocio-credito.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "e4a055461306",
@@ -151,41 +190,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "b389222be38d",
-          "outrosIds": [],
-          "titulo": "Inflação para 2027 sobe pela oitava vez consecutiva; confira o Focus desta segunda-feira (7)",
-          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (7). Mais uma vez o que chama atenção é a alta do IPCA esperado para 2027, que passou de 5,19% para 5,32%, na oitava semana consecutiva de avanço. Para 2026, a estimativa…",
-          "link": "https://www.moneytimes.com.br/inflacao-para-2027-sobe-pela-oitava-vez-consecutiva-confira-o-focus-desta-segunda-feira-7-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T11:36:45.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 23
-        },
-        {
-          "id": "49673a9fdb85",
-          "outrosIds": [],
-          "titulo": "Tempo real: Ibovespa divide atenções com Focus e segunda etapa do pacote fiscal",
-          "resumo": "Resumo: O Ibovespa (IBOV) acompanha o Relatório Focus, o último antes da decisão do Comitê de Política Monetária (Copom) do Banco Central e o envio do segundo pacote fiscal do governo ao Congresso. Os investidores também calibram as apostas para a decisão sobre juros nos Estados Unidos, que será divulgada pelo Federal…",
-          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-06-12-26-lils-rens/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T09:00:36.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     },
@@ -193,6 +198,29 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "c46a7a3d78af",
+          "outrosIds": [
+            "2eec36bf2cd5",
+            "09a032777d8f"
+          ],
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+          "resumo": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF ainda não foi anunciada, mas…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T20:49:00.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCLYKPEnJXFGOAiWlrBLky98QU10%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695825766_3301e24922_o.jpg%3Fitok%3DOgY59q3R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCLYKPEnJXFGOAiWlrBLky98QU10%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695825766_3301e24922_o.jpg%3Fitok%3DOgY59q3R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 34
+        },
         {
           "id": "58349b402a3a",
           "outrosIds": [],
@@ -213,6 +241,7 @@
         {
           "id": "7ac1ad564b80",
           "outrosIds": [
+            "6b4758d67376",
             "7e1dececc7fc"
           ],
           "titulo": "Fundo imobiliário vende direitos judiciais contra os Correios por R$ 20 milhões; IFIX cai em dezembro",
@@ -232,6 +261,23 @@
           "pontos": 25
         },
         {
+          "id": "056a35ad8e87",
+          "outrosIds": [],
+          "titulo": "Agenda de Dividendos: ISA Energia (ISAE4) e PetroReconcavo (RECV3) remuneram o investidor nesta semana",
+          "resumo": "Valores chegam a R$ 0,95 por ação; confira lista completa de pagadoras de dividendos",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:18:25.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "a6fa753ebbc0",
           "outrosIds": [],
           "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
@@ -246,41 +292,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "32c556af856d",
-          "outrosIds": [],
-          "titulo": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
-          "resumo": "Ampla maioria dos investidores aposta em uma elevação de 0,25 ponto percentual na taxa básica de juros The post Dow Jones Futuro cai no início de semana marcada por decisão do Fed appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T08:29:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "d6a25841bc0d",
-          "outrosIds": [],
-          "titulo": "Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda",
-          "resumo": "Em poucos minutos, o mercado local mudou o humor e deu um recado positivo para a composição da nova equipe econômica The post Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dolar-cai-em-20-minutos-ibovespa-ganha-quase-2-mil-pontos-com-felipe-salto-na-fazenda-lils/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T16:09:10.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fmercado-de-opcoes-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2Fmercado-de-opcoes-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
+          "pontos": 23
         }
       ]
     },
@@ -289,8 +301,9 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "2bed74bde3f9",
+          "id": "6e2d4eb30a5a",
           "outrosIds": [
+            "2bed74bde3f9",
             "e15dbdaae97d",
             "7f2ea1949b61",
             "c84e0436efe7",
@@ -302,11 +315,11 @@
           ],
           "titulo": "CEO da Anthropic defende pausa global no desenvolvimento da IA se China aderir",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rSm1VN202cjljdWhyT0ZKNC10dGc3ckxmVjBqelZ2VndVNWk4aXlFc0haR3RqVzg4emZIUHFDRzBzRUNfQ3cyM1RsTE43bnBKUFMwTmlzRTl5ZWhieGlaajRMSmxMdVYwdGxteVFpbUVURFhjem1tdTNVTDDSAYIBQVVfeXFMUEtWTjZwQWZDZWxsdTVmUFpaOWk0T2JvUkE4YVBLcF9wQkFVRDdGRzBCM3VfdlBZTWk3N2wzY01mdUVwNk5MVkxvOEJRdEpmZHlEckRGYWZydE9Na3N0U01JT2FMT0V2LVR3NUJsT2ZvSktQVWNiN3B0SWI4Qk1EdDRhZw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1ZONnBBZkNlbGx1NWZQWlo5aTRPYm9SQThhUEtwX3BCQVVEN0ZHMEIzdV92UFlNaTc3bDNjTWZ1RXA2TkxWTG84QlF0SmZkeURyREZhZnJ0T01rc3RTTUlPYUxPRXYtVHc1QmxPZm9KS1BVY2I3cHRJYjhCTUR0NGFn0gGCAUFVX3lxTFBLVk42cEFmQ2VsbHU1ZlBaWjlpNE9ib1JBOGFQS3BfcEJBVUQ3RkcwQjN1X3ZQWU1pNzdsM2NNZnVFcDZOTFZMbzhCUXRKZmR5RHJERmFmcnRPTWtzdFNNSU9hTE9Fdi1UdzVCbE9mb0pLUFVjYjdwdEliOEJNRHQ0YWc?oc=5",
           "fonte": "IT Forum",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T17:36:03.000Z",
+          "data": "2026-12-07T17:46:17.000Z",
           "tambemEm": [
             "CNN Brasil",
             "Poder360",
@@ -320,7 +333,10 @@
         },
         {
           "id": "54e0b8300b59",
-          "outrosIds": [],
+          "outrosIds": [
+            "783d18e39d24",
+            "4450274e2b00"
+          ],
           "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
           "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
           "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
@@ -350,7 +366,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FOl7NTboX_3qWL-DbvuQWh9RNjjQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FOl7NTboX_3qWL-DbvuQWh9RNjjQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "6a6a293da5a2",
@@ -478,7 +494,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 5,
+      "itens": 6,
       "erro": null
     },
     {
@@ -590,7 +606,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 37,
       "erro": null
     }
   ]
