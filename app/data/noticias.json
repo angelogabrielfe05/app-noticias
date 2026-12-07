@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T00:17:24.358Z",
+  "geradoEm": "2026-12-07T02:32:21.226Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -140,7 +140,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "0a41255c6c48",
@@ -207,7 +207,7 @@
             "CNN Brasil"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "42eb8bcdd74f",
@@ -242,11 +242,13 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "2b07b970b046",
-          "outrosIds": [],
+          "outrosIds": [
+            "0fb2a83f0c33"
+          ],
           "titulo": "Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA",
           "resumo": "Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/",
@@ -474,15 +476,15 @@
     {
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
-      "ok": true,
-      "itens": 100,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 429"
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 30,
       "erro": null
     }
   ]
