@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T09:17:25.580Z",
+  "geradoEm": "2026-12-07T12:17:23.794Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -48,6 +48,43 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "69483003cdc8",
+          "outrosIds": [
+            "b0e8de51221f",
+            "c18f59899b3a"
+          ],
+          "titulo": "Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal",
+          "resumo": "O governo federal prevê anunciar às 15h uma nova etapa do plano de equilíbrio das contas públicas e ampliação dos investimentos The post Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-expectativa-por-anuncio-de-medidas-de-ajuste-fiscal/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T12:14:24.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "b389222be38d",
+          "outrosIds": [],
+          "titulo": "Inflação para 2027 sobe pela oitava vez consecutiva; confira o Focus desta segunda-feira (7)",
+          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (7). Mais uma vez o que chama atenção é a alta do IPCA esperado para 2027, que passou de 5,19% para 5,32%, na oitava semana consecutiva de avanço. Para 2026, a estimativa…",
+          "link": "https://www.moneytimes.com.br/inflacao-para-2027-sobe-pela-oitava-vez-consecutiva-confira-o-focus-desta-segunda-feira-7-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T11:36:45.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "49673a9fdb85",
           "outrosIds": [],
           "titulo": "Tempo real: Ibovespa divide atenções com Focus e segunda etapa do pacote fiscal",
@@ -65,21 +102,21 @@
           "pontos": 22
         },
         {
-          "id": "550bee5bd3a1",
+          "id": "24d732707cf5",
           "outrosIds": [],
-          "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-          "resumo": "A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Política Monetária…",
-          "link": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
-          "fonte": "Money Times",
+          "titulo": "O velho problema do reajuste contratual em época de inflação e juros altos",
+          "resumo": "Toda vez que a inflação volta a incomodar, os contratos de longo prazo passam a ser redigidos com uma preocupação a mais: como evitar que o preço combinado hoje valha bem menos daqui a dois ou três anos. A preocupação é legítima. O problema está nas soluções que muitas vezes aparecem na mesa de negociação,…",
+          "link": "https://valorinveste.globo.com/blogs/eduardo-boulos/coluna/o-velho-problema-do-reajuste-contratual-em-epoca-de-inflacao-e-juros-altos.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-06T14:45:00.000Z",
+          "data": "2026-12-07T09:40:01.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fagenda-indicadores-economia-inflacao-juros-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fagenda-indicadores-economia-inflacao-juros-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FMN6K0fiIxiKRwopsoHPLtE4kKi0%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2Fh%2Ff%2FTNmLGRR2CRDJGPpEPosA%2Fcolunista-eduardo-boulos.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FMN6K0fiIxiKRwopsoHPLtE4kKi0%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2Fh%2Ff%2FTNmLGRR2CRDJGPpEPosA%2Fcolunista-eduardo-boulos.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "5fb9234b6acb",
@@ -96,24 +133,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "c18f59899b3a",
-          "outrosIds": [],
-          "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
-          "resumo": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T18:11:41.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F475236747.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F475236747.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "pontos": 20
         }
       ]
     },
@@ -122,21 +142,21 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "0a41255c6c48",
+          "id": "7ac1ad564b80",
           "outrosIds": [],
-          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
-          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+          "titulo": "Fundo imobiliário vende direitos judiciais contra os Correios por R$ 20 milhões; IFIX cai em dezembro",
+          "resumo": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda dos direitos de duas ações judiciais contra os Correios por R$ 20 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o valor será recebido pelo FII em seis parcelas semestrais de aproximadamente R$ 3,3 milhões cada. A primeira deverá…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-direitos-judiciais-contra-os-correios-por-r-20-milhoes-ifix-cai-em-dezembro-igdl/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-05T11:30:00.000Z",
+          "data": "2026-12-07T11:18:25.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 24
         },
         {
           "id": "32c556af856d",
@@ -156,10 +176,32 @@
           "pontos": 19
         },
         {
-          "id": "20b012fee612",
+          "id": "3401c1198631",
           "outrosIds": [
-            "42dc6e19d8f3"
+            "974b6ad21e69",
+            "13ffa20dc923",
+            "5da6ffa1ccc1"
           ],
+          "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+          "resumo": "O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação na rede social Truth Social, neste domingo, 6, Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando…",
+          "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T11:30:30.000Z",
+          "tambemEm": [
+            "Exame Invest",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-tarifas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-tarifas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
+        },
+        {
+          "id": "20b012fee612",
+          "outrosIds": [],
           "titulo": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
           "resumo": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
@@ -167,37 +209,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-06T18:44:45.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
-        },
-        {
-          "id": "13ffa20dc923",
-          "outrosIds": [
-            "974b6ad21e69",
-            "5da6ffa1ccc1"
-          ],
-          "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-          "resumo": "O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação em sua rede social, neste domingo (6), Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando que não…",
-          "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros-fets/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T08:53:00.000Z",
-          "tambemEm": [
-            "Exame Invest",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-eua-estados-unidos.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-eua-estados-unidos.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "pontos": 17
         },
         {
           "id": "ca0a52001653",
@@ -248,6 +265,29 @@
           "pontos": 28
         },
         {
+          "id": "fd4f4a286a40",
+          "outrosIds": [
+            "0ef296577405",
+            "e27a0b8ec249"
+          ],
+          "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
+          "resumo": "O bilionário Jaan Tallinn, cofundador do Skype, disse que a humanidade corre risco de extinção se o avanço da IA não for controlado O post Investidor da Anthropic alerta que IA pode extinguir a humanidade apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T17:35:22.000Z",
+          "tambemEm": [
+            "Correio Braziliense",
+            "Terra"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDestaque-Alerta-sobre-IA-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "42eb8bcdd74f",
           "outrosIds": [],
           "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -296,23 +336,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477826475.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "95200e81dd53",
-          "outrosIds": [],
-          "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
-          "resumo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer O Claude Design &eacute; uma ferramenta para criar artes, elementos gr&aacute;ficos e outros ativos visuais dentro da IA da Anthropic. Prompts simples podem ser transformados em arquivos prontos e edit&aacute;veis sem a necessidade de usar um aplicativo…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T10:30:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -356,9 +379,9 @@
     {
       "id": "stf",
       "nome": "STF",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "agencia-brasil-politica",
@@ -406,7 +429,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 9,
+      "itens": 10,
       "erro": null
     },
     {
@@ -518,7 +541,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 32,
       "erro": null
     }
   ]
