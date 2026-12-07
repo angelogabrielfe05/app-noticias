@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T12:17:23.794Z",
+  "geradoEm": "2026-12-07T15:17:27.539Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -7,9 +7,7 @@
       "itens": [
         {
           "id": "0fbaaa88bd18",
-          "outrosIds": [
-            "8f3eab97218d"
-          ],
+          "outrosIds": [],
           "titulo": "STF forma maioria a favor da Lei da Dosimetria",
           "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria . A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023 , incluindo o ex-presidente Jair Bolsonaro . A maioria foi formada após o voto do ministro Flávio Dino, que acompanhou,…",
           "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
@@ -25,21 +23,72 @@
           "pontos": 25
         },
         {
-          "id": "a6d078d2864c",
+          "id": "73e401f14dfc",
           "outrosIds": [],
-          "titulo": "Após 12 anos e R$ 15 bi devolvidos à União, Lei Anticorrupção ganha reforço em 2026",
-          "resumo": "Balanço apontou R$ 4 bi em multas, R$ 11 bi devolvidos em acordos de leniência e outros R$ 10 bi em processo de devolução. CGU destaca que novo projeto de lei enviado pelo presidente Lula ao Congresso, para barrar contratos com empresas ligadas a facções, vai reforçar o sistema",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/apos-12-anos-e-r-15-bi-devolvidos-uniao-lei-anticorrupcao-ganha-reforco-em-2026",
-          "fonte": "Agência Gov",
+          "titulo": "Lei estabelece novas regras para compartilhamento de postes",
+          "resumo": "O compartilhamento de postes entre distribuidoras de energia elétrica e empresas de telecomunicações passa a seguir novas regras. Publicada no Diário Oficial da União (DOU) desta segunda-feira (7), a Lei nº 15.570/2026 estabelece limites para os valores cobrados pelo uso da infraestrutura e define medidas para…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-estabelece-novas-regras-para-compartilhamento-de-postes",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-06T15:25:00.000Z",
+          "data": "2026-12-07T14:53:14.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fapos-12-anos-e-r-15-bi-devolvidos-uniao-lei-anticorrupcao-ganha-reforco-em-2026%2F%40%40download%2Fimage%2Fcgu.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fapos-12-anos-e-r-15-bi-devolvidos-uniao-lei-anticorrupcao-ganha-reforco-em-2026%2F%40%40download%2Fimage%2Fcgu.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Flei-estabelece-novas-regras-para-compartilhamento-de-postes%2Ffio_em_poste_04.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Flei-estabelece-novas-regras-para-compartilhamento-de-postes%2Ffio_em_poste_04.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 22
+        },
+        {
+          "id": "8061b9d35b26",
+          "outrosIds": [],
+          "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
+          "resumo": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024 , de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do ministro Alexandre de Moraes, neste sábado (5). O processo relatado pelo ministro…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-05T18:27:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBdb__dxU4vMaK13VzIAK19MBVIg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_110220193064df.jpg%3Fitok%3DscWc2Q-R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBdb__dxU4vMaK13VzIAK19MBVIg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_110220193064df.jpg%3Fitok%3DscWc2Q-R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
+          "id": "4eb1fb3a94bd",
+          "outrosIds": [],
+          "titulo": "Lei cria Semana Nacional de Educação Cidadã, a ser celebrada em agosto",
+          "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
+          "link": "https://www.camara.leg.br/noticias/1325862-lei-cria-semana-nacional-de-educacao-cidada-a-ser-celebrada-em-agosto",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T15:06:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
+          "id": "ee3f1510f25b",
+          "outrosIds": [],
+          "titulo": "Plenário vota na terça projeto que pune discriminação bancária contra políticos",
+          "resumo": "O Plenário do Senado vota na terça-feira (8), a partir das 14h, projetos que tornam crime a recusa de abrir conta bancária para políticos e investigados, o uso de celular por preso dentro da prisão e a posse de embalagens usadas para falsificar alimentos. O Projeto de Lei (PL) 2.905/2022 criminaliza a manutenção de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/plenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T13:21:32.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fplenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos%2F20261118_05892jp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fplenario-vota-na-terca-projeto-que-pune-discriminacao-bancaria-contra-politicos%2F20261118_05892jp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         }
       ]
     },
@@ -47,6 +96,42 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "9481d043bb64",
+          "outrosIds": [],
+          "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+          "resumo": "O mercado financeiro manteve praticamente inalteradas as projeções para os principais indicadores econômicos em 2026. Segundo o Boletim Focus divulgado nesta segunda-feira (7) pelo Banco Central, as estimativas para crescimento econômico, taxa básica de juros e câmbio permaneceram estáveis, assim como a previsão para…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T13:08:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "e4a055461306",
+          "outrosIds": [
+            "548fa9372198"
+          ],
+          "titulo": "Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6%",
+          "resumo": "A projeção de Tarcísio é mais pessimista que a mediana das estimativas do mercado financeiro The post Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6% appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T15:09:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "69483003cdc8",
           "outrosIds": [
@@ -99,41 +184,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "24d732707cf5",
-          "outrosIds": [],
-          "titulo": "O velho problema do reajuste contratual em época de inflação e juros altos",
-          "resumo": "Toda vez que a inflação volta a incomodar, os contratos de longo prazo passam a ser redigidos com uma preocupação a mais: como evitar que o preço combinado hoje valha bem menos daqui a dois ou três anos. A preocupação é legítima. O problema está nas soluções que muitas vezes aparecem na mesa de negociação,…",
-          "link": "https://valorinveste.globo.com/blogs/eduardo-boulos/coluna/o-velho-problema-do-reajuste-contratual-em-epoca-de-inflacao-e-juros-altos.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T09:40:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FMN6K0fiIxiKRwopsoHPLtE4kKi0%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2Fh%2Ff%2FTNmLGRR2CRDJGPpEPosA%2Fcolunista-eduardo-boulos.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FMN6K0fiIxiKRwopsoHPLtE4kKi0%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2Fh%2Ff%2FTNmLGRR2CRDJGPpEPosA%2Fcolunista-eduardo-boulos.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "5fb9234b6acb",
-          "outrosIds": [],
-          "titulo": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027",
-          "resumo": "Demanda doméstica cresce no menor ritmo desde 2021, mas choques de oferta e incertezas fiscais preocupam economistas e limitam espaço para a redução dos juros The post PIB fraco e inflação resistente: o dilema do Banco Central para 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/economia-fraca-inflacao-cortes-selic-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T11:56:34.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fbandeira-do-brasil-pib.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "pontos": 21
         }
       ]
     },
@@ -143,7 +194,9 @@
       "itens": [
         {
           "id": "7ac1ad564b80",
-          "outrosIds": [],
+          "outrosIds": [
+            "7e1dececc7fc"
+          ],
           "titulo": "Fundo imobiliário vende direitos judiciais contra os Correios por R$ 20 milhões; IFIX cai em dezembro",
           "resumo": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda dos direitos de duas ações judiciais contra os Correios por R$ 20 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o valor será recebido pelo FII em seis parcelas semestrais de aproximadamente R$ 3,3 milhões cada. A primeira deverá…",
           "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-direitos-judiciais-contra-os-correios-por-r-20-milhoes-ifix-cai-em-dezembro-igdl/",
@@ -151,10 +204,29 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-07T11:18:25.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "a6fa753ebbc0",
+          "outrosIds": [],
+          "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
+          "resumo": "Wall Street inicia o pregão desta segunda-feira (7) sem direção única com o cancelamento da fusão entre Tesla e SpaceX. Por volta de 11h50 (horário de Brasília), o índice Dow Jones subia 0,05%, aos aos 50.785,35 pontos; o S&P 500 recuava 0,67%, a 7.250,03 pontos, enquanto o Nasdaq tinha queda de 1,21%, aos 23.905,593…",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-7-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T14:56:47.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -173,31 +245,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         },
         {
-          "id": "3401c1198631",
-          "outrosIds": [
-            "974b6ad21e69",
-            "13ffa20dc923",
-            "5da6ffa1ccc1"
-          ],
-          "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-          "resumo": "O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação na rede social Truth Social, neste domingo, 6, Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando…",
-          "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
-          "fonte": "Money Times",
+          "id": "5c078f505cc7",
+          "outrosIds": [],
+          "titulo": "Ibovespa e dólar: novo pacote fiscal de Lula deixa mercado em compasso de espera",
+          "resumo": "Governo deve enviar ao Senado nova etapa do ajuste fiscal; Boletim Focus mostra projeções do mercado às vésperas da decisão do Copom",
+          "link": "https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T11:30:30.000Z",
-          "tambemEm": [
-            "Exame Invest",
-            "InfoMoney"
-          ],
+          "data": "2026-12-07T05:12:21.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-tarifas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-tarifas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F03%2FDSC2684bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F03%2FDSC2684bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 17
         },
         {
           "id": "20b012fee612",
@@ -215,23 +280,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 17
-        },
-        {
-          "id": "ca0a52001653",
-          "outrosIds": [],
-          "titulo": "Um mira a valorização, outro surfa os juros altos: o que está por trás dos dois FIIs preferidos dos analistas",
-          "resumo": "Desconto patrimonial e exposição ao CDI elevado ajudam a explicar as escolhas dos especialistas; conheça as estratégias e os riscos de cada fundo imobiliário The post Um mira a valorização, outro surfa os juros altos: o que está por trás dos dois FIIs preferidos dos analistas appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/um-mira-a-valorizacao-outro-surfa-os-juros-altos-o-que-esta-por-tras-dos-dois-fiis-preferidos-dos-analistas-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T09:07:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2021%2F06%2FSelo-Melhores-Fundos-Imobili%25C3%25A1rios-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2021%2F06%2FSelo-Melhores-Fundos-Imobili%25C3%25A1rios-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         }
       ]
     },
@@ -240,29 +288,49 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "ff9d1c6e8e35",
+          "id": "e15dbdaae97d",
           "outrosIds": [
-            "be57f20c2d16",
-            "25d5ddb41645",
-            "1625fa3ab95d",
-            "139fb16d1b63",
-            "3dffff668100"
+            "7f2ea1949b61",
+            "c84e0436efe7",
+            "3cf1a68c100a",
+            "fd20726e8569",
+            "bc8cca14946f",
+            "a62682b23c91",
+            "eecf86dd4d68"
           ],
-          "titulo": "ChatGPT e Claude podem abrir brecha para ataques a bancos? OpenAI e Anthropic correm para se proteger após alerta",
+          "titulo": "CEO da Anthropic só defende pausa na criação de IA se China fizer o mesmo",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMVRIV3djckJwZF9LVDZBLWpIbVI0RXNxRGFla2VhVHVKc1padW1JaW5mbVFPRm1XdzlVSXdrTGVTbkRyNjIzUS1pRXlNZUh3VzU1YWtpMEJqdndTVzhtaC0tV3FSOVllRFVRVzlWNzFpSlZoX2pwREF2RllGZ2k5eVdtZE4zQmx5WjVkSXpONFlPaVBaOGpkNmJnS0IxNS1fazNtN0o3eXlrcFdNTEpOajVhTEthdk9MUVNnc2RPQURBVnhtYmlfbnozTm9XX21vdnZLYkltd0dhYm9ZTnp2RnNSUk9rQXIzRkh4dy1QWmdxcXdUZ3pybw?oc=5",
-          "fonte": "Seu Dinheiro",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS19wV19zWGQ2akl1N1JQcTgtWXJLMkE3ZmtjOUJ3RjhWVkRJOUZsZ1Q1ODdLUmwtSlJnSTlid2wwU0h1Nk1DbmsxNTNqb0pXQTU2VTVTUlplYzNJUXZMS2RnWU5PMGw0c2dMa3preHFYcm9nRGdRdmdQLVppWjQxOHRFYW4tV2pkMTI5TkFCLXZoWHZMV2hrVzR4RU11ZWlsRXMybFdhVEpFNmxDakpxS0NnUGIzZWpITS1JamVKWWNOZTc2dnNSWG1jTmJQMmhYTjN1UU14ZmtNV2s?oc=5",
+          "fonte": "CNN Brasil",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-06T13:45:00.000Z",
+          "data": "2026-12-07T15:09:17.000Z",
           "tambemEm": [
-            "Money Times",
-            "O GLOBO",
+            "Poder360",
+            "InfoMoney",
+            "VEJA",
             "Valor Econômico",
-            "CNN Brasil"
+            "Folha de S.Paulo"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 30
+        },
+        {
+          "id": "f0334ad085b6",
+          "outrosIds": [],
+          "titulo": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus",
+          "resumo": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus O Google anunciou a chegada do recurso Auto Browse para assinantes do plano AI Plus , o n&iacute;vel mais barato da empresa. A fun&ccedil;&atilde;o usa agentes de IA para navegar de forma aut&ocirc;noma na web, preencher…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T12:35:12.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FOl7NTboX_3qWL-DbvuQWh9RNjjQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FOl7NTboX_3qWL-DbvuQWh9RNjjQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "fd4f4a286a40",
@@ -302,38 +370,19 @@
           "pontos": 23
         },
         {
-          "id": "f86076ef1c31",
+          "id": "10c49c855a00",
           "outrosIds": [],
-          "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
-          "resumo": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
-          "fonte": "InfoMoney",
+          "titulo": "Colapso do mercado de IA pode ser saudável para a tecnologia, diz pesquisador | GITEX 2026",
+          "resumo": "Um dos principais críticos da inteligência artificial, cientista cognitivo questionou a sustentabilidade dos negócios do setor e a estratégia adotada pelas grandes desenvolvedoras O post Colapso do mercado de IA pode ser saudável para a tecnologia, diz pesquisador | GITEX 2026 apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/colapso-do-mercado-de-ia-pode-ser-saudavel-para-a-tecnologia-diz-pesquisador-gitex-2026/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-06T19:21:59.000Z",
+          "data": "2026-12-07T14:07:10.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "2b07b970b046",
-          "outrosIds": [
-            "0fb2a83f0c33"
-          ],
-          "titulo": "Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA",
-          "resumo": "Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T17:03:09.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477826475.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F477826475.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fbolha-da-ia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fbolha-da-ia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -429,7 +478,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 10,
+      "itens": 5,
       "erro": null
     },
     {
@@ -541,7 +590,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 35,
       "erro": null
     }
   ]
