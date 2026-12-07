@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T06:17:34.128Z",
+  "geradoEm": "2026-12-07T09:17:25.580Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -48,6 +48,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "49673a9fdb85",
+          "outrosIds": [],
+          "titulo": "Tempo real: Ibovespa divide atenções com Focus e segunda etapa do pacote fiscal",
+          "resumo": "Resumo: O Ibovespa (IBOV) acompanha o Relatório Focus, o último antes da decisão do Comitê de Política Monetária (Copom) do Banco Central e o envio do segundo pacote fiscal do governo ao Congresso. Os investidores também calibram as apostas para a decisão sobre juros nos Estados Unidos, que será divulgada pelo Federal…",
+          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-06-12-26-lils-rens/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T09:00:36.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "550bee5bd3a1",
           "outrosIds": [],
           "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
@@ -82,23 +99,6 @@
           "pontos": 22
         },
         {
-          "id": "a8b386dd86bf",
-          "outrosIds": [],
-          "titulo": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
-          "resumo": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retração conjunta do…",
-          "link": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-06T11:55:53.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercados-juros-economia-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercados-juros-economia-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "c18f59899b3a",
           "outrosIds": [],
           "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
@@ -122,6 +122,40 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "0a41255c6c48",
+          "outrosIds": [],
+          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
+          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
+          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-05T11:30:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "32c556af856d",
+          "outrosIds": [],
+          "titulo": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
+          "resumo": "Ampla maioria dos investidores aposta em uma elevação de 0,25 ponto percentual na taxa básica de juros The post Dow Jones Futuro cai no início de semana marcada por decisão do Fed appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T08:29:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FCaptura-de-tela-2026-08-13-113950.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
           "id": "20b012fee612",
           "outrosIds": [
             "42dc6e19d8f3"
@@ -140,41 +174,45 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fwall-street-alta.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 19
         },
         {
-          "id": "0a41255c6c48",
-          "outrosIds": [],
-          "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
-          "resumo": "O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na semana e encerrou…",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+          "id": "13ffa20dc923",
+          "outrosIds": [
+            "974b6ad21e69",
+            "5da6ffa1ccc1"
+          ],
+          "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+          "resumo": "O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação em sua rede social, neste domingo (6), Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando que não…",
+          "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros-fets/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-05T11:30:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-07T08:53:00.000Z",
+          "tambemEm": [
+            "Exame Invest",
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-eua-estados-unidos.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdonald-trump-eua-estados-unidos.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 18
         },
         {
-          "id": "b4b0e4bf4fef",
-          "outrosIds": [
-            "ebee728ef918"
-          ],
-          "titulo": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
-          "resumo": "Mesmo diante da perspectiva de baixo crescimento econômico e juros elevados, gestor destaca oito empresas com preços atrativos e explica os ajustes na carteira após as eleições The post Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/",
-          "fonte": "InfoMoney",
+          "id": "ca0a52001653",
+          "outrosIds": [],
+          "titulo": "Um mira a valorização, outro surfa os juros altos: o que está por trás dos dois FIIs preferidos dos analistas",
+          "resumo": "Desconto patrimonial e exposição ao CDI elevado ajudam a explicar as escolhas dos especialistas; conheça as estratégias e os riscos de cada fundo imobiliário The post Um mira a valorização, outro surfa os juros altos: o que está por trás dos dois FIIs preferidos dos analistas appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/um-mira-a-valorizacao-outro-surfa-os-juros-altos-o-que-esta-por-tras-dos-dois-fiis-preferidos-dos-analistas-igdl/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-06T11:08:00.000Z",
+          "data": "2026-12-07T09:07:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2020%2F02%2FFLA_5919-e1582299225906.jpg%3Ffit%3D1377%252C861%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2021%2F06%2FSelo-Melhores-Fundos-Imobili%25C3%25A1rios-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2021%2F06%2FSelo-Melhores-Fundos-Imobili%25C3%25A1rios-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
         }
@@ -211,9 +249,7 @@
         },
         {
           "id": "42eb8bcdd74f",
-          "outrosIds": [
-            "819f28e69b8a"
-          ],
+          "outrosIds": [],
           "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "resumo": "",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
@@ -221,11 +257,9 @@
           "oficial": false,
           "categoria": "empresa",
           "data": "2026-12-05T17:26:01.000Z",
-          "tambemEm": [
-            "OpenAI (blog oficial)"
-          ],
+          "tambemEm": [],
           "foto": null,
-          "pontos": 25
+          "pontos": 23
         },
         {
           "id": "f86076ef1c31",
@@ -242,7 +276,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FVolatilidade-Digital-em-Neon.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "2b07b970b046",
@@ -315,9 +349,9 @@
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -484,7 +518,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 31,
       "erro": null
     }
   ]
