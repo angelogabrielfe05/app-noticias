@@ -1,10 +1,31 @@
 {
-  "geradoEm": "2026-12-08T18:17:24.005Z",
+  "geradoEm": "2026-12-08T21:17:32.333Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "9de091de72c1",
+          "outrosIds": [
+            "5af757449646"
+          ],
+          "titulo": "Lei que atualiza regras do Fust é sancionada com vetos",
+          "resumo": "Fundo de Universalização dos Serviços de Telecomunicações deverá estabelecer indicadores de qualidade, desempenho e disponibilidade da conexão à internet",
+          "link": "https://www.camara.leg.br/noticias/1326604-lei-que-atualiza-regras-do-fust-e-sancionada-com-vetos",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T21:00:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
         {
           "id": "0c102f979657",
           "outrosIds": [],
@@ -23,6 +44,28 @@
           "pontos": 30
         },
         {
+          "id": "c7fc57281540",
+          "outrosIds": [
+            "c357b6a4951f",
+            "73e401f14dfc"
+          ],
+          "titulo": "Nova lei estabelece regras de segurança para implantes cirúrgicos",
+          "resumo": "Nova lei proíbe o uso de materiais tóxicos, alergênicos ou sem comprovação de biocompatibilidade",
+          "link": "https://www.camara.leg.br/noticias/1326584-nova-lei-estabelece-regras-de-seguranca-para-implantes-cirurgicos",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T19:21:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "aa45c712e16b",
           "outrosIds": [],
           "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
@@ -37,7 +80,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "e437ebefe5ce",
@@ -54,41 +97,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
-        },
-        {
-          "id": "4985458387c1",
-          "outrosIds": [],
-          "titulo": "Medida provisória recria Ministério da Segurança Pública",
-          "resumo": "Nova pasta assume o comando da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Penal Federal e vai coordenar o Sistema Único de Segurança Pública",
-          "link": "https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:19:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "30271df77f04",
-          "outrosIds": [],
-          "titulo": "Ministro explica como governo quer bloquear acesso de empresas do crime organizado ao dinheiro público",
-          "resumo": "Titular da Controladoria-Geral da União (CGU), Vinicius de Carvalho, fala sobre o projeto de lei que institui o Processo Administrativo Antifacção no Serviço Público",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-explica-como-governo-quer-bloquear-acesso-de-empresas-do-crime-organizado-a-dinheiro-publico",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T13:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-explica-como-governo-quer-bloquear-acesso-de-empresas-do-crime-organizado-a-dinheiro-publico%2F%40%40download%2Fimage%2Fvinicius-marques-bdmmc_abr_08122026-5.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-explica-como-governo-quer-bloquear-acesso-de-empresas-do-crime-organizado-a-dinheiro-publico%2F%40%40download%2Fimage%2Fvinicius-marques-bdmmc_abr_08122026-5.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
+          "pontos": 19
         }
       ]
     },
@@ -97,56 +106,64 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "aae46737389c",
+          "id": "cf6eacb04e60",
           "outrosIds": [
-            "072994f40494",
-            "c72e98a978dc",
-            "c1ce7c729ea3",
-            "d71e96d2b27b",
-            "9b9a23776896",
-            "f630f0de9cc4",
-            "6e191d61d4a1",
-            "8b91578b9c08",
-            "76e0c5f21836",
-            "69483003cdc8",
-            "b0e8de51221f",
-            "795a8609fcf1"
+            "7e25616a256a"
           ],
-          "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-          "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
-          "fonte": "Agência Brasil",
+          "titulo": "Motta diz que novo pacote fiscal terá prioridade na Câmara e pode ser votado nesta quarta-feira",
+          "resumo": "Presidente da Câmara anunciou relatores do projeto e da PEC do ajuste e disse que o Congresso está disposto a discutir cortes nas emendas",
+          "link": "https://www.camara.leg.br/noticias/1327276-motta-diz-que-novo-pacote-fiscal-tera-prioridade-na-camara-e-pode-ser-votado-nesta-quarta-feira",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T19:40:00.000Z",
+          "data": "2026-12-08T19:05:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
-            "Valor Investe",
-            "InfoMoney",
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 34
-        },
-        {
-          "id": "1ae4d5db7e7e",
-          "outrosIds": [],
-          "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-          "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:15:33.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
+        },
+        {
+          "id": "e3bd5d5d6f93",
+          "outrosIds": [
+            "6f99380723c6",
+            "50d6c1f2c961"
+          ],
+          "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
+          "resumo": "As medidas da nova rodada do pacote fiscal são importantes para melhorar as contas públicas, mas não representam uma solução definitiva, disse nesta segunda-feira (7) o indicado a ministro da Fazenda, Luiz Carlos Trabuco. Escolhido pelo presidente Luiz Inácio Lula da Silva para assumir a pasta em 2027, o banqueiro…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T20:37:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fjo5sznKpCVt5L_YDRbnsCIQJc08%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6087.jpg%3Fitok%3DocH7wnBe&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fjo5sznKpCVt5L_YDRbnsCIQJc08%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6087.jpg%3Fitok%3DocH7wnBe&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "40199862fb63",
+          "outrosIds": [],
+          "titulo": "Relator afirma que novo ajuste fiscal vai incluir corte de R$ 11 bi em emendas de bancada",
+          "resumo": "Mauro Benevides Filho afirma que PEC reduz limite de gastos dos Poderes, preserva benefícios sociais e prevê portal de transparência",
+          "link": "https://www.camara.leg.br/noticias/1327328-relator-afirma-que-novo-ajuste-fiscal-vai-incluir-corte-de-r-11-bi-em-emendas-de-bancada",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T20:38:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "3644be97748f",
@@ -163,7 +180,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "e9313651e5fe",
@@ -181,23 +198,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
-        },
-        {
-          "id": "2d82e415ca8b",
-          "outrosIds": [],
-          "titulo": "Transação Tributária - Receita Federal amplia opções de negociação de débitos e simplifica procedimentos",
-          "resumo": "Novas medidas permitem mais flexibilidade para regularização fiscal, ampliam o alcance da negociação simplificada e fortalecem a segurança dos acordos celebrados.",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T16:04:39.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Ftransacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos%2Ftransacao-tributaria-capa-site.jpg%2F%40%40images%2F1fcda0d1-c1e8-4bd5-a9fa-f4ae198e11a5.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Ftransacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos%2Ftransacao-tributaria-capa-site.jpg%2F%40%40images%2F1fcda0d1-c1e8-4bd5-a9fa-f4ae198e11a5.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
         }
       ]
     },
@@ -228,7 +228,35 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 36
+          "pontos": 35
+        },
+        {
+          "id": "e3dc98dacab9",
+          "outrosIds": [
+            "6048029a4651",
+            "362bd9f82891",
+            "af80ae6de802",
+            "4f26f926061e",
+            "8ba02343b856",
+            "5c078f505cc7"
+          ],
+          "titulo": "Ibovespa B3 recua 0,83%, após anúncio do pacote fiscal; dólar cai a R$ 5,69",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (7) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T21:53:47.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Exame Invest",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F07185225%2Fibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F07185225%2Fibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
         },
         {
           "id": "ee03ac5da813",
@@ -249,41 +277,26 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
-          "id": "58349b402a3a",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira os fundos que pagam na segunda semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-na-segunda-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T17:31:12.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "1b5a9e900bac",
+          "id": "1f89c94d7cc6",
           "outrosIds": [
-            "a6fa753ebbc0"
+            "69a39308942c"
           ],
-          "titulo": "Wall Street tenta interromper sequência de perdas com melhora do humor sobre techs na véspera de Fed",
-          "resumo": "Depois de três sessões de perdas consecutivas, os índices de Wall Street ensaiam recuperação com melhora do humor dos investidores nesta terça-feira (8). Por volta de 11h40 (horário de Brasília), o índice Dow Jones subia 0,30%, aos 50.571,43 pontos; o S&P 500 tinha alta de 0,44%, a 7.254,44 pontos, enquanto o Nasdaq…",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-8-12-26-lils/",
+          "titulo": "Bolsa descontada, juros nas alturas: BB-BI vê Ibovespa abaixo dos 200 mil pontos em 2027",
+          "resumo": "A Bolsa não está cara, são os juros que estão “fora do lugar”. Pelo menos essa é a avaliação do BB Investimentos, que projeta uma valorização de 17% do Ibovespa (IBOV) nos próximos 12 meses frente ao níveis atuais – mas sem novos recordes. Para a equipe de analistas liderados por Victor Penna e Wesley […]",
+          "link": "https://www.moneytimes.com.br/bolsa-descontada-juros-nas-alturas-bb-bi-ve-ibovespa-abaixo-dos-200-mil-pontos-em-2027-lils/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T14:41:31.000Z",
-          "tambemEm": [],
+          "data": "2026-12-08T19:02:57.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Facoes-bolsa-grafico-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Facoes-bolsa-grafico-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -310,6 +323,28 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "75bd8419b913",
+          "outrosIds": [
+            "b3693744b43c",
+            "54acae551862",
+            "c773172f7c9e"
+          ],
+          "titulo": "Anthropic proíbe uso do Claude para criar novas formas de quebrar criptografia",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTV95aHdDbFZCUlMzUlI0ODhXWTI5OXh4X2JHZ2lneHAtZ1NSZm1TNlNES1VVOGNxWGQ4NW56Y0ZGLWZQcVZEWklHeFA4eElpbGZkYUROYUFUaVkxVkJjVUZyeTRnV2N3TUlIZG13aW4zUXNndmZFSUVSN25PeXJIVDhBLXc2akluX3pMYnZWYzdCNVlvQVJCX2VRMUdGeEJ0V3dTS3FiQk00QVBVbERCb0NLa1R0dEJ3WjJUUUV3?oc=5",
+          "fonte": "Exame",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-08T20:03:45.000Z",
+          "tambemEm": [
+            "Valor Econômico",
+            "UOL",
+            "UOL Economia"
+          ],
+          "foto": null,
+          "pontos": 30
+        },
         {
           "id": "3ab62f28cde6",
           "outrosIds": [
@@ -368,51 +403,37 @@
           "pontos": 27
         },
         {
-          "id": "545b6c74e0f1",
+          "id": "2792d5f21a52",
           "outrosIds": [],
-          "titulo": "NSA teme que IA coloque em risco um dos pilares da segurança digital",
-          "resumo": "Descobertas recentes da Anthropic e da OpenAI envolvendo um padrão comum de criptografia utilizado na internet provocaram preocupação dentro do governo de Donald Trump The post NSA teme que IA coloque em risco um dos pilares da segurança digital appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/nsa-teme-que-ia-coloque-em-risco-um-dos-pilares-da-seguranca-digital/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-08T17:53:02.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FAI-ENCRYPTION-WEAKNESS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FAI-ENCRYPTION-WEAKNESS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "6bb21e63a82a",
-          "outrosIds": [],
-          "titulo": "Novo visual do ChatGPT no celular irrita usuários e faz OpenAI repensar mudanças",
-          "resumo": "Novo visual do ChatGPT no celular irrita usuários e faz OpenAI repensar mudanças A nova interface do ChatGPT para celulares est&aacute; provocando reclama&ccedil;&otilde;es entre os usu&aacute;rios. A OpenAI come&ccedil;ou a liberar o novo visual no m&ecirc;s passado e ampliou a distribui&ccedil;&atilde;o na semana…",
-          "link": "https://canaltech.com.br/apps/novo-visual-do-chatgpt-no-celular-irrita-usuarios-e-faz-openai-repensar-mudancas/",
+          "titulo": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
+          "resumo": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes OpenAI, Nvidia, Microsoft e Notion anunciaram, nesta segunda-feira (7), uma iniciativa conjunta para desenvolver padr&otilde;es que permitam o compartilhamento de informa&ccedil;&otilde;es, instru&ccedil;&otilde;es e habilidades entre agentes de…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
           "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T15:06:00.000Z",
+          "data": "2026-12-08T21:01:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FgQYqPMM6gEo-svqRSnFL7qRuatI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa2f5608b-828b-404b-9143-f74eedc59325.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FgQYqPMM6gEo-svqRSnFL7qRuatI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa2f5608b-828b-404b-9143-f74eedc59325.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fh_M5gp3mJqnzzMuZjeWZkGMxOTA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fd0423c97-52b8-4690-b81a-2786671f910f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fh_M5gp3mJqnzzMuZjeWZkGMxOTA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fd0423c97-52b8-4690-b81a-2786671f910f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "ec5d43554241",
+          "id": "da49aa375ec0",
           "outrosIds": [],
-          "titulo": "Intuit e Anthropic lançam plugins do QuickBooks no Claude AI",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkhoQVk1VEJROEdCU1Y3aks4SUEzbzlLbmltdVQ5Mk9lZDdFRGlFOU1MdFdWS2RSak5iSHoxQ1hJVmhWOFlqQU05TjBqZVBhSjhNV1lXenhNVmxwMkJqTW9vQ01mRTdIYlpRR0dWVHJqcE9YUDlOYjhDcDNKMmQwNm91UGVFekhMZjRTaExFZWZsY01qOFp4T3JTZXQzdXplXzVqQVJheWFKZFQzTHhsemVFYXN5ME0?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "titulo": "EUA acusam grupo de contrabandear chips de IA da Nvidia para a China",
+          "resumo": "Promotores afirmam que empresários usaram empresas de fachada e fraudes para enviar à China servidores equipados com chips avançados da Nvidia, tecnologia considerada estratégica para a corrida da inteligência artificial The post EUA acusam grupo de contrabandear chips de IA da Nvidia para a China appeared first on…",
+          "link": "https://www.infomoney.com.br/mundo/eua-acusam-grupo-de-contrabandear-chips-de-ia-da-nvidia-para-a-china/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T13:17:00.000Z",
+          "data": "2026-12-08T18:59:29.000Z",
           "tambemEm": [],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-10T051004Z_1117082650_RC2SKOAII2S3_RTRMADP_3_NVIDIA-PROBE.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-10T051004Z_1117082650_RC2SKOAII2S3_RTRMADP_3_NVIDIA-PROBE.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         }
       ]
@@ -507,7 +528,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 13,
       "erro": null
     },
     {
@@ -591,7 +612,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1448,
+      "itens": 1450,
       "erro": null
     },
     {
@@ -619,7 +640,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 29,
       "erro": null
     }
   ]
