@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T09:17:26.118Z",
+  "geradoEm": "2026-12-08T12:17:24.056Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -99,9 +99,11 @@
         {
           "id": "aae46737389c",
           "outrosIds": [
-            "c72e98a978dc",
-            "c1ce7c729ea3",
-            "d71e96d2b27b",
+            "41d89e6dd2d4",
+            "5ca3c6a225d7",
+            "6aa06c755722",
+            "30cb20079380",
+            "606a4a49d272",
             "9b9a23776896",
             "f630f0de9cc4",
             "6e191d61d4a1",
@@ -235,27 +237,6 @@
           "pontos": 34
         },
         {
-          "id": "3b50828b4b33",
-          "outrosIds": [
-            "6cbe86fcec8c"
-          ],
-          "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
-          "resumo": "Brasil e Estados Unidos decidem os juros nesta quarta-feira (9), e investidores podem negociar na B3 os cenários para cada reunião",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/derivativos/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-nesta-super-quarta/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:43:34.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
-        },
-        {
           "id": "58349b402a3a",
           "outrosIds": [],
           "titulo": "Dividendos dos FIIs: confira os fundos que pagam na segunda semana de dezembro",
@@ -273,41 +254,53 @@
           "pontos": 28
         },
         {
-          "id": "7ac1ad564b80",
-          "outrosIds": [
-            "6b4758d67376",
-            "7e1dececc7fc"
-          ],
-          "titulo": "Fundo imobiliário vende direitos judiciais contra os Correios por R$ 20 milhões; IFIX cai em dezembro",
-          "resumo": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda dos direitos de duas ações judiciais contra os Correios por R$ 20 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o valor será recebido pelo FII em seis parcelas semestrais de aproximadamente R$ 3,3 milhões cada. A primeira deverá…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-direitos-judiciais-contra-os-correios-por-r-20-milhoes-ifix-cai-em-dezembro-igdl/",
+          "id": "5efff75ed9e6",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário eleva projeção de dividendos após rescindir contrato com Casas Bahia (BHIA3); IFIX recua",
+          "resumo": "O fundo imobiliário HSI Logística (HSLG11) elevou sua estimativa de distribuição de rendimentos (guidance) após fechar um novo contrato de locação com a DSV, operadora global de logística, para um galpão em São José dos Pinhais (PR). Em fato relevante divulgado ao mercado, o FII revisou a projeção de dividendos de R$…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-eleva-projecao-de-dividendos-apos-rescindir-contrato-com-casas-bahia-bhia3-ifix-recua-igdl/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T11:18:25.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "data": "2026-12-08T11:24:19.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fcasas-bahia-bhia3-radar-do-mercado.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fcasas-bahia-bhia3-radar-do-mercado.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "a6fa753ebbc0",
+          "id": "e3645f003f49",
           "outrosIds": [],
-          "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
-          "resumo": "Wall Street inicia o pregão desta segunda-feira (7) sem direção única com o cancelamento da fusão entre Tesla e SpaceX. Por volta de 11h50 (horário de Brasília), o índice Dow Jones subia 0,05%, aos aos 50.785,35 pontos; o S&P 500 recuava 0,67%, a 7.250,03 pontos, enquanto o Nasdaq tinha queda de 1,21%, aos 23.905,593…",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-7-12-26-lils/",
+          "titulo": "Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas",
+          "resumo": "A estratégia de buscar renda com dividendos segue firme na bolsa. Para dezembro, os analistas preferiram não inventar moda e recorreram a um velho conhecido dos investidores: a Petrobras (PETR4). A estatal liderou com folga o ranking das ações mais indicadas para o mês, aparecendo em 10 carteiras recomendadas. A…",
+          "link": "https://www.moneytimes.com.br/dividendos-petrobras-petr4-eletrica-e-shopping-as-acoes-para-lucrar-em-dezembro-segundo-15-analistas/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T14:56:47.000Z",
+          "data": "2026-12-08T11:14:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "056a35ad8e87",
+          "outrosIds": [],
+          "titulo": "Agenda de Dividendos: ISA Energia (ISAE4) e PetroReconcavo (RECV3) remuneram o investidor nesta semana",
+          "resumo": "Valores chegam a R$ 0,95 por ação; confira lista completa de pagadoras de dividendos",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:18:25.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -317,6 +310,26 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "54e0b8300b59",
+          "outrosIds": [
+            "783d18e39d24",
+            "4450274e2b00"
+          ],
+          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T11:20:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
         {
           "id": "3ab62f28cde6",
           "outrosIds": [
@@ -352,41 +365,21 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
-          "id": "54e0b8300b59",
-          "outrosIds": [
-            "783d18e39d24",
-            "4450274e2b00"
-          ],
-          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
-          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
-          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T17:54:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "86321a67783a",
+          "id": "8545257e9e3a",
           "outrosIds": [],
-          "titulo": "CEO da Anthropic pede desaceleração da IA; modelo vendeu gigante de chips após ganho de 227%",
+          "titulo": "Claude Mythos da Anthropic Disponível no Checkmarx Fusion Static Application Security Testing",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZndsQnNwVkJuMUdoSzdqakRnT1FXTVFFUkc3eFo5TDdFU3hhS05pNmMwYWc2Q2gzcHFvd2ZuZGxiNmZmdF9xYnF5dFM5dkRGbkNvS1NLdjNCWlJCbU9tSlRkaElPV0M4X2lUYldYMnQyQTZHdVNBd2N2YlJ1ZlV4WWNDMEVnVEZwcmRWbVhRbk9CR2kwM2JueDNVNVVkXzEwTFhYMm5SaGtDWm4zZm1kU0xmRE1mVGppZGd6Z0d5OW5hbkx0MEkzVUZnRjRjZ2ZDd1FnZGg1RE1ZRUpncndn?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPelhIblNnYzdVT0RzOWlhOUhnX3Z4aEhsZDJYVlJmcVBDVjJKT1F1S1RpemJRblVudjBBQWNacFdrWEU4TkRYaWhGOFR0c0E5Sm9Mbk5EQjh1RXFGdGkyRmlSdEh2Y3k0WUQwT2QzdDVNaG1OUjh3VExvRlJOMmUwTnlfbEZ2QnpxeXhUVEtSMFAxSTVuUWp4NGRpZ2dCY0hrcXlrQ3hwdUgzS0ZpeWg5OHNJWkt5aWtUbFVRenJmRXJZUzhTVjlSVElhQ0FOT1R0cW9Ta0xyck0wN3ZZNkxTcWxQSmpJZ2dRT1E?oc=5",
+          "fonte": "Estado de Minas",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T02:54:00.000Z",
+          "data": "2026-12-08T12:02:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 23
+          "pontos": 24
         },
         {
           "id": "7acece637996",
@@ -403,7 +396,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fagentes-de-ia-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fagentes-de-ia-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "f0334ad085b6",
@@ -514,7 +507,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 5,
+      "itens": 8,
       "erro": null
     },
     {
