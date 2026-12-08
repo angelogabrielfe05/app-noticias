@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T06:17:29.976Z",
+  "geradoEm": "2026-12-08T09:17:26.118Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "5af757449646",
@@ -71,7 +71,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "4985458387c1",
@@ -88,7 +88,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -99,13 +99,18 @@
         {
           "id": "aae46737389c",
           "outrosIds": [
-            "834ad875b94d",
+            "c72e98a978dc",
+            "c1ce7c729ea3",
+            "d71e96d2b27b",
             "9b9a23776896",
             "f630f0de9cc4",
             "6e191d61d4a1",
             "8b91578b9c08",
             "76e0c5f21836",
-            "795a8609fcf1"
+            "69483003cdc8",
+            "b0e8de51221f",
+            "795a8609fcf1",
+            "c18f59899b3a"
           ],
           "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
           "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
@@ -116,31 +121,14 @@
           "data": "2026-12-07T19:40:00.000Z",
           "tambemEm": [
             "Valor Investe",
-            "Money Times",
-            "InfoMoney"
+            "InfoMoney",
+            "Money Times"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 35
-        },
-        {
-          "id": "208fd526986c",
-          "outrosIds": [],
-          "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
-          "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:36:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
+          "pontos": 34
         },
         {
           "id": "1ae4d5db7e7e",
@@ -157,7 +145,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "9481d043bb64",
@@ -177,6 +165,28 @@
           "pontos": 28
         },
         {
+          "id": "e4a055461306",
+          "outrosIds": [
+            "dfba6c5c5e8e",
+            "548fa9372198"
+          ],
+          "titulo": "Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6%",
+          "resumo": "A projeção de Tarcísio é mais pessimista que a mediana das estimativas do mercado financeiro The post Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6% appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T15:09:56.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "1c5959f2c5fb",
           "outrosIds": [],
           "titulo": "O ajuste fiscal chegou à porteira: o que muda para o agro no plano do governo",
@@ -191,7 +201,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fagronegocio-credito.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fagronegocio-credito.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -202,6 +212,7 @@
         {
           "id": "c46a7a3d78af",
           "outrosIds": [
+            "0e676f1181c9",
             "2eec36bf2cd5",
             "09a032777d8f"
           ],
@@ -214,13 +225,35 @@
           "data": "2026-12-07T20:49:00.000Z",
           "tambemEm": [
             "Money Times",
+            "Valor Investe",
             "Seu Dinheiro"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCLYKPEnJXFGOAiWlrBLky98QU10%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695825766_3301e24922_o.jpg%3Fitok%3DOgY59q3R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCLYKPEnJXFGOAiWlrBLky98QU10%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695825766_3301e24922_o.jpg%3Fitok%3DOgY59q3R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 34
+        },
+        {
+          "id": "3b50828b4b33",
+          "outrosIds": [
+            "6cbe86fcec8c"
+          ],
+          "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
+          "resumo": "Brasil e Estados Unidos decidem os juros nesta quarta-feira (9), e investidores podem negociar na B3 os cenários para cada reunião",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/derivativos/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-nesta-super-quarta/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T20:43:34.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
         },
         {
           "id": "58349b402a3a",
@@ -260,23 +293,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "056a35ad8e87",
-          "outrosIds": [],
-          "titulo": "Agenda de Dividendos: ISA Energia (ISAE4) e PetroReconcavo (RECV3) remuneram o investidor nesta semana",
-          "resumo": "Valores chegam a R$ 0,95 por ação; confira lista completa de pagadoras de dividendos",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:18:25.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         },
         {
           "id": "a6fa753ebbc0",
@@ -370,7 +386,7 @@
           "data": "2026-12-08T02:54:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "7acece637996",
@@ -498,7 +514,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 6,
+      "itens": 5,
       "erro": null
     },
     {
