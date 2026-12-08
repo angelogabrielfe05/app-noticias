@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T21:17:23.451Z",
+  "geradoEm": "2026-12-08T00:17:22.752Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -37,7 +37,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fatualizacao-de-regras-do-fust-e-sancionada-com-vetos%2Fescola_rural_020.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fatualizacao-de-regras-do-fust-e-sancionada-com-vetos%2Fescola_rural_020.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "e437ebefe5ce",
@@ -99,28 +99,48 @@
         {
           "id": "aae46737389c",
           "outrosIds": [
-            "d71e96d2b27b",
+            "834ad875b94d",
+            "9b9a23776896",
+            "f630f0de9cc4",
             "6e191d61d4a1",
             "8b91578b9c08",
-            "69483003cdc8",
-            "b0e8de51221f",
-            "c18f59899b3a"
+            "76e0c5f21836",
+            "795a8609fcf1"
           ],
           "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-          "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano está sendo anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
+          "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-07T19:40:00.000Z",
           "tambemEm": [
+            "Valor Investe",
+            "Money Times",
             "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 36
+        },
+        {
+          "id": "208fd526986c",
+          "outrosIds": [],
+          "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+          "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T20:36:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
         },
         {
           "id": "1ae4d5db7e7e",
@@ -172,25 +192,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fagronegocio-credito.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "e4a055461306",
-          "outrosIds": [
-            "548fa9372198"
-          ],
-          "titulo": "Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6%",
-          "resumo": "A projeção de Tarcísio é mais pessimista que a mediana das estimativas do mercado financeiro The post Tarcísio prevê crescimento do PIB perto de zero em 2027 e inflação de 5,5% a 6% appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T15:09:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2Fpint6649.jpg.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     },
@@ -236,7 +237,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
+        },
+        {
+          "id": "056a35ad8e87",
+          "outrosIds": [],
+          "titulo": "Agenda de Dividendos: ISA Energia (ISAE4) e PetroReconcavo (RECV3) remuneram o investidor nesta semana",
+          "resumo": "Valores chegam a R$ 0,95 por ação; confira lista completa de pagadoras de dividendos",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:18:25.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "7ac1ad564b80",
@@ -257,23 +275,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2021%2F07%2Fcorreios.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "056a35ad8e87",
-          "outrosIds": [],
-          "titulo": "Agenda de Dividendos: ISA Energia (ISAE4) e PetroReconcavo (RECV3) remuneram o investidor nesta semana",
-          "resumo": "Valores chegam a R$ 0,95 por ação; confira lista completa de pagadoras de dividendos",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/agenda-de-dividendos-isa-energia-isae4-e-petroreconcavo-recv3-remuneram-o-investidor-nesta-semana/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:18:25.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -301,9 +302,10 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "6e2d4eb30a5a",
+          "id": "3ab62f28cde6",
           "outrosIds": [
-            "2bed74bde3f9",
+            "0b2eb4fd6e35",
+            "e4bf6cf33afb",
             "e15dbdaae97d",
             "7f2ea1949b61",
             "c84e0436efe7",
@@ -313,14 +315,16 @@
             "a62682b23c91",
             "eecf86dd4d68"
           ],
-          "titulo": "CEO da Anthropic defende pausa global no desenvolvimento da IA se China aderir",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS1ZONnBBZkNlbGx1NWZQWlo5aTRPYm9SQThhUEtwX3BCQVVEN0ZHMEIzdV92UFlNaTc3bDNjTWZ1RXA2TkxWTG84QlF0SmZkeURyREZhZnJ0T01rc3RTTUlPYUxPRXYtVHc1QmxPZm9KS1BVY2I3cHRJYjhCTUR0NGFn0gGCAUFVX3lxTFBLVk42cEFmQ2VsbHU1ZlBaWjlpNE9ib1JBOGFQS3BfcEJBVUQ3RkcwQjN1X3ZQWU1pNzdsM2NNZnVFcDZOTFZMbzhCUXRKZmR5RHJERmFmcnRPTWtzdFNNSU9hTE9Fdi1UdzVCbE9mb0pLUFVjYjdwdEliOEJNRHQ0YWc?oc=5",
-          "fonte": "IT Forum",
+          "titulo": "CEO da Anthropic diz que EUA não devem frear IA se China continuar avançando",
+          "resumo": "Em publicação no X, Dario Amodei reconheceu que as chances de Pequim aderir a uma pausa global são “muito baixas”, mas defendeu que a possibilidade seja tentada O post CEO da Anthropic diz que EUA não devem frear IA se China continuar avançando apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/ceo-da-anthropic-diz-que-eua-nao-devem-frear-ia-se-china-continuar-avancando/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T17:46:17.000Z",
+          "data": "2026-12-07T23:41:39.000Z",
           "tambemEm": [
+            "UOL Economia",
+            "Estadão",
             "CNN Brasil",
             "Poder360",
             "InfoMoney",
@@ -328,7 +332,10 @@
             "Valor Econômico",
             "Folha de S.Paulo"
           ],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 30
         },
         {
@@ -349,7 +356,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
+        },
+        {
+          "id": "7acece637996",
+          "outrosIds": [],
+          "titulo": "Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA",
+          "resumo": "Grupo também inclui a startup Notion e pretende ampliar a compatibilidade entre agentes de inteligência artificial de diferentes plataformas O post Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-07T22:45:59.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fagentes-de-ia-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fagentes-de-ia-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "f0334ad085b6",
@@ -369,38 +393,18 @@
           "pontos": 23
         },
         {
-          "id": "6a6a293da5a2",
+          "id": "dca173a47b5d",
           "outrosIds": [],
-          "titulo": "Peraí, deixa eu perguntar pra IA.",
-          "resumo": "Eduardo Endo reflete sobre os limites da inteligência artificial e a importância de preservar o pensamento crítico, a autenticidade e as relações humanas em um mundo cada vez mais automatizado O post Peraí, deixa eu perguntar pra IA. apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/07/colunistas/perai-deixa-eu-perguntar-pra-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-07T16:24:54.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fia-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fia-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "00575a571c4a",
-          "outrosIds": [],
-          "titulo": "Apple pode criar uma App Store para agentes de IA",
-          "resumo": "Uma das propostas prevê instalar automaticamente o agente de IA junto com o app baixado pelo usuário. Apple pode criar uma App Store para agentes de IA",
-          "link": "https://tecnoblog.net/noticias/apple-pode-criar-uma-app-store-para-agentes-de-ia/",
+          "titulo": "Esta fonte para computador quer dificultar o trabalho da IA",
+          "resumo": "Sans AI troca caracteres por códigos ocultos sem alterar a aparência do texto para leitores humanos. Esta fonte para computador quer dificultar o trabalho da IA",
+          "link": "https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/",
           "fonte": "Tecnoblog",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T15:48:58.000Z",
+          "data": "2026-12-07T18:51:28.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F03%2FApple-Intelligence-no-Brasil-Foto-Thassius-Veloso-Tecnoblog.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F03%2FApple-Intelligence-no-Brasil-Foto-Thassius-Veloso-Tecnoblog.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "foto": null,
+          "pontos": 21
         }
       ]
     }
@@ -494,7 +498,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 6,
+      "itens": 7,
       "erro": null
     },
     {
@@ -606,7 +610,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 32,
       "erro": null
     }
   ]
