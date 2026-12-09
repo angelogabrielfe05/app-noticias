@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T03:17:36.191Z",
+  "geradoEm": "2026-12-09T05:42:32.543Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -25,6 +25,28 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 31
+        },
+        {
+          "id": "6c174a0f5c57",
+          "outrosIds": [
+            "a65d30b69e44",
+            "ae321b7df2b9"
+          ],
+          "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+          "resumo": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T01:09:00.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi1WEoLH4dUMCjmEi9yZCeIHTU5M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade-5_1.jpg%3Fitok%3Dkc_gXS8u&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi1WEoLH4dUMCjmEi9yZCeIHTU5M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade-5_1.jpg%3Fitok%3Dkc_gXS8u&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
         },
         {
           "id": "58f14b604842",
@@ -62,23 +84,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
-        },
-        {
-          "id": "2666aac109cb",
-          "outrosIds": [],
-          "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
-          "resumo": "Os padrões de segurança dos motoristas profissionais terão como parâmetro as especificações do fabricante do veículo que dirigem, homologadas pela autoridade competente, além das demais normas de segurança e saúde no trabalho. É o que estabelece o Projeto de Lei (PL) 1.134/2025, aprovado pelo Plenário do Senado em…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/padrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T21:26:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 28
         },
         {
@@ -107,70 +112,40 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8ae1acde58ca",
+          "id": "aae46737389c",
           "outrosIds": [
-            "1187c07549ec",
-            "7e25616a256a",
-            "cf6eacb04e60",
-            "072994f40494"
+            "ff652c236105",
+            "b897692f5bc9",
+            "69b3869d735b",
+            "c72e98a978dc",
+            "c1ce7c729ea3",
+            "d71e96d2b27b",
+            "9b9a23776896",
+            "f630f0de9cc4",
+            "6e191d61d4a1",
+            "8b91578b9c08",
+            "76e0c5f21836",
+            "69483003cdc8",
+            "b0e8de51221f",
+            "795a8609fcf1"
           ],
-          "titulo": "Deputados aprovam urgência para projeto do segundo pacote fiscal do governo",
-          "resumo": "Proposta deve ser votada em Plenário nesta quarta-feira (9)",
-          "link": "https://www.camara.leg.br/noticias/1327439-deputados-aprovam-urgencia-para-projeto-do-segundo-pacote-fiscal-do-governo",
-          "fonte": "Agência Câmara",
+          "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+          "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o líder do Governo na…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T22:55:00.000Z",
+          "data": "2026-12-07T19:40:00.000Z",
           "tambemEm": [
+            "Valor Investe",
             "InfoMoney",
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
-        },
-        {
-          "id": "e3bd5d5d6f93",
-          "outrosIds": [
-            "6f99380723c6",
-            "50d6c1f2c961"
-          ],
-          "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
-          "resumo": "As medidas da nova rodada do pacote fiscal são importantes para melhorar as contas públicas, mas não representam uma solução definitiva, disse nesta segunda-feira (7) o indicado a ministro da Fazenda, Luiz Carlos Trabuco. Escolhido pelo presidente Luiz Inácio Lula da Silva para assumir a pasta em 2027, o banqueiro…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:37:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fjo5sznKpCVt5L_YDRbnsCIQJc08%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6087.jpg%3Fitok%3DocH7wnBe&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fjo5sznKpCVt5L_YDRbnsCIQJc08%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F01%2F_int6087.jpg%3Fitok%3DocH7wnBe&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "208fd526986c",
-          "outrosIds": [
-            "bc581b6e4d7a"
-          ],
-          "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
-          "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:36:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
+          "pontos": 32
         },
         {
           "id": "1ae4d5db7e7e",
@@ -205,6 +180,40 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "40199862fb63",
+          "outrosIds": [],
+          "titulo": "Relator afirma que novo ajuste fiscal vai incluir corte de R$ 11 bi em emendas de bancada",
+          "resumo": "Mauro Benevides Filho afirma que PEC reduz limite de gastos dos Poderes, preserva benefícios sociais e prevê portal de transparência",
+          "link": "https://www.camara.leg.br/noticias/1327328-relator-afirma-que-novo-ajuste-fiscal-vai-incluir-corte-de-r-11-bi-em-emendas-de-bancada",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T20:38:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "3644be97748f",
+          "outrosIds": [],
+          "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+          "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a Cofins. A reunião será às 12h, segundo o presidente da CAE,…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T14:41:34.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         }
       ]
     },
@@ -212,34 +221,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "dfa942b9b203",
-          "outrosIds": [
-            "6048029a4651",
-            "e3dc98dacab9",
-            "af80ae6de802",
-            "4f26f926061e",
-            "8ba02343b856",
-            "5c078f505cc7"
-          ],
-          "titulo": "Ibovespa B3 cede 0,68%, com cautela antes da Super Quarta; dólar vai a R$ 5,72",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (8) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T21:52:51.000Z",
-          "tambemEm": [
-            "Money Times",
-            "Exame Invest",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 34
-        },
         {
           "id": "2ff1c24d6ac4",
           "outrosIds": [
@@ -286,7 +267,45 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
+        },
+        {
+          "id": "58349b402a3a",
+          "outrosIds": [],
+          "titulo": "Dividendos dos FIIs: confira os fundos que pagam na segunda semana de dezembro",
+          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-na-segunda-semana-de-dezembro/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T17:31:12.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "ee03ac5da813",
+          "outrosIds": [
+            "5efff75ed9e6"
+          ],
+          "titulo": "Presente de Natal? Fundo imobiliário prevê dividendos maiores após dar adeus à Casas Bahia (BHIA3); entenda o porquê",
+          "resumo": "FII fecha contrato com gigante da logística, negocia novas locações para galpão no Paraná e eleva a projeção de rendimentos para até R$ 0,70 por cota The post Presente de Natal? Fundo imobiliário prevê dividendos maiores após dar adeus à Casas Bahia (BHIA3); entenda o porquê appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/presente-de-natal-fundo-imobiliario-preve-dividendos-maiores-apos-dar-adeus-casas-bahia-bhia3-entenda-por-que-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-08T12:32:36.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "e680a497d332",
@@ -305,24 +324,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "2d4983e6af98",
-          "outrosIds": [],
-          "titulo": "Banco do Brasil (BBAS3): o ‘combo’ que fez ação virar foguete e liderar ganhos do Ibovespa",
-          "resumo": "As ações do Banco do Brasil (BBAS3) dispararam mais de 7% nesta terça-feira (8), figurando entre as maiores altas do Ibovespa. O movimento foi impulsionado por dois fatores que animaram os investidores: a possível sucessão no comando do banco e um projeto do governo que pode aliviar a carga tributária sobre perdas com…",
-          "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-08T21:19:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-hoje-recorde-2023-alta-rali-fim-de-ano-123-mil-pontos-ganhos-onde-investir-lancamento-foguetel-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-hoje-recorde-2023-alta-rali-fim-de-ano-123-mil-pontos-ganhos-onde-investir-lancamento-foguetel-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -352,7 +354,7 @@
             "UOL Economia"
           ],
           "foto": null,
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "54e0b8300b59",
