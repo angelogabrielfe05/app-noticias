@@ -1,5 +1,130 @@
 [
   {
+    "titulo": "CEO da Anthropic acolhe planos da Califórnia para regulamentar IA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUsxNnUwbG9SZnVkZVdFTFhPaFpFRWY4a2Y4MXdvOW9zb1VlUVZmcWtfcnpia3BiUFlwSXhYamYwRWc4ZHlRcjI4YVFVWWN4eVRmYXMzMEdkUC01R2NNWW13UkRNdDFfMURLOHoyUHRMZ24tLVN4a3Zrc3FDS3RZenJ6M21fYnRtTGdRREVtNGNqTTlDR0NpcW52eDNQQmlmdnRGaFdxTVdwak5Qal95cHM2c3BNOVVscFJBMDR3?oc=5",
+    "resumo": "",
+    "data": "2026-12-09T01:38:16.000Z",
+    "origem": "UOL",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "UOL",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Câmara aprova direito do consumidor ao cancelamento imediato de contratos com renovação automática",
+    "link": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
+    "resumo": "Projeto de lei segue para o Senado",
+    "data": "2026-12-09T01:34:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208192042982-768x473.jpg",
+    "fonteId": "camara-economia",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Câmara aprova regime de urgência para quatro propostas",
+    "link": "https://www.camara.leg.br/noticias/1327522-camara-aprova-regime-de-urgencia-para-quatro-propostas",
+    "resumo": "Os projetos com urgência podem ser votados diretamente no Plenário",
+    "data": "2026-12-09T01:28:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208191422895-768x473.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Câmara aprova política de adaptação climática e desenvolvimento sustentável para o Semiárido",
+    "link": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido",
+    "resumo": "Projeto será enviado ao Senado",
+    "data": "2026-12-09T01:21:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208214952060-768x473.jpg",
+    "fonteId": "camara-economia",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+    "resumo": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do…",
+    "data": "2026-12-09T01:09:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-politica",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Câmara aprova projeto de lei que cria a Política Nacional de Arborização Urbana",
+    "link": "https://www.camara.leg.br/noticias/1327499-camara-aprova-projeto-de-lei-que-cria-a-politica-nacional-de-arborizacao-urbana",
+    "resumo": "Proposta será enviada ao Senado",
+    "data": "2026-12-09T00:57:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208214935808-768x473.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Áudio: Senado aprova liberação de dinheiro para ações de proteção e defesa civil",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-liberacao-de-dinheiro-para-acoes-de-protecao-e-defesa-civil",
+    "resumo": "O Senado aprovou nesta terça-feira (8) a medida provisória que abriu crédito de R$ 300 milhões para ações de proteção e defesa civil em todo o país relacionadas a perdas ocasionadas por fortes chuvas e seca (MP 1.398/2026). Ouça o áudio.",
+    "data": "2026-12-09T00:44:16.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Aprovação de projeto sobre rede de dados vai ampliar qualidade do atendimento no SUS, diz Motta",
+    "link": "https://www.camara.leg.br/noticias/1327488-aprovacao-de-projeto-sobre-rede-de-dados-vai-ampliar-qualidade-do-atendimento-no-sus-diz-motta",
+    "resumo": "Proposta passou pelo Plenário da Câmara e seguirá para o Senado",
+    "data": "2026-12-09T00:38:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208193108525-768x473.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Regras contra falsificação de alimentos, bebidas e cigarros retornam à Câmara",
+    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara",
+    "resumo": "O Plenário do Senado aprovou nesta terça-feira (8) o projeto de lei que torna mais severas as regras e as punições contra a falsificação e a adulteração de alimentos, bebidas, suplementos alimentares e cigarros. O texto aprovado, em votação simbólica, foi o substitutivo do relator, senador Humberto Costa (PT-PE), ao…",
+    "data": "2026-12-09T00:37:49.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Áudio: CMA fará debate sobre projeto que torna incêndio florestal crime hediondo",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cma-fara-debate-sobre-projeto-que-torna-incendio-florestal-crime-hediondo",
+    "resumo": "Um pedido de vista adiou a votação, na Comissão de Meio Ambiente do Senado (CMA), do projeto de lei que classifica o incêndio em lavoura, pastagem, mata ou floresta como crime hediondo. A comissão deverá promover uma audiência pública para discutir o projeto (PL 3.517/2024). Ouça o áudio.",
+    "data": "2026-12-09T00:25:20.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Senado aprova aumento de penas para uso de celulares em presídios",
+    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios",
+    "resumo": "O Senado aprovou nesta terça-feira (8) um projeto de lei que aumenta as penas para a entrada e o uso irregular de celulares em presídios. O texto também prevê medidas para dificultar a comunicação de presos com pessoas fora das unidades prisionais, como o bloqueio de sinais de telefonia. O PL 2.905/2022, que segue…",
+    "data": "2026-12-09T00:21:10.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Nova atualização de GTA 6 corrige travamentos de progresso e falhas no autosave",
+    "link": "https://canaltech.com.br/games/nova-atualizacao-de-gta-6-corrige-travamentos-de-progresso-e-falhas-no-autosave/",
+    "resumo": "Nova atualização de GTA 6 corrige travamentos de progresso e falhas no autosave A Rockstar Games lan&ccedil;ou, nesta ter&ccedil;a-feira (8), uma atualiza&ccedil;&atilde;o que corrige diversos erros e bugs em GTA 6. O alvo da produtora, desta vez , foram falhas que atrapalhavam a progress&atilde;o do jogo , seja em…",
+    "data": "2026-12-09T00:21:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/1ZUWmu3t56l7ugHmz4nvShP4ss0=/1200x675/smart/filters:format(webp):quality(85)/678a0446-b9d1-4f4e-a8ff-62f4f51b6c80.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8)",
     "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1367-sorteado-nesta-terca-8/",
     "resumo": "O prêmio estimado para este concurso era de R$ 100 mil The post Dia de Sorte: confira o resultado do concurso 1367 sorteado nesta terça (8) appeared first on InfoMoney .",
@@ -35,7 +160,7 @@
     "link": "https://www.camara.leg.br/noticias/1327478-camara-aprova-assistencia-integral-pelo-sus-as-vitimas-de-queimaduras",
     "resumo": "Projeto seguirá para sanção presidencial",
     "data": "2026-12-09T00:09:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208191422895-768x473.jpg",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261208214932638-768x473.jpg",
     "fonteId": "camara",
     "fonte": "Agência Câmara",
     "categoria": "oficial"
@@ -163,6 +288,16 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "Com 3 mil brigadistas, ação contra o fogo no Pará é a maior já feita no País, diz ministro",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-dobra-efetivo-federal-e-amplia-operacao-integrada-de-combate-aos-incendios-no-para-1",
+    "resumo": "Em agenda em Santarém, ministro João Paulo Capobianco, do Meio Ambiente, destaca que a soma de esforços entre estado, município, União e voluntários mobiliza o maior efetivo em operação do tipo",
+    "data": "2026-12-08T23:18:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
     "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
     "resumo": "Rodrigo Sgavioli, da XP, e Marina Valentini, estrategista de mercados globais da J.P. Morgan Asset Management, discutem alocação em um mundo de juros altos The post “Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney appeared first on InfoMoney .",
@@ -210,6 +345,16 @@
     "data": "2026-12-08T22:55:00.000Z",
     "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/plenario-sessao-deliberativa-7188-421x261.jpg",
     "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Deputados aprovam urgência para projeto do segundo pacote fiscal do governo",
+    "link": "https://www.camara.leg.br/noticias/1327439-deputados-aprovam-urgencia-para-projeto-do-segundo-pacote-fiscal-do-governo",
+    "resumo": "Proposta deve ser votada em Plenário nesta quarta-feira (9)",
+    "data": "2026-12-08T22:55:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/plenario-sessao-deliberativa-7188-421x261.jpg",
+    "fonteId": "camara-economia",
     "fonte": "Agência Câmara",
     "categoria": "oficial"
   },
@@ -10113,56 +10258,5 @@
     "fonteId": "ibge-google",
     "fonte": "IBGE",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "SÍNTESE DE INDICADORES SOCIAIS Uma análise das condições de vida da população brasileira",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcE45LU9mWk9WTnp6R01rdlI5bGcyRUZUX0w0OEZDRGN1TjA5V05sMnVRY05qV21YR2ZYN0JkdVVOdFNFeTZpMU1aRFJTTGsxVlpEU3NuSldpcFNTNkNwSWpGM3kzWVpyeHdvWnlOMmdfOGxhZk83VnhfTmVhUS1acUQteXZBV2psRDROU0FzNXpsbkx3XzhNTUl4SVpDcE9UZVUxd21R?oc=5",
-    "resumo": "",
-    "data": "2026-12-05T01:22:25.000Z",
-    "origem": "Agência de Notícias - IBGE",
-    "imagemFeed": null,
-    "fonteId": "ibge-google",
-    "fonte": "IBGE",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4)",
-    "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 1,7 milhão. The post Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4) appeared first on InfoMoney .",
-    "data": "2026-12-05T00:45:45.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "RD Saúde (RADL3) aprova R$ 165,8 mi em proventos",
-    "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos/",
-    "resumo": "Terão direito ao provento os investidores com posição acionária em 09 de dezembro de 2026 The post RD Saúde (RADL3) aprova R$ 165,8 mi em proventos appeared first on InfoMoney .",
-    "data": "2026-12-05T00:29:45.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/11/RAIADROGASILVE.png?fit=300%2C187&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lotomania: confira o resultado do concurso 3007 sorteado nesta sexta-feira (4)",
-    "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3007-sorteado-nesta-sexta-feira-4/",
-    "resumo": "Veja as 20 dezenas sorteadas no concurso 3007 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3007 sorteado nesta sexta-feira (4) appeared first on InfoMoney .",
-    "data": "2026-12-05T00:22:36.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/images.png?fit=300%2C170&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4)",
-    "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3846-confira-o-resultado-sorteado-nesta-sexta-feira-4/",
-    "resumo": "O prêmio estimado para este concurso era de R$ 5 milhões The post Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4) appeared first on InfoMoney .",
-    "data": "2026-12-05T00:19:07.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-5.webp?fit=300%2C225&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
   }
 ]

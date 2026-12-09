@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T00:17:22.695Z",
+  "geradoEm": "2026-12-09T03:17:36.191Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -24,7 +24,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "58f14b604842",
@@ -82,26 +82,23 @@
           "pontos": 28
         },
         {
-          "id": "c7fc57281540",
+          "id": "5adfc331a1d5",
           "outrosIds": [
-            "c357b6a4951f",
-            "73e401f14dfc"
+            "0f536f46d84b"
           ],
-          "titulo": "Nova lei estabelece regras de segurança para implantes cirúrgicos",
-          "resumo": "Nova lei proíbe o uso de materiais tóxicos, alergênicos ou sem comprovação de biocompatibilidade",
-          "link": "https://www.camara.leg.br/noticias/1326584-nova-lei-estabelece-regras-de-seguranca-para-implantes-cirurgicos",
+          "titulo": "Câmara aprova projeto de lei que cria a Política Nacional de Arborização Urbana",
+          "resumo": "Proposta será enviada ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1327499-camara-aprova-projeto-de-lei-que-cria-a-politica-nacional-de-arborizacao-urbana",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T19:21:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "data": "2026-12-09T00:57:00.000Z",
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 27
         }
       ]
     },
@@ -110,25 +107,29 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "cf6eacb04e60",
+          "id": "8ae1acde58ca",
           "outrosIds": [
-            "7e25616a256a"
+            "1187c07549ec",
+            "7e25616a256a",
+            "cf6eacb04e60",
+            "072994f40494"
           ],
-          "titulo": "Motta diz que novo pacote fiscal terá prioridade na Câmara e pode ser votado nesta quarta-feira",
-          "resumo": "Presidente da Câmara anunciou relatores do projeto e da PEC do ajuste e disse que o Congresso está disposto a discutir cortes nas emendas",
-          "link": "https://www.camara.leg.br/noticias/1327276-motta-diz-que-novo-pacote-fiscal-tera-prioridade-na-camara-e-pode-ser-votado-nesta-quarta-feira",
+          "titulo": "Deputados aprovam urgência para projeto do segundo pacote fiscal do governo",
+          "resumo": "Proposta deve ser votada em Plenário nesta quarta-feira (9)",
+          "link": "https://www.camara.leg.br/noticias/1327439-deputados-aprovam-urgencia-para-projeto-do-segundo-pacote-fiscal-do-governo",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T19:05:00.000Z",
+          "data": "2026-12-08T22:55:00.000Z",
           "tambemEm": [
+            "InfoMoney",
             "Money Times"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 30
         },
         {
           "id": "e3bd5d5d6f93",
@@ -153,40 +154,6 @@
           "pontos": 28
         },
         {
-          "id": "40199862fb63",
-          "outrosIds": [],
-          "titulo": "Relator afirma que novo ajuste fiscal vai incluir corte de R$ 11 bi em emendas de bancada",
-          "resumo": "Mauro Benevides Filho afirma que PEC reduz limite de gastos dos Poderes, preserva benefícios sociais e prevê portal de transparência",
-          "link": "https://www.camara.leg.br/noticias/1327328-relator-afirma-que-novo-ajuste-fiscal-vai-incluir-corte-de-r-11-bi-em-emendas-de-bancada",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T20:38:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "3644be97748f",
-          "outrosIds": [],
-          "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
-          "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a Cofins. A reunião será às 12h, segundo o presidente da CAE,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T14:41:34.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "208fd526986c",
           "outrosIds": [
             "bc581b6e4d7a"
@@ -204,6 +171,40 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "1ae4d5db7e7e",
+          "outrosIds": [],
+          "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+          "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T19:15:33.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "9481d043bb64",
+          "outrosIds": [],
+          "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
+          "resumo": "O mercado financeiro manteve praticamente inalteradas as projeções para os principais indicadores econômicos em 2026. Segundo o Boletim Focus divulgado nesta segunda-feira (7) pelo Banco Central, as estimativas para crescimento econômico, taxa básica de juros e câmbio permaneceram estáveis, assim como a previsão para…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-07T13:08:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5ACOjU0BmGT_Z-dyrOe8MeNxubI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210412_0.jpg%3Fitok%3DpEt_terf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         }
       ]
     },
@@ -211,31 +212,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "2ff1c24d6ac4",
-          "outrosIds": [
-            "c46a7a3d78af",
-            "2eec36bf2cd5",
-            "09a032777d8f"
-          ],
-          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
-          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T13:54:29.000Z",
-          "tambemEm": [
-            "Agência Brasil",
-            "Money Times",
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 35
-        },
         {
           "id": "dfa942b9b203",
           "outrosIds": [
@@ -265,6 +241,31 @@
           "pontos": 34
         },
         {
+          "id": "2ff1c24d6ac4",
+          "outrosIds": [
+            "c46a7a3d78af",
+            "2eec36bf2cd5",
+            "09a032777d8f"
+          ],
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
+          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T13:54:29.000Z",
+          "tambemEm": [
+            "Agência Brasil",
+            "Money Times",
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 34
+        },
+        {
           "id": "d7e982e154e8",
           "outrosIds": [
             "1f89c94d7cc6",
@@ -288,27 +289,6 @@
           "pontos": 28
         },
         {
-          "id": "ee03ac5da813",
-          "outrosIds": [
-            "5efff75ed9e6"
-          ],
-          "titulo": "Presente de Natal? Fundo imobiliário prevê dividendos maiores após dar adeus à Casas Bahia (BHIA3); entenda o porquê",
-          "resumo": "FII fecha contrato com gigante da logística, negocia novas locações para galpão no Paraná e eleva a projeção de rendimentos para até R$ 0,70 por cota The post Presente de Natal? Fundo imobiliário prevê dividendos maiores após dar adeus à Casas Bahia (BHIA3); entenda o porquê appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/presente-de-natal-fundo-imobiliario-preve-dividendos-maiores-apos-dar-adeus-casas-bahia-bhia3-entenda-por-que-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-08T12:32:36.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F03%2FNovo-Projeto-3-e1693600030994.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "e680a497d332",
           "outrosIds": [
             "d04459f79176"
@@ -324,6 +304,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "2d4983e6af98",
+          "outrosIds": [],
+          "titulo": "Banco do Brasil (BBAS3): o ‘combo’ que fez ação virar foguete e liderar ganhos do Ibovespa",
+          "resumo": "As ações do Banco do Brasil (BBAS3) dispararam mais de 7% nesta terça-feira (8), figurando entre as maiores altas do Ibovespa. O movimento foi impulsionado por dois fatores que animaram os investidores: a possível sucessão no comando do banco e um projeto do governo que pode aliviar a carga tributária sobre perdas com…",
+          "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-08T21:19:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-hoje-recorde-2023-alta-rali-fim-de-ano-123-mil-pontos-ganhos-onde-investir-lancamento-foguetel-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-hoje-recorde-2023-alta-rali-fim-de-ano-123-mil-pontos-ganhos-onde-investir-lancamento-foguetel-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -429,7 +426,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fh_M5gp3mJqnzzMuZjeWZkGMxOTA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fd0423c97-52b8-4690-b81a-2786671f910f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fh_M5gp3mJqnzzMuZjeWZkGMxOTA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fd0423c97-52b8-4690-b81a-2786671f910f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "da49aa375ec0",
@@ -446,7 +443,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-10T051004Z_1117082650_RC2SKOAII2S3_RTRMADP_3_NVIDIA-PROBE.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-10T051004Z_1117082650_RC2SKOAII2S3_RTRMADP_3_NVIDIA-PROBE.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
