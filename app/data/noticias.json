@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T21:17:32.333Z",
+  "geradoEm": "2026-12-09T00:17:22.695Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -27,6 +27,27 @@
           "pontos": 32
         },
         {
+          "id": "58f14b604842",
+          "outrosIds": [
+            "8e34b61d374a"
+          ],
+          "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+          "resumo": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quase quatro horas de debates, ao final da…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T23:57:00.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "0c102f979657",
           "outrosIds": [],
           "titulo": "Lula sanciona lei de renegociação de dívidas rurais com três vetos",
@@ -41,7 +62,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
+        },
+        {
+          "id": "2666aac109cb",
+          "outrosIds": [],
+          "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
+          "resumo": "Os padrões de segurança dos motoristas profissionais terão como parâmetro as especificações do fabricante do veículo que dirigem, homologadas pela autoridade competente, além das demais normas de segurança e saúde no trabalho. É o que estabelece o Projeto de Lei (PL) 1.134/2025, aprovado pelo Plenário do Senado em…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/padrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T21:26:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "c7fc57281540",
@@ -64,40 +102,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
-        },
-        {
-          "id": "aa45c712e16b",
-          "outrosIds": [],
-          "titulo": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar",
-          "resumo": "O governo federal terá R$ 924,9 milhões para formar estoques públicos de alimentos e distribuir comida a famílias em situação de insegurança alimentar, como forma de enfrentar os efeitos do fenômeno climático El Niño em 2026 e 2027. A Lei 15.568, de 2026, foi promulgada pelo presidente do Senado e do Congresso…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/nova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:34:59.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fnova-lei-libera-r-924-9-milhoes-para-abastecimento-e-seguranca-alimentar%2F20261202_03952cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "e437ebefe5ce",
-          "outrosIds": [],
-          "titulo": "Governo Federal regulamenta Lei Geral do Turismo para maior segurança jurídica",
-          "resumo": "Publicado nesta segunda-feira (07/12), o Decreto nº 13.197 detalha etapas do Cadastur e estabelece referências para a segmentação turística, trazendo mais clareza e transparência para o setor",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:53:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fgoverno-federal-regulamenta-lei-geral-do-turismo-e-fortalece-a-seguranca-juridica-do-setor-1%2F%40%40download%2Fimage%2Flei_turismo.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -183,19 +187,21 @@
           "pontos": 26
         },
         {
-          "id": "e9313651e5fe",
-          "outrosIds": [],
-          "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
-          "resumo": "O governo federal pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento voltado a projetos estruturantes. A outra metade será usada para melhorar o resultado primário e contribuir para a estabilização da dívida pública. A proposta faz parte do novo pacote fiscal…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
-          "fonte": "Agência Brasil",
+          "id": "208fd526986c",
+          "outrosIds": [
+            "bc581b6e4d7a"
+          ],
+          "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+          "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T22:30:00.000Z",
+          "data": "2026-12-07T20:36:40.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FYGZ2n1ueTfwP7sNadG63slfP9n0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F07%2F55695996654_725f42fce6_o.jpg%3Fitok%3DhKCrxYfS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         }
@@ -231,32 +237,55 @@
           "pontos": 35
         },
         {
-          "id": "e3dc98dacab9",
+          "id": "dfa942b9b203",
           "outrosIds": [
             "6048029a4651",
-            "362bd9f82891",
+            "e3dc98dacab9",
             "af80ae6de802",
             "4f26f926061e",
             "8ba02343b856",
             "5c078f505cc7"
           ],
-          "titulo": "Ibovespa B3 recua 0,83%, após anúncio do pacote fiscal; dólar cai a R$ 5,69",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (7) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569/",
+          "titulo": "Ibovespa B3 cede 0,68%, com cautela antes da Super Quarta; dólar vai a R$ 5,72",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (8) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T21:53:47.000Z",
+          "data": "2026-12-08T21:52:51.000Z",
           "tambemEm": [
             "Money Times",
             "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F07185225%2Fibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F07185225%2Fibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 34
+        },
+        {
+          "id": "d7e982e154e8",
+          "outrosIds": [
+            "1f89c94d7cc6",
+            "69a39308942c"
+          ],
+          "titulo": "Bolsa está barata, mas este fator pode impedir o Ibovespa de superar os 240 mil pontos em 2027",
+          "resumo": "O BB Investimentos projeta o índice abaixo dos 200 mil pontos nos próximos 12 meses; banco seleciona 11 ações para ter na carteira e se proteger The post Bolsa está barata, mas este fator pode impedir o Ibovespa de superar os 240 mil pontos em 2027 appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bolsa-esta-barata-mas-tem-um-problema-no-caminho-o-que-pode-impedir-o-ibovespa-de-bater-novos-recordes-em-2027-lils/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-08T21:30:00.000Z",
+          "tambemEm": [
+            "Money Times",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "ee03ac5da813",
@@ -280,42 +309,23 @@
           "pontos": 25
         },
         {
-          "id": "1f89c94d7cc6",
+          "id": "e680a497d332",
           "outrosIds": [
-            "69a39308942c"
+            "d04459f79176"
           ],
-          "titulo": "Bolsa descontada, juros nas alturas: BB-BI vê Ibovespa abaixo dos 200 mil pontos em 2027",
-          "resumo": "A Bolsa não está cara, são os juros que estão “fora do lugar”. Pelo menos essa é a avaliação do BB Investimentos, que projeta uma valorização de 17% do Ibovespa (IBOV) nos próximos 12 meses frente ao níveis atuais – mas sem novos recordes. Para a equipe de analistas liderados por Victor Penna e Wesley […]",
-          "link": "https://www.moneytimes.com.br/bolsa-descontada-juros-nas-alturas-bb-bi-ve-ibovespa-abaixo-dos-200-mil-pontos-em-2027-lils/",
+          "titulo": "Banrisul (BRSR6) pagará JCP; veja valor por ação e quem tem direito",
+          "resumo": "O Banrisul (BRSR6) pagará R$ 70 milhões em juros sobre capital próprio (JCP) referentes ao quarto trimestre de 2026. Segundo comunicado divulgado nesta terça-feira (8), o valor bruto será de R$ 0,17115983 por ação, tanto para os papéis ordinários (ON) quanto para as preferenciais classes A (PNA) e B (PNB). Terão…",
+          "link": "https://www.moneytimes.com.br/banrisul-brsr6-pagara-jcp-veja-valor-por-acao-e-quem-tem-direito/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T19:02:57.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Facoes-bolsa-grafico-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Facoes-bolsa-grafico-1-1-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "9887a7beb623",
-          "outrosIds": [],
-          "titulo": "Aumento da CSLL e dividendos: quem perde mais entre Itaú, Bradesco, BB e Santander?",
-          "resumo": "A proposta do governo de elevar a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25% acendeu um sinal de alerta para quem investe nas ações do setor. Com a mudança, a soma da alíquota padrão de imposto de renda e da CSLL sobre o lucro tributável sobe de 45% para 50%. A estimativa…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2026/12/08/aumento-da-csll-e-dividendos-quem-perde-mais-entre-itau-bradesco-bb-e-santander.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-08T15:34:29.000Z",
+          "data": "2026-12-08T21:31:54.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FZoCIDtDmuM9PBcncb5CYNhuH5WI%3D%2F743x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2Fz%2Fa%2FAbK6PATj2i0KOpf6HysA%2Fgettyimages-847334914.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FZoCIDtDmuM9PBcncb5CYNhuH5WI%3D%2F743x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2Fz%2Fa%2FAbK6PATj2i0KOpf6HysA%2Fgettyimages-847334914.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F12%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         }
       ]
     },
@@ -324,26 +334,48 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "75bd8419b913",
+          "id": "23b617e8b35b",
           "outrosIds": [
+            "75bd8419b913",
             "b3693744b43c",
             "54acae551862",
             "c773172f7c9e"
           ],
-          "titulo": "Anthropic proíbe uso do Claude para criar novas formas de quebrar criptografia",
+          "titulo": "Anthropic bloqueia uso de seus modelos de IA para buscar novas vulnerabilidades na criptografia",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTV95aHdDbFZCUlMzUlI0ODhXWTI5OXh4X2JHZ2lneHAtZ1NSZm1TNlNES1VVOGNxWGQ4NW56Y0ZGLWZQcVZEWklHeFA4eElpbGZkYUROYUFUaVkxVkJjVUZyeTRnV2N3TUlIZG13aW4zUXNndmZFSUVSN25PeXJIVDhBLXc2akluX3pMYnZWYzdCNVlvQVJCX2VRMUdGeEJ0V3dTS3FiQk00QVBVbERCb0NLa1R0dEJ3WjJUUUV3?oc=5",
-          "fonte": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNalhiUjRHWC02dXlzazMzbms3MWFsMUZOdkd3RnVpWUFsT2hwMTZCWm5FQzFSczNUbmd2WTVnMzRZRGtaX0RQRFlLcHdtbmtNNDRuSm02a0w0UVhQVkxVRm40c213LUtPMGdEOER1U2ZvNWRya1RVZjRLSU1fMlg0Vjh2N0VnMFBKUmZ5TzVrT3dibHVZUUdldDF2NjhhRXREZUp0Rm5PdzY2aDVEbVYtTmdfRlgtbXJFMW9lWlhRRUJyYm5xRGw0Qy1hZi1CanpRRE5xR0pFR01CSWRvN3QxR0ExMVdUeWRuZDVxcUlna2NtcF9SSGJMMdIBhwJBVV95cUxNRFFtSzNMYkkzS3BFcWZBd0lLUHpfZThDLTJSbFZFNHVZQjA0YWZVNW11OEFIMXU4QnpxT1N3ZllWVnBSTTViLVI4SnlsRjkwSmY4S0h3TGdnSHloUkxsU3Zad0FrZWRYQmNHby02em9mOU50cENITjcxUnpjREJSN2t5cGdIOWR5ME1hSVJVLVFNZUNUakp4NkhFUHJLS2ZBam1iNXNCUS0xVjRDbnNKQ2NDcS0xWGgtZXBwUklUNERwSFRINHN5LVhWRUhVUkU0U2Y1RzZDWDFkeDdNamdmT2JFVGtEMmhqZDhXOU5BV29GMjZkU09TeUUyN0lRNE5FZ24yT0FxNA?oc=5",
+          "fonte": "O GLOBO",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T20:03:45.000Z",
+          "data": "2026-12-08T22:12:55.000Z",
           "tambemEm": [
+            "Exame",
             "Valor Econômico",
             "UOL",
             "UOL Economia"
           ],
           "foto": null,
           "pontos": 30
+        },
+        {
+          "id": "54e0b8300b59",
+          "outrosIds": [
+            "783d18e39d24",
+            "4450274e2b00"
+          ],
+          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T11:20:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "3ab62f28cde6",
@@ -380,27 +412,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "54e0b8300b59",
-          "outrosIds": [
-            "783d18e39d24",
-            "4450274e2b00"
-          ],
-          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
-          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
-          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T11:20:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "2792d5f21a52",
@@ -528,7 +540,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 13,
+      "itens": 14,
       "erro": null
     },
     {
