@@ -1,26 +1,52 @@
 {
-  "geradoEm": "2026-12-09T18:17:24.894Z",
+  "geradoEm": "2026-12-09T20:54:05.201Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "9de091de72c1",
-          "outrosIds": [],
-          "titulo": "Lei que atualiza regras do Fust é sancionada com vetos",
-          "resumo": "Fundo de Universalização dos Serviços de Telecomunicações deverá estabelecer indicadores de qualidade, desempenho e disponibilidade da conexão à internet",
-          "link": "https://www.camara.leg.br/noticias/1326604-lei-que-atualiza-regras-do-fust-e-sancionada-com-vetos",
+          "id": "89904b552db0",
+          "outrosIds": [
+            "9de091de72c1",
+            "0c102f979657"
+          ],
+          "titulo": "Lei de renegociação de dívidas rurais é sancionada com vetos",
+          "resumo": "Os vetos serão analisados pelo Congresso Nacional",
+          "link": "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T21:00:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-09T20:07:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 32
+        },
+        {
+          "id": "4073f5bd2d90",
+          "outrosIds": [
+            "34f9c0df41d1"
+          ],
+          "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+          "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (9), em decisão terminativa, o projeto de lei que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio . Agora o texto será analisado pela Câmara dos Deputados, salvo se houver recurso para votação no Plenário. O…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T20:13:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
         },
         {
           "id": "684278094f53",
@@ -62,27 +88,6 @@
           "pontos": 27
         },
         {
-          "id": "58f14b604842",
-          "outrosIds": [
-            "8e34b61d374a"
-          ],
-          "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
-          "resumo": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quase quatro horas de debates, ao final da…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T23:57:00.000Z",
-          "tambemEm": [
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
           "id": "2666aac109cb",
           "outrosIds": [],
           "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
@@ -105,6 +110,32 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "11d02250261b",
+          "outrosIds": [
+            "830c5d1cced9",
+            "37809682b660",
+            "c72e98a978dc",
+            "c1ce7c729ea3",
+            "d71e96d2b27b"
+          ],
+          "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+          "resumo": "O ministro da Secretaria Geral da Presidência da República, Guilherme Boulos, defendeu nesta quarta-feira (9) o pacote de ajuste fiscal apresentado pelo governo federal. Segundo ele, os pisos de saúde e educação, garantidos pela Constituição, e programas sociais são pontos inegociáveis. Notícias relacionadas: Trabuco…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T13:45:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2xmxStGDsG3DhnNo476wsl8WyRE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2F_mg_1134.jpg%3Fitok%3Dk10I9-Wh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2xmxStGDsG3DhnNo476wsl8WyRE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2F_mg_1134.jpg%3Fitok%3Dk10I9-Wh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 33
+        },
         {
           "id": "95720613372c",
           "outrosIds": [
@@ -129,62 +160,19 @@
           "pontos": 33
         },
         {
-          "id": "a685343650d1",
-          "outrosIds": [
-            "f5f17b938cad",
-            "27d91ac4a90d",
-            "834ad875b94d"
-          ],
-          "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
-          "resumo": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos , no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pelas tensões no Oriente Médio e pela…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T23:29:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F6x3f_psoPRtJ1JY345405EfKGlY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F30%2F2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg%3Fitok%3DJ0qTToum&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
-        {
-          "id": "208fd526986c",
-          "outrosIds": [
-            "bc581b6e4d7a"
-          ],
-          "titulo": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
-          "resumo": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de novas vinculações de receitas e a redução de gastos com…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+          "id": "bc581b6e4d7a",
+          "outrosIds": [],
+          "titulo": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi",
+          "resumo": "O senador Jaques Wagner (PT-BA) apresentou nesta terça-feira (8) a proposta de emenda à Constituição com as medidas de ajuste fiscal anunciadas pela equipe econômica do governo na segunda-feira (7). A proposta (PEC 26/2026) é assinada por outros 26 parlamentares. O texto prevê a adoção de medidas de contenção de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-07T20:36:40.000Z",
+          "data": "2026-12-08T22:26:36.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F07%2Fsenado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal%2Ffachada_senado_20190118_00095pf.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "1ae4d5db7e7e",
-          "outrosIds": [],
-          "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-          "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T19:15:33.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Fnota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria%2Fnota-fiscal2-de-servico-eletronica-site.jpg%2F%40%40images%2F7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -203,7 +191,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Forcamento-agro-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Forcamento-agro-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
+        },
+        {
+          "id": "3644be97748f",
+          "outrosIds": [],
+          "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+          "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a Cofins. A reunião será às 12h, segundo o presidente da CAE,…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T14:41:34.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         }
       ]
     },
@@ -212,53 +217,54 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "2ff1c24d6ac4",
+          "id": "cd84f69cd3c4",
           "outrosIds": [
-            "c46a7a3d78af",
-            "2eec36bf2cd5",
-            "09a032777d8f"
+            "f3155a3016c1",
+            "2059c5be47f8",
+            "95e26672e24e",
+            "aed3f54807eb",
+            "617f47732f69"
           ],
-          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
-          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T13:54:29.000Z",
+          "titulo": "Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira",
+          "resumo": "A decisão desta quarta-feira (9) veio acompanhada de projeções apontam inflação maior e crescimento mais forte em 2027; reação inicial do mercado é negativa The post Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira appeared first…",
+          "link": "https://www.seudinheiro.com/2026/internacional/fed-contraria-trump-de-novo-e-sobe-juros-em-025-pp-entenda-o-que-acontece-com-a-bolsa-o-dolar-a-renda-fixa-brasileira-ccgg/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T19:04:01.000Z",
           "tambemEm": [
-            "Agência Brasil",
+            "InfoMoney",
             "Money Times",
-            "Seu Dinheiro"
+            "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
-        {
-          "id": "3b50828b4b33",
-          "outrosIds": [
-            "20171332d114",
-            "32dbe025a25c",
-            "6cbe86fcec8c"
-          ],
-          "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
-          "resumo": "Brasil e Estados Unidos decidem os juros nesta quarta-feira (9), e investidores podem negociar na B3 os cenários para cada reunião",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/derivativos/opcoes-de-copom-da-b3-indicam-97-de-chance-de-manutencao-da-selic-nesta-super-quarta/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-07T20:43:34.000Z",
-          "tambemEm": [
-            "Money Times",
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F07%2F26155246%2Fbanco-central-1024x675.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
+        },
+        {
+          "id": "dfa942b9b203",
+          "outrosIds": [
+            "6048029a4651",
+            "e3dc98dacab9",
+            "af80ae6de802"
+          ],
+          "titulo": "Ibovespa B3 cede 0,68%, com cautela antes da Super Quarta; dólar vai a R$ 5,72",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (8) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T21:52:51.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "a78850532dea",
@@ -282,6 +288,23 @@
           "pontos": 26
         },
         {
+          "id": "64f44e5a5f9d",
+          "outrosIds": [],
+          "titulo": "Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5%",
+          "resumo": "Após o Investor Day, grandes bancos revisaram projeções para cima e destacaram a melhora operacional e a perspectiva de dividendos e recompra de ações The post Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5% appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/vibra-vbbr3-tem-dia-de-estrela-no-ibovespa-e-entra-no-radar-dos-dividendos-acao-sobe-ate-5-lils/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T19:00:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "36655c773869",
           "outrosIds": [
             "1b5a9e900bac"
@@ -298,23 +321,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "d9c1d8f2d978",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário anuncia oferta de cotas para captar até R$ 400 milhões; IFIX aprofunda perdas em dezembro",
-          "resumo": "O fundo imobiliário Capitânia Logística (CPLG11) aprovou sua sétima emissão de cotas, com o objetivo de captar até R$ 400 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, a oferta será destinada exclusivamente a investidores profissionais, que possuem mais de R$ 10 milhões aplicados, mas…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-anuncia-oferta-de-cotas-para-captar-ate-r-400-milhoes-ifix-aprofunda-perdas-em-dezembro-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T11:36:10.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 23
         }
       ]
@@ -324,22 +330,28 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "6de878ec90a9",
+          "id": "d014723e2963",
           "outrosIds": [
+            "6de878ec90a9",
+            "55377bda0023",
             "9ab88f7cea12",
             "49c6942e2aa3",
+            "520c2a22817a",
             "c506e3871703"
           ],
-          "titulo": "Claude Ajudou a Identificar Candidato a Planeta Anão, Afirma Anthropic",
+          "titulo": "Como pesquisador usou o Claude, da Anthropic, para encontrar um novo candidato a planeta anão",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazVnTUc0Qjd1YU1USE5wbC03Ylhua292T290NjVBZVRCZVI0UVpVVVgyWkZPeEtlVDJEMzJybGx2akV6ZlI0WkUzVE5mRTdhcF8zM0lxRzdVRjNRUzV2T0RGd3BpUEhxUC1aZ05Qc3lxQjlVS2JRcHh4U3doZlhoTWd3dXhkR2Jzcmhkc3VxRlJmWFg2WGhQdHEwbzZvYXpsVnU5QncxUXZ2SXJFSnBsemln?oc=5",
-          "fonte": "Forbes Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1VuNHNMSHVzYU1FWmVQcFJ0VGJRVE5ZRjZjQzZaLWpiRHhEd014WDM3blBLVG42eXNSWHlqRTRuUHlPRHVnRXhLSGFuMXRTTDljMW5kZndyWVkzc2pJNHVncFhncXFFeFdLNzhoa3Y0M1p6NVIyNDYxMXdOZ3JwaWVBcDZzVmtDbnA3SGpDY2NCd1NocG1OSmZNZXM0cURWck9fQ3NTOWRadUtMTDE0dlJvaW9JSkVrNG1GUkxmZmNiUTBoRzZsTA?oc=5",
+          "fonte": "VEJA",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T15:42:21.000Z",
+          "data": "2026-12-09T20:47:04.000Z",
           "tambemEm": [
+            "Forbes Brasil",
+            "Money Times",
             "Folha de S.Paulo",
             "Valor Econômico",
+            "CNN Brasil",
             "Olhar Digital"
           ],
           "foto": null,
@@ -360,7 +372,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
+        },
+        {
+          "id": "4d7ff667f2bd",
+          "outrosIds": [],
+          "titulo": "ChatGPT é acusado de conivência com ataque em massa e OpenAI enfrenta processo",
+          "resumo": "No Canadá, uma jovem de 18 anos matou oito pessoas e teria comentado com o chatbot The post ChatGPT é acusado de conivência com ataque em massa e OpenAI enfrenta processo appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/chatgpt-nao-impediu-ataque-canada-openai-processo/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T20:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "8592aafb4558",
+          "outrosIds": [],
+          "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+          "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
+          "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T19:14:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-mini.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-mini.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "f1e578652c39",
@@ -378,43 +424,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FYzOMVR-ebgonRQW2MjsAyOpObv8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F3716c7e1-c83b-4b13-82ce-17184f670d89.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "54e0b8300b59",
-          "outrosIds": [
-            "84104d09b08f",
-            "4450274e2b00"
-          ],
-          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
-          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
-          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T11:20:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "7023f54908f7",
-          "outrosIds": [],
-          "titulo": "Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic",
-          "resumo": "Empresas escolhem modelos de IA pelo preço e pela capacidade, pressionando gigantes do setor que vendem acesso a sistemas avançados O post Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/09/inteligencia-artificial/modelos-de-ia-chineses-avancam-e-tiram-espaco-de-openai-e-anthropic/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T11:09:16.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     }
@@ -508,7 +517,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 23,
+      "itens": 25,
       "erro": null
     },
     {
@@ -592,7 +601,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1451,
+      "itens": 1452,
       "erro": null
     },
     {
@@ -620,7 +629,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 37,
       "erro": null
     }
   ]
