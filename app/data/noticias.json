@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T15:17:27.322Z",
+  "geradoEm": "2026-12-09T18:17:24.894Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -7,9 +7,7 @@
       "itens": [
         {
           "id": "9de091de72c1",
-          "outrosIds": [
-            "5af757449646"
-          ],
+          "outrosIds": [],
           "titulo": "Lei que atualiza regras do Fust é sancionada com vetos",
           "resumo": "Fundo de Universalização dos Serviços de Telecomunicações deverá estabelecer indicadores de qualidade, desempenho e disponibilidade da conexão à internet",
           "link": "https://www.camara.leg.br/noticias/1326604-lei-que-atualiza-regras-do-fust-e-sancionada-com-vetos",
@@ -17,31 +15,29 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-08T21:00:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
-          "id": "0c102f979657",
+          "id": "684278094f53",
           "outrosIds": [],
-          "titulo": "Lula sanciona lei de renegociação de dívidas rurais com três vetos",
-          "resumo": "O presidente da República Luiz Inácio Lula da Silva sancionou, com três vetos, a lei que autoriza a criação de linhas de crédito para a renegociação de dívidas de produtores rurais afetados por eventos climáticos extremos e pela queda dos preços dos produtos agropecuários. Publicada no Diário Oficial da União (DOU)…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos",
-          "fonte": "Agência Senado",
+          "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
+          "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
+          "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T17:32:32.000Z",
+          "data": "2026-12-09T17:04:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Flula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos%2Fplantacao_inundada_03.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "6c174a0f5c57",
@@ -130,7 +126,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGR_BQXMGrlqUBGSYyD95JP0nocg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_mcajr_abr_0104222274_0.jpg%3Fitok%3DM_-AE-Ek&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGR_BQXMGrlqUBGSYyD95JP0nocg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_mcajr_abr_0104222274_0.jpg%3Fitok%3DM_-AE-Ek&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "a685343650d1",
@@ -265,25 +261,23 @@
           "pontos": 30
         },
         {
-          "id": "d7e982e154e8",
+          "id": "a78850532dea",
           "outrosIds": [
-            "1f89c94d7cc6",
             "69a39308942c"
           ],
-          "titulo": "Bolsa está barata, mas este fator pode impedir o Ibovespa de superar os 240 mil pontos em 2027",
-          "resumo": "O BB Investimentos projeta o índice abaixo dos 200 mil pontos nos próximos 12 meses; banco seleciona 11 ações para ter na carteira e se proteger The post Bolsa está barata, mas este fator pode impedir o Ibovespa de superar os 240 mil pontos em 2027 appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bolsa-esta-barata-mas-tem-um-problema-no-caminho-o-que-pode-impedir-o-ibovespa-de-bater-novos-recordes-em-2027-lils/",
-          "fonte": "Seu Dinheiro",
+          "titulo": "Estrangeiros só tiram dinheiro da bolsa em dezembro - mas XP vê Ibovespa a 205 mil pontos",
+          "resumo": "O investidor estrangeiro pisou no freio em dezembro, e a bolsa brasileira sentiu o golpe. Nos primeiros cinco pregões do mês, o capital externo registrou saída líquida todos os dias, acumulando uma retirada de R$ 5,19 bilhões na B3 até o dia 7. Sem o fluxo que costuma dar tração ao mercado local, o Ibovespa engatou…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/09/estrangeiros-so-tiram-dinheiro-da-bolsa-em-dezembro-mas-xp-ve-ibovespa-a-205-mil-pontos.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-08T21:30:00.000Z",
+          "data": "2026-12-09T15:33:54.000Z",
           "tambemEm": [
-            "Money Times",
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FIbovespa-bolsa-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -321,7 +315,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -330,25 +324,23 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "740c4c4202ee",
+          "id": "6de878ec90a9",
           "outrosIds": [
-            "b3693744b43c",
-            "54acae551862",
-            "c773172f7c9e",
-            "0319c71ed91d"
+            "9ab88f7cea12",
+            "49c6942e2aa3",
+            "c506e3871703"
           ],
-          "titulo": "Anthropic decide barrar o Claude em pesquisas contra criptografia",
+          "titulo": "Claude Ajudou a Identificar Candidato a Planeta Anão, Afirma Anthropic",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTdrTWhEbWpmbjdQTEpJekxhM3JvM2lfdTNxajhxbnd3NTFhQy03YVBHdkFXb0hYR2lrQ3VuZjNLUkR4SFB4N1U0NHMwcmJuRnJZZlhtZjNBU3I5bzF4UGg2SFllYmZFcXNtandpRi05anZlMU4yVmVFZmFhTU1CeldsdGhybmo3MktNWEtnMEJoTVlUMDU3T29RQ2VFdw?oc=5",
-          "fonte": "Tecnoblog",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazVnTUc0Qjd1YU1USE5wbC03Ylhua292T290NjVBZVRCZVI0UVpVVVgyWkZPeEtlVDJEMzJybGx2akV6ZlI0WkUzVE5mRTdhcF8zM0lxRzdVRjNRUzV2T0RGd3BpUEhxUC1aZ05Qc3lxQjlVS2JRcHh4U3doZlhoTWd3dXhkR2Jzcmhkc3VxRlJmWFg2WGhQdHEwbzZvYXpsVnU5QncxUXZ2SXJFSnBsemln?oc=5",
+          "fonte": "Forbes Brasil",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T14:56:10.000Z",
+          "data": "2026-12-09T15:42:21.000Z",
           "tambemEm": [
+            "Folha de S.Paulo",
             "Valor Econômico",
-            "UOL",
-            "UOL Economia",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "Olhar Digital"
           ],
           "foto": null,
           "pontos": 30
@@ -371,26 +363,26 @@
           "pontos": 28
         },
         {
-          "id": "7023f54908f7",
+          "id": "f1e578652c39",
           "outrosIds": [],
-          "titulo": "Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic",
-          "resumo": "Empresas escolhem modelos de IA pelo preço e pela capacidade, pressionando gigantes do setor que vendem acesso a sistemas avançados O post Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/09/inteligencia-artificial/modelos-de-ia-chineses-avancam-e-tiram-espaco-de-openai-e-anthropic/",
-          "fonte": "Olhar Digital",
+          "titulo": "OpenAI cria e-mail próprio para agentes ChatGPT Dots receberem tarefas",
+          "resumo": "OpenAI cria e-mail próprio para agentes ChatGPT Dots receberem tarefas A OpenAI anunciou, nesta ter&ccedil;a-feira (8), que os Dots do ChatGPT poder&atilde;o ter seus pr&oacute;prios endere&ccedil;os de e-mail. A funcionalidade permite encaminhar mensagens e documentos, solicitar tarefas e incluir os agentes de…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/openai-cria-e-mail-proprio-para-agentes-chatgpt-dots-receberem-tarefas/",
+          "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T11:09:16.000Z",
+          "data": "2026-12-09T16:01:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FYzOMVR-ebgonRQW2MjsAyOpObv8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F3716c7e1-c83b-4b13-82ce-17184f670d89.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FYzOMVR-ebgonRQW2MjsAyOpObv8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F3716c7e1-c83b-4b13-82ce-17184f670d89.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
           "id": "54e0b8300b59",
           "outrosIds": [
-            "783d18e39d24",
+            "84104d09b08f",
             "4450274e2b00"
           ],
           "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
@@ -408,27 +400,21 @@
           "pontos": 24
         },
         {
-          "id": "3ab62f28cde6",
-          "outrosIds": [
-            "0b2eb4fd6e35",
-            "e4bf6cf33afb"
-          ],
-          "titulo": "CEO da Anthropic diz que EUA não devem frear IA se China continuar avançando",
-          "resumo": "Em publicação no X, Dario Amodei reconheceu que as chances de Pequim aderir a uma pausa global são “muito baixas”, mas defendeu que a possibilidade seja tentada O post CEO da Anthropic diz que EUA não devem frear IA se China continuar avançando apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/ceo-da-anthropic-diz-que-eua-nao-devem-frear-ia-se-china-continuar-avancando/",
+          "id": "7023f54908f7",
+          "outrosIds": [],
+          "titulo": "Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic",
+          "resumo": "Empresas escolhem modelos de IA pelo preço e pela capacidade, pressionando gigantes do setor que vendem acesso a sistemas avançados O post Modelos de IA chineses avançam e tiram espaço de OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/09/inteligencia-artificial/modelos-de-ia-chineses-avancam-e-tiram-espaco-de-openai-e-anthropic/",
           "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-07T23:41:39.000Z",
-          "tambemEm": [
-            "UOL Economia",
-            "Estadão"
-          ],
+          "data": "2026-12-09T11:09:16.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdario_amodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmodelo-de-IA.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -522,7 +508,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 20,
+      "itens": 23,
       "erro": null
     },
     {
@@ -606,7 +592,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1450,
+      "itens": 1451,
       "erro": null
     },
     {
@@ -634,7 +620,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 33,
       "erro": null
     }
   ]
