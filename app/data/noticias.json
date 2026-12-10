@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T21:17:23.681Z",
+  "geradoEm": "2026-12-10T00:17:28.264Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -49,25 +49,9 @@
           "pontos": 29
         },
         {
-          "id": "684278094f53",
-          "outrosIds": [],
-          "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
-          "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
-          "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T17:04:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
           "id": "6c174a0f5c57",
           "outrosIds": [
+            "54cbb61effb0",
             "a65d30b69e44",
             "ae321b7df2b9"
           ],
@@ -88,19 +72,38 @@
           "pontos": 27
         },
         {
-          "id": "2666aac109cb",
-          "outrosIds": [],
-          "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
-          "resumo": "Os padrões de segurança dos motoristas profissionais terão como parâmetro as especificações do fabricante do veículo que dirigem, homologadas pela autoridade competente, além das demais normas de segurança e saúde no trabalho. É o que estabelece o Projeto de Lei (PL) 1.134/2025, aprovado pelo Plenário do Senado em…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/padrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao",
+          "id": "6a1b42c26e98",
+          "outrosIds": [
+            "5eacfa08fc76"
+          ],
+          "titulo": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
+          "resumo": "O Congresso Nacional pode votar nesta quinta-feira (10) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027. A sessão conjunta está marcada para as 9h30 e tem 35 itens na pauta. Entre eles, 28 vetos presidenciais a projetos de lei aprovados por senadores e deputados. Aprovado pela Comissão Mista de Orçamento…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T21:26:19.000Z",
+          "data": "2026-12-09T22:17:19.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "684278094f53",
+          "outrosIds": [],
+          "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
+          "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
+          "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T17:04:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         }
@@ -111,103 +114,111 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "11d02250261b",
+          "id": "c0eb0f962e11",
           "outrosIds": [
-            "830c5d1cced9",
-            "37809682b660",
-            "c72e98a978dc",
-            "c1ce7c729ea3"
-          ],
-          "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
-          "resumo": "O ministro da Secretaria Geral da Presidência da República, Guilherme Boulos, defendeu nesta quarta-feira (9) o pacote de ajuste fiscal apresentado pelo governo federal. Segundo ele, os pisos de saúde e educação, garantidos pela Constituição, e programas sociais são pontos inegociáveis. Notícias relacionadas: Trabuco…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T13:45:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2xmxStGDsG3DhnNo476wsl8WyRE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2F_mg_1134.jpg%3Fitok%3Dk10I9-Wh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F2xmxStGDsG3DhnNo476wsl8WyRE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2F_mg_1134.jpg%3Fitok%3Dk10I9-Wh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 33
-        },
-        {
-          "id": "95720613372c",
-          "outrosIds": [
-            "1d7ece65c598",
+            "c89c8d4a0ea0",
+            "ac3f61bb2947",
+            "81b4922a4247",
+            "cc3554f3647d",
+            "3d3ed205235b",
+            "5d146dfd54f4",
+            "bc37bdc3600c",
+            "95720613372c",
             "2aacdef3e422"
           ],
-          "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
-          "resumo": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em 13,75% ao ano, a Taxa Selic (juros…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T10:48:00.000Z",
+          "data": "2026-12-09T21:57:00.000Z",
           "tambemEm": [
-            "Valor Investe",
+            "Banco Central",
+            "Money Times",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 36
+        },
+        {
+          "id": "d9b350585285",
+          "outrosIds": [
+            "3b978157a5c4",
+            "a26ba578013f",
+            "db2ce1e22780",
+            "3644be97748f"
+          ],
+          "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+          "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T23:48:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGR_BQXMGrlqUBGSYyD95JP0nocg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_mcajr_abr_0104222274_0.jpg%3Fitok%3DM_-AE-Ek&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGR_BQXMGrlqUBGSYyD95JP0nocg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_mcajr_abr_0104222274_0.jpg%3Fitok%3DM_-AE-Ek&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 34
         },
         {
-          "id": "bc581b6e4d7a",
+          "id": "e4e67c1fbbcd",
           "outrosIds": [],
-          "titulo": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi",
-          "resumo": "O senador Jaques Wagner (PT-BA) apresentou nesta terça-feira (8) a proposta de emenda à Constituição com as medidas de ajuste fiscal anunciadas pela equipe econômica do governo na segunda-feira (7). A proposta (PEC 26/2026) é assinada por outros 26 parlamentares. O texto prevê a adoção de medidas de contenção de…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T22:26:36.000Z",
+          "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+          "resumo": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o calendário diante da inflação pressionada. The post Copom cita cautela, mas parte dos economistas crê…",
+          "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T23:29:28.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 24
         },
         {
-          "id": "ffe369d449d5",
+          "id": "47a38ada3076",
           "outrosIds": [],
-          "titulo": "Ajuste fiscal: CNA estima impacto sobre 537 mil produtores rurais",
-          "resumo": "A Confederação da Agricultura e Pecuária do Brasil (CNA) estima que a proposta do governo no âmbito do ajuste fiscal, de inclusão dos produtores rurais pessoas físicas com renda anual superior a R$ 600 mil no imposto de alta renda de até 10%, vai afetar 537 mil produtores rurais. “A proposta visa tributar os…",
-          "link": "https://www.moneytimes.com.br/ajuste-fiscal-cna-estima-impacto-sobre-537-mil-produtores-rurais/",
+          "titulo": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
+          "resumo": "Firjan diz que a indústria acumula perda de 4,5% desde maio e o crédito às empresas segue caro; FIEMG fala da urgência de maior coordenação entre as políticas fiscal e monetária The post Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T22:54:42.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FMetalurgica-Mattheis-Borg_Rio-de-Janeiro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FMetalurgica-Mattheis-Borg_Rio-de-Janeiro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "01a15c2c9f2d",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal: Cajado preserva renda rural de novo imposto, mas mantém tributação de LCAs e CRAs",
+          "resumo": "O relator do projeto de lei do ajuste fiscal, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão dos rendimentos da atividade rural de pessoas físicas na base de cálculo do imposto de renda mínimo para grandes contribuintes, atendendo a uma demanda do setor agropecuário. Por outro lado, manteve a cobrança de…",
+          "link": "https://www.moneytimes.com.br/ajuste-fiscal-cajado-preserva-renda-rural-de-novo-imposto-mas-mantem-tributacao-de-lcas-e-cras/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T14:01:07.000Z",
+          "data": "2026-12-09T21:55:08.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Forcamento-agro-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Forcamento-agro-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F04%2Fclaudio-cajado.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F04%2Fclaudio-cajado.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "3644be97748f",
-          "outrosIds": [],
-          "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
-          "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a Cofins. A reunião será às 12h, segundo o presidente da CAE,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T14:41:34.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Freforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta%2F20261208_01199e.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 24
         }
       ]
     },
@@ -216,52 +227,26 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "cd84f69cd3c4",
+          "id": "7889dd5c68ac",
           "outrosIds": [
-            "f3155a3016c1",
-            "2059c5be47f8",
-            "95e26672e24e"
+            "dfa942b9b203",
+            "6048029a4651"
           ],
-          "titulo": "Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira",
-          "resumo": "A decisão desta quarta-feira (9) veio acompanhada de projeções apontam inflação maior e crescimento mais forte em 2027; reação inicial do mercado é negativa The post Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira appeared first…",
-          "link": "https://www.seudinheiro.com/2026/internacional/fed-contraria-trump-de-novo-e-sobe-juros-em-025-pp-entenda-o-que-acontece-com-a-bolsa-o-dolar-a-renda-fixa-brasileira-ccgg/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T19:04:01.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times",
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
-        },
-        {
-          "id": "dfa942b9b203",
-          "outrosIds": [
-            "6048029a4651",
-            "e3dc98dacab9",
-            "af80ae6de802"
-          ],
-          "titulo": "Ibovespa B3 cede 0,68%, com cautela antes da Super Quarta; dólar vai a R$ 5,72",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (8) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572/",
+          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-08T21:52:51.000Z",
+          "data": "2026-12-09T21:35:20.000Z",
           "tambemEm": [
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F08185136%2Fibovespa-b3-cede-068-com-cautela-antes-da-super-quarta-dolar-vai-a-r-572.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 30
         },
         {
           "id": "a78850532dea",
@@ -282,7 +267,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "64f44e5a5f9d",
@@ -298,6 +283,30 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "6cab88ced37b",
+          "outrosIds": [
+            "36a952bb5e44",
+            "aed3f54807eb",
+            "617f47732f69",
+            "6cbe86fcec8c"
+          ],
+          "titulo": "Tempo real: Ibovespa acompanha decisões de juros do Fed e Copom",
+          "resumo": "Resumo: O Ibovespa (IBOV) acompanha as decisões de juros nos Estados Unidos e no Brasil. O Federal Reserve (Fed, o Banco Central norte-americano) divulga a decisão no final da tarde. A expectativa é de alta de pelo menos 25 pontos-base na taxa de juros, que hoje está na faixa de 3,75% a 4,00%. Por aqui, […]",
+          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T09:00:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -516,7 +525,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 24,
+      "itens": 25,
       "erro": null
     },
     {
@@ -600,7 +609,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1452,
+      "itens": 1453,
       "erro": null
     },
     {
@@ -628,7 +637,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 39,
       "erro": null
     }
   ]
