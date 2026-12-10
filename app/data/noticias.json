@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T00:17:28.264Z",
+  "geradoEm": "2026-12-10T03:17:27.193Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -25,12 +25,31 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
+        },
+        {
+          "id": "ee0192784117",
+          "outrosIds": [],
+          "titulo": "Senado aprova regulação do streaming, que vai à sanção",
+          "resumo": "O Plenário aprovou nesta quarta-feira (9), em regime de urgência, o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. A proposta estabelece cota de exibição de conteúdo nacional e determina o pagamento de uma taxa anual pelas plataformas — uma nova modalidade…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T01:02:41.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fsenado-aprova-regulacao-do-streaming-que-vai-a-sancao%2F20261209_06641t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fsenado-aprova-regulacao-do-streaming-que-vai-a-sancao%2F20261209_06641t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
         },
         {
           "id": "4073f5bd2d90",
           "outrosIds": [
-            "34f9c0df41d1"
+            "04a4afd6a804",
+            "34f9c0df41d1",
+            "117f9bd4ca19"
           ],
           "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
           "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (9), em decisão terminativa, o projeto de lei que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio . Agora o texto será analisado pela Câmara dos Deputados, salvo se houver recurso para votação no Plenário. O…",
@@ -46,30 +65,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
-        },
-        {
-          "id": "6c174a0f5c57",
-          "outrosIds": [
-            "54cbb61effb0",
-            "a65d30b69e44",
-            "ae321b7df2b9"
-          ],
-          "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-          "resumo": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgência foi apresentado pelo líder do…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T01:09:00.000Z",
-          "tambemEm": [
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi1WEoLH4dUMCjmEi9yZCeIHTU5M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade-5_1.jpg%3Fitok%3Dkc_gXS8u&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi1WEoLH4dUMCjmEi9yZCeIHTU5M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F03%2Fmaioridade-5_1.jpg%3Fitok%3Dkc_gXS8u&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
+          "pontos": 28
         },
         {
           "id": "6a1b42c26e98",
@@ -114,33 +110,34 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "c0eb0f962e11",
+          "id": "7ec107a66a3f",
           "outrosIds": [
-            "c89c8d4a0ea0",
             "ac3f61bb2947",
             "81b4922a4247",
             "cc3554f3647d",
+            "c0eb0f962e11",
             "3d3ed205235b",
             "5d146dfd54f4",
             "bc37bdc3600c",
             "95720613372c",
+            "1d7ece65c598",
             "2aacdef3e422"
           ],
-          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+          "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+          "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T21:57:00.000Z",
+          "data": "2026-12-10T00:28:00.000Z",
           "tambemEm": [
             "Banco Central",
             "Money Times",
             "Valor Investe"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 36
         },
@@ -170,6 +167,52 @@
           "pontos": 34
         },
         {
+          "id": "6979f40f8869",
+          "outrosIds": [
+            "6c56cd10e9a7",
+            "1187c07549ec",
+            "36a9223f527b",
+            "8ae1acde58ca",
+            "7e25616a256a",
+            "cf6eacb04e60",
+            "072994f40494",
+            "c72e98a978dc"
+          ],
+          "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
+          "resumo": "Texto vai ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T02:47:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "4c5515941979",
+          "outrosIds": [],
+          "titulo": "Relator defende taxar plataformas digitais como parte de ajuste fiscal maior",
+          "resumo": "Plenário da Câmara analisa a proposta",
+          "link": "https://www.camara.leg.br/noticias/1328038-relator-defende-taxar-plataformas-digitais-como-parte-de-ajuste-fiscal-maior",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T00:31:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "e4e67c1fbbcd",
           "outrosIds": [],
           "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
@@ -183,40 +226,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "47a38ada3076",
-          "outrosIds": [],
-          "titulo": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
-          "resumo": "Firjan diz que a indústria acumula perda de 4,5% desde maio e o crédito às empresas segue caro; FIEMG fala da urgência de maior coordenação entre as políticas fiscal e monetária The post Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T22:54:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FMetalurgica-Mattheis-Borg_Rio-de-Janeiro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FMetalurgica-Mattheis-Borg_Rio-de-Janeiro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "01a15c2c9f2d",
-          "outrosIds": [],
-          "titulo": "Ajuste fiscal: Cajado preserva renda rural de novo imposto, mas mantém tributação de LCAs e CRAs",
-          "resumo": "O relator do projeto de lei do ajuste fiscal, deputado Cláudio Cajado (PP-BA), retirou do texto a inclusão dos rendimentos da atividade rural de pessoas físicas na base de cálculo do imposto de renda mínimo para grandes contribuintes, atendendo a uma demanda do setor agropecuário. Por outro lado, manteve a cobrança de…",
-          "link": "https://www.moneytimes.com.br/ajuste-fiscal-cajado-preserva-renda-rural-de-novo-imposto-mas-mantem-tributacao-de-lcas-e-cras/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T21:55:08.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F04%2Fclaudio-cajado.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F04%2Fclaudio-cajado.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -270,23 +279,6 @@
           "pontos": 25
         },
         {
-          "id": "64f44e5a5f9d",
-          "outrosIds": [],
-          "titulo": "Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5%",
-          "resumo": "Após o Investor Day, grandes bancos revisaram projeções para cima e destacaram a melhora operacional e a perspectiva de dividendos e recompra de ações The post Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5% appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/vibra-vbbr3-tem-dia-de-estrela-no-ibovespa-e-entra-no-radar-dos-dividendos-acao-sobe-ate-5-lils/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T19:00:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "6cab88ced37b",
           "outrosIds": [
             "36a952bb5e44",
@@ -311,23 +303,36 @@
           "pontos": 24
         },
         {
-          "id": "36655c773869",
-          "outrosIds": [
-            "3e2fd011534f",
-            "d4fdaae48f8c",
-            "1b5a9e900bac"
-          ],
-          "titulo": "Wall Street opera sem direção única à espera da última decisão do Fed do ano",
-          "resumo": "Os índices de Wall Street iniciaram o pregão desta quarta-feira (9) em queda, com os investidores calibrando as posições à espera da última decisão da política monetária do Federal Reserve (Fed, o Banco Central dos Estados Unidos) Por volta de 11h40 (horário de Brasília), o índice Dow Jones caía 0,04%, aos 50.719,56…",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-9-12-26-lils/",
-          "fonte": "Money Times",
+          "id": "64f44e5a5f9d",
+          "outrosIds": [],
+          "titulo": "Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5%",
+          "resumo": "Após o Investor Day, grandes bancos revisaram projeções para cima e destacaram a melhora operacional e a perspectiva de dividendos e recompra de ações The post Vibra (VBBR3) tem dia de estrela no Ibovespa e entra no radar dos dividendos; ação sobe até 5% appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/vibra-vbbr3-tem-dia-de-estrela-no-ibovespa-e-entra-no-radar-dos-dividendos-acao-sobe-ate-5-lils/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T14:42:21.000Z",
+          "data": "2026-12-09T19:00:56.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "2ff1c24d6ac4",
+          "outrosIds": [],
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
+          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T13:54:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         }
@@ -363,7 +368,7 @@
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "73e63423fcbf",
@@ -380,7 +385,27 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
+        },
+        {
+          "id": "54e0b8300b59",
+          "outrosIds": [
+            "84104d09b08f",
+            "4450274e2b00"
+          ],
+          "titulo": "Comissão debate regulação da inteligência artificial no Brasil",
+          "resumo": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+          "link": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T11:20:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "bcc131a8b0e5",
@@ -397,7 +422,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "4d7ff667f2bd",
@@ -414,24 +439,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "8592aafb4558",
-          "outrosIds": [],
-          "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
-          "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
-          "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T19:14:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-mini.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-mini.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
