@@ -1,10 +1,42 @@
 {
-  "geradoEm": "2026-12-10T03:17:27.193Z",
+  "geradoEm": "2026-12-10T06:17:28.209Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "fe7152069abb",
+          "outrosIds": [
+            "55c663199974",
+            "43d998b28cce",
+            "a91a5855a8e8",
+            "54cbb61effb0",
+            "4073f5bd2d90",
+            "34f9c0df41d1",
+            "a65d30b69e44",
+            "6c174a0f5c57",
+            "5adfc331a1d5",
+            "0f536f46d84b",
+            "ae321b7df2b9"
+          ],
+          "titulo": "Aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+          "resumo": "A Câmara dos Deputados concluiu nesta quarta-feira (9) a votação do projeto de lei que integra o pacote de medidas de ajuste fiscal anunciado pelo governo federal. Com foco no aumento da arrecadação, o PL 6.155/2026, que agora será analisado pelo Senado, cria a Contribuição de Intervenção no Domínio Econômico sobre…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T04:39:18.000Z",
+          "tambemEm": [
+            "Agência Brasil",
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Faprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado%2F20250120_00003leo.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Faprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado%2F20250120_00003leo.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 33
+        },
         {
           "id": "89904b552db0",
           "outrosIds": [
@@ -28,63 +60,21 @@
           "pontos": 31
         },
         {
-          "id": "ee0192784117",
+          "id": "d44c2718e4d1",
           "outrosIds": [],
-          "titulo": "Senado aprova regulação do streaming, que vai à sanção",
-          "resumo": "O Plenário aprovou nesta quarta-feira (9), em regime de urgência, o projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. A proposta estabelece cota de exibição de conteúdo nacional e determina o pagamento de uma taxa anual pelas plataformas — uma nova modalidade…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
+          "titulo": "Votação da PEC do ajuste fiscal deve ser retomada às 10h desta quinta-feira",
+          "resumo": "A votação da proposta de emenda à Constituição do ajuste fiscal (PEC 26/2026) deve ser retomada nesta quinta-feira (10), às 10h, com a análise do texto-base e de dois destaques. O presidente do Senado, Davi Alcolumbre, suspendeu a sessão na madrugada, depois de quase cinco horas de discussão e de um impasse sobre…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T01:02:41.000Z",
+          "data": "2026-12-10T04:37:29.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fsenado-aprova-regulacao-do-streaming-que-vai-a-sancao%2F20261209_06641t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fsenado-aprova-regulacao-do-streaming-que-vai-a-sancao%2F20261209_06641t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
-        },
-        {
-          "id": "4073f5bd2d90",
-          "outrosIds": [
-            "04a4afd6a804",
-            "34f9c0df41d1",
-            "117f9bd4ca19"
-          ],
-          "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
-          "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (9), em decisão terminativa, o projeto de lei que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio . Agora o texto será analisado pela Câmara dos Deputados, salvo se houver recurso para votação no Plenário. O…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T20:13:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FuAXxUG0NFL_vXd08tZXuEmqtdcI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb1944.jpg%3Fitok%3DX25uUB6R&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "6a1b42c26e98",
-          "outrosIds": [
-            "5eacfa08fc76"
-          ],
-          "titulo": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
-          "resumo": "O Congresso Nacional pode votar nesta quinta-feira (10) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027. A sessão conjunta está marcada para as 9h30 e tem 35 itens na pauta. Entre eles, 28 vetos presidenciais a projetos de lei aprovados por senadores e deputados. Aprovado pela Comissão Mista de Orçamento…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T22:17:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
         },
         {
           "id": "684278094f53",
@@ -101,7 +91,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "58f14b604842",
+          "outrosIds": [
+            "8e34b61d374a"
+          ],
+          "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+          "resumo": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quase quatro horas de debates, ao final da…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T23:57:00.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         }
       ]
     },
@@ -164,36 +175,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
-        },
-        {
-          "id": "6979f40f8869",
-          "outrosIds": [
-            "6c56cd10e9a7",
-            "1187c07549ec",
-            "36a9223f527b",
-            "8ae1acde58ca",
-            "7e25616a256a",
-            "cf6eacb04e60",
-            "072994f40494",
-            "c72e98a978dc"
-          ],
-          "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
-          "resumo": "Texto vai ao Senado",
-          "link": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T02:47:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
+          "pontos": 33
         },
         {
           "id": "4c5515941979",
@@ -213,6 +195,23 @@
           "pontos": 26
         },
         {
+          "id": "bc581b6e4d7a",
+          "outrosIds": [],
+          "titulo": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi",
+          "resumo": "O senador Jaques Wagner (PT-BA) apresentou nesta terça-feira (8) a proposta de emenda à Constituição com as medidas de ajuste fiscal anunciadas pela equipe econômica do governo na segunda-feira (7). A proposta (PEC 26/2026) é assinada por outros 26 parlamentares. O texto prevê a adoção de medidas de contenção de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T22:26:36.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "e4e67c1fbbcd",
           "outrosIds": [],
           "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
@@ -227,7 +226,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -255,7 +254,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "a78850532dea",
@@ -276,7 +275,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "6cab88ced37b",
@@ -533,7 +532,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 25,
+      "itens": 26,
       "erro": null
     },
     {
@@ -645,7 +644,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 40,
       "erro": null
     }
   ]
