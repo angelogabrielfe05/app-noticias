@@ -1,36 +1,47 @@
 {
-  "geradoEm": "2026-12-10T15:17:25.642Z",
+  "geradoEm": "2026-12-10T18:17:24.888Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "65623974acf8",
+          "id": "f39b54ef8d15",
           "outrosIds": [
-            "ee0192784117"
+            "c9321d5589f4",
+            "d44c2718e4d1",
+            "55c663199974",
+            "ee0192784117",
+            "43d998b28cce",
+            "a91a5855a8e8",
+            "54cbb61effb0",
+            "a65d30b69e44",
+            "6c174a0f5c57",
+            "5adfc331a1d5",
+            "0f536f46d84b",
+            "ae321b7df2b9"
           ],
-          "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
-          "resumo": "O plenário do Senado aprovou projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. O PL 2.331/2022 segue agora para sanção presidencial. Aprovada em regime de urgência na noite dessa quarta-feira (9), a proposta estabelece cota de exibição de conteúdo nacional e…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
+          "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+          "resumo": "O Senado aprovou nesta quinta-feira (10), em dois turnos, a proposta de Emenda à Constituição (PEC) 26/2026 que trata do ajuste fiscal. O texto muda regras fiscais, orçamentárias e administrativas, a fim de controlar o crescimento da dívida pública. Foram 68 votos favoráveis e sete contrários no 1º turno e 66…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T11:36:00.000Z",
+          "data": "2026-12-10T18:07:00.000Z",
           "tambemEm": [
-            "Agência Senado"
+            "Agência Senado",
+            "Agência Câmara"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBncK-ol7VAH_P0HcRAW_ua5cE8Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2F55701304795_2d7f9e8df0_o.jpg%3Fitok%3DFuc0WxVI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBncK-ol7VAH_P0HcRAW_ua5cE8Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2F55701304795_2d7f9e8df0_o.jpg%3Fitok%3DFuc0WxVI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 34
         },
         {
           "id": "89904b552db0",
           "outrosIds": [
-            "9de091de72c1",
-            "0c102f979657"
+            "9de091de72c1"
           ],
           "titulo": "Lei de renegociação de dívidas rurais é sancionada com vetos",
           "resumo": "Os vetos serão analisados pelo Congresso Nacional",
@@ -39,50 +50,12 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-09T20:07:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
-        },
-        {
-          "id": "d44c2718e4d1",
-          "outrosIds": [
-            "6845c24f7223"
-          ],
-          "titulo": "Votação da PEC do ajuste fiscal deve ser retomada às 10h desta quinta-feira",
-          "resumo": "A votação da proposta de emenda à Constituição do ajuste fiscal (PEC 26/2026) deve ser retomada nesta quinta-feira (10), às 10h, com a análise do texto-base e de dois destaques. O presidente do Senado, Davi Alcolumbre, suspendeu a sessão na madrugada, depois de quase cinco horas de discussão e de um impasse sobre…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T04:37:29.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
-        },
-        {
-          "id": "684278094f53",
-          "outrosIds": [],
-          "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
-          "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
-          "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T17:04:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 28
         },
         {
           "id": "58f14b604842",
@@ -104,6 +77,42 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3foSHPTiuRRRxvMfmbotfVYTgrY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Festadio_everton_fechado_campeonato_ingles.jpg%3Fitok%3DAXT6M_cL&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
+        },
+        {
+          "id": "6a1b42c26e98",
+          "outrosIds": [
+            "514ff24dbe3b"
+          ],
+          "titulo": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
+          "resumo": "O Congresso Nacional pode votar nesta quinta-feira (10) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027. A sessão conjunta está marcada para as 9h30 e tem 35 itens na pauta. Entre eles, 28 vetos presidenciais a projetos de lei aprovados por senadores e deputados. Aprovado pela Comissão Mista de Orçamento…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T22:17:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "2666aac109cb",
+          "outrosIds": [],
+          "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
+          "resumo": "Os padrões de segurança dos motoristas profissionais terão como parâmetro as especificações do fabricante do veículo que dirigem, homologadas pela autoridade competente, além das demais normas de segurança e saúde no trabalho. É o que estabelece o Projeto de Lei (PL) 1.134/2025, aprovado pelo Plenário do Senado em…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/padrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T21:26:19.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fpadrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao%2F20261208_06025w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     },
@@ -118,8 +127,7 @@
             "3b4d550f43a3",
             "3b978157a5c4",
             "a26ba578013f",
-            "db2ce1e22780",
-            "b8d4fd767571"
+            "db2ce1e22780"
           ],
           "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
           "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
@@ -140,31 +148,32 @@
           "pontos": 34
         },
         {
-          "id": "506803052492",
+          "id": "c0eb0f962e11",
           "outrosIds": [
-            "36de15f32574",
-            "8811b698a1b6",
-            "c3131c6fe621",
-            "8ae1acde58ca",
-            "7e25616a256a",
-            "cf6eacb04e60",
-            "072994f40494"
+            "55be60a62989",
+            "81b4922a4247",
+            "cc3554f3647d",
+            "3d3ed205235b",
+            "5d146dfd54f4",
+            "bc37bdc3600c",
+            "95720613372c",
+            "2aacdef3e422"
           ],
-          "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-          "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T22:58:00.000Z",
+          "data": "2026-12-09T21:57:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
+            "Banco Central",
             "Money Times",
-            "InfoMoney"
+            "Valor Investe"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 34
         },
@@ -226,6 +235,29 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "7889dd5c68ac",
+          "outrosIds": [
+            "6001bba3bcd8",
+            "c79d174a7691",
+            "dfa942b9b203"
+          ],
+          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T21:35:20.000Z",
+          "tambemEm": [
+            "Exame Invest"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "cd84f69cd3c4",
           "outrosIds": [
             "e0cb4532a191",
@@ -250,19 +282,38 @@
           "pontos": 26
         },
         {
-          "id": "5beb8b502606",
+          "id": "ceb9049932a3",
           "outrosIds": [],
-          "titulo": "Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos",
-          "resumo": "Empresa brasileira aumenta seus pagamentos em mais de 7% e impulsiona liderança brasileira na região The post Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/dividendos-brasil-lidera-distribuicao-de-proventos-na-america-latina-confira-empresa-destaque-do-pais-e-estrategia-que-pode-multiplicar-seus-ganhos-lbrdjm061/",
+          "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
+          "resumo": "Banco acredita que o mercado já embutiu um cenário mais pessimista do que o provável para a economia brasileira; estratégia passa por juros, renda fixa de longo prazo e ações The post BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bofa-ve-oportunidade-no-brasil-mesmo-com-risco-de-recessao-aposta-vai-dos-titulos-publicos-ao-ibovespa-mlim/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T13:00:00.000Z",
+          "data": "2026-12-10T16:55:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "91f82cc1cd2a",
+          "outrosIds": [
+            "36655c773869"
+          ],
+          "titulo": "Wall Street cai com após inflação reforçar expectativa de mais aperto pelo Fed",
+          "resumo": "Os índices de Wall Street inicia o pregão pós-Fed em tom negativo após dados de inflação aumentarem as apostas de um BC mais agressivo no primeiro trimestre de 2027. Por volta de 11h40 (horário de Brasília), o índice Dow Jones caía 0,91%, aos 50.272,60 pontos; o S&P 500 tinha queda de 0,29%, a 7.239,58 pontos, […]",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-10-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T14:38:38.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -281,49 +332,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-microstockhub-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-microstockhub-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "58fa49756b6d",
-          "outrosIds": [
-            "302dbcf044c1"
-          ],
-          "titulo": "Quanto rende R$ 1 mil em poupança, Tesouro Direto e CDB com manutenção da Selic em 13,75%",
-          "resumo": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a Selic, a taxa referência para os juros da economia, em 13,75% ao ano nesta quarta-feira (9), pela segunda vez consecutiva, como era amplamente aguardado. Assim, os investimentos de renda fixa que acompanham o CDI ou a Selic, como os Certificados…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/09/quanto-rende-r-1-mil-em-poupanca-tesouro-direto-e-cdb-com-manutencao-da-selic-em-1375percent.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T21:54:08.000Z",
-          "tambemEm": [
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "a78850532dea",
-          "outrosIds": [
-            "69a39308942c"
-          ],
-          "titulo": "Estrangeiros só tiram dinheiro da bolsa em dezembro - mas XP vê Ibovespa a 205 mil pontos",
-          "resumo": "O investidor estrangeiro pisou no freio em dezembro, e a bolsa brasileira sentiu o golpe. Nos primeiros cinco pregões do mês, o capital externo registrou saída líquida todos os dias, acumulando uma retirada de R$ 5,19 bilhões na B3 até o dia 7. Sem o fluxo que costuma dar tração ao mercado local, o Ibovespa engatou…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/bolsas-e-indices/noticia/2026/12/09/estrangeiros-so-tiram-dinheiro-da-bolsa-em-dezembro-mas-xp-ve-ibovespa-a-205-mil-pontos.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T15:33:54.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -334,11 +343,17 @@
         {
           "id": "edadb149f575",
           "outrosIds": [
+            "6df7a173ff79",
+            "c48e78ba3c1a",
+            "5b96a83f9019",
+            "65fd870e19ea",
+            "38cc4d621ef5",
             "8e58bc95cbec",
             "4a87815a2c1a",
             "2b69faa422c7",
             "bb74ecd31444",
-            "9bf3ccc9bba7"
+            "9bf3ccc9bba7",
+            "188f197c3350"
           ],
           "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
           "resumo": "",
@@ -346,8 +361,13 @@
           "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T14:14:20.000Z",
+          "data": "2026-12-10T15:17:49.000Z",
           "tambemEm": [
+            "VEJA",
+            "G1",
+            "InfoMoney",
+            "Money Times",
+            "Correio Braziliense",
             "Terra",
             "CNN Brasil",
             "Exame",
@@ -355,6 +375,40 @@
           ],
           "foto": null,
           "pontos": 30
+        },
+        {
+          "id": "482e4a106487",
+          "outrosIds": [],
+          "titulo": "OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você",
+          "resumo": "OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você A OpenAI come&ccedil;ou a testar uma fun&ccedil;&atilde;o que permite aos agentes Dots do ChatGPT realizar liga&ccedil;&otilde;es telef&ocirc;nicas em nome dos usu&aacute;rios. A novidade foi anunciada por Samir Ahmed, engenheiro da empresa, em…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/openai-testa-funcao-para-agentes-chatgpt-dots-fazerem-ligacoes-por-voce/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T18:10:04.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "f8c3f4600ca8",
+          "outrosIds": [],
+          "titulo": "Claude ganha página para encontrar e copiar aplicativos criados com IA",
+          "resumo": "Claude ganha página para encontrar e copiar aplicativos criados com IA A Anthropic lan&ccedil;ou a p&aacute;gina Explore , que apresenta aplicativos, pain&eacute;is e documentos criados com o Claude e compartilhados por outros usu&aacute;rios. A novidade ajuda a encontrar projetos prontos e criar vers&otilde;es…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/claude-ganha-pagina-para-encontrar-e-copiar-aplicativos-criados-com-ia/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T17:15:57.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "8b750a721021",
@@ -389,40 +443,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "7ec6925a15ae",
-          "outrosIds": [],
-          "titulo": "Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado",
-          "resumo": "Formação da XP Educação ensina como utilizar inteligência artificial no trabalho e ainda pode liberar até R$ 1.497 em cursos gratuitos para os participantes elegíveis The post Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/carreira/ultima-turma-do-ano-curso-gratuito-de-ia-abre-inscricoes-por-tempo-limitado/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T13:14:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIAXPE-promo-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIAXPE-promo-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "84104d09b08f",
-          "outrosIds": [],
-          "titulo": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
-          "resumo": "Vinicius Loures / Câmara dos Deputados Fernando Rodolfo propôs a realização do debate A Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil da Câmara dos Deputados realiza audiência pública nesta quinta-feira (10) para discutir como a inteligência artificial e outras tecnologias têm…",
-          "link": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T11:40:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -516,7 +536,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 27,
+      "itens": 28,
       "erro": null
     },
     {
@@ -628,7 +648,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 41,
       "erro": null
     }
   ]
