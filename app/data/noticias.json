@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T06:17:28.209Z",
+  "geradoEm": "2026-12-10T09:17:36.071Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -38,6 +38,23 @@
           "pontos": 33
         },
         {
+          "id": "d44c2718e4d1",
+          "outrosIds": [],
+          "titulo": "Votação da PEC do ajuste fiscal deve ser retomada às 10h desta quinta-feira",
+          "resumo": "A votação da proposta de emenda à Constituição do ajuste fiscal (PEC 26/2026) deve ser retomada nesta quinta-feira (10), às 10h, com a análise do texto-base e de dois destaques. O presidente do Senado, Davi Alcolumbre, suspendeu a sessão na madrugada, depois de quase cinco horas de discussão e de um impasse sobre…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T04:37:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
           "id": "89904b552db0",
           "outrosIds": [
             "9de091de72c1",
@@ -56,23 +73,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 31
-        },
-        {
-          "id": "d44c2718e4d1",
-          "outrosIds": [],
-          "titulo": "Votação da PEC do ajuste fiscal deve ser retomada às 10h desta quinta-feira",
-          "resumo": "A votação da proposta de emenda à Constituição do ajuste fiscal (PEC 26/2026) deve ser retomada nesta quinta-feira (10), às 10h, com a análise do texto-base e de dois destaques. O presidente do Senado, Davi Alcolumbre, suspendeu a sessão na madrugada, depois de quase cinco horas de discussão e de um impasse sobre…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T04:37:29.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fvotacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira%2F20261209_06598t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
         },
@@ -123,6 +123,7 @@
         {
           "id": "7ec107a66a3f",
           "outrosIds": [
+            "75dbffce0c15",
             "ac3f61bb2947",
             "81b4922a4247",
             "cc3554f3647d",
@@ -150,11 +151,12 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 36
+          "pontos": 35
         },
         {
           "id": "d9b350585285",
           "outrosIds": [
+            "30c23289b92c",
             "3b978157a5c4",
             "a26ba578013f",
             "db2ce1e22780",
@@ -169,13 +171,14 @@
           "data": "2026-12-09T23:48:00.000Z",
           "tambemEm": [
             "Agência Senado",
+            "InfoMoney",
             "Money Times"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 35
         },
         {
           "id": "4c5515941979",
@@ -192,7 +195,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "2b43856cb519",
+          "outrosIds": [],
+          "titulo": "Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo",
+          "resumo": "Especialistas veem títulos atrelados à inflação como peça central nos portfólios e recomendam seletividade no crédito privado The post Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "bc581b6e4d7a",
@@ -210,23 +230,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fjaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi%2F20261208_06591cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "e4e67c1fbbcd",
-          "outrosIds": [],
-          "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-          "resumo": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o calendário diante da inflação pressionada. The post Copom cita cautela, mas parte dos economistas crê…",
-          "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T23:29:28.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     },
@@ -278,28 +281,21 @@
           "pontos": 24
         },
         {
-          "id": "6cab88ced37b",
-          "outrosIds": [
-            "36a952bb5e44",
-            "aed3f54807eb",
-            "617f47732f69",
-            "6cbe86fcec8c"
-          ],
-          "titulo": "Tempo real: Ibovespa acompanha decisões de juros do Fed e Copom",
-          "resumo": "Resumo: O Ibovespa (IBOV) acompanha as decisões de juros nos Estados Unidos e no Brasil. O Federal Reserve (Fed, o Banco Central norte-americano) divulga a decisão no final da tarde. A expectativa é de alta de pelo menos 25 pontos-base na taxa de juros, que hoje está na faixa de 3,75% a 4,00%. Por aqui, […]",
-          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T09:00:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "id": "2ff1c24d6ac4",
+          "outrosIds": [],
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
+          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-08T13:54:29.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "64f44e5a5f9d",
@@ -316,24 +312,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2022%2F06%2FVibra-Energia-VBBR3-e1763595840731.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
-          "id": "2ff1c24d6ac4",
-          "outrosIds": [],
-          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
-          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T13:54:29.000Z",
+          "id": "36655c773869",
+          "outrosIds": [
+            "3e2fd011534f",
+            "d4fdaae48f8c",
+            "1b5a9e900bac"
+          ],
+          "titulo": "Wall Street opera sem direção única à espera da última decisão do Fed do ano",
+          "resumo": "Os índices de Wall Street iniciaram o pregão desta quarta-feira (9) em queda, com os investidores calibrando as posições à espera da última decisão da política monetária do Federal Reserve (Fed, o Banco Central dos Estados Unidos) Por volta de 11h40 (horário de Brasília), o índice Dow Jones caía 0,04%, aos 50.719,56…",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-9-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T14:42:21.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F01%2Fwall-street-treasuries.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -367,7 +367,7 @@
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "73e63423fcbf",
@@ -421,7 +421,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "4d7ff667f2bd",
@@ -438,7 +438,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
