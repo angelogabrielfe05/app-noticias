@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T18:17:24.888Z",
+  "geradoEm": "2026-12-10T21:17:25.565Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,18 +8,11 @@
         {
           "id": "f39b54ef8d15",
           "outrosIds": [
+            "29e63736032a",
             "c9321d5589f4",
+            "6845c24f7223",
             "d44c2718e4d1",
-            "55c663199974",
-            "ee0192784117",
-            "43d998b28cce",
-            "a91a5855a8e8",
-            "54cbb61effb0",
-            "a65d30b69e44",
-            "6c174a0f5c57",
-            "5adfc331a1d5",
-            "0f536f46d84b",
-            "ae321b7df2b9"
+            "ee0192784117"
           ],
           "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
           "resumo": "O Senado aprovou nesta quinta-feira (10), em dois turnos, a proposta de Emenda à Constituição (PEC) 26/2026 que trata do ajuste fiscal. O texto muda regras fiscais, orçamentárias e administrativas, a fim de controlar o crescimento da dívida pública. Foram 68 votos favoráveis e sete contrários no 1º turno e 66…",
@@ -29,20 +22,17 @@
           "categoria": "oficial",
           "data": "2026-12-10T18:07:00.000Z",
           "tambemEm": [
-            "Agência Senado",
-            "Agência Câmara"
+            "Agência Senado"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBncK-ol7VAH_P0HcRAW_ua5cE8Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2F55701304795_2d7f9e8df0_o.jpg%3Fitok%3DFuc0WxVI&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FBncK-ol7VAH_P0HcRAW_ua5cE8Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2F55701304795_2d7f9e8df0_o.jpg%3Fitok%3DFuc0WxVI&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 32
         },
         {
           "id": "89904b552db0",
-          "outrosIds": [
-            "9de091de72c1"
-          ],
+          "outrosIds": [],
           "titulo": "Lei de renegociação de dívidas rurais é sancionada com vetos",
           "resumo": "Os vetos serão analisados pelo Congresso Nacional",
           "link": "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
@@ -55,7 +45,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "58f14b604842",
@@ -123,7 +113,6 @@
         {
           "id": "d9b350585285",
           "outrosIds": [
-            "69077676e7b2",
             "3b4d550f43a3",
             "3b978157a5c4",
             "a26ba578013f",
@@ -138,8 +127,8 @@
           "data": "2026-12-09T23:48:00.000Z",
           "tambemEm": [
             "Agência Senado",
-            "InfoMoney",
-            "Money Times"
+            "Money Times",
+            "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -148,32 +137,27 @@
           "pontos": 34
         },
         {
-          "id": "c0eb0f962e11",
+          "id": "506803052492",
           "outrosIds": [
-            "55be60a62989",
-            "81b4922a4247",
-            "cc3554f3647d",
-            "3d3ed205235b",
-            "5d146dfd54f4",
-            "bc37bdc3600c",
-            "95720613372c",
-            "2aacdef3e422"
+            "36de15f32574",
+            "8811b698a1b6",
+            "c3131c6fe621"
           ],
-          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+          "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+          "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T21:57:00.000Z",
+          "data": "2026-12-09T22:58:00.000Z",
           "tambemEm": [
-            "Banco Central",
+            "Agência Câmara",
             "Money Times",
-            "Valor Investe"
+            "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 34
         },
@@ -192,7 +176,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "5fc61a0c75d7",
@@ -209,24 +193,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
-          "id": "2b43856cb519",
+          "id": "54e292b19a9c",
           "outrosIds": [],
-          "titulo": "Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo",
-          "resumo": "Especialistas veem títulos atrelados à inflação como peça central nos portfólios e recomendam seletividade no crédito privado The post Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/",
-          "fonte": "InfoMoney",
+          "titulo": "Ajuste fiscal aprovado no Brasil é só o começo, diz estrategista da BlackRock; gestora volta a recomendar emergentes",
+          "resumo": "Para Axel Christensen, estrategista-chefe da maior gestora do mundo para a América Latina, os investidores irão acompanhar se ajuste nas contas estabilizarão, de fato, a dívida pública",
+          "link": "https://www.moneytimes.com.br/ajuste-fiscal-aprovado-no-brasil-e-so-o-comeco-diz-estrategista-da-blackrock-gestora-volta-a-recomendar-emergentes-davs/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T09:00:00.000Z",
+          "data": "2026-12-10T20:22:35.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         }
       ]
     },
@@ -235,27 +219,42 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "7889dd5c68ac",
+          "id": "ceb9049932a3",
+          "outrosIds": [],
+          "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
+          "resumo": "Banco acredita que o mercado já embutiu um cenário mais pessimista do que o provável para a economia brasileira; estratégia passa por juros, renda fixa de longo prazo e ações The post BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bofa-ve-oportunidade-no-brasil-mesmo-com-risco-de-recessao-aposta-vai-dos-titulos-publicos-ao-ibovespa-mlim/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T16:55:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "58fa49756b6d",
           "outrosIds": [
-            "6001bba3bcd8",
-            "c79d174a7691",
-            "dfa942b9b203"
+            "302dbcf044c1"
           ],
-          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T21:35:20.000Z",
+          "titulo": "Quanto rende R$ 1 mil em poupança, Tesouro Direto e CDB com manutenção da Selic em 13,75%",
+          "resumo": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a Selic, a taxa referência para os juros da economia, em 13,75% ao ano nesta quarta-feira (9), pela segunda vez consecutiva, como era amplamente aguardado. Assim, os investimentos de renda fixa que acompanham o CDI ou a Selic, como os Certificados…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/09/quanto-rende-r-1-mil-em-poupanca-tesouro-direto-e-cdb-com-manutencao-da-selic-em-1375percent.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T21:54:08.000Z",
           "tambemEm": [
             "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 24
         },
         {
           "id": "cd84f69cd3c4",
@@ -279,42 +278,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "ceb9049932a3",
-          "outrosIds": [],
-          "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
-          "resumo": "Banco acredita que o mercado já embutiu um cenário mais pessimista do que o provável para a economia brasileira; estratégia passa por juros, renda fixa de longo prazo e ações The post BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bofa-ve-oportunidade-no-brasil-mesmo-com-risco-de-recessao-aposta-vai-dos-titulos-publicos-ao-ibovespa-mlim/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T16:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "91f82cc1cd2a",
-          "outrosIds": [
-            "36655c773869"
-          ],
-          "titulo": "Wall Street cai com após inflação reforçar expectativa de mais aperto pelo Fed",
-          "resumo": "Os índices de Wall Street inicia o pregão pós-Fed em tom negativo após dados de inflação aumentarem as apostas de um BC mais agressivo no primeiro trimestre de 2027. Por volta de 11h40 (horário de Brasília), o índice Dow Jones caía 0,91%, aos 50.272,60 pontos; o S&P 500 tinha queda de 0,29%, a 7.239,58 pontos, […]",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-10-12-26-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T14:38:38.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 24
         },
         {
@@ -333,6 +296,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-microstockhub-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "541025ef942b",
+          "outrosIds": [],
+          "titulo": "LCI e LCA ainda compensam com IR de 5%? Veja em quais casos o CDB passa a render mais",
+          "resumo": "Vantagem sobre o CDB encolhe em 2027, mas quem aplicar até 31/12 segue isento",
+          "link": "https://exame.com/invest/minhas-financas/lci-e-lca-ainda-compensam-com-ir-de-5-veja-em-quais-casos-o-cdb-passa-a-render-mais/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T07:19:42.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2016%2F09%2Foriginal_quarta8.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2016%2F09%2Foriginal_quarta8.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -343,6 +323,7 @@
         {
           "id": "edadb149f575",
           "outrosIds": [
+            "4e2b3684d6c1",
             "6df7a173ff79",
             "c48e78ba3c1a",
             "5b96a83f9019",
@@ -366,6 +347,7 @@
             "VEJA",
             "G1",
             "InfoMoney",
+            "O GLOBO",
             "Money Times",
             "Correio Braziliense",
             "Terra",
@@ -375,6 +357,40 @@
           ],
           "foto": null,
           "pontos": 30
+        },
+        {
+          "id": "f21ee4ef23ad",
+          "outrosIds": [],
+          "titulo": "Reconstructing molecular structures with AI",
+          "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-10T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "149684d94c8b",
+          "outrosIds": [],
+          "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
+          "resumo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora Durante a HP Amplify Conference 2026 ,a HP apresentou sua nova estrat&eacute;gia para levar a intelig&ecirc;ncia artificial diretamente para o hardware , reduzindo a depend&ecirc;ncia da nuvem e ampliando o controle corporativo sobre…",
+          "link": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T21:08:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "482e4a106487",
@@ -390,40 +406,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "f8c3f4600ca8",
-          "outrosIds": [],
-          "titulo": "Claude ganha página para encontrar e copiar aplicativos criados com IA",
-          "resumo": "Claude ganha página para encontrar e copiar aplicativos criados com IA A Anthropic lan&ccedil;ou a p&aacute;gina Explore , que apresenta aplicativos, pain&eacute;is e documentos criados com o Claude e compartilhados por outros usu&aacute;rios. A novidade ajuda a encontrar projetos prontos e criar vers&otilde;es…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/claude-ganha-pagina-para-encontrar-e-copiar-aplicativos-criados-com-ia/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T17:15:57.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FaQeXBd5cTDpcY7k1P6OBnm_-a4k%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4ef463f1-605c-4ee7-be94-35fafeebbf38.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "8b750a721021",
-          "outrosIds": [],
-          "titulo": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
-          "resumo": "Estudo estima gasto médio de 0,97 ml de água e 2,9 Wh de eletricidade por solicitação feita ao ChatGPT e ao Codex. OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
-          "link": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T15:02:51.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2023%2F06%2Fsam-altman-3-capa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2023%2F06%2Fsam-altman-3-capa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -536,7 +518,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 28,
+      "itens": 30,
       "erro": null
     },
     {
@@ -620,7 +602,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1455,
+      "itens": 1457,
       "erro": null
     },
     {
