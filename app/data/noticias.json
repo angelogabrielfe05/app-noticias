@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T12:17:23.234Z",
+  "geradoEm": "2026-12-10T15:17:25.642Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -114,11 +114,12 @@
         {
           "id": "d9b350585285",
           "outrosIds": [
-            "30c23289b92c",
+            "69077676e7b2",
+            "3b4d550f43a3",
             "3b978157a5c4",
             "a26ba578013f",
             "db2ce1e22780",
-            "3644be97748f"
+            "b8d4fd767571"
           ],
           "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
           "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
@@ -142,16 +143,9 @@
           "id": "506803052492",
           "outrosIds": [
             "36de15f32574",
-            "2ae008c45e0c",
             "8811b698a1b6",
             "c3131c6fe621",
-            "72389ff69bd5",
-            "0ec0b9ec8e82",
-            "1d7ece65c598",
-            "a685343650d1",
             "8ae1acde58ca",
-            "27d91ac4a90d",
-            "41d89e6dd2d4",
             "7e25616a256a",
             "cf6eacb04e60",
             "072994f40494"
@@ -166,8 +160,7 @@
           "tambemEm": [
             "Agência Câmara",
             "Money Times",
-            "InfoMoney",
-            "Valor Investe"
+            "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -176,21 +169,38 @@
           "pontos": 34
         },
         {
-          "id": "4c5515941979",
+          "id": "49546bb84004",
           "outrosIds": [],
-          "titulo": "Relator defende taxar plataformas digitais como parte de ajuste fiscal maior",
-          "resumo": "Plenário da Câmara analisa a proposta",
-          "link": "https://www.camara.leg.br/noticias/1328038-relator-defende-taxar-plataformas-digitais-como-parte-de-ajuste-fiscal-maior",
+          "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+          "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
+          "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T00:31:00.000Z",
+          "data": "2026-12-10T12:54:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 30
+        },
+        {
+          "id": "5fc61a0c75d7",
+          "outrosIds": [],
+          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
+          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
+          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T13:34:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
         },
         {
           "id": "2b43856cb519",
@@ -207,24 +217,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG_1785.jpeg%3Ffit%3D2080%252C1179%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "e4e67c1fbbcd",
-          "outrosIds": [],
-          "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-          "resumo": "Analistas concordam que os juros seguirão estáveis no início do próximo ano, mas se dividem entre a retomada das quedas a partir de junho, puxada pela perda de fôlego da economia, e a manutenção da taxa durante todo o calendário diante da inflação pressionada. The post Copom cita cautela, mas parte dos economistas crê…",
-          "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T23:29:28.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 23
         }
       ]
     },
@@ -235,10 +228,9 @@
         {
           "id": "cd84f69cd3c4",
           "outrosIds": [
-            "6dfef0612df1",
+            "e0cb4532a191",
             "2059c5be47f8",
-            "95e26672e24e",
-            "6cab88ced37b"
+            "95e26672e24e"
           ],
           "titulo": "Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira",
           "resumo": "A decisão desta quarta-feira (9) veio acompanhada de projeções apontam inflação maior e crescimento mais forte em 2027; reação inicial do mercado é negativa The post Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira appeared first…",
@@ -249,14 +241,30 @@
           "data": "2026-12-09T19:04:01.000Z",
           "tambemEm": [
             "Money Times",
-            "Valor Investe",
             "Exame Invest"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
+        },
+        {
+          "id": "5beb8b502606",
+          "outrosIds": [],
+          "titulo": "Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos",
+          "resumo": "Empresa brasileira aumenta seus pagamentos em mais de 7% e impulsiona liderança brasileira na região The post Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/dividendos-brasil-lidera-distribuicao-de-proventos-na-america-latina-confira-empresa-destaque-do-pais-e-estrategia-que-pode-multiplicar-seus-ganhos-lbrdjm061/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T13:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "692964842e71",
@@ -276,19 +284,23 @@
           "pontos": 24
         },
         {
-          "id": "541025ef942b",
-          "outrosIds": [],
-          "titulo": "LCI e LCA ainda compensam com IR de 5%? Veja em quais casos o CDB passa a render mais",
-          "resumo": "Vantagem sobre o CDB encolhe em 2027, mas quem aplicar até 31/12 segue isento",
-          "link": "https://exame.com/invest/minhas-financas/lci-e-lca-ainda-compensam-com-ir-de-5-veja-em-quais-casos-o-cdb-passa-a-render-mais/",
-          "fonte": "Exame Invest",
+          "id": "58fa49756b6d",
+          "outrosIds": [
+            "302dbcf044c1"
+          ],
+          "titulo": "Quanto rende R$ 1 mil em poupança, Tesouro Direto e CDB com manutenção da Selic em 13,75%",
+          "resumo": "O Comitê de Política Monetária (Copom) do Banco Central decidiu manter a Selic, a taxa referência para os juros da economia, em 13,75% ao ano nesta quarta-feira (9), pela segunda vez consecutiva, como era amplamente aguardado. Assim, os investimentos de renda fixa que acompanham o CDI ou a Selic, como os Certificados…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/09/quanto-rende-r-1-mil-em-poupanca-tesouro-direto-e-cdb-com-manutencao-da-selic-em-1375percent.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T07:19:42.000Z",
-          "tambemEm": [],
+          "data": "2026-12-09T21:54:08.000Z",
+          "tambemEm": [
+            "Exame Invest"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2016%2F09%2Foriginal_quarta8.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2016%2F09%2Foriginal_quarta8.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FLBzHSic2wKjwEnNrvf8VPCnXQ3s%3D%2F1789x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F7%2FqJ9SMNQdSM30ArbRQFLw%2Fcaptura-de-tela-2026-12-09-113416.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -312,23 +324,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FmPA8A-MKTQp0nbNbhiG3cZ3mCPM%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FD%2FZVVOR2TbKvR5LFU4QLFw%2Fgettyimages-79671145.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "2ff1c24d6ac4",
-          "outrosIds": [],
-          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-          "resumo": "Proposta abrangerá novas aplicações e busca regular mercado de títulos isentos e não isentos",
-          "link": "https://borainvestir.b3.com.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-08T13:54:29.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F07%2F16092853%2Fiof-investigacao-eua-brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     },
@@ -337,32 +332,46 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "d014723e2963",
+          "id": "edadb149f575",
           "outrosIds": [
-            "6de878ec90a9",
-            "55377bda0023",
-            "9ab88f7cea12",
-            "49c6942e2aa3",
-            "520c2a22817a",
-            "c506e3871703"
+            "8e58bc95cbec",
+            "4a87815a2c1a",
+            "2b69faa422c7",
+            "bb74ecd31444",
+            "9bf3ccc9bba7"
           ],
-          "titulo": "Como pesquisador usou o Claude, da Anthropic, para encontrar um novo candidato a planeta anão",
+          "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1VuNHNMSHVzYU1FWmVQcFJ0VGJRVE5ZRjZjQzZaLWpiRHhEd014WDM3blBLVG42eXNSWHlqRTRuUHlPRHVnRXhLSGFuMXRTTDljMW5kZndyWVkzc2pJNHVncFhncXFFeFdLNzhoa3Y0M1p6NVIyNDYxMXdOZ3JwaWVBcDZzVmtDbnA3SGpDY2NCd1NocG1OSmZNZXM0cURWck9fQ3NTOWRadUtMTDE0dlJvaW9JSkVrNG1GUkxmZmNiUTBoRzZsTA?oc=5",
-          "fonte": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSmxoTmRKRExYZ2x5QlhETk16OWVQSHZNUm5pVDBsNThCbFppdGpITzBwVmpxd1ZlWTN0WW4xLUxNYUpIOVowdUh0eGFuZ0p0VWpOUmxhaWt0ZkU3eVRtX1lELUV1STZCMFNBYTJST0Q4b3N6WUZ1Q243aFA1SklBZHdlZm40bVU2OFdWU2t2OVVkN1ktRlRqck1HTXhGUXJHWWd3dGZZLXQzcDAwTmJZbUczOVBEMDlmRG9OQzVEdnpsVDNoU3hDcjRxdDNnX2hrcnZVTmpaQ01RTjVDam1Jb2ZETFRxSGhmb29LUk9YbEhpcDRFQUQ3am1FZS16VjUzbEwxMkQ3dWxOQdIBmAJBVV95cUxPNzNYZ2R3WHYzcExfWVNGcFNHZGZHeHlndGNPbTVCS3ZPVkJVNmtqNHpvUkVuZlhkSTdEaGVibDZaZ0tRTzlyNGJxakZMMHJibkRJZnN2eVBMSzdIRllva1NrZ2g3SEVBUjJ6SGN1XzdoTTdjdjZDRWFjZHE5MjhLX3M5dXg1anZsdWNMV3RmdWhVc2VHWWxWYndsSnZmTTk0eE54ZGhPUm5ydGFNUTN5NExCMXZxQWU4Z3QwRVBneVZ1YVRFbTBxOEM4UWxuUVIyM0lleTBOTFM4UXN2S1QtYjNJaFpNLThFV19DbG9rdGNiZzBPZWhZX0pmV3dQYWxtV2phTWd1SU96c1lXVUd1T3RGZGZUSUpf?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T20:47:04.000Z",
+          "data": "2026-12-10T14:14:20.000Z",
           "tambemEm": [
-            "Forbes Brasil",
-            "Money Times",
-            "Folha de S.Paulo",
-            "Valor Econômico",
+            "Terra",
             "CNN Brasil",
-            "Olhar Digital"
+            "Exame",
+            "UOL"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 30
+        },
+        {
+          "id": "8b750a721021",
+          "outrosIds": [],
+          "titulo": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+          "resumo": "Estudo estima gasto médio de 0,97 ml de água e 2,9 Wh de eletricidade por solicitação feita ao ChatGPT e ao Codex. OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+          "link": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T15:02:51.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2023%2F06%2Fsam-altman-3-capa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2023%2F06%2Fsam-altman-3-capa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "73e63423fcbf",
@@ -379,7 +388,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 24
+        },
+        {
+          "id": "7ec6925a15ae",
+          "outrosIds": [],
+          "titulo": "Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado",
+          "resumo": "Formação da XP Educação ensina como utilizar inteligência artificial no trabalho e ainda pode liberar até R$ 1.497 em cursos gratuitos para os participantes elegíveis The post Última turma do ano: curso gratuito de IA abre inscrições por tempo limitado appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/carreira/ultima-turma-do-ano-curso-gratuito-de-ia-abre-inscricoes-por-tempo-limitado/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T13:14:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIAXPE-promo-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FIAXPE-promo-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "84104d09b08f",
@@ -395,40 +421,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "bcc131a8b0e5",
-          "outrosIds": [],
-          "titulo": "ChatGPT testa anúncios com chatbots de marcas no Brasil",
-          "resumo": "ChatGPT testa anúncios com chatbots de marcas no Brasil A OpenAI iniciou, nesta segunda-feira (7), os testes de um novo formato de publicidade no ChatGPT no Brasil que permite aos usu&aacute;rios conversar com agentes de intelig&ecirc;ncia artificial (IA) de empresas para tirar d&uacute;vidas sobre produtos e…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T21:01:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "4d7ff667f2bd",
-          "outrosIds": [],
-          "titulo": "ChatGPT é acusado de conivência com ataque em massa e OpenAI enfrenta processo",
-          "resumo": "No Canadá, uma jovem de 18 anos matou oito pessoas e teria comentado com o chatbot The post ChatGPT é acusado de conivência com ataque em massa e OpenAI enfrenta processo appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/chatgpt-nao-impediu-ataque-canada-openai-processo/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-09T20:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Flevart_photographer-drwpcjkvxuU-unsplash-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -608,7 +600,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1453,
+      "itens": 1455,
       "erro": null
     },
     {
@@ -636,7 +628,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 40,
+      "itens": 39,
       "erro": null
     }
   ]
