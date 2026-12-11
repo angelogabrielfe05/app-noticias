@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T06:17:23.500Z",
+  "geradoEm": "2026-12-11T09:17:23.018Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -101,14 +101,11 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8762c1db2fd4",
+          "id": "af35ff2a0814",
           "outrosIds": [
-            "ad1403f7bf64",
-            "8f94a5b713ae",
+            "8772360193e3",
             "674179296a05",
-            "5cb94a0cad58",
             "eb0702a47a17",
-            "af35ff2a0814",
             "79cdaf64396f",
             "e300b16c3396",
             "2b6ca9b1261b",
@@ -124,29 +121,25 @@
             "830c5d1cced9",
             "37809682b660",
             "11d02250261b",
-            "e9ed09fb2be4",
-            "0ec0b9ec8e82",
-            "1d7ece65c598"
+            "e9ed09fb2be4"
           ],
-          "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-          "resumo": "O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das contas públicas. Foram 47 votos favoráveis e 25 contrários.…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-          "fonte": "Agência Senado",
+          "titulo": "Chega à Câmara a proposta de emenda constitucional do novo ajuste fiscal",
+          "resumo": "Segundo o governo, as novas medidas devem gerar uma economia de aproximadamente R$ 78 bilhões por ano",
+          "link": "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T21:24:24.000Z",
+          "data": "2026-12-10T20:09:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
             "Agência Brasil",
             "Money Times",
-            "InfoMoney",
-            "Valor Investe"
+            "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara%2F20261210_01759w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara%2F20261210_01759w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 35
+          "pontos": 34
         },
         {
           "id": "d9b350585285",
@@ -192,43 +185,43 @@
           "pontos": 28
         },
         {
-          "id": "5fc61a0c75d7",
-          "outrosIds": [],
-          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
-          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
-          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T13:34:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
-          "id": "506803052492",
+          "id": "7ec107a66a3f",
           "outrosIds": [
-            "83b2a8918d21",
-            "8811b698a1b6"
+            "75dbffce0c15",
+            "ac3f61bb2947"
           ],
-          "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-          "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+          "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+          "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T22:58:00.000Z",
+          "data": "2026-12-10T00:28:00.000Z",
           "tambemEm": [
-            "InfoMoney"
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 28
+        },
+        {
+          "id": "54e292b19a9c",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal aprovado no Brasil é só o começo, diz estrategista da BlackRock; gestora volta a recomendar emergentes",
+          "resumo": "Para Axel Christensen, estrategista-chefe da maior gestora do mundo para a América Latina, os investidores irão acompanhar se ajuste nas contas estabilizarão, de fato, a dívida pública",
+          "link": "https://www.moneytimes.com.br/ajuste-fiscal-aprovado-no-brasil-e-so-o-comeco-diz-estrategista-da-blackrock-gestora-volta-a-recomendar-emergentes-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T20:22:35.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -296,6 +289,23 @@
           "pontos": 25
         },
         {
+          "id": "ed8af801633a",
+          "outrosIds": [],
+          "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
+          "resumo": "A inflação de novembro e o IBC-Br de outubro concentram as atenções dos investidores nesta sexta-feira, 11",
+          "link": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T05:03:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F11%2FDSC2632bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F11%2FDSC2632bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "ceb9049932a3",
           "outrosIds": [],
           "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
@@ -309,23 +319,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "5beb8b502606",
-          "outrosIds": [],
-          "titulo": "Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos",
-          "resumo": "Empresa brasileira aumenta seus pagamentos em mais de 7% e impulsiona liderança brasileira na região The post Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/dividendos-brasil-lidera-distribuicao-de-proventos-na-america-latina-confira-empresa-destaque-do-pais-e-estrategia-que-pode-multiplicar-seus-ganhos-lbrdjm061/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T13:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -376,23 +369,6 @@
           "pontos": 28
         },
         {
-          "id": "f21ee4ef23ad",
-          "outrosIds": [],
-          "titulo": "Reconstructing molecular structures with AI",
-          "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-10T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "73e63423fcbf",
           "outrosIds": [],
           "titulo": "CCT aprova ênfase em inteligência artificial na educação digital das escolas",
@@ -410,6 +386,23 @@
           "pontos": 24
         },
         {
+          "id": "f21ee4ef23ad",
+          "outrosIds": [],
+          "titulo": "Reconstructing molecular structures with AI",
+          "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-10T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "149684d94c8b",
           "outrosIds": [],
           "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
@@ -424,7 +417,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "482e4a106487",
@@ -527,9 +520,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 520"
     },
     {
       "id": "ibge-google",
@@ -647,7 +640,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 45,
+      "itens": 42,
       "erro": null
     }
   ]
