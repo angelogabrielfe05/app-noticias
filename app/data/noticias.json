@@ -1,40 +1,26 @@
 {
-  "geradoEm": "2026-12-11T12:17:22.873Z",
+  "geradoEm": "2026-12-11T15:17:26.230Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "09e13e46b408",
-          "outrosIds": [
-            "d75ad8407c85",
-            "57a268ceec55",
-            "f39b54ef8d15",
-            "c9321d5589f4",
-            "d44c2718e4d1",
-            "55c663199974",
-            "ee0192784117",
-            "43d998b28cce",
-            "a91a5855a8e8",
-            "54cbb61effb0"
-          ],
-          "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
-          "resumo": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda regras fiscais, orçamentárias e administrativas, quando a dívida pública aumenta em relação ao Produto…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+          "id": "65623974acf8",
+          "outrosIds": [],
+          "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
+          "resumo": "O plenário do Senado aprovou projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. O PL 2.331/2022 segue agora para sanção presidencial. Aprovada em regime de urgência na noite dessa quarta-feira (9), a proposta estabelece cota de exibição de conteúdo nacional e…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T00:39:00.000Z",
-          "tambemEm": [
-            "Agência Senado",
-            "Agência Câmara"
-          ],
+          "data": "2026-12-10T11:36:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fxg63ffWZFN6A7kZ0IX8m6antcJI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2Fimg20261210205144559med.jpg%3Fitok%3DxDUbSOGg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fxg63ffWZFN6A7kZ0IX8m6antcJI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2Fimg20261210205144559med.jpg%3Fitok%3DxDUbSOGg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 26
         },
         {
           "id": "89904b552db0",
@@ -54,19 +40,19 @@
           "pontos": 26
         },
         {
-          "id": "1717398c9463",
+          "id": "fab726d062d5",
           "outrosIds": [],
-          "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+          "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento foi marcada para começar às 9h de segunda.…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T10:02:00.000Z",
+          "data": "2026-12-11T13:58:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -113,33 +99,83 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "065e5c154b2c",
+          "id": "7b2e5c5a49c4",
           "outrosIds": [
+            "ad1403f7bf64",
+            "8f94a5b713ae",
+            "674179296a05",
+            "5cb94a0cad58",
+            "8762c1db2fd4",
+            "eb0702a47a17",
+            "af35ff2a0814",
+            "79cdaf64396f",
+            "e300b16c3396",
+            "2b6ca9b1261b",
+            "c16489d82cfe",
+            "b2d987e74d76",
+            "f41c6c73deda",
+            "5a848eef5c8a",
+            "6979f40f8869",
+            "6c56cd10e9a7",
+            "2ae008c45e0c",
+            "20d53787ff3f",
+            "cb35655d6f1c",
+            "830c5d1cced9",
+            "37809682b660"
+          ],
+          "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+          "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na Câmara, algumas horas depois de ter…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T14:45:59.000Z",
+          "tambemEm": [
+            "Agência Câmara",
+            "Money Times",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 36
+        },
+        {
+          "id": "bbc7895daa61",
+          "outrosIds": [
+            "be7eda945e0c",
+            "4e063d292ae8",
             "cd5e9b53992a",
+            "065e5c154b2c",
             "2b9a114d819f",
             "38fb0937136d",
             "3917545ac58b"
           ],
-          "titulo": "IPCA fica em 0,36% em novembro",
-          "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
-          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-          "fonte": "IBGE",
+          "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+          "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T12:00:00.000Z",
+          "data": "2026-12-11T14:33:00.000Z",
           "tambemEm": [
+            "IBGE",
+            "Agência Gov",
             "Money Times"
           ],
-          "foto": null,
-          "pontos": 32
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 36
         },
         {
           "id": "d9b350585285",
           "outrosIds": [
             "69077676e7b2",
             "3b978157a5c4",
-            "a26ba578013f",
-            "db2ce1e22780"
+            "a26ba578013f"
           ],
           "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
           "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
@@ -160,33 +196,21 @@
           "pontos": 32
         },
         {
-          "id": "c0eb0f962e11",
-          "outrosIds": [
-            "13a520391531",
-            "55be60a62989",
-            "81b4922a4247",
-            "cc3554f3647d",
-            "3d3ed205235b",
-            "5d146dfd54f4",
-            "bc37bdc3600c"
-          ],
-          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-          "fonte": "Agência Brasil",
+          "id": "49546bb84004",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+          "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
+          "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T21:57:00.000Z",
-          "tambemEm": [
-            "Banco Central",
-            "Money Times",
-            "Valor Investe"
-          ],
+          "data": "2026-12-10T12:54:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 26
         },
         {
           "id": "5fc61a0c75d7",
@@ -203,24 +227,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
-        },
-        {
-          "id": "54e292b19a9c",
-          "outrosIds": [],
-          "titulo": "Ajuste fiscal aprovado no Brasil é só o começo, diz estrategista da BlackRock; gestora volta a recomendar emergentes",
-          "resumo": "Para Axel Christensen, estrategista-chefe da maior gestora do mundo para a América Latina, os investidores irão acompanhar se ajuste nas contas estabilizarão, de fato, a dívida pública",
-          "link": "https://www.moneytimes.com.br/ajuste-fiscal-aprovado-no-brasil-e-so-o-comeco-diz-estrategista-da-blackrock-gestora-volta-a-recomendar-emergentes-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T20:22:35.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 25
         }
       ]
     },
@@ -229,100 +236,69 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "7889dd5c68ac",
+          "id": "a81d734be4c7",
           "outrosIds": [
-            "5abc078f844d",
-            "5bdd88e59c93",
-            "cd28e9115451",
-            "6001bba3bcd8"
+            "53f4bb8c0ff1",
+            "56c220f6bd94",
+            "9fa3900f1583",
+            "fb5be1a6a5c3"
           ],
-          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T21:35:20.000Z",
-          "tambemEm": [
-            "Seu Dinheiro",
-            "Money Times",
-            "Exame Invest",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
-        {
-          "id": "cd84f69cd3c4",
-          "outrosIds": [
-            "9072f8426f24",
-            "987b6173020f",
-            "36a952bb5e44",
-            "f3155a3016c1",
-            "2059c5be47f8",
-            "95e26672e24e"
-          ],
-          "titulo": "Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira",
-          "resumo": "A decisão desta quarta-feira (9) veio acompanhada de projeções apontam inflação maior e crescimento mais forte em 2027; reação inicial do mercado é negativa The post Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira appeared first…",
-          "link": "https://www.seudinheiro.com/2026/internacional/fed-contraria-trump-de-novo-e-sobe-juros-em-025-pp-entenda-o-que-acontece-com-a-bolsa-o-dolar-a-renda-fixa-brasileira-ccgg/",
+          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
+          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
+          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-09T19:04:01.000Z",
+          "data": "2026-12-11T14:34:04.000Z",
           "tambemEm": [
             "InfoMoney",
-            "Money Times",
-            "Exame Invest"
+            "Valor Investe",
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "ff408a90b0a2",
+          "outrosIds": [
+            "369a0503afdb",
+            "7bc2d191a552"
+          ],
+          "titulo": "B3 (B3SA3) vai às compras: bolsa autoriza recompra de 195 milhões de ações e mira distribuir até 110% do lucro aos acionistas",
+          "resumo": "A B3 (B3SA3) terá uma nova janela para adquirir ações de sua própria emissão a partir de março de 2027. O Conselho de Administração aprovou um programa que permite à companhia recomprar até 195 milhões de papéis ordinários, dentro de uma estratégia de gestão da estrutura de capital e retorno de recursos aos…",
+          "link": "https://www.seudinheiro.com/2026/empresas/b3-b3sa3-vai-as-compras-bolsa-autoriza-recompra-de-195-milhoes-de-acoes-e-mira-distribuir-ate-110-do-lucro-aos-acionistas-bdap/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T13:56:01.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
         {
-          "id": "53f4bb8c0ff1",
-          "outrosIds": [
-            "09e0a9582f38",
-            "56c220f6bd94"
-          ],
-          "titulo": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
-          "resumo": "Congresso aprova cobrança de 5% de IR de pessoas físicas em novas emissões a partir de 2027, e texto vai à sanção; títulos emitidos até dezembro, LCDs e debêntures incentivadas ficam de fora The post Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5% appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T05:15:09.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F3167.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F3167.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "369a0503afdb",
-          "outrosIds": [
-            "7bc2d191a552"
-          ],
-          "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
-          "resumo": "A B3 (B3SA3) abriu caminho para uma nova rodada de recompra de ações próprias, que poderá retirar até 195 milhões de papéis ordinários de circulação. A operação faz parte da estratégia da companhia de administrar sua estrutura de capital e devolver recursos aos acionistas, em conjunto com a distribuição de proventos.…",
-          "link": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T11:59:21.000Z",
+          "id": "16784da3c30d",
+          "outrosIds": [],
+          "titulo": "Ibovespa B3 cai 1,51%, com cautela local e global; dólar vai a R$ 5,78",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (10) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T21:49:32.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
           "id": "dbacad84dba3",
@@ -344,6 +320,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "9b29cf49179a",
+          "outrosIds": [],
+          "titulo": "Nem toda dívida de um FII é ruim: o que o investidor precisa saber",
+          "resumo": "Especialista defende a alavancagem como ferramenta de crescimento dos FIIs, mas destaca a importância dos prazos, indexadores e fluxo de caixa The post Nem toda dívida de um FII é ruim: o que o investidor precisa saber appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/fundos-imobiliarios-alavancagem-divida-riscos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T14:25:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-Tela-2026-12-10-as-17.10.09.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-Tela-2026-12-10-as-17.10.09.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -354,6 +347,7 @@
         {
           "id": "edadb149f575",
           "outrosIds": [
+            "92fa4826f214",
             "5009a4f378c1",
             "4e2b3684d6c1",
             "6df7a173ff79",
@@ -362,11 +356,11 @@
             "65fd870e19ea",
             "38cc4d621ef5",
             "8e58bc95cbec",
+            "4a87815a2c1a",
             "2b69faa422c7",
             "bb74ecd31444",
             "9bf3ccc9bba7",
-            "188f197c3350",
-            "4a87815a2c1a"
+            "188f197c3350"
           ],
           "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
           "resumo": "",
@@ -379,14 +373,14 @@
             "VEJA",
             "G1",
             "InfoMoney",
+            "UOL",
             "Poder360",
             "O GLOBO",
             "Money Times",
             "Correio Braziliense",
             "Terra",
-            "Exame",
-            "UOL",
-            "CNN Brasil"
+            "CNN Brasil",
+            "Exame"
           ],
           "foto": null,
           "pontos": 28
@@ -413,19 +407,19 @@
           "pontos": 26
         },
         {
-          "id": "73e63423fcbf",
+          "id": "e4f9b70b3ce4",
           "outrosIds": [],
-          "titulo": "CCT aprova ênfase em inteligência artificial na educação digital das escolas",
-          "resumo": "A Comissão de Ciência e Tecnologia (CCT) aprovou, nesta quarta-feira (9), proposta que inclui expressamente a inteligência artificial entre os temas da educação digital nas escolas. O texto segue para votação final na Comissão de Educação (CE). O PL 731/2025 ainda prevê o incentivo estatal ao uso crítico da IA por…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T14:42:52.000Z",
+          "titulo": "XP lança Expert AI, assistente de investimentos com IA para clientes do banco digital",
+          "resumo": "Ferramenta no app tira dúvidas, analisa carteiras e gera insights com base nas teses da área de alocação; inicialmente, ferramenta está disponível só para clientes da conta digital com até R$ 100 mil investidos na plataforma The post XP lança Expert AI, assistente de investimentos com IA para clientes do banco digital…",
+          "link": "https://www.infomoney.com.br/business/xp-anuncia-assistente-de-ia-para-clientes-do-banco-digital/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T14:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FEXPERTAI_1012-73_red.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FEXPERTAI_1012-73_red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -447,19 +441,19 @@
           "pontos": 23
         },
         {
-          "id": "149684d94c8b",
+          "id": "dd9c2f183254",
           "outrosIds": [],
-          "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
-          "resumo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora Durante a HP Amplify Conference 2026 ,a HP apresentou sua nova estrat&eacute;gia para levar a intelig&ecirc;ncia artificial diretamente para o hardware , reduzindo a depend&ecirc;ncia da nuvem e ampliando o controle corporativo sobre…",
-          "link": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
-          "fonte": "Canaltech",
+          "titulo": "Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027",
+          "resumo": "Cofundador da Microsoft diz que criminosos terão acesso a ferramentas mais sofisticadas de inteligência artificial e prevê aumento de ataques capazes de interromper operações de empresas The post Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/bill-gates-faz-alerta-sobre-ia-ataques-ciberneticos-devem-disparar-em-2027/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T21:08:00.000Z",
+          "data": "2026-12-11T15:07:50.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -555,7 +549,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 24,
+      "itens": 26,
       "erro": null
     },
     {
@@ -667,7 +661,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 43,
       "erro": null
     }
   ]
