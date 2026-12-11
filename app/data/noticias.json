@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T15:17:26.230Z",
+  "geradoEm": "2026-12-11T18:17:23.498Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -40,6 +40,42 @@
           "pontos": 26
         },
         {
+          "id": "f7799d3b4be5",
+          "outrosIds": [
+            "c0cefcbaf3ed"
+          ],
+          "titulo": "Izalci Lucas comemora aprovação de PEC sobre segurança pública do DF",
+          "resumo": "O senador Izalci Lucas (PL-DF), em pronunciamento no Plenário nesta sexta-feira (11), comemorou a aprovação, em dois turnos, da Proposta de Emenda à Constituição (PEC) 1/2025, de sua autoria, que amplia a autonomia do Distrito Federal na gestão das forças de segurança pública. O parlamentar destacou que a medida…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/izalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T15:29:23.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "8bb00f0c62ea",
+          "outrosIds": [],
+          "titulo": "Brasil avança em projetos de lei estratégicos para a regulação de big techs",
+          "resumo": "Em pouco mais de uma semana, três projetos estratégicos avançaram no Congresso Nacional: os Projetos de Lei 6.155/2026 (CIDE-Digital) e 2.331/2022 (streaming) seguem para sanção presidencial, enquanto o Projeto de Lei 4.675/2025 (mercados digitais) avança para análise do Senado",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T17:10:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "fab726d062d5",
           "outrosIds": [],
           "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
@@ -55,42 +91,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "684278094f53",
-          "outrosIds": [],
-          "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
-          "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
-          "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T17:04:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "6a1b42c26e98",
-          "outrosIds": [
-            "514ff24dbe3b"
-          ],
-          "titulo": "Congresso pode votar nesta quinta projeto da LDO e 28 vetos presidenciais",
-          "resumo": "O Congresso Nacional pode votar nesta quinta-feira (10) o projeto da Lei de Diretrizes Orçamentárias (LDO) de 2027. A sessão conjunta está marcada para as 9h30 e tem 35 itens na pauta. Entre eles, 28 vetos presidenciais a projetos de lei aprovados por senadores e deputados. Aprovado pela Comissão Mista de Orçamento…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T22:17:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -99,76 +99,64 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "7b2e5c5a49c4",
+          "id": "018ccfedc951",
           "outrosIds": [
-            "ad1403f7bf64",
+            "49a64350481e",
             "8f94a5b713ae",
             "674179296a05",
-            "5cb94a0cad58",
-            "8762c1db2fd4",
             "eb0702a47a17",
             "af35ff2a0814",
             "79cdaf64396f",
-            "e300b16c3396",
             "2b6ca9b1261b",
-            "c16489d82cfe",
-            "b2d987e74d76",
             "f41c6c73deda",
-            "5a848eef5c8a",
             "6979f40f8869",
             "6c56cd10e9a7",
-            "2ae008c45e0c",
-            "20d53787ff3f",
-            "cb35655d6f1c",
-            "830c5d1cced9",
-            "37809682b660"
+            "830c5d1cced9"
           ],
-          "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-          "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na Câmara, algumas horas depois de ter…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-          "fonte": "Agência Senado",
+          "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; proposta será promulgada nesta sexta-feira",
+          "resumo": "Texto impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em relação ao PIB",
+          "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-sera-promulgada-nesta-sexta-feira",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T14:45:59.000Z",
+          "data": "2026-12-11T16:48:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
+            "Agência Senado",
             "Money Times",
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261210205144559-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261210205144559-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 36
         },
         {
-          "id": "bbc7895daa61",
+          "id": "4e063d292ae8",
           "outrosIds": [
-            "be7eda945e0c",
-            "4e063d292ae8",
+            "e9cf9db420da",
             "cd5e9b53992a",
             "065e5c154b2c",
             "2b9a114d819f",
             "38fb0937136d",
             "3917545ac58b"
           ],
-          "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-          "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+          "resumo": "Os preços dos alimentos tiveram a maior alta em mais de quatro anos e levaram a inflação oficial de novembro a ficar em 0,36%. O resultado faz com que o Índice Nacional de Preços ao Consumidor Amplo (IPCA) acumulado em 12 meses alcance 4,82%, se distanciando da meta do governo. Os números foram divulgados nesta…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T14:33:00.000Z",
+          "data": "2026-12-11T13:09:00.000Z",
           "tambemEm": [
             "IBGE",
-            "Agência Gov",
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FSHsbJEPEPrQDZ6bjmEA_T_KNEL0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2F960399-20052015-_tng1894.jpg%3Fitok%3DCuJYXSU2&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FSHsbJEPEPrQDZ6bjmEA_T_KNEL0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2F960399-20052015-_tng1894.jpg%3Fitok%3DCuJYXSU2&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 36
+          "pontos": 34
         },
         {
           "id": "d9b350585285",
@@ -213,21 +201,23 @@
           "pontos": 26
         },
         {
-          "id": "5fc61a0c75d7",
-          "outrosIds": [],
-          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
-          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
-          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T13:34:00.000Z",
+          "id": "db3d3495f6a4",
+          "outrosIds": [
+            "41961604c7b9"
+          ],
+          "titulo": "Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima",
+          "resumo": "Indústria e agropecuária recuam em outubro e serviços ficam estáveis; juros altos e inflação pressionam o PIB no fim de 2026 e em 2027 The post Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T14:41:59.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fpib_09.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fpib_09.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -262,6 +252,29 @@
           "pontos": 30
         },
         {
+          "id": "7889dd5c68ac",
+          "outrosIds": [
+            "5abc078f844d",
+            "5bdd88e59c93"
+          ],
+          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T21:35:20.000Z",
+          "tambemEm": [
+            "Seu Dinheiro",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
           "id": "ff408a90b0a2",
           "outrosIds": [
             "369a0503afdb",
@@ -280,23 +293,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "16784da3c30d",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 cai 1,51%, com cautela local e global; dólar vai a R$ 5,78",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (10) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T21:49:32.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -345,45 +341,23 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "edadb149f575",
+          "id": "be460de25e1b",
           "outrosIds": [
-            "92fa4826f214",
-            "5009a4f378c1",
-            "4e2b3684d6c1",
-            "6df7a173ff79",
-            "c48e78ba3c1a",
-            "5b96a83f9019",
-            "65fd870e19ea",
-            "38cc4d621ef5",
-            "8e58bc95cbec",
-            "4a87815a2c1a",
-            "2b69faa422c7",
-            "bb74ecd31444",
-            "9bf3ccc9bba7",
-            "188f197c3350"
+            "0ea0c1888a52",
+            "1d12ac0974a2"
           ],
-          "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
+          "titulo": "CEO da Anthropic critica posição de Zuckerberg e Huang sobre riscos da IA",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSmxoTmRKRExYZ2x5QlhETk16OWVQSHZNUm5pVDBsNThCbFppdGpITzBwVmpxd1ZlWTN0WW4xLUxNYUpIOVowdUh0eGFuZ0p0VWpOUmxhaWt0ZkU3eVRtX1lELUV1STZCMFNBYTJST0Q4b3N6WUZ1Q243aFA1SklBZHdlZm40bVU2OFdWU2t2OVVkN1ktRlRqck1HTXhGUXJHWWd3dGZZLXQzcDAwTmJZbUczOVBEMDlmRG9OQzVEdnpsVDNoU3hDcjRxdDNnX2hrcnZVTmpaQ01RTjVDam1Jb2ZETFRxSGhmb29LUk9YbEhpcDRFQUQ3am1FZS16VjUzbEwxMkQ3dWxOQdIBmAJBVV95cUxPNzNYZ2R3WHYzcExfWVNGcFNHZGZHeHlndGNPbTVCS3ZPVkJVNmtqNHpvUkVuZlhkSTdEaGVibDZaZ0tRTzlyNGJxakZMMHJibkRJZnN2eVBMSzdIRllva1NrZ2g3SEVBUjJ6SGN1XzdoTTdjdjZDRWFjZHE5MjhLX3M5dXg1anZsdWNMV3RmdWhVc2VHWWxWYndsSnZmTTk0eE54ZGhPUm5ydGFNUTN5NExCMXZxQWU4Z3QwRVBneVZ1YVRFbTBxOEM4UWxuUVIyM0lleTBOTFM4UXN2S1QtYjNJaFpNLThFV19DbG9rdGNiZzBPZWhZX0pmV3dQYWxtV2phTWd1SU96c1lXVUd1T3RGZGZUSUpf?oc=5",
-          "fonte": "Valor Econômico",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQei1qT3JGX1Y5ZjgzUVBqSkRranNTajFaQk91TmRnanBrZmFXVXFROExiLTdvZGlpQ0pVM3ItZEY0NmpGV3ZOcUZ1T0hVTUhFVUNjcmZSTHJzaGt6dmlyNF9XWjNzb2NsY2hTaDdpQTRPSENwdFMyZEtrRHNVSHhGNktza1J0RUVvUXRxRmZYZ1hLVlFMaEVlaTNId3c4ZmRUUG52WHNNZUt2dTNZLXN2dGhaZklBWHhQQm5IdmJma1FleEd6WTU5QldFTThFQUo4T0NsLWsxVEVoZw?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T15:17:49.000Z",
+          "data": "2026-12-11T17:09:03.000Z",
           "tambemEm": [
-            "VEJA",
-            "G1",
-            "InfoMoney",
-            "UOL",
-            "Poder360",
-            "O GLOBO",
-            "Money Times",
-            "Correio Braziliense",
-            "Terra",
-            "CNN Brasil",
-            "Exame"
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "f9b453686caf",
@@ -404,7 +378,51 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "5c7e7abcad07",
+          "outrosIds": [
+            "c18426592d76",
+            "9b3d14fba866"
+          ],
+          "titulo": "Meta amplia Muse no WhatsApp enquanto bloqueia agentes de IA rivais",
+          "resumo": "Meta amplia a distribuição do Muse, seu próprio agente de IA, em diferentes mercados, incluindo o Brasil O post Meta amplia Muse no WhatsApp enquanto bloqueia agentes de IA rivais apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T18:03:20.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "dd9c2f183254",
+          "outrosIds": [
+            "cc246ff130d6",
+            "3f4b45bc6a99"
+          ],
+          "titulo": "Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027",
+          "resumo": "Cofundador da Microsoft diz que criminosos terão acesso a ferramentas mais sofisticadas de inteligência artificial e prevê aumento de ataques capazes de interromper operações de empresas The post Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/bill-gates-faz-alerta-sobre-ia-ataques-ciberneticos-devem-disparar-em-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T15:07:50.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "e4f9b70b3ce4",
@@ -422,40 +440,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FEXPERTAI_1012-73_red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "f21ee4ef23ad",
-          "outrosIds": [],
-          "titulo": "Reconstructing molecular structures with AI",
-          "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-10T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5cpdDuGFAF9RnbxGAmqKTr%2Fdaaa9e353a4e501bd6f036d2f6834bab%2Freconstructing-molecular-structures-with-ai-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "dd9c2f183254",
-          "outrosIds": [],
-          "titulo": "Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027",
-          "resumo": "Cofundador da Microsoft diz que criminosos terão acesso a ferramentas mais sofisticadas de inteligência artificial e prevê aumento de ataques capazes de interromper operações de empresas The post Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/bill-gates-faz-alerta-sobre-ia-ataques-ciberneticos-devem-disparar-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T15:07:50.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -549,7 +533,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 26,
+      "itens": 25,
       "erro": null
     },
     {
@@ -633,7 +617,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1457,
+      "itens": 1458,
       "erro": null
     },
     {
@@ -661,7 +645,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 43,
+      "itens": 46,
       "erro": null
     }
   ]
