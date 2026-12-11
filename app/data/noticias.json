@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T00:17:24.367Z",
+  "geradoEm": "2026-12-11T03:17:25.752Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -76,21 +76,23 @@
           "pontos": 22
         },
         {
-          "id": "79a6e7291ea5",
-          "outrosIds": [],
-          "titulo": "Regras contra falsificação de alimentos, bebidas e cigarros retornam à Câmara",
-          "resumo": "O Plenário do Senado aprovou nesta terça-feira (8) o projeto de lei que torna mais severas as regras e as punições contra a falsificação e a adulteração de alimentos, bebidas, suplementos alimentares e cigarros. O texto aprovado, em votação simbólica, foi o substitutivo do relator, senador Humberto Costa (PT-PE), ao…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/regras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara",
+          "id": "c6ca8a0d0e62",
+          "outrosIds": [
+            "2dd3a00db043"
+          ],
+          "titulo": "Vai à sanção prazo maior de proteção a novas variedades de plantas",
+          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (9) um projeto de lei que, entre outras medidas, amplia de 18 para 25 anos o prazo de proteção de cultivares de videiras, árvores frutíferas, árvores florestais e árvores e plantas ornamentais. A matéria (PL 2.143/2025) segue agora para a sanção da Presidência da…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T00:37:49.000Z",
+          "data": "2026-12-09T23:30:44.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fregras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara%2F20261208_07592t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F08%2Fregras-contra-falsificacao-de-alimentos-bebidas-e-cigarros-retornam-a-camara%2F20261208_07592t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fvai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas%2F20261209_05176w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fvai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas%2F20261209_05176w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -99,30 +101,48 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8762c1db2fd4",
+          "id": "af35ff2a0814",
           "outrosIds": [
-            "5cb94a0cad58",
+            "8f94a5b713ae",
+            "674179296a05",
+            "eb0702a47a17",
+            "79cdaf64396f",
+            "e300b16c3396",
             "2b6ca9b1261b",
+            "c16489d82cfe",
+            "b2d987e74d76",
             "f41c6c73deda",
+            "5a848eef5c8a",
             "6979f40f8869",
-            "6c56cd10e9a7"
+            "6c56cd10e9a7",
+            "2ae008c45e0c",
+            "20d53787ff3f",
+            "cb35655d6f1c",
+            "830c5d1cced9",
+            "37809682b660",
+            "11d02250261b",
+            "e9ed09fb2be4",
+            "0ec0b9ec8e82",
+            "1d7ece65c598"
           ],
-          "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-          "resumo": "O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das contas públicas. Foram 47 votos favoráveis e 25 contrários.…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-          "fonte": "Agência Senado",
+          "titulo": "Chega à Câmara a proposta de emenda constitucional do novo ajuste fiscal",
+          "resumo": "Segundo o governo, as novas medidas devem gerar uma economia de aproximadamente R$ 78 bilhões por ano",
+          "link": "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T21:24:24.000Z",
+          "data": "2026-12-10T20:09:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
-            "Money Times"
+            "Agência Brasil",
+            "Money Times",
+            "InfoMoney",
+            "Valor Investe"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara%2F20261210_01759w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara%2F20261210_01759w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 35
         },
         {
           "id": "d9b350585285",
@@ -151,35 +171,6 @@
           "pontos": 32
         },
         {
-          "id": "c0eb0f962e11",
-          "outrosIds": [
-            "55be60a62989",
-            "81b4922a4247",
-            "cc3554f3647d",
-            "3d3ed205235b",
-            "5d146dfd54f4",
-            "bc37bdc3600c",
-            "95720613372c"
-          ],
-          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T21:57:00.000Z",
-          "tambemEm": [
-            "Banco Central",
-            "Money Times",
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
-        {
           "id": "49546bb84004",
           "outrosIds": [],
           "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
@@ -194,24 +185,46 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
-          "id": "5fc61a0c75d7",
-          "outrosIds": [],
-          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
-          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
-          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
-          "fonte": "Agência Câmara",
+          "id": "506803052492",
+          "outrosIds": [
+            "83b2a8918d21",
+            "8811b698a1b6"
+          ],
+          "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+          "resumo": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168,1 mil pontos, registrando a primeira…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T13:34:00.000Z",
+          "data": "2026-12-09T22:58:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FHC6PhNU9RZRnPT1Tu5Kjxdw5jRA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F20190310_162000.jpg%3Fitok%3DJyj9cZ7G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "54e292b19a9c",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal aprovado no Brasil é só o começo, diz estrategista da BlackRock; gestora volta a recomendar emergentes",
+          "resumo": "Para Axel Christensen, estrategista-chefe da maior gestora do mundo para a América Latina, os investidores irão acompanhar se ajuste nas contas estabilizarão, de fato, a dívida pública",
+          "link": "https://www.moneytimes.com.br/ajuste-fiscal-aprovado-no-brasil-e-so-o-comeco-diz-estrategista-da-blackrock-gestora-volta-a-recomendar-emergentes-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T20:22:35.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fblackrock.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 23
         }
       ]
     },
@@ -220,34 +233,21 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "7889dd5c68ac",
-          "outrosIds": [
-            "5abc078f844d",
-            "5bdd88e59c93",
-            "cd28e9115451",
-            "7bfe37abee2b",
-            "6001bba3bcd8",
-            "aed3f54807eb",
-            "c79d174a7691"
-          ],
-          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
+          "id": "16784da3c30d",
+          "outrosIds": [],
+          "titulo": "Ibovespa B3 cai 1,51%, com cautela local e global; dólar vai a R$ 5,78",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (10) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T21:35:20.000Z",
-          "tambemEm": [
-            "Seu Dinheiro",
-            "Money Times",
-            "Exame Invest",
-            "InfoMoney"
-          ],
+          "data": "2026-12-10T21:49:32.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 28
         },
         {
           "id": "dbacad84dba3",
@@ -305,23 +305,21 @@
           "pontos": 23
         },
         {
-          "id": "91f82cc1cd2a",
-          "outrosIds": [
-            "36655c773869"
-          ],
-          "titulo": "Wall Street cai com após inflação reforçar expectativa de mais aperto pelo Fed",
-          "resumo": "Os índices de Wall Street inicia o pregão pós-Fed em tom negativo após dados de inflação aumentarem as apostas de um BC mais agressivo no primeiro trimestre de 2027. Por volta de 11h40 (horário de Brasília), o índice Dow Jones caía 0,91%, aos 50.272,60 pontos; o S&P 500 tinha queda de 0,29%, a 7.239,58 pontos, […]",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-10-12-26-lils/",
-          "fonte": "Money Times",
+          "id": "5beb8b502606",
+          "outrosIds": [],
+          "titulo": "Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos",
+          "resumo": "Empresa brasileira aumenta seus pagamentos em mais de 7% e impulsiona liderança brasileira na região The post Dividendos: Brasil lidera distribuição de proventos na América Latina; confira empresa destaque do país e estratégia que pode multiplicar seus ganhos appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/dividendos-brasil-lidera-distribuicao-de-proventos-na-america-latina-confira-empresa-destaque-do-pais-e-estrategia-que-pode-multiplicar-seus-ganhos-lbrdjm061/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T14:38:38.000Z",
+          "data": "2026-12-10T13:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Fibovespa-2-1-2-1-1-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F04%2Fdividendos-e-proventos-de-banco.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -340,11 +338,11 @@
             "65fd870e19ea",
             "38cc4d621ef5",
             "8e58bc95cbec",
-            "4a87815a2c1a",
             "2b69faa422c7",
             "bb74ecd31444",
             "9bf3ccc9bba7",
-            "188f197c3350"
+            "188f197c3350",
+            "4a87815a2c1a"
           ],
           "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
           "resumo": "",
@@ -362,9 +360,9 @@
             "Money Times",
             "Correio Braziliense",
             "Terra",
-            "CNN Brasil",
             "Exame",
-            "UOL"
+            "UOL",
+            "CNN Brasil"
           ],
           "foto": null,
           "pontos": 29
@@ -387,23 +385,6 @@
           "pontos": 25
         },
         {
-          "id": "149684d94c8b",
-          "outrosIds": [],
-          "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
-          "resumo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora Durante a HP Amplify Conference 2026 ,a HP apresentou sua nova estrat&eacute;gia para levar a intelig&ecirc;ncia artificial diretamente para o hardware , reduzindo a depend&ecirc;ncia da nuvem e ampliando o controle corporativo sobre…",
-          "link": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T21:08:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "73e63423fcbf",
           "outrosIds": [],
           "titulo": "CCT aprova ênfase em inteligência artificial na educação digital das escolas",
@@ -419,6 +400,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas%2F20261209_01041cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "149684d94c8b",
+          "outrosIds": [],
+          "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
+          "resumo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora Durante a HP Amplify Conference 2026 ,a HP apresentou sua nova estrat&eacute;gia para levar a intelig&ecirc;ncia artificial diretamente para o hardware , reduzindo a depend&ecirc;ncia da nuvem e ampliando o controle corporativo sobre…",
+          "link": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-10T21:08:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "482e4a106487",
@@ -529,7 +527,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 29,
+      "itens": 27,
       "erro": null
     },
     {
@@ -641,7 +639,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 43,
       "erro": null
     }
   ]
