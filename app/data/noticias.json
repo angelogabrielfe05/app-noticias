@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T05:51:15.675Z",
+  "geradoEm": "2026-12-11T06:17:23.500Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -441,7 +441,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -513,9 +513,9 @@
     {
       "id": "bcb",
       "nome": "Banco Central",
-      "ok": false,
-      "itens": 0,
-      "erro": "tempo esgotado"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "bcb-copom",
