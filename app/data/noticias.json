@@ -1,49 +1,57 @@
 {
-  "geradoEm": "2026-12-11T18:17:23.498Z",
+  "geradoEm": "2026-12-11T21:17:22.449Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "65623974acf8",
-          "outrosIds": [],
-          "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
-          "resumo": "O plenário do Senado aprovou projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. O PL 2.331/2022 segue agora para sanção presidencial. Aprovada em regime de urgência na noite dessa quarta-feira (9), a proposta estabelece cota de exibição de conteúdo nacional e…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T11:36:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "89904b552db0",
-          "outrosIds": [],
-          "titulo": "Lei de renegociação de dívidas rurais é sancionada com vetos",
-          "resumo": "Os vetos serão analisados pelo Congresso Nacional",
-          "link": "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
+          "id": "63d73867f17a",
+          "outrosIds": [
+            "0809c0b7d307",
+            "2c3edb3386dc",
+            "c81199e96dd4",
+            "13cfec094e75",
+            "75e40e2042f9",
+            "0a80c70f4fd9",
+            "e5666f3fa2b6",
+            "4b818d3f0ac2",
+            "09e13e46b408",
+            "d75ad8407c85",
+            "57a268ceec55",
+            "7bd681889dfe",
+            "29e63736032a",
+            "f39b54ef8d15",
+            "c9321d5589f4",
+            "6845c24f7223",
+            "fe7152069abb",
+            "d44c2718e4d1",
+            "55c663199974",
+            "ee0192784117",
+            "43d998b28cce",
+            "a91a5855a8e8",
+            "54cbb61effb0"
+          ],
+          "titulo": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC por idosos e pessoas com deficiência",
+          "resumo": "Proposta foi aprovada pela Câmara dos Deputados e será promulgada nesta sexta-feira",
+          "link": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T20:07:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-11T19:45:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Brasil"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 34
         },
         {
           "id": "f7799d3b4be5",
-          "outrosIds": [
-            "c0cefcbaf3ed"
-          ],
+          "outrosIds": [],
           "titulo": "Izalci Lucas comemora aprovação de PEC sobre segurança pública do DF",
           "resumo": "O senador Izalci Lucas (PL-DF), em pronunciamento no Plenário nesta sexta-feira (11), comemorou a aprovação, em dois turnos, da Proposta de Emenda à Constituição (PEC) 1/2025, de sua autoria, que amplia a autonomia do Distrito Federal na gestão das forças de segurança pública. O parlamentar destacou que a medida…",
           "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/izalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df",
@@ -90,7 +98,26 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
+        },
+        {
+          "id": "1717398c9463",
+          "outrosIds": [
+            "fe406f785a45"
+          ],
+          "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T10:02:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -98,66 +125,6 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "018ccfedc951",
-          "outrosIds": [
-            "49a64350481e",
-            "8f94a5b713ae",
-            "674179296a05",
-            "eb0702a47a17",
-            "af35ff2a0814",
-            "79cdaf64396f",
-            "2b6ca9b1261b",
-            "f41c6c73deda",
-            "6979f40f8869",
-            "6c56cd10e9a7",
-            "830c5d1cced9"
-          ],
-          "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; proposta será promulgada nesta sexta-feira",
-          "resumo": "Texto impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em relação ao PIB",
-          "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-proposta-sera-promulgada-nesta-sexta-feira",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T16:48:00.000Z",
-          "tambemEm": [
-            "Agência Senado",
-            "Money Times",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261210205144559-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261210205144559-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 36
-        },
-        {
-          "id": "4e063d292ae8",
-          "outrosIds": [
-            "e9cf9db420da",
-            "cd5e9b53992a",
-            "065e5c154b2c",
-            "2b9a114d819f",
-            "38fb0937136d",
-            "3917545ac58b"
-          ],
-          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
-          "resumo": "Os preços dos alimentos tiveram a maior alta em mais de quatro anos e levaram a inflação oficial de novembro a ficar em 0,36%. O resultado faz com que o Índice Nacional de Preços ao Consumidor Amplo (IPCA) acumulado em 12 meses alcance 4,82%, se distanciando da meta do governo. Os números foram divulgados nesta…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T13:09:00.000Z",
-          "tambemEm": [
-            "IBGE",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FSHsbJEPEPrQDZ6bjmEA_T_KNEL0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2F960399-20052015-_tng1894.jpg%3Fitok%3DCuJYXSU2&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FSHsbJEPEPrQDZ6bjmEA_T_KNEL0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2F960399-20052015-_tng1894.jpg%3Fitok%3DCuJYXSU2&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 34
-        },
         {
           "id": "d9b350585285",
           "outrosIds": [
@@ -184,40 +151,93 @@
           "pontos": 32
         },
         {
-          "id": "49546bb84004",
+          "id": "c0eb0f962e11",
+          "outrosIds": [
+            "13a520391531",
+            "55be60a62989",
+            "81b4922a4247",
+            "cc3554f3647d",
+            "3d3ed205235b",
+            "5d146dfd54f4",
+            "bc37bdc3600c"
+          ],
+          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T21:57:00.000Z",
+          "tambemEm": [
+            "Banco Central",
+            "Money Times",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
+          "id": "065e5c154b2c",
+          "outrosIds": [
+            "eb5912176bc5",
+            "cd5e9b53992a",
+            "2b9a114d819f",
+            "38fb0937136d",
+            "3917545ac58b"
+          ],
+          "titulo": "IPCA fica em 0,36% em novembro",
+          "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
+          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T12:00:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": null,
+          "pontos": 31
+        },
+        {
+          "id": "a127041d7bfe",
           "outrosIds": [],
-          "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
-          "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
-          "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+          "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
+          "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
+          "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T12:54:00.000Z",
+          "data": "2026-12-11T18:49:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 27
         },
         {
-          "id": "db3d3495f6a4",
+          "id": "1956a5001285",
           "outrosIds": [
-            "41961604c7b9"
+            "9c3664c76e2d"
           ],
-          "titulo": "Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima",
-          "resumo": "Indústria e agropecuária recuam em outubro e serviços ficam estáveis; juros altos e inflação pressionam o PIB no fim de 2026 e em 2027 The post Prévia do PIB: economia patina e alerta segue ligado sobre recessão mais próxima appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/ibc-br-outubro-alta-impostos-risco-recessao-tecnica/",
-          "fonte": "InfoMoney",
+          "titulo": "Renda fixa: inflação resistente reforça perspectiva de juros altos por mais tempo",
+          "resumo": "Os brasileiros que investem em renda fixa devem continuar a contar com taxas elevadas de remuneração de suas aplicações financeiras por boa parte de 2027. A resistência da inflação, mesmo diante dos sinais de enfraquecimento da atividade econômica, reduz o espaço para o Comitê de Política Monetária (Copom) do Banco…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/11/renda-fixa-inflacao-resistente-reforca-perspectiva-de-juros-altos-por-mais-tempo.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T14:41:59.000Z",
-          "tambemEm": [],
+          "data": "2026-12-11T15:02:48.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fpib_09.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fpib_09.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 25
         }
       ]
     },
@@ -225,32 +245,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "a81d734be4c7",
-          "outrosIds": [
-            "53f4bb8c0ff1",
-            "56c220f6bd94",
-            "9fa3900f1583",
-            "fb5be1a6a5c3"
-          ],
-          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
-          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T14:34:04.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Valor Investe",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
-        },
         {
           "id": "7889dd5c68ac",
           "outrosIds": [
@@ -275,6 +269,32 @@
           "pontos": 30
         },
         {
+          "id": "a81d734be4c7",
+          "outrosIds": [
+            "53f4bb8c0ff1",
+            "56c220f6bd94",
+            "9fa3900f1583",
+            "fb5be1a6a5c3"
+          ],
+          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
+          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
+          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T14:34:04.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "ff408a90b0a2",
           "outrosIds": [
             "369a0503afdb",
@@ -294,7 +314,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "cc2fe82c3df6",
+          "outrosIds": [],
+          "titulo": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
+          "resumo": "A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na madrugada desta sexta-feira (11), trouxe uma novidade importante para quem investe em fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros). A partir de 2027, os rendimentos obtidos por essas carteiras em novos títulos, como…",
+          "link": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/11/imposto-de-5percent-em-fundos-imobiliarios-e-fiagros-o-que-acontece-com-os-dividendos-a-partir-de-2027.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T19:24:50.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "dbacad84dba3",
@@ -316,23 +353,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "9b29cf49179a",
-          "outrosIds": [],
-          "titulo": "Nem toda dívida de um FII é ruim: o que o investidor precisa saber",
-          "resumo": "Especialista defende a alavancagem como ferramenta de crescimento dos FIIs, mas destaca a importância dos prazos, indexadores e fluxo de caixa The post Nem toda dívida de um FII é ruim: o que o investidor precisa saber appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/fundos-imobiliarios-alavancagem-divida-riscos/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T14:25:06.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-Tela-2026-12-10-as-17.10.09.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-Tela-2026-12-10-as-17.10.09.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -360,25 +380,55 @@
           "pontos": 26
         },
         {
-          "id": "f9b453686caf",
-          "outrosIds": [
-            "8592aafb4558"
-          ],
-          "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
-          "resumo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe O Google anunciou, nesta quarta-feira (9), os Gemini minis , agentes de intelig&ecirc;ncia artificial (IA) que podem assumir fun&ccedil;&otilde;es espec&iacute;ficas dentro de uma empresa e executar tarefas de forma aut&ocirc;noma. Os…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/",
+          "id": "a0beaac744c1",
+          "outrosIds": [],
+          "titulo": "Introducing GPT‑6.3 Astra",
+          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-11T19:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "f8d3f37b3e12",
+          "outrosIds": [],
+          "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
+          "resumo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Voc&ecirc; j&aacute; deve ter percebido como a intelig&ecirc;ncia artificial vem contribuindo para diversas &aacute;reas, e n&atilde;o &eacute; diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas…",
+          "link": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
           "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T11:03:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
+          "data": "2026-12-11T21:00:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
+        },
+        {
+          "id": "b47f835ce400",
+          "outrosIds": [],
+          "titulo": "Novo modelo da OpenAI consegue analisar vídeos e relacionar sons a movimentos",
+          "resumo": "GPT-6.3 Astra traz avanços em programação, design, engenharia e tarefas profissionais, além de duas novidades O post Novo modelo da OpenAI consegue analisar vídeos e relacionar sons a movimentos apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/novo-modelo-da-openai-consegue-analisar-videos-e-relacionar-sons-a-movimentos/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T19:48:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_-1024x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_-1024x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "5c7e7abcad07",
@@ -399,45 +449,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "dd9c2f183254",
-          "outrosIds": [
-            "cc246ff130d6",
-            "3f4b45bc6a99"
-          ],
-          "titulo": "Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027",
-          "resumo": "Cofundador da Microsoft diz que criminosos terão acesso a ferramentas mais sofisticadas de inteligência artificial e prevê aumento de ataques capazes de interromper operações de empresas The post Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/bill-gates-faz-alerta-sobre-ia-ataques-ciberneticos-devem-disparar-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T15:07:50.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F09%2F2024-09-17T040043Z_873079921_RC2WQ4A8J1WC_RTRMADP_3_HEALTH-GATES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "e4f9b70b3ce4",
-          "outrosIds": [],
-          "titulo": "XP lança Expert AI, assistente de investimentos com IA para clientes do banco digital",
-          "resumo": "Ferramenta no app tira dúvidas, analisa carteiras e gera insights com base nas teses da área de alocação; inicialmente, ferramenta está disponível só para clientes da conta digital com até R$ 100 mil investidos na plataforma The post XP lança Expert AI, assistente de investimentos com IA para clientes do banco digital…",
-          "link": "https://www.infomoney.com.br/business/xp-anuncia-assistente-de-ia-para-clientes-do-banco-digital/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T14:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FEXPERTAI_1012-73_red.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FEXPERTAI_1012-73_red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -617,7 +628,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1458,
+      "itens": 1459,
       "erro": null
     },
     {
@@ -645,7 +656,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 46,
+      "itens": 47,
       "erro": null
     }
   ]
