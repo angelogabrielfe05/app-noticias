@@ -1,13 +1,15 @@
 {
-  "geradoEm": "2026-12-11T21:17:22.449Z",
+  "geradoEm": "2026-12-11T23:27:21.754Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "63d73867f17a",
+          "id": "9d0a18842416",
           "outrosIds": [
+            "488aec7afe29",
+            "63d73867f17a",
             "0809c0b7d307",
             "2c3edb3386dc",
             "c81199e96dd4",
@@ -26,26 +28,24 @@
             "6845c24f7223",
             "fe7152069abb",
             "d44c2718e4d1",
+            "514ff24dbe3b",
             "55c663199974",
-            "ee0192784117",
-            "43d998b28cce",
-            "a91a5855a8e8",
-            "54cbb61effb0"
+            "ee0192784117"
           ],
-          "titulo": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC por idosos e pessoas com deficiência",
-          "resumo": "Proposta foi aprovada pela Câmara dos Deputados e será promulgada nesta sexta-feira",
-          "link": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
-          "fonte": "Agência Câmara",
+          "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
+          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia. A sessão foi presidida pelo presidente do Congresso e do Senado, Davi Alcolumbre (União-AP), acompanhado do presidente da Câmara dos Deputados, Hugo Motta…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T19:45:00.000Z",
+          "data": "2026-12-11T23:08:00.000Z",
           "tambemEm": [
-            "Agência Senado",
-            "Agência Brasil"
+            "Agência Câmara",
+            "Agência Senado"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtBxEwv_P3eaZT_o_gMGOcr0nrpg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Femenda_constitucional.jpg%3Fitok%3DcZdtG_V8&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtBxEwv_P3eaZT_o_gMGOcr0nrpg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Femenda_constitucional.jpg%3Fitok%3DcZdtG_V8&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 34
         },
@@ -64,7 +64,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "8bb00f0c62ea",
@@ -81,7 +81,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "fab726d062d5",
@@ -101,23 +101,21 @@
           "pontos": 22
         },
         {
-          "id": "1717398c9463",
-          "outrosIds": [
-            "fe406f785a45"
-          ],
-          "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
-          "fonte": "Agência Brasil",
+          "id": "c914e2f5c1cf",
+          "outrosIds": [],
+          "titulo": "Câmara aprova tratado sobre propriedade intelectual de recursos genéticos e conhecimento tradicional",
+          "resumo": "Texto será enviado para votação no Senado",
+          "link": "https://www.camara.leg.br/noticias/1328844-camara-aprova-tratado-sobre-propriedade-intelectual-de-recursos-geneticos-e-conhecimento-tradicional",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T10:02:00.000Z",
+          "data": "2026-12-11T18:19:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -125,60 +123,6 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "d9b350585285",
-          "outrosIds": [
-            "69077676e7b2",
-            "3b978157a5c4",
-            "a26ba578013f"
-          ],
-          "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-          "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T23:48:00.000Z",
-          "tambemEm": [
-            "Agência Senado",
-            "Money Times",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
-        {
-          "id": "c0eb0f962e11",
-          "outrosIds": [
-            "13a520391531",
-            "55be60a62989",
-            "81b4922a4247",
-            "cc3554f3647d",
-            "3d3ed205235b",
-            "5d146dfd54f4",
-            "bc37bdc3600c"
-          ],
-          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T21:57:00.000Z",
-          "tambemEm": [
-            "Banco Central",
-            "Money Times",
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "065e5c154b2c",
           "outrosIds": [
@@ -200,6 +144,48 @@
           ],
           "foto": null,
           "pontos": 31
+        },
+        {
+          "id": "7ec107a66a3f",
+          "outrosIds": [
+            "75dbffce0c15"
+          ],
+          "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+          "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T00:28:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "d9b350585285",
+          "outrosIds": [
+            "69077676e7b2"
+          ],
+          "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+          "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T23:48:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "a127041d7bfe",
@@ -246,25 +232,25 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "7889dd5c68ac",
+          "id": "ba040eb0fa0d",
           "outrosIds": [
-            "5abc078f844d",
-            "5bdd88e59c93"
+            "ed8af801633a",
+            "16784da3c30d",
+            "6001bba3bcd8"
           ],
-          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
+          "titulo": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-09T21:35:20.000Z",
+          "data": "2026-12-11T22:02:12.000Z",
           "tambemEm": [
-            "Seu Dinheiro",
-            "Money Times"
+            "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
         },
@@ -317,6 +303,23 @@
           "pontos": 25
         },
         {
+          "id": "f72d984dc937",
+          "outrosIds": [],
+          "titulo": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
+          "resumo": "As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pontos, enquanto o […]",
+          "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T22:03:14.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "cc2fe82c3df6",
           "outrosIds": [],
           "titulo": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
@@ -332,27 +335,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "dbacad84dba3",
-          "outrosIds": [
-            "b5c862a12da7"
-          ],
-          "titulo": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas",
-          "resumo": "A Petrobras (PETR4) informou nesta quinta-feira (10) como será feita a distribuição da remuneração aos acionistas referente ao terceiro trimestre de 2026, no valor total de R$ 15,3 bilhões. O montante, aprovado pelo conselho de administração da estatal em novembro, corresponde a R$ 1,18732774 por ação ordinária e…",
-          "link": "https://www.moneytimes.com.br/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-veja-as-datas/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T21:32:20.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -361,20 +343,42 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "be460de25e1b",
+          "id": "edadb149f575",
           "outrosIds": [
-            "0ea0c1888a52",
-            "1d12ac0974a2"
+            "92fa4826f214",
+            "5009a4f378c1",
+            "4e2b3684d6c1",
+            "6df7a173ff79",
+            "c48e78ba3c1a",
+            "5b96a83f9019",
+            "65fd870e19ea",
+            "38cc4d621ef5",
+            "8e58bc95cbec",
+            "4a87815a2c1a",
+            "2b69faa422c7",
+            "bb74ecd31444",
+            "9bf3ccc9bba7",
+            "188f197c3350"
           ],
-          "titulo": "CEO da Anthropic critica posição de Zuckerberg e Huang sobre riscos da IA",
+          "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQei1qT3JGX1Y5ZjgzUVBqSkRranNTajFaQk91TmRnanBrZmFXVXFROExiLTdvZGlpQ0pVM3ItZEY0NmpGV3ZOcUZ1T0hVTUhFVUNjcmZSTHJzaGt6dmlyNF9XWjNzb2NsY2hTaDdpQTRPSENwdFMyZEtrRHNVSHhGNktza1J0RUVvUXRxRmZYZ1hLVlFMaEVlaTNId3c4ZmRUUG52WHNNZUt2dTNZLXN2dGhaZklBWHhQQm5IdmJma1FleEd6WTU5QldFTThFQUo4T0NsLWsxVEVoZw?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSmxoTmRKRExYZ2x5QlhETk16OWVQSHZNUm5pVDBsNThCbFppdGpITzBwVmpxd1ZlWTN0WW4xLUxNYUpIOVowdUh0eGFuZ0p0VWpOUmxhaWt0ZkU3eVRtX1lELUV1STZCMFNBYTJST0Q4b3N6WUZ1Q243aFA1SklBZHdlZm40bVU2OFdWU2t2OVVkN1ktRlRqck1HTXhGUXJHWWd3dGZZLXQzcDAwTmJZbUczOVBEMDlmRG9OQzVEdnpsVDNoU3hDcjRxdDNnX2hrcnZVTmpaQ01RTjVDam1Jb2ZETFRxSGhmb29LUk9YbEhpcDRFQUQ3am1FZS16VjUzbEwxMkQ3dWxOQdIBmAJBVV95cUxPNzNYZ2R3WHYzcExfWVNGcFNHZGZHeHlndGNPbTVCS3ZPVkJVNmtqNHpvUkVuZlhkSTdEaGVibDZaZ0tRTzlyNGJxakZMMHJibkRJZnN2eVBMSzdIRllva1NrZ2g3SEVBUjJ6SGN1XzdoTTdjdjZDRWFjZHE5MjhLX3M5dXg1anZsdWNMV3RmdWhVc2VHWWxWYndsSnZmTTk0eE54ZGhPUm5ydGFNUTN5NExCMXZxQWU4Z3QwRVBneVZ1YVRFbTBxOEM4UWxuUVIyM0lleTBOTFM4UXN2S1QtYjNJaFpNLThFV19DbG9rdGNiZzBPZWhZX0pmV3dQYWxtV2phTWd1SU96c1lXVUd1T3RGZGZUSUpf?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T17:09:03.000Z",
+          "data": "2026-12-10T15:17:49.000Z",
           "tambemEm": [
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "VEJA",
+            "G1",
+            "InfoMoney",
+            "UOL",
+            "Poder360",
+            "O GLOBO",
+            "Money Times",
+            "Correio Braziliense",
+            "Terra",
+            "CNN Brasil",
+            "Exame"
           ],
           "foto": null,
           "pontos": 26
@@ -544,7 +548,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 25,
+      "itens": 26,
       "erro": null
     },
     {
@@ -656,7 +660,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 47,
+      "itens": 42,
       "erro": null
     }
   ]
