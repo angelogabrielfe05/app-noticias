@@ -1,5 +1,555 @@
 [
   {
+    "titulo": "App da Caixa tem “dinheiro esquecido”? Entenda o motivo",
+    "link": "https://canaltech.com.br/apps/app-da-caixa-tem-dinheiro-esquecido-entenda-o-motivo/",
+    "resumo": "App da Caixa tem “dinheiro esquecido”? Entenda o motivo Posts nas redes sociais sugerem baixar o novo aplicativo da Caixa para encontrar dinheiro &ldquo;esquecido&rdquo; na conta: quem abre pode achar um saldo inesperado, mas que j&aacute; pertencia &agrave;quela pessoa. De fato, o procedimento &eacute; verdadeiro e…",
+    "data": "2026-12-11T12:15:04.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/KTx2tmov1PqrODCvZCGPAFw2Zm0=/1200x675/smart/filters:format(webp):quality(85)/79a25b31-c02b-48d1-9066-4729c392b63b.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Operação Compliance Zero: Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+    "link": "https://www.moneytimes.com.br/operacao-compliance-zero-fachin-devolve-a-andre-mendonca-relatoria-do-caso-master-no-stf-mlem/",
+    "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
+    "data": "2026-12-11T12:11:41.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "IPCA acelera alta em novembro e fica acima do teto da meta da inflação nos 12 meses",
+    "link": "https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/",
+    "resumo": "O Índice Nacional de Preços ao Consumidor Amplo (IPCA) acelerou no comparativo mensal. A inflação oficial do Brasil avançou 0,36% em novembro, segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira (11). Em outubro, o índice de preços havia subido 0,14% no mês. No…",
+    "data": "2026-12-11T12:09:18.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Ibovespa Futuro sobe após tombo da véspera com pacote fiscal e dados no radar",
+    "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-apos-tombo-da-vespera-com-pacote-fiscal-e-dados-no-radar/",
+    "resumo": "Os dados vêm na esteira da decisão do BC na quarta-feira de manter a taxa básica de juros Selic em 13,75% ao ano, reiterando avaliação de um aumento significativo das incertezas The post Ibovespa Futuro sobe após tombo da véspera com pacote fiscal e dados no radar appeared first on InfoMoney .",
+    "data": "2026-12-11T12:08:38.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/ChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Presidente chinês participará da cúpula do G20 na Flórida, diz Pequim",
+    "link": "https://www.infomoney.com.br/mundo/presidente-chines-participara-da-cupula-do-g20-na-florida-diz-pequim/",
+    "resumo": "Xi, cuja viagem ocorrerá de 13 a 16 de dezembro, apresentará as ​posições e propostas da China para promover ​o crescimento econômico e a prosperidade The post Presidente chinês participará da cúpula do G20 na Flórida, diz Pequim appeared first on InfoMoney .",
+    "data": "2026-12-11T12:07:45.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/04/453567630.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Fachin marca para segunda-feira votação sobre norma que proíbe policiais no STF",
+    "link": "https://www.infomoney.com.br/brasil/fachin-marca-para-segunda-feira-votacao-sobre-norma-que-proibe-policiais-no-stf/",
+    "resumo": "Proposta foi feita pelo decano da Corte, ministro Gilmar Mendes The post Fachin marca para segunda-feira votação sobre norma que proíbe policiais no STF appeared first on InfoMoney .",
+    "data": "2026-12-11T12:07:31.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/02/abertura-stf-mc_abr_30012026-9.webp?fit=300%2C225&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "HP entrega data das CPUs AMD Zen 6 e confirma NPU de 70 TOPS nos Intel Nova Lake",
+    "link": "https://canaltech.com.br/hardware/hp-entrega-data-das-cpus-amd-zen-6-e-confirma-npu-de-70-tops-nos-intel-nova-lake/",
+    "resumo": "HP entrega data das CPUs AMD Zen 6 e confirma NPU de 70 TOPS nos Intel Nova Lake Durante o evento HP Amplify Conference 2026 , a HP acabou revelando detalhes importantes sobre a pr&oacute;xima gera&ccedil;&atilde;o de processadores da AMD e da Intel. Ao anunciar a renova&ccedil;&atilde;o de sua linha corporativa…",
+    "data": "2026-12-11T12:06:01.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/fPD0LpuSN8_kW2xk_aZZrYGwsR8=/1200x675/smart/filters:format(webp):quality(85)/d06507e9-1bf6-4d4f-861b-071e939e4416.webp",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Novo Corolla já tem data para chegar; veja o que sabemos",
+    "link": "https://canaltech.com.br/carros/novo-corolla-ja-tem-data-para-chegar-veja-o-que-sabemos/",
+    "resumo": "Novo Corolla já tem data para chegar; veja o que sabemos A pr&oacute;xima gera&ccedil;&atilde;o do Toyota Corolla tem data para chegar ao mercado. A marca japonesa prev&ecirc; o in&iacute;cio da renova&ccedil;&atilde;o do ic&ocirc;nico sedan para 2027 no mercado global, mas os brasileiros ter&atilde;o de esperar um…",
+    "data": "2026-12-11T12:06:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/L2cv5gBFQLKcPg445tJCVw14MQg=/1200x675/smart/filters:format(webp):quality(85)/997eb1b7-b968-4315-9cc9-029a860b1287.jpeg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+    "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+    "resumo": "Índices futuros dos EUA operam sem força The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta appeared first on InfoMoney .",
+    "data": "2026-12-11T12:05:57.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Ibovespa-ao-vivo-6.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Governo da França sobrevive a primeira moção de desconfiança",
+    "link": "https://www.infomoney.com.br/mundo/governo-da-franca-sobrevive-a-primeira-mocao-de-desconfianca/",
+    "resumo": "Ação foi proposta pelo partido de extrema-esquerda \"França Insubmissa\" The post Governo da França sobrevive a primeira moção de desconfiança appeared first on InfoMoney .",
+    "data": "2026-12-11T12:03:52.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-17T192550Z_1814175687_RC225OANEKJH_RTRMADP_3_FRANCE-PROTEST.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Taxação causará corrida a títulos isentos e crédito mais caro, dizem especialistas",
+    "link": "https://www.infomoney.com.br/onde-investir/taxacao-causara-corrida-a-titulos-isentos-e-credito-mais-caro-dizem-especialistas/",
+    "resumo": "Debêntures incentivadas ficam fora da cobrança, enquanto fundos imobiliários e Fiagros passam a pagar 5% sobre novos títulos; custo de captação deve subir, especialmente para emissores de menor porte The post Taxação causará corrida a títulos isentos e crédito mais caro, dizem especialistas appeared first on InfoMoney…",
+    "data": "2026-12-11T12:03:15.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/01/Imposto-de-Renda-2026.jpg?fit=300%2C223&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "IBC-Br: “prévia do PIB” sobe 0,1% em outubro, um pouco abaixo do esperado",
+    "link": "https://www.infomoney.com.br/economia/ibc-br-previa-do-pib-outubro-2026/",
+    "resumo": "A expectativa em pesquisa da Reuters era de alta de 0,20% na comparação mensal The post IBC-Br: “prévia do PIB” sobe 0,1% em outubro, um pouco abaixo do esperado appeared first on InfoMoney .",
+    "data": "2026-12-11T12:01:17.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/09/bandeira-brasil-feriado-independencia.png?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "IPCA: inflação sobe 0,36% em novembro, praticamente em linha com o esperado",
+    "link": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
+    "resumo": "As expectativas em pesquisa da Reuters eram de inflação de 0,35% no mês e alta de 4,80% em 12 meses The post IPCA: inflação sobe 0,36% em novembro, praticamente em linha com o esperado appeared first on InfoMoney .",
+    "data": "2026-12-11T12:00:52.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/06/varejo.jpg?fit=300%2C196&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Câmara aprova projeto que taxa em 5% títulos isentos; FIIs e Fiagros são incluídos no texto que, agora, segue para sanção de Lula",
+    "link": "https://www.seudinheiro.com/2026/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao-rejk/",
+    "resumo": "Extensão da cobrança para os fundos ocorreu no começo da noite, ainda no Senado, onde o relator negociou a inclusão para evitar a criação de brechas que pudessem judicializar o assunto The post Câmara aprova projeto que taxa em 5% títulos isentos; FIIs e Fiagros são incluídos no texto que, agora, segue para sanção de…",
+    "data": "2026-12-11T12:00:27.000Z",
+    "imagemFeed": null,
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "IPCA fica em 0,36% em novembro",
+    "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+    "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
+    "data": "2026-12-11T12:00:00.000Z",
+    "fonteId": "ibge",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Custos da construção variam 0,23% em novembro e registram menor taxa do ano",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZFk2Z1ZzcVlpT1hNdVVuY3lKUFJhUTVSN2lJeVk0d3NIZkQ4MU43OWV6Mnkwcmg3RzhOanA1TmhTZjc1eGwwLXUxeEY4ei1TOVN6RW5FMnhzNkVObW43Y3hld0xWaWE1bEw3UGxWc1ZMc0RkNzQzc1R1OExCNE5Ld0hKcUVyR1JzVFZZc0V0WjlZS3FjRTZ5bW9qbzl1RU12eU1kSlJ4UXlibUU2dWtYZ2wxWkhvcUJNX2ROOF85MWxkRmFBY3FLWldUSE1oc2hEOVBqZm5uVUx1dF9LdklTeWFBNVQ1WE1rTlF3b3pmdnZyNk1jNGZiU0dselNSUQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-11T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRFhubERDS2RjaVNPV0x4RHdSYWhCVjU0US1oUmdsX0lZRXhjTE9Ka01uODFrcWZ3c0JNSkVCQkt1SjNEVEVCckt5WEx6UWg3QjVxckNnMlhTalBOcURkbVNWTTFHUUlUcjU3VU1fM3FrdmNWQUtwSFNwVmhMVGxudHZLZ3dfeFY4NjZRa0pqVXVqeU85cmFtLUFtclpyTVpVNTV4RS1pSjFnNGNGZllPbUlmRFhBcWI4aWg0R2xUZ3A0a0Z4bWNpRzFWS3BNZmxRcjZyVU9GRWdpbXd4US0xVmpTbkRpRVJXb0ZYLVF1dTd0LURIbnJwZURVNA?oc=5",
+    "resumo": "",
+    "data": "2026-12-11T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Índice Nacional da Construção Civil varia 0,23% em novembro - menor taxa do ano",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaE1KU0d3N1VwcXdQRjFTeUZrVDZldGNLMV9ObUhfRU1mZ0M4ek5GY0tkWUZKM1V3bFo4Q081RlhZYkd4WklmZTFRZ3FKQXBOWXBZeE1fdm1jZDJldWJWREU1OE5PTEtjZU1LT2x5OUVTYnduYjJNMWNuQUYxYnFJQjQ2Ml8tekd6NGRSOUhqVlRFb0lsRmZjNDVUeU1sZnlFdlZsRGlkWTFUUTlqNWpKdmJkTTgxcG5WeXhFRWRfTXZWWUItR0VraFA3S0hnRGkyVFZaTkliUjJQNmJfeV9TR3VYanMtUjR4dW9FZjBBdWhFM3ZIaDVQcjQzS1ZpbzNwZ2dHTVg1THVxSWM?oc=5",
+    "resumo": "",
+    "data": "2026-12-11T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "IPCA fica em 0,36% em novembro",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVRTQXdnMDZ4elAtUm5KZmZQREZKUUNqYUpTbXlaWmQyaDNlSVkyNmJyb1FycDdUdk5IbEdteXR5SkdTV0pXT3BBOW5YUENRWlFEX04yT1NpX1BkcmVCVXFwVXNfTldoQWZHVWtiRVZoTGluWU5BZG1sdmhlaTJfTWVHdmxFUWtpMjhYVDF3Ri10QkpFdFlydEVQV2lUTnU1LTAyelpNcWo4YzdjQXFIbDItaVdKSjNrNlAxU0VHemdTd3E0Q01OLThJeHQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-11T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Como a Selbetti quer chegar a 50 aquisições e faturar R$ 1 bilhão em 2027",
+    "link": "https://www.infomoney.com.br/business/rascunho-automaticoaquisicoes-selbetti-50-empresas-crescimento/",
+    "resumo": "As aquisições da Selbetti trouxeram tecnologia e clientes. Com R$ 100 milhões investidos em 2026, o grupo também precisou corrigir uma compra The post Como a Selbetti quer chegar a 50 aquisições e faturar R$ 1 bilhão em 2027 appeared first on InfoMoney .",
+    "data": "2026-12-11T12:00:00.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/ZAT-Selbetti-2.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "IPVA 2027: como é cobrado, até quando pagar e como funciona o imposto",
+    "link": "https://www.infomoney.com.br/minhas-financas/ipva-2027-como-e-cobrado-ate-quando-pagar-e-como-funciona-o-imposto/",
+    "resumo": "Alíquotas, prazos e condições de pagamento variam conforme o estado de registro do veículo The post IPVA 2027: como é cobrado, até quando pagar e como funciona o imposto appeared first on InfoMoney .",
+    "data": "2026-12-11T12:00:00.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/IPVA-como-funciona.png?fit=300%2C179&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
+    "link": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
+    "resumo": "A B3 (B3SA3) abriu caminho para uma nova rodada de recompra de ações próprias, que poderá retirar até 195 milhões de papéis ordinários de circulação. A operação faz parte da estratégia da companhia de administrar sua estrutura de capital e devolver recursos aos acionistas, em conjunto com a distribuição de proventos.…",
+    "data": "2026-12-11T11:59:21.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Em teste, iPhone Duo aguenta 1 milhão de dobras e depois dá sinais de desgaste",
+    "link": "https://canaltech.com.br/smartphone/em-teste-iphone-duo-aguenta-1-milhao-de-dobras-e-depois-da-sinais-de-desgaste/",
+    "resumo": "Em teste, iPhone Duo aguenta 1 milhão de dobras e depois dá sinais de desgaste O iPhone Duo , primeiro celular dobr&aacute;vel da Apple , resistiu a 1 milh&atilde;o de dobras em um teste de durabilidade. A tela interna continua funcionando mesmo depois do esfor&ccedil;o extremo, mas a dobradi&ccedil;a apresentou…",
+    "data": "2026-12-11T11:51:07.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/Oza1EnnMwtzyIijh0Wg-18FE-Uo=/1200x675/smart/filters:format(webp):quality(85)/d4345a2a-2901-45de-9af4-b30552b37317.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Áudio: Avança projeto com incentivo permanente à reciclagem",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-com-incentivo-permanente-a-reciclagem",
+    "resumo": "A Comissão de Meio Ambiente (CMA) aprovou um projeto da Câmara dos Deputados que retira a limitação de cinco anos para que pessoas físicas e jurídicas que financiam projetos de reutilização, tratamento e reciclagem de resíduos sólidos possam deduzir essas despesas no Imposto de Renda. O PL 1.361/2025 também aumenta o…",
+    "data": "2026-12-11T11:45:38.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Áudio: Debatedoras cobram maior proteção à vítima de imagem íntima produzida por IA",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/debatedoras-cobram-maior-protecao-a-vitima-de-imagem-intima-produzida-por-ia",
+    "resumo": "A Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM) debateu na quarta-feira (9) o uso de inteligência artificial (IA) na produção e divulgação de imagens íntimas falsas. Especialistas e representantes do poder público defenderam maior proteção à mulher, pela responsabilização do autor do crime e…",
+    "data": "2026-12-11T11:43:04.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Oncoclínicas (ONCO3) notifica Unimed para pagar R$ 91,7 milhões em cinco dias e ameaça rescindir contrato",
+    "link": "https://www.moneytimes.com.br/oncoclinicas-onco3-notifica-unimed-para-pagar-r-917-milhoes-em-cinco-dias-e-ameaca-rescindir-contrato-mlem/",
+    "resumo": "A Oncoclínicas (ONCO3) notificou extrajudicialmente a Unimed do Brasil para que pague R$ 91,7 milhões dos R$ 129,8 milhões em valores vencidos e não quitados referentes a tratamentos oncológicos não pagos desde novembro de 2025. Segundo comunicado divulgado na quinta-feira (10) à noite, a empresa poderá mesmo…",
+    "data": "2026-12-11T11:38:11.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Petróleo sob pressão? Ataques no Oriente Médio e na Rússia mudam perspectivas para 2027; veja novas projeções da AIE",
+    "link": "https://www.moneytimes.com.br/petroleo-sob-pressao-ataques-no-oriente-medio-e-na-russia-mudam-perspectivas-para-2027-veja-novas-projecoes-da-aie-bdap/",
+    "resumo": "A Agência Internacional de Energia (AIE) revisou para baixo sua projeção de superávit global de petróleo em 2027, de 3,8 milhões para 2,5 milhões de barris por dia (bpd). A mudança reflete uma perspectiva mais restrita para a oferta, em meio aos ataques a infraestruturas energéticas no Oriente Médio e na Rússia. Em…",
+    "data": "2026-12-11T11:32:15.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Áudio: Senado aprova pacote que taxa big techs e eleva imposto de bancos",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos",
+    "resumo": "O Senado aprovou na quinta-feira o projeto de lei que cria a Contribuição de Intervenção no Domínio Econômico sobre serviços digitais (Cide-Digital), com alíquota de 5% sobre a receita bruta de grandes empresas de tecnologia, as chamadas big techs, em atividades realizadas no Brasil. O PL 6.155/2026 faz parte da…",
+    "data": "2026-12-11T11:31:46.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Áudio: Projeto inclui proteção de indígenas entre competências das Forças Armadas",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-inclui-protecao-de-indigenas-entre-competencias-das-forcas-armadas",
+    "resumo": "A Comissão de Segurança Pública (CSP) analisa projeto de lei complementar que estabelece competência para as Forças Armadas atuarem na prevenção e na repressão de crimes contra povos indígenas (PLP 117/2022). A medida foi uma das propostas da comissão temporária criada em 2022 após o assassinato do indigenista Bruno…",
+    "data": "2026-12-11T11:31:18.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Áudio: Aprovada redução da fração mínima de parcelamento da propriedade rural",
+    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-reducao-da-fracao-minima-de-parcelamento-da-propriedade-rural",
+    "resumo": "A Comissão de Agricultura e Reforma Agrária (CRA) aprovou na quarta-feira (9) projeto da Câmara que reduz para 5 mil metros quadrados a fração mínima de parcelamento da propriedade rural (PL 6.088/2023). Atualmente, o tamanho mínimo de uma propriedade rural é definido por município e varia a partir de dois hectares,…",
+    "data": "2026-12-11T11:29:31.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Vídeo: Apoio a vítimas de violência doméstica e crédito para mulheres avançam",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/apoio-a-vitimas-de-violencia-domestica-e-credito-para-mulheres-avancam",
+    "resumo": "A Comissão de Direitos Humanos (CDH) aprovou na quarta-feira (9) projetos de proteção e autonomia às mulheres. O PL 1.985/2026 garante acesso a verbas de conta conjunta para saída segura. Já o PL 1.763/2026 cria política de autonomia econômica e crédito e institui protocolo nacional humanizado de atendimento às…",
+    "data": "2026-12-11T11:27:21.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Moto G86 de 256 GB sai por menos de R$ 1.700 com fone Bluetooth incluso",
+    "link": "https://canaltech.com.br/smartphone/moto-g86-de-256-gb-sai-por-menos-de-r-1700-com-fone-bluetooth-incluso/",
+    "resumo": "Moto G86 de 256 GB sai por menos de R$ 1.700 com fone Bluetooth incluso O Moto G86 5G est&aacute; em oferta por apenas R$ 1.688,20 no Magalu , com um cupom exclusivo do Canaltech. Al&eacute;m do pre&ccedil;o atrativo para a vers&atilde;o de 256 GB, a promo&ccedil;&atilde;o ainda inclui um par de fones de ouvido sem…",
+    "data": "2026-12-11T11:23:24.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/-iPpz7jR13DnyHSsTSOeN-LU-u4=/1200x675/smart/filters:format(webp):quality(85)/b172a657-12f9-43e7-8ec6-4ef9a8ff2260.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Nikolas Ferreira reage a Bolsonaro e diz que não sairá do PL: ‘só vão parar quando eu for escravo deles’",
+    "link": "https://www.moneytimes.com.br/nikolas-ferreira-reage-a-bolsonaro-e-diz-que-nao-saira-do-pl-so-vao-parar-quando-eu-for-escravo-deles-mlem/",
+    "resumo": "O deputado federal Nikolas Ferreira (PL-MG) rebateu as críticas de Eduardo Bolsonaro (PL-SP) e descartou deixar o partido em meio ao conflito com os filhos do ex-presidente Jair Bolsonaro (PL). O embate mais recente teve início com indiretas dos irmãos para o mineiro, que desejou “sucesso” a Luiz Carlos Trabuco,…",
+    "data": "2026-12-11T11:19:04.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Vídeo: Aprovada PEC do ajuste fiscal que aciona corte de gastos se a dívida pública subir",
+    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/aprovada-pec-do-ajuste-fiscal-que-aciona-corte-de-gastos-se-a-divida-publica-subir",
+    "resumo": "O Senado aprovou na quinta-feira (10) a PEC do ajuste fiscal, que limita os gastos públicos. Caso a dívida pública cresça em relação ao produto interno bruto (PIB), o texto fixa a alta real das despesas dos três Poderes em 1,8% ao ano e aciona gatilhos: cortes de 30% no custeio administrativo (preservando saúde e…",
+    "data": "2026-12-11T11:16:45.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Adeus, viagem “perfeita”: brasileiro troca roteiro dos outros pelo próprio, aponta report da Hilton",
+    "link": "https://www.seudinheiro.com/2026/lifestyle/adeus-viagem-perfeita-brasileiro-troca-roteiro-dos-outros-pelo-proprio-aponta-report-da-hilton-edvl/",
+    "resumo": "Relatório da Hilton mostra que viajantes brasileiros buscam mais contato com a natureza, escapadas curtas e liberdade para mudar os planos; inteligência artificial ainda perde para a recomendação humana The post Adeus, viagem “perfeita”: brasileiro troca roteiro dos outros pelo próprio, aponta report da Hilton…",
+    "data": "2026-12-11T11:16:00.000Z",
+    "imagemFeed": "https://www.seudinheiro.com/uploads/2026/12/pexels-luis-henrique-tasso-30667946-6942697-scaled.jpg",
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Axia Energia (AXIA3) vai tirar novo lote de ações de circulação em operação de R$ 4 bilhões; entenda",
+    "link": "https://www.moneytimes.com.br/axia-energia-axia3-abre-nova-rodada-de-resgate-de-acoes-que-deve-movimentar-r-4-bilhoes-veja-quem-recebe-bdap/",
+    "resumo": "A Axia (AXIA3), antiga Eletrobras, aprovou uma nova rodada de resgate de ações preferenciais classe C (PNC). A medida faz parte da estratégia da companhia de simplificar sua estrutura de capital e prevê o resgate de 86,07 milhões de papéis, o equivalente a 65,94% das ações remanescentes dessa categoria. Esta é a…",
+    "data": "2026-12-11T11:10:08.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
+    "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/",
+    "resumo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe O Google anunciou, nesta quarta-feira (9), os Gemini minis , agentes de intelig&ecirc;ncia artificial (IA) que podem assumir fun&ccedil;&otilde;es espec&iacute;ficas dentro de uma empresa e executar tarefas de forma aut&ocirc;noma. Os…",
+    "data": "2026-12-11T11:03:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/INLTqijMqsgSW2EsDI1p99DqQ4Q=/1200x675/smart/filters:format(webp):quality(85)/2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Que celular dá para comprar com um salário mínimo em 2026?",
+    "link": "https://canaltech.com.br/smartphone/que-celular-da-para-comprar-com-um-salario-minimo-em-2026/",
+    "resumo": "Que celular dá para comprar com um salário mínimo em 2026? Trocar de celular nem sempre significa procurar por um aparelho caro ou comprometer uma parte muito grande do or&ccedil;amento para esta compra. Para quem apenas precisa substituir um modelo mais antigo, mas tem um limite de gastos, existem…",
+    "data": "2026-12-11T11:00:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/Ce1dcwkpJjax6lHmWEjdLpNzznY=/1200x675/smart/filters:format(webp):quality(85)/7d9c071d-7c08-4feb-8f74-cf215544fb9c.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Noite mal dormida: investidores repercutem pacote fiscal IPCA e IBC-Br em mais um dia de bolsas internacionais no vermelho",
+    "link": "https://www.seudinheiro.com/2026/colunistas/noite-mal-dormida-investidores-repercutem-pacote-fiscal-ipca-ibc-br-bolsas-internacionais-no-vermelho-rsgp/",
+    "resumo": "Participantes do mercado financeiro preparam-se para mais um dia difícil com votação do pacote fiscal e bolsas internacionais em queda; Ibovespa acumula queda de mais de 7% no que vai de dezembro The post Noite mal dormida: investidores repercutem pacote fiscal IPCA e IBC-Br em mais um dia de bolsas internacionais no…",
+    "data": "2026-12-11T10:57:04.000Z",
+    "imagemFeed": null,
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "FIIs e Fiagros entram na taxação de 5% sobre títulos antes isentos; veja o que muda",
+    "link": "https://www.moneytimes.com.br/fiis-e-fiagros-entram-na-taxacao-de-5-sobre-titulos-antes-isentos-veja-o-que-muda-igdl/",
+    "resumo": "A trégua tributária para os fundos imobiliários pode ter chegado ao fim. A Câmara dos Deputados concluiu, durante a madrugada desta sexta-feira (11), a votação do projeto de lei de ajuste fiscal (PL 6.155/2026) e aprovou uma alteração proposta pelo Senado, que prevê a cobrança de 5% de Imposto de Renda (IR) sobre os…",
+    "data": "2026-12-11T10:47:18.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Investidores repercutem votação do pacote fiscal e IPCA; Ibovespa em dólar sobe nesta sexta-feira (10)",
+    "link": "https://www.moneytimes.com.br/investidores-repercutem-votacao-do-pacote-fiscal-e-ipca-ibovespa-em-dolar-sobe-nesta-sexta-feira-10-jcav/",
+    "resumo": "Os investidores repercutem nesta sexta-feira (11) o andamento da votação da segunda etapa do pacote fiscal na Câmara dos Deputados. No fim da noite de ontem, a Câmara aprovou o projeto de lei que abrange medidas arrecadatórias. Entre outras medidas, passaram a taxação das big techs, a cobrança de 5% de imposto de…",
+    "data": "2026-12-11T10:35:16.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "NVIDIA Reflex 2 reduz latência em até 74% nas GeForce RTX",
+    "link": "https://canaltech.com.br/hardware/nvidia-reflex-2-reduz-latencia-em-ate-74-nas-geforce-rtx/",
+    "resumo": "NVIDIA Reflex 2 reduz latência em até 74% nas GeForce RTX Quase dois anos ap&oacute;s anunciar a tecnologia junto com a linha GeForce RTX 50 na CES 2025, a NVIDIA lan&ccedil;ou oficialmente o Reflex 2 . O shooter competitivo The Finals , da Embark Studios, &eacute; o primeiro jogo a receber o recurso , que estreia a…",
+    "data": "2026-12-11T10:35:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/7WsBgDjm01gItNFOB42Y2H-lvAs=/1200x675/smart/filters:format(webp):quality(85)/e0e734c4-bba5-4af3-a051-cf56aa816194.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Sunflower: novo app do Gmail para iPhone quer deixar e-mail mais organizado",
+    "link": "https://canaltech.com.br/apps/sunflower-novo-app-do-gmail-para-iphone-quer-deixar-e-mail-mais-organizado/",
+    "resumo": "Sunflower: novo app do Gmail para iPhone quer deixar e-mail mais organizado O Sunflower &eacute; um novo aplicativo de e-mail para iPhone e iPad que promete facilitar a organiza&ccedil;&atilde;o da caixa de entrada . Focado em contas do Gmail e do Google Workspace, o servi&ccedil;o foi lan&ccedil;ado nesta…",
+    "data": "2026-12-11T10:25:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/qdtM3bVEEF8OPD6fZ2x_91ESflc=/1200x675/smart/filters:format(webp):quality(85)/618aedaa-b562-434a-b615-63426fd31959.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Galaxy S27 dá as costas aos 128 GB e mantém armazenamento de 256 GB",
+    "link": "https://canaltech.com.br/smartphone/galaxy-s27-da-as-costas-aos-128-gb-e-mantem-armazenamento-de-256-gb/",
+    "resumo": "Galaxy S27 dá as costas aos 128 GB e mantém armazenamento de 256 GB A Samsung n&atilde;o deve lan&ccedil;ar uma vers&atilde;o do Galaxy S27 com apenas 128 GB de armazenamento, apesar de um vazamento recente ter indicado essa possibilidade. Segundo novas informa&ccedil;&otilde;es, a fabricante sul-coreana estaria…",
+    "data": "2026-12-11T10:21:29.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/nLvczURUK9CPfY38Gldt0bvB7LA=/1200x675/smart/filters:format(webp):quality(85)/eae5ea43-1ecf-4ad1-a5d2-929556ae6399.jpeg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/novo-porto-seco-de-foz-do-iguacu-e-apresentado-e-amplia-capacidade-logistica-da-fronteira",
+    "resumo": "Com infraestrutura modernizada, maior capacidade operacional e novas tecnologias de controle aduaneiro, empreendimento prepara a região para o crescimento do comércio internacional nas próximas décadas.",
+    "data": "2026-12-11T10:09:55.000Z",
+    "imagemFeed": null,
+    "fonteId": "receita",
+    "fonte": "Receita Federal",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "A estratégia do Nubank (ROXO34) para virar prioridade, deixar os bancões para trás e fazer a ação valer a pena",
+    "link": "https://www.seudinheiro.com/2026/colunistas/a-estrategia-do-nubank-roxo34-para-virar-prioridade-deixar-os-bancoes-para-tras-e-fazer-a-acao-valer-a-pena-ccgg/",
+    "resumo": "Ao se tornar o banco principal de milhões de brasileiros, o Nubank conquistou uma vantagem decisiva frente aos concorrentes The post A estratégia do Nubank (ROXO34) para virar prioridade, deixar os bancões para trás e fazer a ação valer a pena appeared first on Seu Dinheiro .",
+    "data": "2026-12-11T10:04:00.000Z",
+    "imagemFeed": "https://www.seudinheiro.com/uploads/2026/12/image-13.png",
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+    "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
+    "data": "2026-12-11T10:02:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-justica",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Allos (ALOS3) blinda o dividendo mensal em 2027 contra os juros elevados; a dúvida é: por quanto tempo?",
+    "link": "https://www.moneytimes.com.br/allos-alos3-blinda-o-dividendo-mensal-em-2027-contra-os-juros-elevados-a-duvida-e-por-quanto-tempo/",
+    "resumo": "Existe uma máxima no universo dos investidores que buscam renda passiva: dividendo bom não é ponto de partida, é consequência. Mas afinal, fruto do quê? Empresas lucrativas, com balanço equilibrado, dívida controlada e caixa previsível costumam remunerar bem os acionistas. O que antes era privilégio de elétricas,…",
+    "data": "2026-12-11T10:00:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "LG OLED x LG OLED Evo: qual é a diferença entre essas TVs?",
+    "link": "https://canaltech.com.br/tv/lg-oled-x-lg-oled-evo-qual-e-a-diferenca-entre-essas-tvs/",
+    "resumo": "LG OLED x LG OLED Evo: qual é a diferença entre essas TVs? A escolha de uma televis&atilde;o envolve muito mais do que tamanho de tela e resolu&ccedil;&atilde;o. E quando o consumidor pesquisa os modelos da LG, por exemplo, pode encontrar duas nomenclaturas que representam tecnologias diferentes: OLED e OLED evo .…",
+    "data": "2026-12-11T10:00:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/U5cKl-A-pU-4Y55COVduHGgu9HE=/1200x675/smart/filters:format(webp):quality(85)/9ab54ac9-e9b0-4deb-b01e-41c3832b45db.jpeg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Galaxy S27 pode surpreender com consertos mais baratos que os do S26; veja preços",
+    "link": "https://canaltech.com.br/smartphone/galaxy-s27-pode-surpreender-com-consertos-mais-baratos-que-os-do-s26-veja-precos/",
+    "resumo": "Galaxy S27 pode surpreender com consertos mais baratos que os do S26; veja preços A Samsung pode ter revelado antecipadamente quanto custar&aacute; consertar os celulares da linha Galaxy S27. Uma p&aacute;gina do site oficial da marca na Argentina listou as estimativas de pre&ccedil;os para trocar a bateria e o…",
+    "data": "2026-12-11T09:58:45.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/41g4PK7jM2ZbFoP25VF58OceWiQ=/1200x675/smart/filters:format(webp):quality(85)/7a293e69-6818-49c6-8475-55685801b888.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Warren Buffett e o valor da informação contábil",
+    "link": "https://valorinveste.globo.com/blogs/alexandre-evaristo-pinto/coluna/warren-buffett-e-o-valor-da-informacao-contabil.ghtml",
+    "resumo": "A morte de Warren Buffett, aos 96 anos, anunciada pela Berkshire Hathaway em 1º de dezembro de 2026, deixa um legado que interessa diretamente a quem investe, administra empresas ou estuda Contabilidade. Ao longo de sua trajetória, o investidor mostrou como a leitura das demonstrações financeiras pode ajudar a…",
+    "data": "2026-12-11T09:57:32.000Z",
+    "imagemFeed": "https://s2-valorinveste.glbimg.com/YmeL5AWecQ9fc9FMOcGJ6FLz6rA=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2026/7/M/7mNv0PRPeuOmot2Thupw/chassi-colunistas-alexandre-evaristo.jpg",
+    "fonteId": "valor-investe",
+    "fonte": "Valor Investe",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "A máquina que melhora a máquina",
+    "link": "https://valorinveste.globo.com/blogs/guilherme-assis/coluna/a-maquina-que-melhora-a-maquina.ghtml",
+    "resumo": "No dia 6 de outubro, o site que acompanha os problemas deixados pelo matemático Paul Erdős parou de mostrar quantos já foram resolvidos. Quatro dias antes, o placar marcava 586 de 1.221. O responsável explicou que, entre outras razões, queria evitar conclusões erradas sobre o \"ritmo\" das soluções. No mesmo dia, a…",
+    "data": "2026-12-11T09:40:49.000Z",
+    "imagemFeed": "https://s2-valorinveste.glbimg.com/oq6wVJQi0DbPuTwemnawPeiGFgs=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/q/2/eNrWqjT9KIE75xjlioaw/imagemcolunistaguilhermeassis.jpg",
+    "fonteId": "valor-investe",
+    "fonte": "Valor Investe",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Mais uma bala da qual consegui desviar",
+    "link": "https://valorinveste.globo.com/blogs/jose-brazuna/coluna/mais-uma-bala-da-qual-consegui-desviar.ghtml",
+    "resumo": "Em 2022, fui procurado por um grupo que queria montar uma consultoria de valores mobiliários e, talvez, uma gestora. Chegou por indicação de uma instituição com a qual mantínhamos relacionamento comercial. Até ai, tudo normal, faz parte do dia a dia do meu negócio. Fizemos algumas reuniões, levantamos dúvidas e…",
+    "data": "2026-12-11T09:40:28.000Z",
+    "imagemFeed": "https://s2-valorinveste.glbimg.com/gyzLy6tUc7aHU-mv_w_bCA26dHc=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/2/p/7q1CgpQ427z1ZQzc7tHA/josebrazunacoluna.jpg",
+    "fonteId": "valor-investe",
+    "fonte": "Valor Investe",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Última chamada: como não perder o benefício fiscal do PGBL em 2026",
+    "link": "https://valorinveste.globo.com/blogs/carlos-heitor-campani/coluna/ultima-chamada-como-nao-perder-o-beneficio-fiscal-do-pgbl-em-2026.ghtml",
+    "resumo": "Com a chegada do final do ano, entramos na reta final do ano fiscal. Para milhões de brasileiros que declaram o Imposto de Renda pelo modelo completo, este é o momento decisivo para uma das estratégias mais eficientes (e ainda subutilizadas, segundo dados do mercado) de planejamento tributário e acumulação…",
+    "data": "2026-12-11T09:34:03.000Z",
+    "imagemFeed": "https://s2-valorinveste.glbimg.com/7_mAfLvRAFnkv1daESjBtmG4oqg=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2021/U/O/4vPvbhTPS7tLu965BUWA/colunista-carlos-heitor-campani.jpg",
+    "fonteId": "valor-investe",
+    "fonte": "Valor Investe",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "IPCA, IBC-Br e votação do ajuste fiscal em segundo turno são destaques desta sexta",
     "link": "https://www.infomoney.com.br/mercados/ipca-ibc-br-ajuste-fiscal-segundo-turno-111220026/",
     "resumo": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta sexta-feira (11) The post IPCA, IBC-Br e votação do ajuste fiscal em segundo turno são destaques desta sexta appeared first on InfoMoney .",
@@ -160,6 +710,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-11T07:06:29.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "CEO da Anthropic alerta para riscos crescentes da IA e critica líderes do setor",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWk1OVkxT0Q2Tkp1Qm9KVFVhanpaVk81Rmwwdk4taVVGZlNIdFhFbHN5Q0RtUXdvYUlsZ2dlS1VFRnlRZHctVE82THFKMHBMSHFMZ1BNUHFMQVRJeXYwWkozWU85UWRTTXlReHJjd3ozRTdwUy16M0dTM1VlWnRZQ3AyNDd5NDRPWk40aU8walZIai1YTzFkbEpOTVQtd3V2eERmN0s0SGg5VTJsOHJYcXMyZG9QMFlrUUpxVzdnVnQ4SHBRSl9UbTVUMlBvQnF3?oc=5",
     "resumo": "",
@@ -251,17 +812,6 @@
     "fonteId": "google-news-claude",
     "fonte": "Estadão",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-    "resumo": "",
-    "data": "2026-12-11T04:04:03.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Sequência de It Takes Two é revelada com tela dividida e recurso amado pelos fãs",
@@ -16231,514 +16781,5 @@
     "fonteId": "agencia-gov",
     "fonte": "Agência Gov",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "Filho do sucessor de Pablo Escobar é preso por espancar estudante de Direito no Rio",
-    "link": "https://www.infomoney.com.br/mercados/filho-do-sucessor-de-pablo-escobar-e-preso-por-espancar-estudante-de-direito-no-rio/",
-    "resumo": "De acordo com a Polícia Civil, Jacobo Pareja Rodriguez já havia sido preso com outros três homens em 2018 num condomínio na Barra da Tijuca; ele responde por tentativa de homicídio The post Filho do sucessor de Pablo Escobar é preso por espancar estudante de Direito no Rio appeared first on InfoMoney .",
-    "data": "2026-12-07T12:16:36.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-08.37.09-720x429.jpeg.optimal.jpeg?fit=300%2C179&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-    "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
-    "resumo": "Índices futuros dos EUA operam mistos The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda appeared first on InfoMoney .",
-    "data": "2026-12-07T12:14:41.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Ibovespa-ao-vivo-28.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal",
-    "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-expectativa-por-anuncio-de-medidas-de-ajuste-fiscal/",
-    "resumo": "O governo federal prevê anunciar às 15h uma nova etapa do plano de equilíbrio das contas públicas e ampliação dos investimentos The post Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal appeared first on InfoMoney .",
-    "data": "2026-12-07T12:14:24.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/CAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Brasil vai \"estocar vento e sol\" com R$ 15 bilhões em baterias",
-    "link": "https://canaltech.com.br/eletro/brasil-vai-estocar-vento-e-sol-com-r-15-bilhoes-em-baterias/",
-    "resumo": "Brasil vai \"estocar vento e sol\" com R$ 15 bilhões em baterias O Brasil deu um passo importante para ampliar seu armazenamento de energia renov&aacute;vel. Um leil&atilde;o in&eacute;dito realizado pelo governo federal contratou 2,17 gigawatts (GW) de pot&ecirc;ncia em baterias , com investimentos estimados em R$ 14,9…",
-    "data": "2026-12-07T12:13:09.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/BEx7j1X9_iWF6-71aME-T-OKVgk=/1200x675/smart/filters:format(webp):quality(85)/bffc20df-3c87-4b34-9bbd-832e1323a674.jpeg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "PEC do ajuste fiscal: o que já se sabe sobre os cortes e as novas regras de Lula",
-    "link": "https://www.infomoney.com.br/politica/pec-do-ajuste-fiscal-o-que-ja-se-sabe-sobre-os-cortes-e-as-novas-regras-de-lula/",
-    "resumo": "Proposta prevê redução de emendas parlamentares, travas para despesas públicas e medidas para conter o avanço da dívida The post PEC do ajuste fiscal: o que já se sabe sobre os cortes e as novas regras de Lula appeared first on InfoMoney .",
-    "data": "2026-12-07T12:12:41.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-26T015536Z_1561016133_RC2PAOAGJAOC_RTRMADP_3_BRAZIL-ELECTION.jpg?fit=300%2C217&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Áudio: Projeto prevê biometria facial para proteção de crianças no ambiente digital",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-preve-biometria-facial-para-protecao-de-criancas-no-ambiente-digital",
-    "resumo": "Um projeto em análise no Senado prevê o uso da biometria facial como apoio à verificação da idade de usuários no ambiente digital. O PL 5.593/2026 também considera impróprias para crianças e adolescentes as transmissões de vídeo ao vivo com interação entre usuários e sem moderação em tempo real, além de redes sociais…",
-    "data": "2026-12-07T12:12:00.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "China promete sustentar a economia em 2027 e conter queda dos investimentos",
-    "link": "https://www.infomoney.com.br/economia/china-promete-sustentar-a-economia-em-2027-e-conter-queda-dos-investimentos/",
-    "resumo": "Politburo do Partido Comunista comprometeu-se a adotar uma política fiscal mais proativa e eficaz e a manter uma política monetária moderadamente acomodatícia em 2027 The post China promete sustentar a economia em 2027 e conter queda dos investimentos appeared first on InfoMoney .",
-    "data": "2026-12-07T12:09:18.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/China_Politburo.jpg?fit=300%2C220&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ataques cibernéticos atingem empresas e leva companhia japonesa a desistir de IPO",
-    "link": "https://www.infomoney.com.br/mercados/ataques-ciberneticos-atingem-empresas-e-leva-companhia-japonesa-a-desistir-de-ipo/",
-    "resumo": "“O que realmente vem a público é ⁠apenas ‌uma fração minúscula do que está acontecendo”, afirmou ele The post Ataques cibernéticos atingem empresas e leva companhia japonesa a desistir de IPO appeared first on InfoMoney .",
-    "data": "2026-12-07T12:03:48.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-07-085949.png?fit=300%2C199&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Vale (VALE3) informa renúncia de Franklin Lee Feder ao Conselho de Administração",
-    "link": "https://www.moneytimes.com.br/vale-informa-renuncia-de-franklin-lee-feder-ao-conselho-de-administracao-rens/",
-    "resumo": "A Vale (VALE3) informou no último domingo (7) que Franklin Lee Feder renunciou ao cargo de membro do Conselho de Administração da companhia, com efeito imediato. Segundo comunicado divulgado ao mercado, Feder integrava o colegiado desde 2025. A mineradora agradeceu os serviços prestados e as contribuições do executivo…",
-    "data": "2026-12-07T12:02:53.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Áudio: Sessão especial celebra o Dia Nacional do Delegado de Polícia",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sessao-especial-celebra-o-dia-nacional-do-delegado-de-policia",
-    "resumo": "O Dia Nacional do Delegado de Polícia, celebrado em 3 de dezembro, foi celebrado em sessão especial no plenário do Senado nesta sexta-feira (4). Solicitada pelo senador Humberto Costa (PT-PE) e presidida pelo senador Izalci Lucas (PL-DF) a sessão reuniu representantes da Associação Nacional dos Delegados de Polícia…",
-    "data": "2026-12-07T12:00:36.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Comissão aprova suspensão de registro profissional de condenado por violência contra mulher",
-    "link": "https://www.camara.leg.br/noticias/1326178-comissao-aprova-suspensao-de-registro-profissional-de-condenado-por-violencia-contra-mulher",
-    "resumo": "Texto segue em análise na Câmara",
-    "data": "2026-12-07T12:00:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261125101709554-1-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZERoSFZuT2NrVHBWbFpkeXlaa0ljb3VHT1NnbHVPbzktS2hqcmt5cFFrSFZrM0xjMm5KOTJIR25yMUpoOVBmNDBTZmdNb1gwMDJjX0l5NzBEMWNfdUNILUVST3pvS2V1dXNjTktiZnBFMGtPSHJTRHEyNzJLeVN0UWhfck5McGNuN1p1eWVjSGd2dHUtVTl4SThfNXMtYjIxWjdJVmZMejBDZW9PdDZ4S0U4Y3VQTmJGZFRNNHVTRHhnS3JHck9KWldSWGNtNF9OVlRsUDE0cmFaZk5hTzkxT1ViZEdldDlSYnhBZ2FXRkhTclMwQ2xqWDc1WVJLaHZ0NUhEV2huTEQ?oc=5",
-    "resumo": "",
-    "data": "2026-12-07T12:00:00.000Z",
-    "origem": "Agência de Notícias - IBGE",
-    "imagemFeed": null,
-    "fonteId": "ibge-google",
-    "fonte": "IBGE",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Quer iniciar sua carreira como assessor de investimentos? Entenda como se desenvolver profissionalmente com o BTG Pactual",
-    "link": "https://www.seudinheiro.com/2026/carreiras/quer-iniciar-sua-carreira-como-assessor-de-investimentos-entenda-como-se-desenvolver-profissionalmente-com-o-btg-pactual-lbrdjm053/",
-    "resumo": "Saiba mais sobre como iniciar sua trajetória profissional como assessor de investimentos e os benefícios de ser um profissional associado ao BTG Pactual The post Quer iniciar sua carreira como assessor de investimentos? Entenda como se desenvolver profissionalmente com o BTG Pactual appeared first on Seu Dinheiro .",
-    "data": "2026-12-07T12:00:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "CEO da Anthropic apoia pausa mundial da IA se a China participar",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHFlbUNnMWhUZU9pYXZNalRVZ0xpcUU4UFVHbUR6M0Zvb1UwUmZ0WXZtaEZHQVpzM2FCSW5OQ2JacWFyQk1fVHpRZXAwQ2FNa0FYWnVydzliWEtPbmxiSVpwdENYY2xIQVVUakFuU196eXpPRmVGa2R2WTdNXzZ1Ti12Um52YkFCLTc4ay1pd2lLYUdXZ0N5VFJZY3dLZUlGSGc?oc=5",
-    "resumo": "",
-    "data": "2026-12-07T11:57:37.000Z",
-    "origem": "VEJA",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "VEJA",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "IGP-DI sobe mais que o esperado em novembro; alta de alimentos é destaque, diz FGV",
-    "link": "https://www.infomoney.com.br/economia/igp-di-sobe-mais-que-o-esperado-em-novembro-alta-de-alimentos-e-destaque-diz-fgv/",
-    "resumo": "O IGP-DI acelerou a alta a 1,70% em novembro, ‌depois de avanço de 1,15% no mês anterior; grupo de gêneros alimentícios avançou 2,28% The post IGP-DI sobe mais que o esperado em novembro; alta de alimentos é destaque, diz FGV appeared first on InfoMoney .",
-    "data": "2026-12-07T11:55:56.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Feira-popular-Brasil.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula vai apertar o cinto? Novo pacote fiscal sai hoje (7) e mira emendas parlamentares, fundo eleitoral e gastos do governo",
-    "link": "https://www.seudinheiro.com/2026/economia/lula-vai-apertar-o-cinto-novo-pacote-fiscal-sai-hoje-7-e-mira-emendas-parlamentares-fundo-eleitoral-e-gastos-do-governo-jcav/",
-    "resumo": "Medidas que serão anunciadas às 15h podem alcançar R$ 70 bilhões entre cortes de despesas e aumento de receitas The post Lula vai apertar o cinto? Novo pacote fiscal sai hoje (7) e mira emendas parlamentares, fundo eleitoral e gastos do governo appeared first on Seu Dinheiro .",
-    "data": "2026-12-07T11:53:38.000Z",
-    "imagemFeed": null,
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "China promete sustentar a economia em 2027 e conter queda dos investimentos",
-    "link": "https://www.moneytimes.com.br/china-promete-sustentar-a-economia-em-2027-e-conter-queda-dos-investimentos-mlem/",
-    "resumo": "O principal órgão de formulação de políticas da China prometeu manter medidas de apoio para impulsionar a demanda interna e conter a queda dos investimentos em 2027. Em reunião nesta segunda-feira (7), Pequim também definiu as prioridades econômicas para o próximo ano. Presidido pelo presidente Xi Jinping, o Politburo…",
-    "data": "2026-12-07T11:47:39.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Homem-Aranha: Além do Aranhaverso revela trailer épico e estreia em 2027",
-    "link": "https://canaltech.com.br/entretenimento/homem-aranha-alem-do-aranhaverso-revela-trailer-epico-e-estreia-em-2027/",
-    "resumo": "Homem-Aranha: Além do Aranhaverso revela trailer épico e estreia em 2027 A Sony Pictures Animation divulgou nesta segunda-feira (7) o primeiro trailer completo de Homem-Aranha: Al&eacute;m do Aranhaverso &mdash; filme que encerrar&aacute; a trilogia de Miles Morales. A produ&ccedil;&atilde;o tamb&eacute;m ganhou uma…",
-    "data": "2026-12-07T11:47:12.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/mfLv_nutAL2us5LW9MBNfjJUq1U=/1200x675/smart/filters:format(webp):quality(85)/d6ec522d-f158-45cb-b6f6-ead9d0d633ae.jpg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "PIB da zona do euro cresce 0,4% no 3º trimestre ante o 2º tri; alta anual é de 1,3%",
-    "link": "https://www.infomoney.com.br/economia/pib-da-zona-do-euro-cresce-04-no-3o-trimestre-ante-o-2o-tri-alta-anual-e-de-13/",
-    "resumo": "Na comparação trimestral, a Irlanda (+5,9%) registrou o maior aumento em relação ao trimestre anterior, seguida pela Romênia (+2,0%) e por Malta (+1,6%) The post PIB da zona do euro cresce 0,4% no 3º trimestre ante o 2º tri; alta anual é de 1,3% appeared first on InfoMoney .",
-    "data": "2026-12-07T11:46:38.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/04/Captura-de-tela-2025-04-24-091043.png?fit=300%2C202&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Casas Bahia, Vale, Camil, Alupar, Vibra e mais ações para acompanhar hoje",
-    "link": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
-    "resumo": "Veja os principais destaques do noticiário corporativo desta segunda-feira (7) The post Casas Bahia, Vale, Camil, Alupar, Vibra e mais ações para acompanhar hoje appeared first on InfoMoney .",
-    "data": "2026-12-07T11:44:33.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/11/Captura-de-tela-2025-11-12-130824.png?fit=300%2C199&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Israel: Einsenkot anuncia coalizão para formar governo que destituirá Netanyahu",
-    "link": "https://www.infomoney.com.br/mundo/israel-einsenkot-anuncia-coalizao-para-formar-governo-que-destituira-netanyahu/",
-    "resumo": "Netanyahu, o primeiro-ministro que permaneceu mais tempo no poder em Israel e também a figura mais controversa do país, lutou para minar a capacidade de seus oponentes de formar um governo The post Israel: Einsenkot anuncia coalizão para formar governo que destituirá Netanyahu appeared first on InfoMoney .",
-    "data": "2026-12-07T11:43:26.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/476854101.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Governo Lula anuncia novo pacote fiscal nesta segunda (7); veja o que se sabe até agora",
-    "link": "https://www.moneytimes.com.br/governo-lula-anuncia-novo-pacote-fiscal-nesta-segunda-7-veja-o-que-se-sabe-ate-agora-jcav/",
-    "resumo": "O governo do presidente Luiz Inácio Lula da Silva deve anunciar nesta segunda-feira (7), às 15h, o novo pacote de medidas fiscais, que prevê limitar o crescimento das despesas públicas a 2% pelos próximos quatro anos, segundo informações do jornal O Globo. De acordo com a publicação, o pacote também deve estabelecer…",
-    "data": "2026-12-07T11:43:05.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Magalu ganha força com crise da Casas Bahia, mas Safra ainda prefere o Mercado Livre",
-    "link": "https://exame.com/invest/mercados/magalu-ganha-forca-com-crise-da-casas-bahia-mas-safra-ainda-prefere-o-mercado-livre/",
-    "resumo": "Banco quase dobra preço-alvo do Magalu, mas vê ação cara e caixa fraco",
-    "data": "2026-12-07T11:40:07.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Inflação para 2027 sobe pela oitava vez consecutiva; confira o Focus desta segunda-feira (7)",
-    "link": "https://www.moneytimes.com.br/inflacao-para-2027-sobe-pela-oitava-vez-consecutiva-confira-o-focus-desta-segunda-feira-7-jcav/",
-    "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (7). Mais uma vez o que chama atenção é a alta do IPCA esperado para 2027, que passou de 5,19% para 5,32%, na oitava semana consecutiva de avanço. Para 2026, a estimativa…",
-    "data": "2026-12-07T11:36:45.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Oposição de Israel anuncia acordo para formar governo que colocará fim à era Netanyahu",
-    "link": "https://www.moneytimes.com.br/oposicao-de-israel-anuncia-acordo-para-formar-governo-que-colocara-fim-a-era-netanyahu-mlem/",
-    "resumo": "O líder da oposição israelense, Gadi Eisenkot, afirmou neste domingo (6) que chegou a um acordo com uma coalizão de partidos políticos para formar novo governo, preparando o cenário para destituir o primeiro-ministro Benjamin Netanyahu e reverter algumas das políticas mais provocativas de seu governo de…",
-    "data": "2026-12-07T11:35:39.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "CEO da Anthropic diz que EUA só deveriam suspender desenvolvimento de IA se China também o fizer",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGw5bjhwSy1mcTkyUGF1b3NHR0hoYWFlV0FCaEJINnlCM0V0S0RhN0o2Z0lOYnQ1Y0tyakVfSWZFN0RkREE2RU1TWk83Uzc4d0pnTG56SGFvM0lld1lLWTVYZTRDSTh1X1JkaE9yRW96eU11SFRic1hMZ0t6bVJ4eElPSldpTGlEdXJnX1d3dFlfTlUyYzRuQWVuWENsSVVpWDNHNUFYTTRDUTZucFNMbDA3VE1RQU00TkJvVUhHSzhzdld3UWFfQmVNS0xOLVFiV3BkWmFJUTRKc3h5ZTVuSWFZNmpQelk?oc=5",
-    "resumo": "",
-    "data": "2026-12-07T11:34:59.000Z",
-    "origem": "Valor Econômico",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Valor Econômico",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "CEO da Anthropic diz que EUA só deveriam suspender desenvolvimento de IA se China também o fizer",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZGw5bjhwSy1mcTkyUGF1b3NHR0hoYWFlV0FCaEJINnlCM0V0S0RhN0o2Z0lOYnQ1Y0tyakVfSWZFN0RkREE2RU1TWk83Uzc4d0pnTG56SGFvM0lld1lLWTVYZTRDSTh1X1JkaE9yRW96eU11SFRic1hMZ0t6bVJ4eElPSldpTGlEdXJnX1d3dFlfTlUyYzRuQWVuWENsSVVpWDNHNUFYTTRDUTZucFNMbDA3VE1RQU00TkJvVUhHSzhzdld3UWFfQmVNS0xOLVFiV3BkWmFJUTRKc3h5ZTVuSWFZNmpQelnSAfYBQVVfeXFMUG9LUHJuY1pzdlpha0xKN05CMlZfZFF4SUFIMDk2RzBva201ZHZsbzNGOEVScWhwMlRPVW03S3F5WFZaUS1jalAxTGRZb2JkaHZYOG5qM1dBVmpOd0NkNHhkcWpUWl9MT2xGMm5WTUdraEw2ZnNUUGxqZnJ0X0QzS3FhQ2xxc1NBU3p5QVVVVGc4NVhkT3VrSk0tY1ctbk0xclFCXzB0a015dXJaQmx5dzVFeHBBMGg1Z3VkWTVSLVQwaHNGSVhMSElKYjNYaDk2REQzZ0JIRUdwMTI2TkUzMEJOS21xSHBXRjIxNV9VMUdwM3VKVVdR?oc=5",
-    "resumo": "",
-    "data": "2026-12-07T11:34:59.000Z",
-    "origem": "Valor Econômico",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Valor Econômico",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "STF valida dosimetria: bolsonaristas ainda querem anistia e PT vê ‘retrocesso’",
-    "link": "https://www.moneytimes.com.br/stf-valida-dosimetria-bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso/",
-    "resumo": "A formação de maioria no Supremo Tribunal Federal (STF) neste domingo, 6, para validar a Lei da Dosimetria aprovada no Congresso foi condenada pela esquerda e vista como satisfatória, mas insuficiente pela direita. A maioria foi alcançada quando o ministro Flávio Dino acompanhou com ressalvas o voto do relator,…",
-    "data": "2026-12-07T11:32:50.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Áudio: Sancionada lei que cria a Semana Nacional da Educação Cidadã",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sancionada-a-lei-que-cria-a-semana-nacional-da-educacao-cidada",
-    "resumo": "Após a aprovação pelo Congresso, o presidente da República sancionou a lei que cria a Semana Nacional da Educação Cidadã . A finalidade da Lei 15.562, de 2026, é construir uma sociedade mais consciente e participativa. A iniciativa tem caráter suprapartidário e incentiva escolas, sociedade civil e instituições…",
-    "data": "2026-12-07T11:31:10.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-    "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
-    "resumo": "O presidente dos Estados Unidos, Donald Trump, voltou a pressionar o Federal Reserve (Fed) por uma redução mais agressiva das taxas de juros no país. Em publicação na rede social Truth Social, neste domingo, 6, Trump afirmou que os juros americanos estão “altos demais” e defendeu um corte de grande magnitude, alegando…",
-    "data": "2026-12-07T11:30:30.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
-    "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
-    "resumo": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
-    "data": "2026-12-07T11:30:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261109104646536-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Japão e EUA manterão coordenação estreita sobre recentes quedas do iene, afirma primeira-ministra",
-    "link": "https://www.moneytimes.com.br/japao-e-eua-manterao-coordenacao-estreita-sobre-recentes-quedas-do-iene-afirma-primeira-ministra/",
-    "resumo": "O Japão e os Estados Unidos manterão uma coordenação estreita em relação às oscilações cambiais com grande senso de urgência, afirmou nesta segunda-feira a primeira-ministra japonesa, Sanae Takaichi, ao se referir às recentes quedas do iene. “Embora um iene fraco impulsione as vendas no exterior das empresas…",
-    "data": "2026-12-07T11:26:40.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
-    "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
-    "resumo": "Kayo Magalhães / Câmara dos Deputados Erika Kokay: \"Para muitas mulheres, a pandemia não acabou\" A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados realiza, nesta segunda-feira (7), audiência pública sobre os efeitos da pandemia de Covid-19 na vida das mulheres, especialmente mães, trabalhadoras,…",
-    "data": "2026-12-07T11:26:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261204141221482-768x473.jpg",
-    "fonteId": "camara-economia",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Áudio: CDH envia ao governo sugestões sobre salários e auxílio-saúde de servidores",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-envia-ao-governo-sugestoes-sobre-salarios-e-auxilio-saude-de-servidores",
-    "resumo": "A Comissão de Direitos Humanos e Legislação Participativa (CDH) vai encaminhar ao governo federal duas indicações com base em sugestões de cidadãos. A SUG 5/2022 pede a reposição anual da inflação nos salários dos servidores públicos. Já a SUG 19/2026 propõe equiparar o auxílio-saúde de servidores e pensionistas do…",
-    "data": "2026-12-07T11:21:23.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Axia Energia (AXIA3) vende participação em projeto para desenvolver data center por até R$ 504 milhões",
-    "link": "https://www.moneytimes.com.br/axia-energia-axia3-vende-participacao-em-projeto-para-desenvolver-data-center-por-ate-r-504-milhoes-rens/",
-    "resumo": "A Axia Energia (AXIA3) vendeu 100% de uma empresa Campinas Infraestrutura Digital criada para desenvolver um projeto de data center em Campinas (SP) para a Ascenty, que ficará responsável por construir e colocar o empreendimento em funcionamento. Pelo acordo, a AXIA receberá R$ 50 milhões inicialmente, no momento da…",
-    "data": "2026-12-07T11:18:45.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Fundo imobiliário vende direitos judiciais contra os Correios por R$ 20 milhões; IFIX cai em dezembro",
-    "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-direitos-judiciais-contra-os-correios-por-r-20-milhoes-ifix-cai-em-dezembro-igdl/",
-    "resumo": "O fundo imobiliário Tellus Rio Bravo (TRBL11) concluiu a venda dos direitos de duas ações judiciais contra os Correios por R$ 20 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o valor será recebido pelo FII em seis parcelas semestrais de aproximadamente R$ 3,3 milhões cada. A primeira deverá…",
-    "data": "2026-12-07T11:18:25.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Voo atrasado ou cancelado? Veja o que mudou nos direitos do passageiro com as novas regras da Anac",
-    "link": "https://www.seudinheiro.com/2026/lifestyle/voo-atrasado-ou-cancelado-veja-o-que-mudou-nos-direitos-do-passageiro-com-as-novas-regras-da-anac-edvl/",
-    "resumo": "Advogados explicam o que muda em casos de atraso e cancelamento e o que fazer para garantir a assistência e a indenização The post Voo atrasado ou cancelado? Veja o que mudou nos direitos do passageiro com as novas regras da Anac appeared first on Seu Dinheiro .",
-    "data": "2026-12-07T11:16:00.000Z",
-    "imagemFeed": "https://www.seudinheiro.com/uploads/2026/11/9-1-scaled.jpg",
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
-    "resumo": "A indústria brasileira e os setores ligados à sua cadeia produtiva precisarão qualificar 20,3 milhões de trabalhadores de 2027 a 2030. Desse total, 17,3 milhões já estão empregados e precisarão atualizar ou aprimorar suas competências. Outros 3 milhões deverão passar por formação inicial para ocupar novas vagas ou…",
-    "data": "2026-12-07T11:09:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-brasil-economia",
-    "fonte": "Agência Brasil",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Xiaomi 18 vai ficar mais caro após aumento de 400% no preço de memórias",
-    "link": "https://canaltech.com.br/smartphone/xiaomi-18-vai-ficar-mais-caro-apos-aumento-de-400-no-preco-de-memorias/",
-    "resumo": "Xiaomi 18 vai ficar mais caro após aumento de 400% no preço de memórias O Xiaomi 18 deve chegar ao mercado mais caro que seus antecessores devido &agrave; disparada no pre&ccedil;o dos chips de mem&oacute;ria . A informa&ccedil;&atilde;o foi antecipada por Lu Weibing, presidente e s&oacute;cio do Grupo Xiaomi, que…",
-    "data": "2026-12-07T10:56:40.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/XIdgoZS7UUdERnMKDwocRvW4Mbw=/1200x675/smart/filters:format(webp):quality(85)/1b248566-21c5-411d-ac6b-54e590f22b60.png",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Todos os caminhos levam a Roma: investidores aguardam novo pacote fiscal às vésperas da última Super Quarta de 2026",
-    "link": "https://www.seudinheiro.com/2026/colunistas/todos-caminhos-levam-roma-investidores-aguardam-novo-pacote-fiscal-ultima-super-quarta-rsgp/",
-    "resumo": "Ibovespa vem de quatro pregões seguidos em queda e ainda busca a primeira alta em dezembro com investidores à espera de novo pacote fiscal e de decisões de juros no Brasil e nos Estados Unidos The post Todos os caminhos levam a Roma: investidores aguardam novo pacote fiscal às vésperas da última Super Quarta de 2026…",
-    "data": "2026-12-07T10:52:04.000Z",
-    "imagemFeed": null,
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Contribuinte poderá solicitar retirada de pauta de processo incluído em sessão de julgamento para o período entre 20 de dezembro e 20 de janeiro",
-    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro",
-    "resumo": "Receita Federal orienta contribuintes sobre os direitos de sustentação oral ou retirada de pauta em processos incluídos em sessões de julgamento realizadas entre 20 de dezembro e 20 de janeiro.",
-    "data": "2026-12-07T10:49:14.000Z",
-    "imagemFeed": null,
-    "fonteId": "receita",
-    "fonte": "Receita Federal",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Ações de computação quântica disparam após mudança de criptografia da OpenAI e Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZjFDN2dKUEx1V0lUTkNiYnV2UDVmNUdwbjM3VFk2ZTNNTXFMbmlOQUhGNERGa1N3Z1prcGt5YlFZdWVyUEdWeGRtR2thcE1hMTBJSkZZTUhZazdhYzhZRzAtODI1LXVwRXRKaDYxeUowOWtvQU42VV9MVVF3dDIybjB3TzdvVFRWYkpoUlVWdktRSHZyRzdZNnJEeEZObFA5LTdQU05nZnBkUXBTV212dUdnTHlxT1F1TW50NFdWUExLTlloWk1zeHY4WWFrQlVxUmYyZ3VxTlNsNDVa?oc=5",
-    "resumo": "",
-    "data": "2026-12-07T10:36:00.000Z",
-    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Carro recheado de iPhones é parado pela polícia no Paraná; motorista vai preso",
-    "link": "https://canaltech.com.br/smartphone/carro-recheado-de-iphones-e-parado-pela-policia-no-parana-motorista-vai-preso/",
-    "resumo": "Carro recheado de iPhones é parado pela polícia no Paraná; motorista vai preso Um motorista de 38 anos foi preso ap&oacute;s a Pol&iacute;cia Rodovi&aacute;ria Federal (PRF) encontrar 56 iPhones escondidos em um compartimento falso no teto do carro que ele dirigia, na BR-277, em Guarapuava, regi&atilde;o central do…",
-    "data": "2026-12-07T10:14:41.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/flfPlrCBDlirh1KVHj-PDoTU2SY=/1200x675/smart/filters:format(webp):quality(85)/7beb637c-882d-4584-bd0e-62ce87403509.jpg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Elétricos mais vendidos: BYD lidera e Geely volta ao pódio em novembro",
-    "link": "https://canaltech.com.br/carros/eletricos-mais-vendidos-byd-lidera-e-geely-volta-ao-podio-em-novembro/",
-    "resumo": "Elétricos mais vendidos: BYD lidera e Geely volta ao pódio em novembro O ranking com os 10 carros el&eacute;tricos mais vendidos do Brasil em novembro de 2026 n&atilde;o teve altera&ccedil;&otilde;es na lideran&ccedil;a e na segunda coloca&ccedil;&atilde;o, que permaneceram nas m&atilde;os de Dolphin Mini e Dolphin ,…",
-    "data": "2026-12-07T10:02:00.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/AsL6owlbtWqELfkUcSj0h14TPh8=/1200x675/smart/filters:format(webp):quality(85)/827b6265-e0df-4255-8e48-e1aa7ac5ab4c.jpeg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa sobe em média 2,3% no rali de Natal; o que esperar da bolsa neste fim de ano",
-    "link": "https://exame.com/invest/mercados/ibovespa-sobe-em-media-23-no-rali-de-natal-o-que-esperar-da-bolsa-neste-fim-de-ano/",
-    "resumo": "Levantamento de dez anos compara os retornos do Ibovespa em dezembro e nas sessões que compõem o rali de Natal",
-    "data": "2026-12-07T10:00:48.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "O velho problema do reajuste contratual em época de inflação e juros altos",
-    "link": "https://valorinveste.globo.com/blogs/eduardo-boulos/coluna/o-velho-problema-do-reajuste-contratual-em-epoca-de-inflacao-e-juros-altos.ghtml",
-    "resumo": "Toda vez que a inflação volta a incomodar, os contratos de longo prazo passam a ser redigidos com uma preocupação a mais: como evitar que o preço combinado hoje valha bem menos daqui a dois ou três anos. A preocupação é legítima. O problema está nas soluções que muitas vezes aparecem na mesa de negociação,…",
-    "data": "2026-12-07T09:40:01.000Z",
-    "imagemFeed": "https://s2-valorinveste.glbimg.com/Mo4BUe_RmYpi0xINgHwEq4na9qw=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2025/h/f/TNmLGRR2CRDJGPpEPosA/colunista-eduardo-boulos.png",
-    "fonteId": "valor-investe",
-    "fonte": "Valor Investe",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Motorola Signature 27 passa de 34 horas longe da tomada; veja teste",
-    "link": "https://canaltech.com.br/smartphone/motorola-signature-27-passa-de-34-horas-longe-da-tomada-veja-teste/",
-    "resumo": "Motorola Signature 27 passa de 34 horas longe da tomada; veja teste O Motorola Signature 27 chegou ao mercado como o novo topo de linha da Motorola, com a proposta de competir com os principais celulares premium da Samsung e da Apple. Mas como o smartphone se sai em rela&ccedil;&atilde;o &agrave; autonomia de bateria?…",
-    "data": "2026-12-07T09:30:04.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/I3e7hnozz_7qolhmste0WnYwFM8=/1200x675/smart/filters:format(webp):quality(85)/b38898f5-bec6-4057-826c-acf4300e541c.jpg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Quebrar a perna nos EUA custa até R$ 41 mil; quando vale a pena ter seguro viagem",
-    "link": "https://exame.com/invest/minhas-financas/quebrar-a-perna-nos-eua-custa-ate-r-41-mil-quando-vale-a-pena-ter-seguro-viagem/",
-    "resumo": "Fora do Brasil, o viajante não conta com a mesma rede de proteção do Sistema Único de Saúde (SUS), e tratamentos particulares podem custar caro",
-    "data": "2026-12-07T09:30:04.000Z",
-    "imagemFeed": "https://classic.exame.com/wp-content/uploads/2026/12/Tabela-de-custos-de-seguro-viagem.png",
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Trabuco e o Flamengo de 1995",
-    "link": "https://valorinveste.globo.com/blogs/alexandre-espirito-santo/coluna/trabuco-e-o-flamengo-de-1995.ghtml",
-    "resumo": "Noutro dia, li, numa rede social, uma frase atribuída a um dos grandes nomes do nosso mercado: “Estar certo na hora errada é estar errado”. Com todo o respeito, não poderia discordar mais. Suponha que um paciente vá ao médico e este lhe diga que, caso não pare de fumar, correrá elevado risco de desenvolver câncer de…",
-    "data": "2026-12-07T09:30:01.000Z",
-    "imagemFeed": "https://s2-valorinveste.glbimg.com/wx6Ci6tlENb3JZzdFrqDGmbV90Y=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2023/X/e/JZQj25SoCGXF00g16Gtw/espirito-santo.jpg",
-    "fonteId": "valor-investe",
-    "fonte": "Valor Investe",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Mega da Virada: quantos imóveis em SP dá para comprar com R$ 1 bi?",
-    "link": "https://valorinveste.globo.com/produtos/imoveis/noticia/2026/12/07/mega-da-virada-quantos-imoveis-em-sp-da-para-comprar-com-r-1-bi.ghtml",
-    "resumo": "Com o prêmio estimado da Mega da Virada superando R$ 1 bilhão neste ano, daria para comprar cerca de 236 imóveis no Alto de Pinheiros, 254 no Jardim Paulistano ou 255 no Jardim Europa — os três distritos de São Paulo com maior preço médio anunciado para venda, segundo levantamento da plataforma inteligência…",
-    "data": "2026-12-07T09:20:02.000Z",
-    "imagemFeed": "https://s2-valorinveste.glbimg.com/Uf8s1dGtZFzsZCQi3hlz3NeNp_U=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2026/y/d/rvAAdpSMuIzEbz4B1ClQ/13680871-pasaopaulosp26-02-2014vistadacidadedesaopaulonafotovistadaavenidafarialima.jpg",
-    "fonteId": "valor-investe",
-    "fonte": "Valor Investe",
-    "categoria": "imprensa"
   }
 ]

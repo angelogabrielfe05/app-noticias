@@ -1,26 +1,40 @@
 {
-  "geradoEm": "2026-12-11T09:17:23.018Z",
+  "geradoEm": "2026-12-11T12:17:22.873Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "65623974acf8",
-          "outrosIds": [],
-          "titulo": "Senado aprova regulação do streaming, que vai à sanção presidencial",
-          "resumo": "O plenário do Senado aprovou projeto de lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. O PL 2.331/2022 segue agora para sanção presidencial. Aprovada em regime de urgência na noite dessa quarta-feira (9), a proposta estabelece cota de exibição de conteúdo nacional e…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
+          "id": "09e13e46b408",
+          "outrosIds": [
+            "d75ad8407c85",
+            "57a268ceec55",
+            "f39b54ef8d15",
+            "c9321d5589f4",
+            "d44c2718e4d1",
+            "55c663199974",
+            "ee0192784117",
+            "43d998b28cce",
+            "a91a5855a8e8",
+            "54cbb61effb0"
+          ],
+          "titulo": "Câmara começa a analisar PEC do ajuste fiscal",
+          "resumo": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda regras fiscais, orçamentárias e administrativas, quando a dívida pública aumenta em relação ao Produto…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T11:36:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-11T00:39:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Câmara"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXxYBQxQ2EN_0067MUoLaDID4tcw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F03%2F20%2Fback-view-woman-home-using-headphones-tablet.jpg%3Fitok%3DwoGfETVa&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fxg63ffWZFN6A7kZ0IX8m6antcJI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2Fimg20261210205144559med.jpg%3Fitok%3DxDUbSOGg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fxg63ffWZFN6A7kZ0IX8m6antcJI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F10%2Fimg20261210205144559med.jpg%3Fitok%3DxDUbSOGg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 33
         },
         {
           "id": "89904b552db0",
@@ -38,6 +52,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "1717398c9463",
+          "outrosIds": [],
+          "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou, nessa quinta-feira (10), a devolução da investigação principal da Operação Compliance Zero (que apura fraudes ligadas ao Banco Master) ao relator original, ministro André Mendonça. O despacho saiu um dia antes do encerramento do prazo…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T10:02:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "684278094f53",
@@ -74,25 +105,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fcongresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais%2F20261112_00644cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "c6ca8a0d0e62",
-          "outrosIds": [
-            "2dd3a00db043"
-          ],
-          "titulo": "Vai à sanção prazo maior de proteção a novas variedades de plantas",
-          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (9) um projeto de lei que, entre outras medidas, amplia de 18 para 25 anos o prazo de proteção de cultivares de videiras, árvores frutíferas, árvores florestais e árvores e plantas ornamentais. A matéria (PL 2.143/2025) segue agora para a sanção da Presidência da…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T23:30:44.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fvai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas%2F20261209_05176w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F09%2Fvai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas%2F20261209_05176w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     },
@@ -101,45 +113,25 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "af35ff2a0814",
+          "id": "065e5c154b2c",
           "outrosIds": [
-            "8772360193e3",
-            "674179296a05",
-            "eb0702a47a17",
-            "79cdaf64396f",
-            "e300b16c3396",
-            "2b6ca9b1261b",
-            "c16489d82cfe",
-            "b2d987e74d76",
-            "f41c6c73deda",
-            "5a848eef5c8a",
-            "6979f40f8869",
-            "6c56cd10e9a7",
-            "2ae008c45e0c",
-            "20d53787ff3f",
-            "cb35655d6f1c",
-            "830c5d1cced9",
-            "37809682b660",
-            "11d02250261b",
-            "e9ed09fb2be4"
+            "cd5e9b53992a",
+            "2b9a114d819f",
+            "38fb0937136d",
+            "3917545ac58b"
           ],
-          "titulo": "Chega à Câmara a proposta de emenda constitucional do novo ajuste fiscal",
-          "resumo": "Segundo o governo, as novas medidas devem gerar uma economia de aproximadamente R$ 78 bilhões por ano",
-          "link": "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal",
-          "fonte": "Agência Câmara",
+          "titulo": "IPCA fica em 0,36% em novembro",
+          "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
+          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+          "fonte": "IBGE",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T20:09:00.000Z",
+          "data": "2026-12-11T12:00:00.000Z",
           "tambemEm": [
-            "Agência Brasil",
-            "Money Times",
-            "InfoMoney"
+            "Money Times"
           ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209185704762-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 34
+          "foto": null,
+          "pontos": 32
         },
         {
           "id": "d9b350585285",
@@ -168,43 +160,50 @@
           "pontos": 32
         },
         {
-          "id": "49546bb84004",
+          "id": "c0eb0f962e11",
+          "outrosIds": [
+            "13a520391531",
+            "55be60a62989",
+            "81b4922a4247",
+            "cc3554f3647d",
+            "3d3ed205235b",
+            "5d146dfd54f4",
+            "bc37bdc3600c"
+          ],
+          "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+          "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida. A decisão era esperada…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-09T21:57:00.000Z",
+          "tambemEm": [
+            "Banco Central",
+            "Money Times",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fub_gbw1C7CK4fmjXuu2iZ-lvGi0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_abr_30091923894.jpg%3Fitok%3Dr4u1sRkJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
+          "id": "5fc61a0c75d7",
           "outrosIds": [],
-          "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
-          "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
-          "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
+          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
+          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T12:54:00.000Z",
+          "data": "2026-12-10T13:34:00.000Z",
           "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "7ec107a66a3f",
-          "outrosIds": [
-            "75dbffce0c15",
-            "ac3f61bb2947"
-          ],
-          "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-          "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário restritivo, encarece o…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T00:28:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "54e292b19a9c",
@@ -230,25 +229,64 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "16784da3c30d",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 cai 1,51%, com cautela local e global; dólar vai a R$ 5,78",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (10) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578/",
+          "id": "7889dd5c68ac",
+          "outrosIds": [
+            "5abc078f844d",
+            "5bdd88e59c93",
+            "cd28e9115451",
+            "6001bba3bcd8"
+          ],
+          "titulo": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (9) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-10T21:49:32.000Z",
-          "tambemEm": [],
+          "data": "2026-12-09T21:35:20.000Z",
+          "tambemEm": [
+            "Seu Dinheiro",
+            "Money Times",
+            "Exame Invest",
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F10184831%2Fibovespa-b3-cai-151-com-cautela-local-e-global-dolar-vai-a-r-578.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F09182732%2Fibovespa-b3-sobe-023-a-espera-do-ultimo-copom-do-ano-dolar-cai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 32
+        },
+        {
+          "id": "cd84f69cd3c4",
+          "outrosIds": [
+            "9072f8426f24",
+            "987b6173020f",
+            "36a952bb5e44",
+            "f3155a3016c1",
+            "2059c5be47f8",
+            "95e26672e24e"
+          ],
+          "titulo": "Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira",
+          "resumo": "A decisão desta quarta-feira (9) veio acompanhada de projeções apontam inflação maior e crescimento mais forte em 2027; reação inicial do mercado é negativa The post Fed contraria Trump, sobe juros e sinaliza mais duas altas em 2027; entenda o que acontece com a bolsa, o dólar e a renda fixa brasileira appeared first…",
+          "link": "https://www.seudinheiro.com/2026/internacional/fed-contraria-trump-de-novo-e-sobe-juros-em-025-pp-entenda-o-que-acontece-com-a-bolsa-o-dolar-a-renda-fixa-brasileira-ccgg/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-09T19:04:01.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times",
+            "Exame Invest"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2FKevin-Warsh-Fed-Federal-Reserve.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "53f4bb8c0ff1",
           "outrosIds": [
+            "09e0a9582f38",
             "56c220f6bd94"
           ],
           "titulo": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
@@ -265,7 +303,26 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F3167.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F3167.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "369a0503afdb",
+          "outrosIds": [
+            "7bc2d191a552"
+          ],
+          "titulo": "B3 (B3SA3) prepara recompra de até 195 milhões de ações e prevê distribuir até 110% do lucro em 2027",
+          "resumo": "A B3 (B3SA3) abriu caminho para uma nova rodada de recompra de ações próprias, que poderá retirar até 195 milhões de papéis ordinários de circulação. A operação faz parte da estratégia da companhia de administrar sua estrutura de capital e devolver recursos aos acionistas, em conjunto com a distribuição de proventos.…",
+          "link": "https://www.moneytimes.com.br/b3-b3sa3-prepara-recompra-de-ate-195-milhoes-de-acoes-e-preve-distribuir-ate-110-do-lucro-em-2027-bdap/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T11:59:21.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F12%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2-1-2-2-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "dbacad84dba3",
@@ -286,41 +343,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F10%2Fpetrobras-dividendos-pequena.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "ed8af801633a",
-          "outrosIds": [],
-          "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
-          "resumo": "A inflação de novembro e o IBC-Br de outubro concentram as atenções dos investidores nesta sexta-feira, 11",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T05:03:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F11%2FDSC2632bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F11%2FDSC2632bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "ceb9049932a3",
-          "outrosIds": [],
-          "titulo": "BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa",
-          "resumo": "Banco acredita que o mercado já embutiu um cenário mais pessimista do que o provável para a economia brasileira; estratégia passa por juros, renda fixa de longo prazo e ações The post BofA vê oportunidade no Brasil mesmo com risco de recessão; aposta vai dos títulos públicos ao Ibovespa appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bofa-ve-oportunidade-no-brasil-mesmo-com-risco-de-recessao-aposta-vai-dos-titulos-publicos-ao-ibovespa-mlim/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T16:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2FBolsa-Ibovespa-mercados-acoes-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 24
         }
       ]
     },
@@ -367,6 +390,27 @@
           ],
           "foto": null,
           "pontos": 28
+        },
+        {
+          "id": "f9b453686caf",
+          "outrosIds": [
+            "8592aafb4558"
+          ],
+          "titulo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe",
+          "resumo": "Google lança Gemini minis, agentes de IA com e-mail próprio para trabalhar em equipe O Google anunciou, nesta quarta-feira (9), os Gemini minis , agentes de intelig&ecirc;ncia artificial (IA) que podem assumir fun&ccedil;&otilde;es espec&iacute;ficas dentro de uma empresa e executar tarefas de forma aut&ocirc;noma. Os…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-minis-agentes-de-ia-com-e-mail-proprio-para-trabalhar-em-equipe/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T11:03:00.000Z",
+          "tambemEm": [
+            "Tecnoblog"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "73e63423fcbf",
@@ -416,23 +460,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F1mw9lE4CMl7zqiFJXwvJnIIJdrw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "482e4a106487",
-          "outrosIds": [],
-          "titulo": "OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você",
-          "resumo": "OpenAI testa função para agentes ChatGPT Dots fazerem ligações por você A OpenAI come&ccedil;ou a testar uma fun&ccedil;&atilde;o que permite aos agentes Dots do ChatGPT realizar liga&ccedil;&otilde;es telef&ocirc;nicas em nome dos usu&aacute;rios. A novidade foi anunciada por Samir Ahmed, engenheiro da empresa, em…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/openai-testa-funcao-para-agentes-chatgpt-dots-fazerem-ligacoes-por-voce/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-10T18:10:04.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fa3IU1D_q92EzAJZoSZmTikGRZP8%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1494dafc-7684-4092-a749-45ddeaabc751.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -520,15 +547,15 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 520"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 26,
+      "itens": 24,
       "erro": null
     },
     {
