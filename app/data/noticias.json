@@ -1,48 +1,10 @@
 {
-  "geradoEm": "2026-12-12T12:17:22.458Z",
+  "geradoEm": "2026-12-12T14:46:11.902Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "9d0a18842416",
-          "outrosIds": [
-            "488aec7afe29",
-            "63d73867f17a",
-            "0809c0b7d307",
-            "2c3edb3386dc",
-            "c81199e96dd4",
-            "13cfec094e75",
-            "75e40e2042f9",
-            "0a80c70f4fd9",
-            "e5666f3fa2b6",
-            "4b818d3f0ac2",
-            "09e13e46b408",
-            "d75ad8407c85",
-            "57a268ceec55",
-            "7bd681889dfe",
-            "29e63736032a",
-            "f39b54ef8d15",
-            "c9321d5589f4"
-          ],
-          "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
-          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia. A sessão foi presidida pelo presidente do Congresso e do Senado, Davi Alcolumbre (União-AP), acompanhado do presidente da Câmara dos Deputados, Hugo Motta…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T23:08:00.000Z",
-          "tambemEm": [
-            "Agência Câmara",
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtBxEwv_P3eaZT_o_gMGOcr0nrpg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Femenda_constitucional.jpg%3Fitok%3DcZdtG_V8&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FtBxEwv_P3eaZT_o_gMGOcr0nrpg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Femenda_constitucional.jpg%3Fitok%3DcZdtG_V8&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "e5381647b29c",
           "outrosIds": [],
@@ -95,6 +57,23 @@
           "pontos": 21
         },
         {
+          "id": "c914e2f5c1cf",
+          "outrosIds": [],
+          "titulo": "Câmara aprova tratado sobre propriedade intelectual de recursos genéticos e conhecimento tradicional",
+          "resumo": "Texto será enviado para votação no Senado",
+          "link": "https://www.camara.leg.br/noticias/1328844-camara-aprova-tratado-sobre-propriedade-intelectual-de-recursos-geneticos-e-conhecimento-tradicional",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T18:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
           "id": "fab726d062d5",
           "outrosIds": [],
           "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
@@ -109,7 +88,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 19
         }
       ]
     },
@@ -118,24 +97,74 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "bbc7895daa61",
+          "id": "ce5d0cf9e2b5",
           "outrosIds": [
-            "be7eda945e0c"
+            "149ea89e0843",
+            "018ccfedc951",
+            "3132bc154e0f",
+            "49a64350481e",
+            "e4560237ad05",
+            "8f94a5b713ae",
+            "37e25458cf04"
           ],
-          "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-          "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T14:33:00.000Z",
+          "data": "2026-12-12T13:00:00.000Z",
           "tambemEm": [
-            "Agência Gov"
+            "Agência Câmara",
+            "Agência Senado",
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 36
+        },
+        {
+          "id": "cd89b46c87a4",
+          "outrosIds": [
+            "98882a99d0df"
+          ],
+          "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+          "resumo": "O dólar fechou em queda nesta sexta-feira (11), acompanhando o enfraquecimento da moeda estadunidense no exterior e a aprovação do pacote de ajuste fiscal no Brasil. A bolsa encerrou em leve baixa, pressionada pelas ações da Petrobras. Apesar do recuo diário, o dólar acumulou alta na semana, enquanto a bolsa registrou…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T22:49:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB3GHHE0Esonzs9jfkLkTGDk4PVs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2020-09-25t121331z_1_lynxnpeg8o13a_rtroptp_4_dolar-abre.jpg%3Fitok%3DjLwfl1bc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB3GHHE0Esonzs9jfkLkTGDk4PVs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2020-09-25t121331z_1_lynxnpeg8o13a_rtroptp_4_dolar-abre.jpg%3Fitok%3DjLwfl1bc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "065e5c154b2c",
+          "outrosIds": [
+            "eb5912176bc5",
+            "cd5e9b53992a",
+            "2b9a114d819f",
+            "38fb0937136d"
+          ],
+          "titulo": "IPCA fica em 0,36% em novembro",
+          "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
+          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T12:00:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": null,
           "pontos": 28
         },
         {
@@ -156,57 +185,19 @@
           "pontos": 25
         },
         {
-          "id": "5fc61a0c75d7",
+          "id": "94b23fc88384",
           "outrosIds": [],
-          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
-          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
-          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T13:34:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "71dec06c7528",
-          "outrosIds": [],
-          "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
-          "resumo": "Renda fixa lidera foco com juros altos até 2028, enquanto o avanço da IA acelera a corrida pela criptografia pós-quântica The post Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/",
-          "fonte": "InfoMoney",
+          "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+          "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços ao Consumidor Amplo…",
+          "link": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-12T10:00:00.000Z",
+          "data": "2026-12-12T14:13:35.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgrafico-financeiro.jpg%3Ffit%3D941%252C527%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fgrafico-financeiro.jpg%3Ffit%3D941%252C527%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "1956a5001285",
-          "outrosIds": [
-            "9c3664c76e2d"
-          ],
-          "titulo": "Renda fixa: inflação resistente reforça perspectiva de juros altos por mais tempo",
-          "resumo": "Os brasileiros que investem em renda fixa devem continuar a contar com taxas elevadas de remuneração de suas aplicações financeiras por boa parte de 2027. A resistência da inflação, mesmo diante dos sinais de enfraquecimento da atividade econômica, reduz o espaço para o Comitê de Política Monetária (Copom) do Banco…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/noticia/2026/12/11/renda-fixa-inflacao-resistente-reforca-perspectiva-de-juros-altos-por-mais-tempo.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T15:02:48.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -216,54 +207,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "ba040eb0fa0d",
-          "outrosIds": [
-            "ed8af801633a",
-            "16784da3c30d"
-          ],
-          "titulo": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T22:02:12.000Z",
-          "tambemEm": [
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "a81d734be4c7",
-          "outrosIds": [
-            "53f4bb8c0ff1",
-            "56c220f6bd94",
-            "9fa3900f1583",
-            "fb5be1a6a5c3"
-          ],
-          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
-          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T14:34:04.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Valor Investe",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "fc9568141dc9",
           "outrosIds": [],
@@ -282,41 +225,76 @@
           "pontos": 24
         },
         {
-          "id": "ff408a90b0a2",
+          "id": "a81d734be4c7",
           "outrosIds": [
-            "369a0503afdb",
-            "7bc2d191a552"
+            "53f4bb8c0ff1",
+            "56c220f6bd94"
           ],
-          "titulo": "B3 (B3SA3) vai às compras: bolsa autoriza recompra de 195 milhões de ações e mira distribuir até 110% do lucro aos acionistas",
-          "resumo": "A B3 (B3SA3) terá uma nova janela para adquirir ações de sua própria emissão a partir de março de 2027. O Conselho de Administração aprovou um programa que permite à companhia recomprar até 195 milhões de papéis ordinários, dentro de uma estratégia de gestão da estrutura de capital e retorno de recursos aos…",
-          "link": "https://www.seudinheiro.com/2026/empresas/b3-b3sa3-vai-as-compras-bolsa-autoriza-recompra-de-195-milhoes-de-acoes-e-mira-distribuir-ate-110-do-lucro-aos-acionistas-bdap/",
+          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
+          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
+          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T13:56:01.000Z",
+          "data": "2026-12-11T14:34:04.000Z",
           "tambemEm": [
-            "Money Times"
+            "InfoMoney",
+            "Valor Investe"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "f72d984dc937",
+          "id": "f8e34be382df",
           "outrosIds": [],
-          "titulo": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
-          "resumo": "As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pontos, enquanto o […]",
-          "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
+          "titulo": "Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira",
+          "resumo": "Estratégia desenvolvida por empresa especializada possibilita que investidores busquem ‘super dividendos’ em ações que já fazem parte das carteiras dos investidores; confira The post Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira appeared first on Seu…",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tem-acoes-da-petrobras-petr4-vale-vale3-ou-itau-itub4-veja-como-turbinar-os-dividendos-da-sua-carteira-lbrdbb120/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T13:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "30747436506d",
+          "outrosIds": [],
+          "titulo": "Dividendos ‘turbinados’? A partir de segunda-feira (14), saiba como buscar uma renda extra até 4x maior com as ações que você já tem",
+          "resumo": "Saiba como acessar a Fábrica de Dividendos, novo projeto que busca potencializar os retornos de carteiras de ações já existentes – sem que o investidor precise alterá-las ou vender papéis",
+          "link": "https://www.moneytimes.com.br/dividendos-turbinados-a-partir-de-segunda-feira-14-saiba-como-buscar-uma-renda-extra-ate-4x-maior-com-as-acoes-que-voce-ja-tem-lbrdaz292/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T22:03:14.000Z",
+          "data": "2026-12-12T13:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "cc2fe82c3df6",
+          "outrosIds": [],
+          "titulo": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
+          "resumo": "A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na madrugada desta sexta-feira (11), trouxe uma novidade importante para quem investe em fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros). A partir de 2027, os rendimentos obtidos por essas carteiras em novos títulos, como…",
+          "link": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/11/imposto-de-5percent-em-fundos-imobiliarios-e-fiagros-o-que-acontece-com-os-dividendos-a-partir-de-2027.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-11T19:24:50.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -334,13 +312,7 @@
             "5b96a83f9019",
             "65fd870e19ea",
             "38cc4d621ef5",
-            "8e58bc95cbec",
-            "edadb149f575",
-            "4a87815a2c1a",
-            "2b69faa422c7",
-            "bb74ecd31444",
-            "9bf3ccc9bba7",
-            "188f197c3350"
+            "8e58bc95cbec"
           ],
           "titulo": "A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças",
           "resumo": "Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .",
@@ -351,19 +323,14 @@
           "data": "2026-12-12T08:00:00.000Z",
           "tambemEm": [
             "VEJA",
-            "Valor Econômico",
-            "G1",
             "Correio Braziliense",
-            "Terra",
-            "CNN Brasil",
-            "Exame",
-            "UOL"
+            "Terra"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "bbc08f2e8eb6",
@@ -384,6 +351,23 @@
           "pontos": 26
         },
         {
+          "id": "a0beaac744c1",
+          "outrosIds": [],
+          "titulo": "Introducing GPT‑6.3 Astra",
+          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-11T19:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "525c062cb167",
           "outrosIds": [
             "00466c62a33f"
@@ -400,24 +384,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "a0beaac744c1",
-          "outrosIds": [],
-          "titulo": "Introducing GPT‑6.3 Astra",
-          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-11T19:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "f8d3f37b3e12",
@@ -528,7 +495,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 23,
+      "itens": 20,
       "erro": null
     },
     {
@@ -640,7 +607,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 49,
+      "itens": 47,
       "erro": null
     }
   ]
