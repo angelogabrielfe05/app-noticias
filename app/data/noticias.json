@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-12-12T15:17:25.962Z",
+  "geradoEm": "2026-12-12T18:17:26.424Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "04ea8e864423",
+          "outrosIds": [],
+          "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+          "resumo": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2. Segundo a AGU, o…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-12T16:46:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
         {
           "id": "e5381647b29c",
           "outrosIds": [],
@@ -23,36 +40,22 @@
           "pontos": 22
         },
         {
-          "id": "f7799d3b4be5",
-          "outrosIds": [],
-          "titulo": "Izalci Lucas comemora aprovação de PEC sobre segurança pública do DF",
-          "resumo": "O senador Izalci Lucas (PL-DF), em pronunciamento no Plenário nesta sexta-feira (11), comemorou a aprovação, em dois turnos, da Proposta de Emenda à Constituição (PEC) 1/2025, de sua autoria, que amplia a autonomia do Distrito Federal na gestão das forças de segurança pública. O parlamentar destacou que a medida…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/izalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df",
+          "id": "e58789890c11",
+          "outrosIds": [
+            "30aa95037a72",
+            "c203419454a2"
+          ],
+          "titulo": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
+          "resumo": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no Plenário. O PL 2.298/2024, do deputado…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T15:29:23.000Z",
+          "data": "2026-12-10T21:30:20.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "8bb00f0c62ea",
-          "outrosIds": [],
-          "titulo": "Brasil avança em projetos de lei estratégicos para a regulação de big techs",
-          "resumo": "Em pouco mais de uma semana, três projetos estratégicos avançaram no Congresso Nacional: os Projetos de Lei 6.155/2026 (CIDE-Digital) e 2.331/2022 (streaming) seguem para sanção presidencial, enquanto o Projeto de Lei 4.675/2025 (mercados digitais) avança para análise do Senado",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T17:10:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         },
@@ -74,19 +77,19 @@
           "pontos": 19
         },
         {
-          "id": "fab726d062d5",
+          "id": "8bb00f0c62ea",
           "outrosIds": [],
-          "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento foi marcada para começar às 9h de segunda.…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
-          "fonte": "Agência Brasil",
+          "titulo": "Brasil avança em projetos de lei estratégicos para a regulação de big techs",
+          "resumo": "Em pouco mais de uma semana, três projetos estratégicos avançaram no Congresso Nacional: os Projetos de Lei 6.155/2026 (CIDE-Digital) e 2.331/2022 (streaming) seguem para sanção presidencial, enquanto o Projeto de Lei 4.675/2025 (mercados digitais) avança para análise do Senado",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T13:58:00.000Z",
+          "data": "2026-12-11T17:10:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -147,6 +150,23 @@
           "pontos": 30
         },
         {
+          "id": "03bc9f4cd29c",
+          "outrosIds": [],
+          "titulo": "Congresso Nacional promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
+          "resumo": "Fruto do diálogo federativo e da articulação institucional entre o Executivo e o Legislativo, a nova norma garante a sustentabilidade da dívida pública, preserva áreas sociais prioritárias e assegura repasses a estados e municípios.",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T22:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas%2F%40%40download%2Fimage%2F40b599e3-4755-442d-a327-201a44d330ab.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas%2F%40%40download%2Fimage%2F40b599e3-4755-442d-a327-201a44d330ab.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "065e5c154b2c",
           "outrosIds": [
             "eb5912176bc5",
@@ -183,23 +203,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "94b23fc88384",
-          "outrosIds": [],
-          "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
-          "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços ao Consumidor Amplo…",
-          "link": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T14:13:35.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -225,23 +228,6 @@
           "pontos": 24
         },
         {
-          "id": "fc9568141dc9",
-          "outrosIds": [],
-          "titulo": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
-          "resumo": "O Ibovespa (IBOV) teve mais uma semana negativa com a ‘desidratação’ das medidas fiscais no Congresso e as decisões de juros no Brasil e nos Estados Unidos. O principal índice da bolsa brasileira acumulou queda de 3% na semana e encerrou a última sessão aos 165.174,38 pontos. Já o dólar à vista terminou a R$ […]",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T11:18:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "a81d734be4c7",
           "outrosIds": [
             "53f4bb8c0ff1",
@@ -263,6 +249,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "fc9568141dc9",
+          "outrosIds": [],
+          "titulo": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
+          "resumo": "O Ibovespa (IBOV) teve mais uma semana negativa com a ‘desidratação’ das medidas fiscais no Congresso e as decisões de juros no Brasil e nos Estados Unidos. O principal índice da bolsa brasileira acumulou queda de 3% na semana e encerrou a última sessão aos 165.174,38 pontos. Já o dólar à vista terminou a R$ […]",
+          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T11:18:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "30747436506d",
@@ -325,9 +328,7 @@
         {
           "id": "db618f5211c1",
           "outrosIds": [
-            "db51bc8da67b",
-            "c48e78ba3c1a",
-            "5b96a83f9019"
+            "db51bc8da67b"
           ],
           "titulo": "A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças",
           "resumo": "Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .",
@@ -488,7 +489,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 20,
+      "itens": 18,
       "erro": null
     },
     {
@@ -600,7 +601,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 45,
+      "itens": 43,
       "erro": null
     }
   ]
