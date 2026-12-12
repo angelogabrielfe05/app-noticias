@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T18:17:26.424Z",
+  "geradoEm": "2026-12-12T21:17:23.377Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -7,7 +7,10 @@
       "itens": [
         {
           "id": "04ea8e864423",
-          "outrosIds": [],
+          "outrosIds": [
+            "ed12bb04b70f",
+            "7239432a6110"
+          ],
           "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
           "resumo": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2. Segundo a AGU, o…",
           "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
@@ -15,12 +18,31 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-12T16:46:00.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Agência Gov"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 25
+        },
+        {
+          "id": "e58789890c11",
+          "outrosIds": [],
+          "titulo": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
+          "resumo": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no Plenário. O PL 2.298/2024, do deputado…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T21:30:20.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         },
         {
           "id": "e5381647b29c",
@@ -37,44 +59,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "e58789890c11",
-          "outrosIds": [
-            "30aa95037a72",
-            "c203419454a2"
-          ],
-          "titulo": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
-          "resumo": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no Plenário. O PL 2.298/2024, do deputado…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-10T21:30:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F10%2Fcra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr%2F20261209_03122sc-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "c914e2f5c1cf",
-          "outrosIds": [],
-          "titulo": "Câmara aprova tratado sobre propriedade intelectual de recursos genéticos e conhecimento tradicional",
-          "resumo": "Texto será enviado para votação no Senado",
-          "link": "https://www.camara.leg.br/noticias/1328844-camara-aprova-tratado-sobre-propriedade-intelectual-de-recursos-geneticos-e-conhecimento-tradicional",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T18:19:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142139977-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
+          "pontos": 20
         },
         {
           "id": "8bb00f0c62ea",
@@ -90,6 +75,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
+          "id": "fab726d062d5",
+          "outrosIds": [],
+          "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento foi marcada para começar às 9h de segunda.…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T13:58:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -126,7 +128,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 36
+          "pontos": 35
         },
         {
           "id": "cd89b46c87a4",
@@ -152,7 +154,7 @@
         {
           "id": "03bc9f4cd29c",
           "outrosIds": [],
-          "titulo": "Congresso Nacional promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
+          "titulo": "Congresso promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
           "resumo": "Fruto do diálogo federativo e da articulação institucional entre o Executivo e o Legislativo, a nova norma garante a sustentabilidade da dívida pública, preserva áreas sociais prioritárias e assegura repasses a estados e municípios.",
           "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas",
           "fonte": "Agência Gov",
@@ -188,21 +190,21 @@
           "pontos": 28
         },
         {
-          "id": "a127041d7bfe",
+          "id": "fafecbb666c1",
           "outrosIds": [],
-          "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
-          "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
-          "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T18:49:00.000Z",
+          "titulo": "Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência",
+          "resumo": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprometam os benefícios sociais e os ganhos…",
+          "link": "https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T15:20:39.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fimagem-5-e1797088204612.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fimagem-5-e1797088204612.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 23
         }
       ]
     },
@@ -210,23 +212,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "946c83660c2f",
-          "outrosIds": [],
-          "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
-          "resumo": "Ibovespa, principal índice de ações da bolsa brasileira, registrou queda de 3% nesta semana. Quatro papéis recuaram acima de 10% The post Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/so-natura-natu3-e-mais-6-acoes-escaparam-das-quedas-nesta-semana-o-que-derrubou-o-ibovespa-giov/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T15:09:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
         {
           "id": "a81d734be4c7",
           "outrosIds": [
@@ -251,6 +236,23 @@
           "pontos": 24
         },
         {
+          "id": "946c83660c2f",
+          "outrosIds": [],
+          "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
+          "resumo": "Ibovespa, principal índice de ações da bolsa brasileira, registrou queda de 3% nesta semana. Quatro papéis recuaram acima de 10% The post Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/so-natura-natu3-e-mais-6-acoes-escaparam-das-quedas-nesta-semana-o-que-derrubou-o-ibovespa-giov/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T15:09:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "fc9568141dc9",
           "outrosIds": [],
           "titulo": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
@@ -268,19 +270,19 @@
           "pontos": 23
         },
         {
-          "id": "30747436506d",
+          "id": "f72d984dc937",
           "outrosIds": [],
-          "titulo": "Dividendos ‘turbinados’? A partir de segunda-feira (14), saiba como buscar uma renda extra até 4x maior com as ações que você já tem",
-          "resumo": "Saiba como acessar a Fábrica de Dividendos, novo projeto que busca potencializar os retornos de carteiras de ações já existentes – sem que o investidor precise alterá-las ou vender papéis",
-          "link": "https://www.moneytimes.com.br/dividendos-turbinados-a-partir-de-segunda-feira-14-saiba-como-buscar-uma-renda-extra-ate-4x-maior-com-as-acoes-que-voce-ja-tem-lbrdaz292/",
+          "titulo": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
+          "resumo": "As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pontos, enquanto o […]",
+          "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-12T13:00:00.000Z",
+          "data": "2026-12-11T22:03:14.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F02%2Fmercados-wall-street-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -299,7 +301,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -323,7 +325,7 @@
             "Valor Econômico"
           ],
           "foto": null,
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "db618f5211c1",
@@ -342,24 +344,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "a0beaac744c1",
-          "outrosIds": [],
-          "titulo": "Introducing GPT‑6.3 Astra",
-          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-11T19:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "525c062cb167",
@@ -381,21 +366,38 @@
           "pontos": 22
         },
         {
-          "id": "f8d3f37b3e12",
+          "id": "a0beaac744c1",
           "outrosIds": [],
-          "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
-          "resumo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Voc&ecirc; j&aacute; deve ter percebido como a intelig&ecirc;ncia artificial vem contribuindo para diversas &aacute;reas, e n&atilde;o &eacute; diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas…",
-          "link": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+          "titulo": "Introducing GPT‑6.3 Astra",
+          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-11T19:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
+          "id": "8e9c66bc2dd3",
+          "outrosIds": [],
+          "titulo": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
+          "resumo": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação N&atilde;o &eacute; necess&aacute;rio aceitar qualquer resposta fornecida pela intelig&ecirc;ncia artificial. O ChatGPT, por exemplo, conta com recursos de personaliza&ccedil;&atilde;o para ajustar o comportamento da IA de acordo com as…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
           "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T21:00:00.000Z",
+          "data": "2026-12-12T20:00:08.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FMQLxUZjp6ylPSPJMwmKLobWZKQ4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Feff842d1-2d07-43d0-ad5f-2cc5ef98c683.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FMQLxUZjp6ylPSPJMwmKLobWZKQ4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Feff842d1-2d07-43d0-ad5f-2cc5ef98c683.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     }
@@ -489,7 +491,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 17,
       "erro": null
     },
     {
