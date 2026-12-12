@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T06:17:22.463Z",
+  "geradoEm": "2026-12-12T09:17:34.295Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -76,7 +76,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "f7799d3b4be5",
@@ -155,7 +155,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "5fc61a0c75d7",
@@ -322,7 +322,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -331,14 +331,12 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "65fd870e19ea",
+          "id": "db618f5211c1",
           "outrosIds": [
-            "92fa4826f214",
-            "5009a4f378c1",
-            "4e2b3684d6c1",
-            "6df7a173ff79",
+            "db51bc8da67b",
             "c48e78ba3c1a",
             "5b96a83f9019",
+            "65fd870e19ea",
             "38cc4d621ef5",
             "8e58bc95cbec",
             "edadb149f575",
@@ -348,25 +346,43 @@
             "9bf3ccc9bba7",
             "188f197c3350"
           ],
-          "titulo": "Criador da IA Claude, Amodei é eleito ‘Pessoa do Ano’ pela revista Time",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHl1c3Y2ZjNCZ3lCYmR3dzBQSGtIWVM5NDVVZ1V0Z1hRT0cxOWhwa0xWc0VxZkxyeWVYN0sxRFEtRmkyVl9WUGozMWloaFBiY0tUYktMMVgwZ1J0a0pBaExsUzNpckQtdl9PTVBoR1N0VXFMc3lmV2s2bGJZMkp0RkZnUDBiQ1N3VkNWNG54THpjdHNGMURCbFQ1cVdCQUlMWTlPUG5Ncw?oc=5",
-          "fonte": "VEJA",
+          "titulo": "A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças",
+          "resumo": "Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T15:09:17.000Z",
+          "data": "2026-12-12T08:00:00.000Z",
           "tambemEm": [
+            "VEJA",
             "Valor Econômico",
             "G1",
-            "InfoMoney",
-            "UOL",
-            "Poder360",
-            "O GLOBO",
-            "Money Times",
             "Correio Braziliense",
             "Terra",
             "CNN Brasil",
-            "Exame"
+            "Exame",
+            "UOL"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "bbc08f2e8eb6",
+          "outrosIds": [
+            "d9ebf6ac6ebc"
+          ],
+          "titulo": "Claude cresce no Brasil: o que a IA da Anthropic faz de diferente",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh5TklQcVRwa0JDcDNMNjUwWUVJWm1faXA4NnUzelhUOVFiNlZOWldjeHBFMl96ejdrVWFjUHVYZ1l5MTQxdWZTdkNSQzByUlIyUXlYQ2JnQTBvUmozTFctNGt0OHVOYlZLX0FxMmxBeEhXakFFam1RV2MzYzQ4NmJjc3hLTlpUYTRRQzJFMHl1Y2FXREIzUTRabjljLWRjV2JHZUJFbXNVcEE?oc=5",
+          "fonte": "Exame",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T09:07:27.000Z",
+          "tambemEm": [
+            "Valor Econômico"
           ],
           "foto": null,
           "pontos": 26
@@ -388,7 +404,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "a0beaac744c1",
@@ -405,7 +421,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "f8d3f37b3e12",
@@ -422,24 +438,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FmBkfYYuZbz4wwkwiBHxrlIl47rs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29775db9-4492-4bdb-8689-9f442e3775af.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "b47f835ce400",
-          "outrosIds": [],
-          "titulo": "Novo modelo da OpenAI consegue analisar vídeos e relacionar sons a movimentos",
-          "resumo": "GPT-6.3 Astra traz avanços em programação, design, engenharia e tarefas profissionais, além de duas novidades O post Novo modelo da OpenAI consegue analisar vídeos e relacionar sons a movimentos apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/novo-modelo-da-openai-consegue-analisar-videos-e-relacionar-sons-a-movimentos/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T19:48:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_-1024x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_-1024x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -645,7 +644,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 44,
+      "itens": 47,
       "erro": null
     }
   ]
