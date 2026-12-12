@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T23:27:21.754Z",
+  "geradoEm": "2026-12-12T00:17:22.577Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -143,7 +143,7 @@
             "Money Times"
           ],
           "foto": null,
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "7ec107a66a3f",
@@ -163,27 +163,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "d9b350585285",
-          "outrosIds": [
-            "69077676e7b2"
-          ],
-          "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-          "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pelo Congresso Nacional. Relatada pelo…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-09T23:48:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAXM9w1Crwik52TdQIRIVAF-THNA%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb0207.jpg%3Fitok%3DA9Xjnt4d&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
         },
@@ -222,6 +201,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FpU7bCc2uqUpNACqrX25pIag8iqM%3D%2F2951x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FR%2F3%2FBcBFpjRTmU6fLUhImCFA%2Fgettyimages-1431382548.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "5fc61a0c75d7",
+          "outrosIds": [],
+          "titulo": "Motta afirma que ajuste fiscal busca ampliar estabilidade econômica em 2027",
+          "resumo": "Para presidente da Câmara, expectativa é que o Brasil entre em 2027 com juros menores",
+          "link": "https://www.camara.leg.br/noticias/1328197-motta-afirma-que-ajuste-fiscal-busca-ampliar-estabilidade-economica-em-2027",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-10T13:34:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
         }
@@ -343,7 +339,7 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "edadb149f575",
+          "id": "65fd870e19ea",
           "outrosIds": [
             "92fa4826f214",
             "5009a4f378c1",
@@ -351,24 +347,24 @@
             "6df7a173ff79",
             "c48e78ba3c1a",
             "5b96a83f9019",
-            "65fd870e19ea",
             "38cc4d621ef5",
             "8e58bc95cbec",
+            "edadb149f575",
             "4a87815a2c1a",
             "2b69faa422c7",
             "bb74ecd31444",
             "9bf3ccc9bba7",
             "188f197c3350"
           ],
-          "titulo": "Nascida na IA: linha do tempo explica ascensão da Anthropic, fundada por Dario Amodei, pessoa do ano segundo a revista Time",
+          "titulo": "Criador da IA Claude, Amodei é eleito ‘Pessoa do Ano’ pela revista Time",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSmxoTmRKRExYZ2x5QlhETk16OWVQSHZNUm5pVDBsNThCbFppdGpITzBwVmpxd1ZlWTN0WW4xLUxNYUpIOVowdUh0eGFuZ0p0VWpOUmxhaWt0ZkU3eVRtX1lELUV1STZCMFNBYTJST0Q4b3N6WUZ1Q243aFA1SklBZHdlZm40bVU2OFdWU2t2OVVkN1ktRlRqck1HTXhGUXJHWWd3dGZZLXQzcDAwTmJZbUczOVBEMDlmRG9OQzVEdnpsVDNoU3hDcjRxdDNnX2hrcnZVTmpaQ01RTjVDam1Jb2ZETFRxSGhmb29LUk9YbEhpcDRFQUQ3am1FZS16VjUzbEwxMkQ3dWxOQdIBmAJBVV95cUxPNzNYZ2R3WHYzcExfWVNGcFNHZGZHeHlndGNPbTVCS3ZPVkJVNmtqNHpvUkVuZlhkSTdEaGVibDZaZ0tRTzlyNGJxakZMMHJibkRJZnN2eVBMSzdIRllva1NrZ2g3SEVBUjJ6SGN1XzdoTTdjdjZDRWFjZHE5MjhLX3M5dXg1anZsdWNMV3RmdWhVc2VHWWxWYndsSnZmTTk0eE54ZGhPUm5ydGFNUTN5NExCMXZxQWU4Z3QwRVBneVZ1YVRFbTBxOEM4UWxuUVIyM0lleTBOTFM4UXN2S1QtYjNJaFpNLThFV19DbG9rdGNiZzBPZWhZX0pmV3dQYWxtV2phTWd1SU96c1lXVUd1T3RGZGZUSUpf?oc=5",
-          "fonte": "Valor Econômico",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHl1c3Y2ZjNCZ3lCYmR3dzBQSGtIWVM5NDVVZ1V0Z1hRT0cxOWhwa0xWc0VxZkxyeWVYN0sxRFEtRmkyVl9WUGozMWloaFBiY0tUYktMMVgwZ1J0a0pBaExsUzNpckQtdl9PTVBoR1N0VXFMc3lmV2s2bGJZMkp0RkZnUDBiQ1N3VkNWNG54THpjdHNGMURCbFQ1cVdCQUlMWTlPUG5Ncw?oc=5",
+          "fonte": "VEJA",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-10T15:17:49.000Z",
+          "data": "2026-12-10T15:09:17.000Z",
           "tambemEm": [
-            "VEJA",
+            "Valor Econômico",
             "G1",
             "InfoMoney",
             "UOL",
@@ -454,7 +450,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fwhatsapp-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -660,7 +656,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 43,
       "erro": null
     }
   ]
