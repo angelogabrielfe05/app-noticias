@@ -1,5 +1,16 @@
 [
   {
+    "titulo": "Helpful, Honest, and Harmless Robots",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+    "resumo": "",
+    "data": "2026-12-12T05:43:47.000Z",
+    "origem": "Anthropic Alignment Science Blog",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Mega-Sena sorteia prêmio estimado em R$ 12 milhões no domingo; veja até que horas pode apostar",
     "link": "https://valorinveste.globo.com/loterias/noticia/2026/12/12/mega-sena-3098-sorteio-domingo-veja-ate-que-horas-pode-apostar.ghtml",
     "resumo": "A Mega-Sena 3098 vai sortear um prêmio estimado em R$ 12 milhões no domingo (13), a partir das 11h (horário de Brasília), em São Paulo. VEJA TAMBÉM: - Os números mais sorteados na história Mega-Sena - Prêmio da Mega da Virada 2026 pode passar de R$ 1 bilhão As apostas podem ser feitas até às 22h (horário de Brasília)…",
@@ -3563,17 +3574,6 @@
     "fonteId": "camara-economia",
     "fonte": "Agência Câmara",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "Helpful, Honest, and Harmless Robots",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-    "resumo": "",
-    "data": "2026-12-11T03:20:46.000Z",
-    "origem": "Anthropic Alignment Science Blog",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Resident Evil Requiem terá Chris Redfield em sua DLC Echoes of Spencer; confira",
@@ -16680,55 +16680,5 @@
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa cai pelo 6º pregão seguido e perde quase 6%; dólar fecha a R$ 5,72",
-    "link": "https://exame.com/invest/mercados/ibovespa-hoje-08-12-2026/",
-    "resumo": "A pressão do pacote fiscal e a queda das ações de bancos pesaram sobre o índice, enquanto o Banco do Brasil disparou 7,45% em meio à notícia sobre possível troca no comando",
-    "data": "2026-12-08T05:06:11.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Canetas emagrecedoras baratas só absorveram 10% do mercado informal, diz EMS",
-    "link": "https://exame.com/invest/mercados/so-10-do-mercado-informal-de-canetas-emagrecedoras-do-paraguai-migrou-as-farmacias-diz-ems/",
-    "resumo": "Produtos do Paraguai e manipulados seguem dominando a venda paralela, sustentada também pela compra sem receita",
-    "data": "2026-12-08T05:04:23.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "EMS amplia família de canetas Ozivy com foco em obesidade e mira R$ 3 bi em 2027",
-    "link": "https://exame.com/invest/mercados/ems-amplia-familia-de-canetas-emagrecedoras-ozivy-para-obesidade-e-mira-r-3-bi-em-2027/",
-    "resumo": "Novas doses de 1,7 mg e 2,4 mg, voltadas ao tratamento da obesidade, chegam às farmácias nas próximas semanas e ampliam a disputa com o Wegovy, da Novo Nordisk",
-    "data": "2026-12-08T05:02:52.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Quais números o ChatGPT recomenda para a Mega da Virada? O 7 aparece em quase todos",
-    "link": "https://exame.com/invest/minhas-financas/quais-numeros-o-chatgpt-recomenda-para-a-mega-da-virada-o-7-aparece-em-quase-todos/",
-    "resumo": "Em 1 de cada 4 pedidos, a IA sugere o mesmo jogo, e quem acerta divide o prêmio",
-    "data": "2026-12-08T05:00:53.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Millennium expands access to OpenAI models and expertise",
-    "link": "https://openai.com/index/millennium-expands-openai-access",
-    "resumo": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "data": "2026-12-08T05:00:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "openai",
-    "fonte": "OpenAI (blog oficial)",
-    "categoria": "empresa"
   }
 ]
