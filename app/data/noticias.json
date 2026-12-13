@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T06:17:32.731Z",
+  "geradoEm": "2026-12-13T09:17:29.465Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -107,8 +107,7 @@
             "149ea89e0843",
             "018ccfedc951",
             "3132bc154e0f",
-            "49a64350481e",
-            "e4560237ad05"
+            "49a64350481e"
           ],
           "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
           "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
@@ -148,7 +147,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "cd89b46c87a4",
@@ -177,8 +176,7 @@
             "eb5912176bc5",
             "cd5e9b53992a",
             "2b9a114d819f",
-            "38fb0937136d",
-            "e60939841e12"
+            "38fb0937136d"
           ],
           "titulo": "IPCA fica em 0,36% em novembro",
           "resumo": "Período Taxa (%) Novembro de 2026 0,36 Outubro de 2026 0,14 Novembro de 2025 0,18 Acumulado no ano 4,47 Acumulado em 12 meses 4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
@@ -313,40 +311,17 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "bbc08f2e8eb6",
-          "outrosIds": [
-            "d9ebf6ac6ebc"
-          ],
-          "titulo": "Claude cresce no Brasil: o que a IA da Anthropic faz de diferente",
+          "id": "bb9ba123ab25",
+          "outrosIds": [],
+          "titulo": "Risco de ataques com IA ao setor financeiro mobiliza OpenAI e Anthropic",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh5TklQcVRwa0JDcDNMNjUwWUVJWm1faXA4NnUzelhUOVFiNlZOWldjeHBFMl96ejdrVWFjUHVYZ1l5MTQxdWZTdkNSQzByUlIyUXlYQ2JnQTBvUmozTFctNGt0OHVOYlZLX0FxMmxBeEhXakFFam1RV2MzYzQ4NmJjc3hLTlpUYTRRQzJFMHl1Y2FXREIzUTRabjljLWRjV2JHZUJFbXNVcEE?oc=5",
-          "fonte": "Exame",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnZzLWtHSUVic0VDWll1bXZZTVpxdXJwV2trVHdSSDlVcFVCQzBfbXFtVnNJSzl1NUhWRXZGMEttQi0xeWFEOEc3Y3o1UVNBY2Z4WjBWaEdJWFZPTkRNZGtYZ2VDTndYSkVTcGxWXzRTZkNxQTBGM3BiRE83c0RSM29rcFZTeEdpT01SemRfdzBnZzBGWUc1MWxsVFJ5T3lwSjNwVmNxTHg0aXpxVkp2WkpPZnNadF9fV0JqN0k0M0VmQWxiTF9ZS1V2blFYOHVuVUxqbQ?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-12T09:07:31.000Z",
-          "tambemEm": [
-            "Valor Econômico"
-          ],
-          "foto": null,
-          "pontos": 24
-        },
-        {
-          "id": "db618f5211c1",
-          "outrosIds": [
-            "db51bc8da67b"
-          ],
-          "titulo": "A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças",
-          "resumo": "Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T08:00:00.000Z",
+          "data": "2026-12-12T14:52:35.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "foto": null,
           "pontos": 22
         },
         {
@@ -365,6 +340,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
+        },
+        {
+          "id": "db618f5211c1",
+          "outrosIds": [
+            "db51bc8da67b"
+          ],
+          "titulo": "A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças",
+          "resumo": "Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         },
         {
           "id": "525c062cb167",
@@ -494,7 +488,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 17,
+      "itens": 16,
       "erro": null
     },
     {
@@ -606,7 +600,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 41,
       "erro": null
     }
   ]
