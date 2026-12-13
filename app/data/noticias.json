@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T12:17:21.429Z",
+  "geradoEm": "2026-12-13T15:17:24.688Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -79,21 +79,21 @@
           "pontos": 19
         },
         {
-          "id": "fab726d062d5",
+          "id": "3c9372596b44",
           "outrosIds": [],
-          "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento foi marcada para começar às 9h de segunda.…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
-          "fonte": "Agência Brasil",
+          "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+          "resumo": "Inclusão do tema na proposta gerou debate entre parlamentares",
+          "link": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T13:58:00.000Z",
+          "data": "2026-12-11T22:02:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCAkMlRo1nXtCNzcZ8o43w9Z5W5Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fabertura-stf-mc_abr_30012026-9.jpg%3Fitok%3DpwBEFW-j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142134145-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142134145-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         }
       ]
     },
@@ -101,30 +101,6 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "ce5d0cf9e2b5",
-          "outrosIds": [
-            "149ea89e0843",
-            "018ccfedc951",
-            "3132bc154e0f"
-          ],
-          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T13:00:00.000Z",
-          "tambemEm": [
-            "Agência Câmara",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "d46e5d913d38",
           "outrosIds": [
@@ -148,6 +124,30 @@
           "pontos": 30
         },
         {
+          "id": "ce5d0cf9e2b5",
+          "outrosIds": [
+            "149ea89e0843",
+            "018ccfedc951",
+            "3132bc154e0f"
+          ],
+          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-12T13:00:00.000Z",
+          "tambemEm": [
+            "Agência Câmara",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
           "id": "03bc9f4cd29c",
           "outrosIds": [],
           "titulo": "Congresso promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
@@ -165,42 +165,38 @@
           "pontos": 26
         },
         {
-          "id": "7b2e5c5a49c4",
+          "id": "68e3bab96a2f",
           "outrosIds": [],
-          "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-          "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na Câmara, algumas horas depois de ter…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T14:45:59.000Z",
+          "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
+          "resumo": "Após a última Super Quarta do ano, a agenda econômica da semana de 14 a 18 de dezembro segue concentrada na política monetária. No Brasil, o destaque é a divulgação da ata do Comitê de Política Monetária (Copom), na terça-feira (15), que detalhará a decisão de manter a Selic em 13,75% ao ano. Na quinta-feira […]",
+          "link": "https://www.moneytimes.com.br/ata-do-copom-e-nova-rodada-de-decisoes-de-juros-pelo-mundo-movimentam-a-semana-confira-a-agenda-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-13T14:45:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 24
         },
         {
-          "id": "bbc7895daa61",
-          "outrosIds": [
-            "be7eda945e0c"
-          ],
-          "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-          "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-          "fonte": "Agência Brasil",
+          "id": "a127041d7bfe",
+          "outrosIds": [],
+          "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
+          "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
+          "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-11T14:33:00.000Z",
-          "tambemEm": [
-            "Agência Gov"
-          ],
+          "data": "2026-12-11T18:49:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9UQKWhfOvfjleRp0i0WQOf2iK_Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Feconomia_1609210409_0.jpg%3Fitok%3DPV1W5XZA&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 23
         }
       ]
     },
@@ -210,7 +206,9 @@
       "itens": [
         {
           "id": "11326d93663d",
-          "outrosIds": [],
+          "outrosIds": [
+            "b8ed40c8f73e"
+          ],
           "titulo": "Quanto o S&P 500 precisa ‘afundar’ para fazer o Fed mudar o rumo da política monetária",
           "resumo": "O Federal Reserve (FED, o banco central dos Estados Unidos) provavelmente precisaria assistir a uma queda adicional de cerca de 10% do S&P 500 para considerar uma mudança significativa na condução da política monetária, avalia o pesquisador sênior da Brookings Institution e ex-economista-chefe do Instituto de Finanças…",
           "link": "https://www.moneytimes.com.br/sp-500-teria-de-cair-mais-10-para-fed-considerar-mudanca-de-rumo-diz-pesquisador-igdl/",
@@ -218,12 +216,14 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-13T12:07:00.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
           "id": "ba040eb0fa0d",
@@ -243,25 +243,10 @@
           "pontos": 24
         },
         {
-          "id": "946c83660c2f",
-          "outrosIds": [],
-          "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
-          "resumo": "Ibovespa, principal índice de ações da bolsa brasileira, registrou queda de 3% nesta semana. Quatro papéis recuaram acima de 10% The post Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/so-natura-natu3-e-mais-6-acoes-escaparam-das-quedas-nesta-semana-o-que-derrubou-o-ibovespa-giov/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T15:09:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "f8e34be382df",
-          "outrosIds": [],
+          "outrosIds": [
+            "736f2975d017"
+          ],
           "titulo": "Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira",
           "resumo": "Estratégia desenvolvida por empresa especializada possibilita que investidores busquem ‘super dividendos’ em ações que já fazem parte das carteiras dos investidores; confira The post Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira appeared first on Seu…",
           "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tem-acoes-da-petrobras-petr4-vale-vale3-ou-itau-itub4-veja-como-turbinar-os-dividendos-da-sua-carteira-lbrdbb120/",
@@ -269,7 +254,9 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-12T13:00:00.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Money Times"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
@@ -292,6 +279,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fiab-promo-1200x675-soimagem-oi27-1.webp%3Ffit%3D1200%252C675%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "946c83660c2f",
+          "outrosIds": [],
+          "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
+          "resumo": "Ibovespa, principal índice de ações da bolsa brasileira, registrou queda de 3% nesta semana. Quatro papéis recuaram acima de 10% The post Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/so-natura-natu3-e-mais-6-acoes-escaparam-das-quedas-nesta-semana-o-que-derrubou-o-ibovespa-giov/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T15:09:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -300,16 +304,20 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "bb9ba123ab25",
-          "outrosIds": [],
-          "titulo": "Risco de ataques com IA ao setor financeiro mobiliza OpenAI e Anthropic",
+          "id": "bbc08f2e8eb6",
+          "outrosIds": [
+            "d9ebf6ac6ebc"
+          ],
+          "titulo": "Claude cresce no Brasil: o que a IA da Anthropic faz de diferente",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnZzLWtHSUVic0VDWll1bXZZTVpxdXJwV2trVHdSSDlVcFVCQzBfbXFtVnNJSzl1NUhWRXZGMEttQi0xeWFEOEc3Y3o1UVNBY2Z4WjBWaEdJWFZPTkRNZGtYZ2VDTndYSkVTcGxWXzRTZkNxQTBGM3BiRE83c0RSM29rcFZTeEdpT01SemRfdzBnZzBGWUc1MWxsVFJ5T3lwSjNwVmNxTHg0aXpxVkp2WkpPZnNadF9fV0JqN0k0M0VmQWxiTF9ZS1V2blFYOHVuVUxqbQ?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh5TklQcVRwa0JDcDNMNjUwWUVJWm1faXA4NnUzelhUOVFiNlZOWldjeHBFMl96ejdrVWFjUHVYZ1l5MTQxdWZTdkNSQzByUlIyUXlYQ2JnQTBvUmozTFctNGt0OHVOYlZLX0FxMmxBeEhXakFFam1RV2MzYzQ4NmJjc3hLTlpUYTRRQzJFMHl1Y2FXREIzUTRabjljLWRjV2JHZUJFbXNVcEE?oc=5",
+          "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-12T14:52:35.000Z",
-          "tambemEm": [],
+          "data": "2026-12-12T09:07:31.000Z",
+          "tambemEm": [
+            "Valor Econômico"
+          ],
           "foto": null,
           "pontos": 22
         },
@@ -477,7 +485,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 10,
       "erro": null
     },
     {
@@ -589,7 +597,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 34,
       "erro": null
     }
   ]
