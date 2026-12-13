@@ -1,10 +1,32 @@
 {
-  "geradoEm": "2026-12-13T15:17:24.688Z",
+  "geradoEm": "2026-12-13T18:17:22.173Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "63d73867f17a",
+          "outrosIds": [
+            "c1f9f36e46d7",
+            "0809c0b7d307"
+          ],
+          "titulo": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC por idosos e pessoas com deficiência",
+          "resumo": "Proposta foi aprovada pela Câmara dos Deputados e será promulgada nesta sexta-feira",
+          "link": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T19:45:00.000Z",
+          "tambemEm": [
+            "Agência Brasil"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
         {
           "id": "04ea8e864423",
           "outrosIds": [
@@ -25,7 +47,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 21
         },
         {
           "id": "e5381647b29c",
@@ -45,40 +67,6 @@
           "pontos": 20
         },
         {
-          "id": "f7799d3b4be5",
-          "outrosIds": [],
-          "titulo": "Izalci Lucas comemora aprovação de PEC sobre segurança pública do DF",
-          "resumo": "O senador Izalci Lucas (PL-DF), em pronunciamento no Plenário nesta sexta-feira (11), comemorou a aprovação, em dois turnos, da Proposta de Emenda à Constituição (PEC) 1/2025, de sua autoria, que amplia a autonomia do Distrito Federal na gestão das forças de segurança pública. O parlamentar destacou que a medida…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/izalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T15:29:23.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fizalci-lucas-comemora-aprovacao-de-pec-sobre-seguranca-publica-do-df%2F20261211_00057cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "8bb00f0c62ea",
-          "outrosIds": [],
-          "titulo": "Brasil avança em projetos de lei estratégicos para a regulação de big techs",
-          "resumo": "Em pouco mais de uma semana, três projetos estratégicos avançaram no Congresso Nacional: os Projetos de Lei 6.155/2026 (CIDE-Digital) e 2.331/2022 (streaming) seguem para sanção presidencial, enquanto o Projeto de Lei 4.675/2025 (mercados digitais) avança para análise do Senado",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T17:10:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fbrasil-avanca-em-projetos-de-lei-estrategicos-para-a-regulacao-de-gigantes-digitais%2F%40%40download%2Fimage%2Fe15691e7-af23-459f-b396-99b6399ab1f7.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
-        },
-        {
           "id": "3c9372596b44",
           "outrosIds": [],
           "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
@@ -94,6 +82,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142134145-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
+        },
+        {
+          "id": "524018f0e2b3",
+          "outrosIds": [],
+          "titulo": "CCT aprova 14 concessões e renovações para emissoras de rádio",
+          "resumo": "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou na quarta-feira (9) 14 projetos de decreto legislativo (PDLs) que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. As matérias seguem para promulgação. Dos 14 projetos, 11 são de rádios comunitárias,…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T20:18:43.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fcct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio%2F20261209_01055cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fcct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio%2F20261209_01055cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -102,33 +107,9 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "d46e5d913d38",
-          "outrosIds": [
-            "bd34d50719e9",
-            "aa6424379503"
-          ],
-          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "resumo": "Presidente reafirmou que não haverá diminuição de recursos para programas sociais durante participação de live no YouTube com o deputado federal André Janones",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T18:46:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
-        },
-        {
           "id": "ce5d0cf9e2b5",
           "outrosIds": [
-            "149ea89e0843",
-            "018ccfedc951",
-            "3132bc154e0f"
+            "149ea89e0843"
           ],
           "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
           "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
@@ -138,14 +119,13 @@
           "categoria": "oficial",
           "data": "2026-12-12T13:00:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
             "Money Times"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
           "id": "03bc9f4cd29c",
@@ -197,6 +177,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "94b23fc88384",
+          "outrosIds": [],
+          "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+          "resumo": "A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços ao Consumidor Amplo…",
+          "link": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T14:13:35.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Freforma-tributaria-agronegocio-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -223,7 +220,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "ba040eb0fa0d",
@@ -264,23 +261,6 @@
           "pontos": 21
         },
         {
-          "id": "974d91b7aa0d",
-          "outrosIds": [],
-          "titulo": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-          "resumo": "Economistas, gestores e advogados que passaram pelo evento esperam um ano de atividade fraca e juros altos e recomendam renda fixa, seletividade na Bolsa, diversificação internacional e revisão do planejamento tributário The post Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney…",
-          "link": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T11:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fiab-promo-1200x675-soimagem-oi27-1.webp%3Ffit%3D1200%252C675%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fiab-promo-1200x675-soimagem-oi27-1.webp%3Ffit%3D1200%252C675%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "946c83660c2f",
           "outrosIds": [],
           "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
@@ -296,6 +276,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "30747436506d",
+          "outrosIds": [
+            "2a9c5d7c03d3"
+          ],
+          "titulo": "Dividendos ‘turbinados’? A partir de segunda-feira (14), saiba como buscar uma renda extra até 4x maior com as ações que você já tem",
+          "resumo": "Saiba como acessar a Fábrica de Dividendos, novo projeto que busca potencializar os retornos de carteiras de ações já existentes – sem que o investidor precise alterá-las ou vender papéis",
+          "link": "https://www.moneytimes.com.br/dividendos-turbinados-a-partir-de-segunda-feira-14-saiba-como-buscar-uma-renda-extra-ate-4x-maior-com-as-acoes-que-voce-ja-tem-lbrdaz292/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-12T13:00:00.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -303,6 +304,25 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "d27874593de5",
+          "outrosIds": [
+            "b49177c0970e"
+          ],
+          "titulo": "CEO da Anthropic diz que IA é “imprevisível” e cobra líderes do setor",
+          "resumo": "Dario Amodei afirmou que executivos das indústrias de chips e software subestimam o grau de imprevisibilidade dos sistemas de IA O post CEO da Anthropic diz que IA é “imprevisível” e cobra líderes do setor apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/ceo-da-anthropic-diz-que-ia-e-imprevisivel-e-cobra-lideres-do-setor/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-13T17:26:08.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "bbc08f2e8eb6",
           "outrosIds": [
@@ -339,19 +359,19 @@
           "pontos": 21
         },
         {
-          "id": "ad5823586b5e",
+          "id": "6e1e4d0f3db1",
           "outrosIds": [],
-          "titulo": "O futuro das compras on-line passa pelos agentes de inteligência artificial",
-          "resumo": "O futuro das compras pela internet pertence à aliança entre o critério humano e a execução matemática dos agentes de inteligência artificial O post O futuro das compras on-line passa pelos agentes de inteligência artificial apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/13/colunistas/o-futuro-das-compras-on-line-passa-pelos-agentes-de-inteligencia-artificial/",
-          "fonte": "Olhar Digital",
+          "titulo": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
+          "resumo": "7 dicas que transformam o ChatGPT em um assistente completo no Android O ChatGPT possui uma s&eacute;rie de funcionalidades que permitem transformar a intelig&ecirc;ncia artificial (IA) em um assistente pessoal no Android. Al&eacute;m de responder perguntas, a ferramenta da OpenAI pode monitorar…",
+          "link": "https://canaltech.com.br/software/dicas-transformar-chatgpt-em-assistente-completo-android/",
+          "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-13T10:03:00.000Z",
+          "data": "2026-12-13T18:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FAgente-de-IA-compras-na-internet-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FAgente-de-IA-compras-na-internet-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -371,25 +391,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FANTHROPICS-POTENTIAL-2-TRILLION-IPO-COULD-TURN-STAFF-INTO-MILLIONAIRESNOW-THE-AI-FIRM-IS-ASKING-CANDIDATES-WHAT-THEYD-DO-IF-STOCK-FELL-TO-ZERO.jpg%3Ffit%3D2048%252C1366%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "525c062cb167",
-          "outrosIds": [
-            "00466c62a33f"
-          ],
-          "titulo": "Anthropic adia treinamento de IA após identificar riscos de segurança",
-          "resumo": "Pausa de seis semanas será utilizada para implementar melhorias de segurança e evitar que pessoas não autorizadas tenham acesso à tecnologia O post Anthropic adia treinamento de IA após identificar riscos de segurança apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T01:12:47.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -597,7 +598,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 34,
+      "itens": 33,
       "erro": null
     }
   ]
