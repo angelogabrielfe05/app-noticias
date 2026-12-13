@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-13T03:17:26.453Z",
+  "geradoEm": "2026-12-13T05:57:35.426Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -25,7 +25,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "e5381647b29c",
@@ -172,27 +172,6 @@
           "pontos": 28
         },
         {
-          "id": "7b2e5c5a49c4",
-          "outrosIds": [
-            "ad1403f7bf64"
-          ],
-          "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-          "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na Câmara, algumas horas depois de ter…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T14:45:59.000Z",
-          "tambemEm": [
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fajuste-fiscal-que-taxa-big-techs-vai-a-sancao%2F20261210_01950t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
           "id": "065e5c154b2c",
           "outrosIds": [
             "eb5912176bc5",
@@ -213,6 +192,23 @@
           ],
           "foto": null,
           "pontos": 28
+        },
+        {
+          "id": "03bc9f4cd29c",
+          "outrosIds": [],
+          "titulo": "Congresso promulga nova etapa do plano fiscal que fortalece equilíbrio das contas públicas",
+          "resumo": "Fruto do diálogo federativo e da articulação institucional entre o Executivo e o Legislativo, a nova norma garante a sustentabilidade da dívida pública, preserva áreas sociais prioritárias e assegura repasses a estados e municípios.",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T22:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas%2F%40%40download%2Fimage%2F40b599e3-4755-442d-a327-201a44d330ab.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-nacional-promulga-emenda-constitucional-143-e-fortalece-a-governanca-fiscal-e-o-equilibrio-das-contas-publicas%2F%40%40download%2Fimage%2F40b599e3-4755-442d-a327-201a44d330ab.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         }
       ]
     },
@@ -220,6 +216,23 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ba040eb0fa0d",
+          "outrosIds": [],
+          "titulo": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (11) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-11T22:02:12.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "946c83660c2f",
           "outrosIds": [],
@@ -255,23 +268,24 @@
           "pontos": 22
         },
         {
-          "id": "a81d734be4c7",
+          "id": "ff408a90b0a2",
           "outrosIds": [
-            "53f4bb8c0ff1"
+            "369a0503afdb",
+            "7bc2d191a552"
           ],
-          "titulo": "Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando",
-          "resumo": "Projeto que vai à sanção cobra 5% sobre títulos emitidos a partir de 2027 e alcança o que os fundos ganham com eles; quem já tem o papel segue isento The post Fim da isenção do imposto de renda chega a LCI, LCA, CRI e CRA, mas também a FIIs e fiagros; quem paga, quanto e a partir de quando appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/renda-fixa/imposto-de-renda-em-lci-e-lca-chega-tambem-aos-fiis-entenda-quem-paga-quanto-e-a-partir-de-quando-rejk/",
+          "titulo": "B3 (B3SA3) vai às compras: bolsa autoriza recompra de 195 milhões de ações e mira distribuir até 110% do lucro aos acionistas",
+          "resumo": "A B3 (B3SA3) terá uma nova janela para adquirir ações de sua própria emissão a partir de março de 2027. O Conselho de Administração aprovou um programa que permite à companhia recomprar até 195 milhões de papéis ordinários, dentro de uma estratégia de gestão da estrutura de capital e retorno de recursos aos…",
+          "link": "https://www.seudinheiro.com/2026/empresas/b3-b3sa3-vai-as-compras-bolsa-autoriza-recompra-de-195-milhoes-de-acoes-e-mira-distribuir-ate-110-do-lucro-aos-acionistas-bdap/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-11T14:34:04.000Z",
+          "data": "2026-12-11T13:56:01.000Z",
           "tambemEm": [
-            "InfoMoney"
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fdinheiro-renda-fixa-carteira-investimento-lucropoupanca-reserva-de-emergencia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FB3-9.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -289,23 +303,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "cc2fe82c3df6",
-          "outrosIds": [],
-          "titulo": "Imposto de 5% em fundos imobiliários e Fiagros: o que acontece com os dividendos a partir de 2027?",
-          "resumo": "A aprovação do projeto de lei do ajuste fiscal pelo Congresso, concluída na madrugada desta sexta-feira (11), trouxe uma novidade importante para quem investe em fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros). A partir de 2027, os rendimentos obtidos por essas carteiras em novos títulos, como…",
-          "link": "https://valorinveste.globo.com/produtos/fundos-imobiliarios/noticia/2026/12/11/imposto-de-5percent-em-fundos-imobiliarios-e-fiagros-o-que-acontece-com-os-dividendos-a-partir-de-2027.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-11T19:24:50.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUynVO2qQOC9Cl4vTTUJnzM10_8c%3D%2F2141x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FA%2FW%2FyMjZ9gQA6geZ62blxvzw%2Fcalc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -497,7 +494,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 17,
       "erro": null
     },
     {
@@ -609,7 +606,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 41,
+      "itens": 40,
       "erro": null
     }
   ]
