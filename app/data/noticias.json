@@ -1,32 +1,10 @@
 {
-  "geradoEm": "2026-12-13T18:17:22.173Z",
+  "geradoEm": "2026-12-13T21:17:32.128Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "63d73867f17a",
-          "outrosIds": [
-            "c1f9f36e46d7",
-            "0809c0b7d307"
-          ],
-          "titulo": "PEC do ajuste fiscal cria regras mais rígidas para acesso ao BPC por idosos e pessoas com deficiência",
-          "resumo": "Proposta foi aprovada pela Câmara dos Deputados e será promulgada nesta sexta-feira",
-          "link": "https://www.camara.leg.br/noticias/1328897-pec-do-ajuste-fiscal-cria-regras-mais-rigidas-para-acesso-ao-bpc-por-idosos-e-pessoas-com-deficiencia",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T19:45:00.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211111243642-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "04ea8e864423",
           "outrosIds": [
@@ -50,23 +28,6 @@
           "pontos": 21
         },
         {
-          "id": "e5381647b29c",
-          "outrosIds": [],
-          "titulo": "LDO de 2027 e vetos presidenciais estão na pauta do Congresso na terça",
-          "resumo": "Em sessão conjunta nesta terça-feira (15), às 10h, o Congresso Nacional pode votar o projeto da Lei de Diretrizes Orçamentárias (LDO) do próximo ano. Os senadores e deputados deverão analisar ainda 34 vetos presidenciais, além de projetos de abertura de créditos orçamentários e projetos de resolução. O relatório final…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T19:45:14.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca%2F20260521_00481aa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "3c9372596b44",
           "outrosIds": [],
           "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
@@ -82,23 +43,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261211142134145-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
-        },
-        {
-          "id": "524018f0e2b3",
-          "outrosIds": [],
-          "titulo": "CCT aprova 14 concessões e renovações para emissoras de rádio",
-          "resumo": "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou na quarta-feira (9) 14 projetos de decreto legislativo (PDLs) que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. As matérias seguem para promulgação. Dos 14 projetos, 11 são de rádios comunitárias,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T20:18:43.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fcct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio%2F20261209_01055cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F11%2Fcct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio%2F20261209_01055cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -145,6 +89,27 @@
           "pontos": 26
         },
         {
+          "id": "d46e5d913d38",
+          "outrosIds": [
+            "bd34d50719e9"
+          ],
+          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+          "resumo": "Presidente reafirmou que não haverá diminuição de recursos para programas sociais durante participação de live no YouTube com o deputado federal André Janones",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-12T18:46:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "68e3bab96a2f",
           "outrosIds": [],
           "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
@@ -158,23 +123,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "a127041d7bfe",
-          "outrosIds": [],
-          "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
-          "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
-          "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-11T18:49:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2022%2F12%2Fimg20160630113513983114-768x457.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -305,6 +253,24 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "be460de25e1b",
+          "outrosIds": [
+            "48de6f849e92"
+          ],
+          "titulo": "CEO da Anthropic critica posição de Zuckerberg e Huang sobre riscos da IA",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQei1qT3JGX1Y5ZjgzUVBqSkRranNTajFaQk91TmRnanBrZmFXVXFROExiLTdvZGlpQ0pVM3ItZEY0NmpGV3ZOcUZ1T0hVTUhFVUNjcmZSTHJzaGt6dmlyNF9XWjNzb2NsY2hTaDdpQTRPSENwdFMyZEtrRHNVSHhGNktza1J0RUVvUXRxRmZYZ1hLVlFMaEVlaTNId3c4ZmRUUG52WHNNZUt2dTNZLXN2dGhaZklBWHhQQm5IdmJma1FleEd6WTU5QldFTThFQUo4T0NsLWsxVEVoZw?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-13T18:35:27.000Z",
+          "tambemEm": [
+            "Terra"
+          ],
+          "foto": null,
+          "pontos": 26
+        },
+        {
           "id": "d27874593de5",
           "outrosIds": [
             "b49177c0970e"
@@ -324,39 +290,21 @@
           "pontos": 24
         },
         {
-          "id": "bbc08f2e8eb6",
-          "outrosIds": [
-            "d9ebf6ac6ebc"
-          ],
-          "titulo": "Claude cresce no Brasil: o que a IA da Anthropic faz de diferente",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh5TklQcVRwa0JDcDNMNjUwWUVJWm1faXA4NnUzelhUOVFiNlZOWldjeHBFMl96ejdrVWFjUHVYZ1l5MTQxdWZTdkNSQzByUlIyUXlYQ2JnQTBvUmozTFctNGt0OHVOYlZLX0FxMmxBeEhXakFFam1RV2MzYzQ4NmJjc3hLTlpUYTRRQzJFMHl1Y2FXREIzUTRabjljLWRjV2JHZUJFbXNVcEE?oc=5",
-          "fonte": "Exame",
+          "id": "901c88b63825",
+          "outrosIds": [],
+          "titulo": "Tetris pode dificultar ciberataques feitos com IA",
+          "resumo": "Pesquisadores identificaram uma ferramenta incomum no combate à ameaça crescente de ciberataques impulsionados por inteligência artificial O post Tetris pode dificultar ciberataques feitos com IA apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/tetris-pode-dificultar-ciberataques-feitos-com-ia/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-12T09:07:31.000Z",
-          "tambemEm": [
-            "Valor Econômico"
-          ],
-          "foto": null,
-          "pontos": 22
-        },
-        {
-          "id": "a0beaac744c1",
-          "outrosIds": [],
-          "titulo": "Introducing GPT‑6.3 Astra",
-          "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-11T19:00:00.000Z",
+          "data": "2026-12-13T19:30:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F53ee3208-92f2-4220-bf6a-045fcc4ed950%2F2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 22
         },
         {
           "id": "6e1e4d0f3db1",
@@ -408,30 +356,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -478,23 +426,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 10,
+      "itens": 8,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -598,7 +546,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 31,
       "erro": null
     }
   ]
