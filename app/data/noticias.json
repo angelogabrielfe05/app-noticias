@@ -1,10 +1,61 @@
 {
-  "geradoEm": "2026-12-14T12:17:26.783Z",
+  "geradoEm": "2026-12-14T15:17:23.922Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "46bf1713fda4",
+          "outrosIds": [],
+          "titulo": "Plenário vota na terça sanção a bancos que recusarem contas de políticos",
+          "resumo": "O Plenário do Senado se reúne na terça-feira (15), a partir das 14h, para analisar pauta com 10 itens. Entre eles, estão um projeto que busca impedir a discriminação bancária contra pessoas expostas politicamente e outro que estabelece novas regras para os sistemas responsáveis por pagamentos, transferências de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T14:44:39.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fplenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos%2F20261208_06651jp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fplenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos%2F20261208_06651jp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
+          "id": "d73b1d4f4fe3",
+          "outrosIds": [],
+          "titulo": "Promulgada lei que destina R$ 300 milhões a ações de defesa civil",
+          "resumo": "Foi publicada no Diário Oficial da União desta segunda-feira (14) a lei que abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. O dinheiro será usado para socorro a vítimas de desastres, oferta de abrigo e alimentos. Também é destinado à reconstrução de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T12:51:51.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpromulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil%2Fcalor_mudanca_climatica_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpromulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil%2Fcalor_mudanca_climatica_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "4c6ac49ad2fa",
+          "outrosIds": [],
+          "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
+          "resumo": "O ministro do Supremo Tribunal Federal (STF), Flávio Dino, decidiu antecipar o voto no julgamento das quatro ações diretas de inconstitucionalidade que questionam a regra de transição para a escala de trabalho 5×2. Entre as considerações, o ministro manteve o início do regime de transição para esta quarta-feira (16).…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T13:20:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7vjU6P8E6LidhRaYoq1UFIQhpFQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F15%2F55530389414_9c5deca160_o.jpg%3Fitok%3D3I1GPw8j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7vjU6P8E6LidhRaYoq1UFIQhpFQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F15%2F55530389414_9c5deca160_o.jpg%3Fitok%3D3I1GPw8j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
         {
           "id": "04ea8e864423",
           "outrosIds": [
@@ -26,23 +77,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "c1f9f36e46d7",
-          "outrosIds": [],
-          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "resumo": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de live no youtube com o deputado federal André Janones. “Há algum tempo, o percentual de dinheiro que…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T16:06:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWNohLEeM0J0xTlV0O9diWm-n_cs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548439_7685e3bd6c_o.jpg%3Fitok%3D1c77-sVV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWNohLEeM0J0xTlV0O9diWm-n_cs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548439_7685e3bd6c_o.jpg%3Fitok%3D1c77-sVV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     },
@@ -51,25 +85,57 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "ce5d0cf9e2b5",
-          "outrosIds": [
-            "0bc4f265df4d"
-          ],
-          "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-          "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+          "id": "62f55ca6a640",
+          "outrosIds": [],
+          "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+          "resumo": "A previsão do mercado financeiro para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), referência oficial da inflação no país, passou de 5,18% para 5,2% este ano. A estimativa está no Boletim Focus desta segunda-feira (14), pesquisa divulgada semanalmente pelo Banco Central (BC) com a expectativa de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-12T13:00:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "data": "2026-12-14T15:05:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 29
+        },
+        {
+          "id": "4a67f5e77c00",
+          "outrosIds": [
+            "7830fba5de3e"
+          ],
+          "titulo": "Empresários veem inflação maior em 2026, 2027 e 2028 e pioram previsões para PIB",
+          "resumo": "A projeção foi elevada de 4,5% para 5,0% em 2027 e de 4,0% para 4,5% em 2028 The post Empresários veem inflação maior em 2026, 2027 e 2028 e pioram previsões para PIB appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/empresarios-veem-inflacao-maior-em-2026-2027-e-2028-e-pioram-previsoes-para-pib/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T15:06:51.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2FBanco-Central-do-Brasil.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F04%2FBanco-Central-do-Brasil.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "fec490cfa30e",
+          "outrosIds": [],
+          "titulo": "BTG Pactual vê Selic ‘parada’, inflação alta e baixo crescimento em 2027; onde investir neste cenário?",
+          "resumo": "Banco aponta combinação desconfortável entre desaceleração econômica e piora da inflação e libera relatório gratuito com recomendações de investimentos para 2027; veja como acessar",
+          "link": "https://www.moneytimes.com.br/btg-pactual-ve-selic-parada-inflacao-alta-e-baixo-crescimento-em-2027-onde-investir-neste-cenario-lbrdjm059/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T13:19:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "9aaaeebfbe9f",
@@ -89,53 +155,23 @@
           "pontos": 24
         },
         {
-          "id": "7830fba5de3e",
-          "outrosIds": [],
-          "titulo": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
-          "resumo": "Estimativa para o IPCA de 2027 permanece em 5,32%, enquanto projeções para o PIB de 2027 e 2028 recuam The post Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20% appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T11:34:29.000Z",
-          "tambemEm": [],
+          "id": "d46e5d913d38",
+          "outrosIds": [
+            "bd34d50719e9"
+          ],
+          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+          "resumo": "Presidente reafirmou que não haverá diminuição de recursos para programas sociais durante participação de live no YouTube com o deputado federal André Janones",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-12T18:46:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "79d99e9b91b0",
-          "outrosIds": [],
-          "titulo": "Tempo real: Ibovespa acompanha primeiro Focus após Copom manter Selic a 13,75%",
-          "resumo": "Resumo: O Ibovespa (IBOV) acompanha o primeiro Relatório Focus após a decisão do Comitê de Política Monetária (Copom) manter a Selic em 13,75% ao ano. Cenário fiscal continua no radar. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
-          "link": "https://www.moneytimes.com.br/tempo-real-14-12-26-lils-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "423842e1703e",
-          "outrosIds": [],
-          "titulo": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
-          "resumo": "Economistas projetam alta de até 5,6% para o IPCA no próximo ano, acima do teto da meta, mas apontam que perda de fôlego no consumo e devolução no preço dos alimentos podem conter os reajustes The post Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Finflacao-calculadora-financas.jpg%3Ffit%3D619%252C464%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Finflacao-calculadora-financas.jpg%3Ffit%3D619%252C464%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -145,6 +181,44 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "0448dc5ce0cd",
+          "outrosIds": [
+            "c604d0e20909"
+          ],
+          "titulo": "Fundo imobiliário pode levantar até R$ 850 milhões em nova emissão de cotas; IFIX amplia perdas em dezembro",
+          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) aprovou sua oitava emissão de cotas, com o objetivo de captar até R$ 850 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, serão emitidos, inicialmente, 38,88 milhões de novos papéis, ao preço de R$ 9 cada. A cifra corresponde ao último…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-pode-levantar-ate-r-850-milhoes-em-nova-emissao-de-cotas-ifix-amplia-perdas-em-dezembro-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:05:30.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "ed6f1c18cede",
+          "outrosIds": [],
+          "titulo": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
+          "resumo": "Os índices de Wall Street iniciam o pregão desta segunda-feira (14) em alta, na tentativa de recuperar as perdas da semana anterior. As preocupações com o setor de tecnologia focada em inteligência artificial (IA) e a trajetória dos juros norte-americanos seguem no radar. Por volta de 11h40 (horário de Brasília), Dow…",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-14-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T14:43:42.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2F2026-07-06t134208z-1-lynxmpem650w6-rtroptp-4-usa-stocks-economy-investors-e1784123087988.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2F2026-07-06t134208z-1-lynxmpem650w6-rtroptp-4-usa-stocks-economy-investors-e1784123087988.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "bde9ae4f8e70",
           "outrosIds": [],
@@ -163,42 +237,21 @@
           "pontos": 24
         },
         {
-          "id": "0448dc5ce0cd",
+          "id": "ad155db3eea8",
           "outrosIds": [],
-          "titulo": "Fundo imobiliário pode levantar até R$ 850 milhões em nova emissão de cotas; IFIX amplia perdas em dezembro",
-          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) aprovou sua oitava emissão de cotas, com o objetivo de captar até R$ 850 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, serão emitidos, inicialmente, 38,88 milhões de novos papéis, ao preço de R$ 9 cada. A cifra corresponde ao último…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-pode-levantar-ate-r-850-milhoes-em-nova-emissao-de-cotas-ifix-amplia-perdas-em-dezembro-igdl/",
-          "fonte": "Money Times",
+          "titulo": "LCI e LCA com imposto de 5%: em que prazos elas ainda ganham do CDB",
+          "resumo": "Levantamento com 1.176 ofertas compara letras e CDBs de 6 meses a 3 anos",
+          "link": "https://exame.com/invest/minhas-financas/lci-e-lca-com-imposto-de-5-em-que-prazos-elas-ainda-ganham-do-cdb/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-14T11:05:30.000Z",
+          "data": "2026-12-14T09:59:07.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "11326d93663d",
-          "outrosIds": [
-            "b8ed40c8f73e"
-          ],
-          "titulo": "Quanto o S&P 500 precisa ‘afundar’ para fazer o Fed mudar o rumo da política monetária",
-          "resumo": "O Federal Reserve (FED, o banco central dos Estados Unidos) provavelmente precisaria assistir a uma queda adicional de cerca de 10% do S&P 500 para considerar uma mudança significativa na condução da política monetária, avalia o pesquisador sênior da Brookings Institution e ex-economista-chefe do Instituto de Finanças…",
-          "link": "https://www.moneytimes.com.br/sp-500-teria-de-cair-mais-10-para-fed-considerar-mudanca-de-rumo-diz-pesquisador-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T12:07:00.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         },
         {
           "id": "4fe7c3035e5b",
@@ -216,27 +269,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fgraph-163509_1920.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "f8e34be382df",
-          "outrosIds": [
-            "736f2975d017"
-          ],
-          "titulo": "Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira",
-          "resumo": "Estratégia desenvolvida por empresa especializada possibilita que investidores busquem ‘super dividendos’ em ações que já fazem parte das carteiras dos investidores; confira The post Tem ações da Petrobras (PETR4), Vale (VALE3) ou Itaú (ITUB4)? Veja como ‘turbinar’ os dividendos da sua carteira appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tem-acoes-da-petrobras-petr4-vale-vale3-ou-itau-itub4-veja-como-turbinar-os-dividendos-da-sua-carteira-lbrdbb120/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T13:00:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     },
@@ -244,6 +276,23 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ef963a272a4c",
+          "outrosIds": [],
+          "titulo": "O que muda no GPT-6.3 Astra? Confira novidades",
+          "resumo": "O que muda no GPT-6.3 Astra? Confira novidades A OpenAI lan&ccedil;ou, na &uacute;ltima sexta-feira (11), o GPT-6.3 Astra, seu novo modelo de intelig&ecirc;ncia artificial (IA) voltado &agrave; execu&ccedil;&atilde;o de tarefas complexas. Entre as principais novidades est&atilde;o a capacidade de interpretar…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-muda-no-gpt-63-astra-confira-novidades/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T12:44:18.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "79d22d28a379",
           "outrosIds": [],
@@ -253,7 +302,7 @@
           "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-14T12:11:15.000Z",
+          "data": "2026-12-14T12:11:41.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
@@ -272,23 +321,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "a4e778b3219a",
-          "outrosIds": [],
-          "titulo": "Ações de IA, criptos e outros investimentos exigem cautela em 2027, alerta FGV",
-          "resumo": "O ambiente em 2027 será favorável para os investimentos de renda fixa no Brasil e no exterior, mas difícil para as aplicações de maior risco como um todo. As ações das companhias de inteligência artificial, as favoritas de parte dos profissionais do mercado, demandarão muita seletividade das pessoas físicas, enquanto…",
-          "link": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/14/acoes-de-ia-criptos-e-outros-investimentos-exigem-cautela-em-2027-alerta-fgv.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T09:00:02.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUpoCEGoRzuV9BRQ3rpx2ryZYh5I%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fj%2Fu%2Fm17M0pSNWlU3VXS6ENAQ%2Fgettyimages-950995338.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUpoCEGoRzuV9BRQ3rpx2ryZYh5I%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fj%2Fu%2Fm17M0pSNWlU3VXS6ENAQ%2Fgettyimages-950995338.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -312,21 +344,21 @@
           "pontos": 22
         },
         {
-          "id": "901c88b63825",
+          "id": "a4e778b3219a",
           "outrosIds": [],
-          "titulo": "Tetris pode dificultar ciberataques feitos com IA",
-          "resumo": "Pesquisadores identificaram uma ferramenta incomum no combate à ameaça crescente de ciberataques impulsionados por inteligência artificial O post Tetris pode dificultar ciberataques feitos com IA apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/tetris-pode-dificultar-ciberataques-feitos-com-ia/",
-          "fonte": "Olhar Digital",
+          "titulo": "Ações de IA, criptos e outros investimentos exigem cautela em 2027, alerta FGV",
+          "resumo": "O ambiente em 2027 será favorável para os investimentos de renda fixa no Brasil e no exterior, mas difícil para as aplicações de maior risco como um todo. As ações das companhias de inteligência artificial, as favoritas de parte dos profissionais do mercado, demandarão muita seletividade das pessoas físicas, enquanto…",
+          "link": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/14/acoes-de-ia-criptos-e-outros-investimentos-exigem-cautela-em-2027-alerta-fgv.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-13T19:30:00.000Z",
+          "data": "2026-12-14T09:00:02.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUpoCEGoRzuV9BRQ3rpx2ryZYh5I%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fj%2Fu%2Fm17M0pSNWlU3VXS6ENAQ%2Fgettyimages-950995338.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FUpoCEGoRzuV9BRQ3rpx2ryZYh5I%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fj%2Fu%2Fm17M0pSNWlU3VXS6ENAQ%2Fgettyimages-950995338.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 21
         }
       ]
     }
@@ -420,7 +452,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 3,
+      "itens": 5,
       "erro": null
     },
     {
@@ -532,7 +564,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 39,
       "erro": null
     }
   ]

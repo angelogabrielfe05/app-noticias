@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T12:17:26.783Z",
+  "geradoEm": "2026-12-14T15:17:23.922Z",
   "paineis": {
     "economia": [
       {
@@ -67,7 +67,7 @@
           "referencia": "2º tri 2026"
         },
         "fonte": "IBGE",
-        "atualizadoEm": "2026-12-14T12:17:26.783Z",
+        "atualizadoEm": "2026-12-14T15:17:23.922Z",
         "desatualizado": false
       }
     ],
@@ -86,7 +86,7 @@
           "valor": 165566.43
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-14T12:17:26.783Z",
+        "atualizadoEm": "2026-12-14T15:17:23.922Z",
         "desatualizado": false
       },
       {
@@ -120,7 +120,7 @@
           "valor": 3514.7
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-14T12:17:26.783Z",
+        "atualizadoEm": "2026-12-14T15:17:23.922Z",
         "desatualizado": false
       },
       {
@@ -129,15 +129,15 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 7066.17,
-        "data": "2026-12-11",
-        "referencia": "11/12/2026",
+        "valor": 7112.7,
+        "data": "2026-12-14",
+        "referencia": "14/12/2026",
         "anterior": {
-          "data": "2026-12-10",
-          "valor": 7046.57
+          "data": "2026-12-11",
+          "valor": 7066.17
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-14T12:17:26.783Z",
+        "atualizadoEm": "2026-12-14T15:17:23.922Z",
         "desatualizado": false
       }
     ]
