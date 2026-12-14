@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T15:17:23.922Z",
+  "geradoEm": "2026-12-14T18:17:26.559Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -41,7 +41,9 @@
         },
         {
           "id": "4c6ac49ad2fa",
-          "outrosIds": [],
+          "outrosIds": [
+            "89b3118cf36c"
+          ],
           "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
           "resumo": "O ministro do Supremo Tribunal Federal (STF), Flávio Dino, decidiu antecipar o voto no julgamento das quatro ações diretas de inconstitucionalidade que questionam a regra de transição para a escala de trabalho 5×2. Entre as considerações, o ministro manteve o início do regime de transição para esta quarta-feira (16).…",
           "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta",
@@ -53,28 +55,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7vjU6P8E6LidhRaYoq1UFIQhpFQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F15%2F55530389414_9c5deca160_o.jpg%3Fitok%3D3I1GPw8j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7vjU6P8E6LidhRaYoq1UFIQhpFQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F15%2F55530389414_9c5deca160_o.jpg%3Fitok%3D3I1GPw8j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "04ea8e864423",
-          "outrosIds": [
-            "ed12bb04b70f",
-            "7239432a6110"
-          ],
-          "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-          "resumo": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela Confederação Nacional da Indústria (CNI) contra as regras da nova jornada de trabalho 5x2. Segundo a AGU, o…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T16:46:00.000Z",
-          "tambemEm": [
-            "Agência Gov"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         }
@@ -152,28 +132,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "d46e5d913d38",
-          "outrosIds": [
-            "bd34d50719e9"
-          ],
-          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "resumo": "Presidente reafirmou que não haverá diminuição de recursos para programas sociais durante participação de live no YouTube com o deputado federal André Janones",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T18:46:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "id": "423842e1703e",
+          "outrosIds": [],
+          "titulo": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
+          "resumo": "Economistas projetam alta de até 5,6% para o IPCA no próximo ano, acima do teto da meta, mas apontam que perda de fôlego no consumo e devolução no preço dos alimentos podem conter os reajustes The post Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T08:00:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Finflacao-calculadora-financas.jpg%3Ffit%3D619%252C464%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Finflacao-calculadora-financas.jpg%3Ffit%3D619%252C464%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -200,7 +176,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "ed6f1c18cede",
@@ -234,7 +210,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "ad155db3eea8",
@@ -251,7 +227,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "4fe7c3035e5b",
@@ -268,7 +244,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fgraph-163509_1920.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fgraph-163509_1920.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -276,6 +252,26 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "50fe87434ff3",
+          "outrosIds": [
+            "e7ee05835c66",
+            "d27874593de5",
+            "b49177c0970e"
+          ],
+          "titulo": "‘Complexa e imprevisível’: CEO da Anthropic reforça alertas sobre riscos da IA",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdDT2F3cDJJaWxXX0VrNmlCR0ZCd042dkZ2Ri12ZHpJdGhrcExzWXh4dk4zenE1d3FkTHp3VUR3YnM0UXZYa3NjQ08xRGZyYmw3X0VRTy1iYTZUdGtUa3VtalhHM1V0WWxwMVQ3azJVMC01cVZnWm5lenJ3Q0lqT2ktOGxkNzlheENFa3k2YmV6cFFWMG5yeEdlUkFnSGRzVi1tQ3pWV3NmemNKNUcwUkR0TjJpWnItaDBwaFFvX0FfQkVkZENRYV9TYnJodDgtS1RkYW5ucEZHYXdx?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T16:06:31.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": null,
+          "pontos": 26
+        },
         {
           "id": "ef963a272a4c",
           "outrosIds": [],
@@ -294,18 +290,21 @@
           "pontos": 24
         },
         {
-          "id": "79d22d28a379",
+          "id": "4789d533c4f0",
           "outrosIds": [],
-          "titulo": "Por que a dona do Claude quer esperar antes de usar sua melhor IA para criar a próxima",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEpsb2xwb2E1eUdDOWFsdTBfU3RjSTlDNXNubTc1ZG40WFRlenhZS2YxSUxteHVRX3Jzd1dMbjh1MzI1clZkdDhYOVNadndXWnZiUDNRb2FaZGJPYU9JLXZoLWNYdnBjT0pQaXduZ2x5ajdjYTBSTXAxVGRkeS1UcmVhMEt3dkpwc1VhNg?oc=5",
-          "fonte": "Exame",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T12:11:41.000Z",
+          "titulo": "Comissão aprova projeto que proíbe substituir professores por inteligência artificial",
+          "resumo": "A proposta segue em análise na Câmara dos Deputados",
+          "link": "https://www.camara.leg.br/noticias/1329038-comissao-aprova-projeto-que-proibe-substituir-professores-por-inteligencia-artificial",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T18:02:00.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 24
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Ftema%2Fassets%2Fimages%2Fimagens-compartilhamento%2Fimagem-padrao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "a9a02a9a3d9e",
@@ -322,26 +321,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "d27874593de5",
-          "outrosIds": [
-            "b49177c0970e"
-          ],
-          "titulo": "CEO da Anthropic diz que IA é “imprevisível” e cobra líderes do setor",
-          "resumo": "Dario Amodei afirmou que executivos das indústrias de chips e software subestimam o grau de imprevisibilidade dos sistemas de IA O post CEO da Anthropic diz que IA é “imprevisível” e cobra líderes do setor apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/ceo-da-anthropic-diz-que-ia-e-imprevisivel-e-cobra-lideres-do-setor/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T17:26:08.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "a4e778b3219a",
@@ -536,7 +516,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1459,
+      "itens": 1460,
       "erro": null
     },
     {
@@ -564,7 +544,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 40,
       "erro": null
     }
   ]
