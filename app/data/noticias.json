@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T00:17:22.882Z",
+  "geradoEm": "2026-12-14T03:17:22.261Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -90,7 +90,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "94b23fc88384",
@@ -251,7 +251,7 @@
             "Terra"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "d27874593de5",
@@ -287,7 +287,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "db618f5211c1",
@@ -529,7 +529,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 30,
+      "itens": 32,
       "erro": null
     }
   ]
