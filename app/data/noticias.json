@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T03:17:22.261Z",
+  "geradoEm": "2026-12-14T06:17:23.348Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -270,7 +270,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDestaque-Dario-Amodei-Anthropic-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "901c88b63825",
@@ -323,7 +323,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         }
       ]
     }
@@ -529,7 +529,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 35,
       "erro": null
     }
   ]
