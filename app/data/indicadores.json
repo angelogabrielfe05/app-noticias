@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T18:17:26.559Z",
+  "geradoEm": "2026-12-14T21:17:31.986Z",
   "paineis": {
     "economia": [
       {
@@ -16,7 +16,7 @@
           "data": "2026-09-16"
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -33,7 +33,7 @@
           "valor": 4.63
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -50,7 +50,7 @@
           "valor": 5.7407
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -67,7 +67,7 @@
           "referencia": "2º tri 2026"
         },
         "fonte": "IBGE",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       }
     ],
@@ -78,15 +78,15 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 165174.38,
-        "data": "2026-12-11",
-        "referencia": "11/12/2026",
+        "valor": 161125.37,
+        "data": "2025-12-30",
+        "referencia": "30/12/2025",
         "anterior": {
-          "data": "2026-12-10",
-          "valor": 165566.43
+          "data": "2025-12-29",
+          "valor": 160490.3
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -103,7 +103,7 @@
           "valor": 13.65
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -120,7 +120,7 @@
           "valor": 3514.7
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       },
       {
@@ -129,7 +129,7 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 7021.39,
+        "valor": 6984.58,
         "data": "2026-12-14",
         "referencia": "14/12/2026",
         "anterior": {
@@ -137,7 +137,7 @@
           "valor": 7066.17
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-14T18:17:26.559Z",
+        "atualizadoEm": "2026-12-14T21:17:31.986Z",
         "desatualizado": false
       }
     ]
