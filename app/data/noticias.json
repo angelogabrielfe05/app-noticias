@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T09:17:36.243Z",
+  "geradoEm": "2026-12-14T12:17:26.783Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -26,6 +26,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmB4yPUbAMh1jQ4F-N97yMBbKF8c%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548554_66f40f0d9b_o.jpg%3Fitok%3DrS7bLv45&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
+        },
+        {
+          "id": "c1f9f36e46d7",
+          "outrosIds": [],
+          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+          "resumo": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de live no youtube com o deputado federal André Janones. “Há algum tempo, o percentual de dinheiro que…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-12T16:06:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWNohLEeM0J0xTlV0O9diWm-n_cs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548439_7685e3bd6c_o.jpg%3Fitok%3D1c77-sVV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWNohLEeM0J0xTlV0O9diWm-n_cs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F12%2F55704548439_7685e3bd6c_o.jpg%3Fitok%3D1c77-sVV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         }
       ]
     },
@@ -36,7 +53,7 @@
         {
           "id": "ce5d0cf9e2b5",
           "outrosIds": [
-            "149ea89e0843"
+            "0bc4f265df4d"
           ],
           "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
           "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote de ajuste fiscal do governo federal. O texto prevê limites…",
@@ -46,13 +63,47 @@
           "categoria": "oficial",
           "data": "2026-12-12T13:00:00.000Z",
           "tambemEm": [
-            "Money Times"
+            "Agência Senado"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FkxSjxUyU-01X_1jVsu-y6ME5JTI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf0993_1.jpg%3Fitok%3DgmgF85eh&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
+        },
+        {
+          "id": "9aaaeebfbe9f",
+          "outrosIds": [],
+          "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
+          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 2026, subiu, de 5,18% para 5,20%,…",
+          "link": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:39:37.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "7830fba5de3e",
+          "outrosIds": [],
+          "titulo": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
+          "resumo": "Estimativa para o IPCA de 2027 permanece em 5,32%, enquanto projeções para o PIB de 2027 e 2028 recuam The post Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20% appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:34:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "79d99e9b91b0",
@@ -87,44 +138,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Finflacao-calculadora-financas.jpg%3Ffit%3D619%252C464%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "d46e5d913d38",
-          "outrosIds": [
-            "bd34d50719e9"
-          ],
-          "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-          "resumo": "Presidente reafirmou que não haverá diminuição de recursos para programas sociais durante participação de live no YouTube com o deputado federal André Janones",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-12T18:46:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios%2F%40%40download%2Fimage%2F55704548439_7685e3bd6c_o.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "68e3bab96a2f",
-          "outrosIds": [],
-          "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
-          "resumo": "Após a última Super Quarta do ano, a agenda econômica da semana de 14 a 18 de dezembro segue concentrada na política monetária. No Brasil, o destaque é a divulgação da ata do Comitê de Política Monetária (Copom), na terça-feira (15), que detalhará a decisão de manter a Selic em 13,75% ao ano. Na quinta-feira […]",
-          "link": "https://www.moneytimes.com.br/ata-do-copom-e-nova-rodada-de-decisoes-de-juros-pelo-mundo-movimentam-a-semana-confira-a-agenda-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T14:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fselic-juros-ata-do-copom-banco-central-bc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -132,6 +145,40 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "bde9ae4f8e70",
+          "outrosIds": [],
+          "titulo": "Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA",
+          "resumo": "Levantamento com 119 investidores aponta Ibovespa aos 181 mil pontos, caixa recorde nos fundos e menor disposição para comprar ações; Sabesp, Equatorial e Axia lideram preferências The post Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/investidores-reduzem-otimismo-com-bolsa-para-2027-veja-acoes-favoritas-segundo-bba/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:24:22.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "0448dc5ce0cd",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário pode levantar até R$ 850 milhões em nova emissão de cotas; IFIX amplia perdas em dezembro",
+          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) aprovou sua oitava emissão de cotas, com o objetivo de captar até R$ 850 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, serão emitidos, inicialmente, 38,88 milhões de novos papéis, ao preço de R$ 9 cada. A cifra corresponde ao último…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-pode-levantar-ate-r-850-milhoes-em-nova-emissao-de-cotas-ifix-amplia-perdas-em-dezembro-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:05:30.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "11326d93663d",
           "outrosIds": [
@@ -151,7 +198,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fwall-street-sp-500-bolsas-americanas.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
+        },
+        {
+          "id": "4fe7c3035e5b",
+          "outrosIds": [],
+          "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito",
+          "resumo": "A Vulcabras aprovou o pagamento de R$ 31,4 milhões em JCP, equivalente a R$ 0,10 bruto e R$ 0,0825 líquido por ação ordinária The post Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:18:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fgraph-163509_1920.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fgraph-163509_1920.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         },
         {
           "id": "f8e34be382df",
@@ -173,61 +237,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F07%2Fdividendos-em-julho-provento-dinheiro-alta-investimento-mercado-dolar.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "946c83660c2f",
-          "outrosIds": [],
-          "titulo": "Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa?",
-          "resumo": "Ibovespa, principal índice de ações da bolsa brasileira, registrou queda de 3% nesta semana. Quatro papéis recuaram acima de 10% The post Só Natura (NATU3) e mais 6 ações escaparam das quedas nesta semana. O que derrubou o Ibovespa? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/so-natura-natu3-e-mais-6-acoes-escaparam-das-quedas-nesta-semana-o-que-derrubou-o-ibovespa-giov/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T15:09:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F08%2Fcarolina-gama-esse-69.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "30747436506d",
-          "outrosIds": [
-            "2a9c5d7c03d3"
-          ],
-          "titulo": "Dividendos ‘turbinados’? A partir de segunda-feira (14), saiba como buscar uma renda extra até 4x maior com as ações que você já tem",
-          "resumo": "Saiba como acessar a Fábrica de Dividendos, novo projeto que busca potencializar os retornos de carteiras de ações já existentes – sem que o investidor precise alterá-las ou vender papéis",
-          "link": "https://www.moneytimes.com.br/dividendos-turbinados-a-partir-de-segunda-feira-14-saiba-como-buscar-uma-renda-extra-ate-4x-maior-com-as-acoes-que-voce-ja-tem-lbrdaz292/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-12T13:00:00.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdividendos-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "974d91b7aa0d",
-          "outrosIds": [],
-          "titulo": "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
-          "resumo": "Economistas, gestores e advogados que passaram pelo evento esperam um ano de atividade fraca e juros altos e recomendam renda fixa, seletividade na Bolsa, diversificação internacional e revisão do planejamento tributário The post Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney…",
-          "link": "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T11:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fiab-promo-1200x675-soimagem-oi27-1.webp%3Ffit%3D1200%252C675%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fiab-promo-1200x675-soimagem-oi27-1.webp%3Ffit%3D1200%252C675%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
         }
       ]
     },
@@ -236,18 +245,35 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "aeef1e7bc481",
+          "id": "79d22d28a379",
           "outrosIds": [],
-          "titulo": "Albanese cobra de Anthropic, OpenAI e Google ação contra ciberataques com IA",
+          "titulo": "Por que a dona do Claude quer esperar antes de usar sua melhor IA para criar a próxima",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQm1ISGU5ZnhHVTVwN1lVUDZtNWRDLWozZ203T1B4eTRyMC1QcnkxSHZlM2pkVWhySzBXb2EtdjU0aVB1YlZudWRKVGtzTE9ZTlBVcVJrQW5jbmtEdXVHRFQ3eGxjalk2VHVvcks4bUg4U1pxcmU4MHd5RkJ3cmpEdWZzM3FpM2Z6d1BDM0ozUThBV1FBVGNsTW85Ulp1dWxCdmEzb2tIXy10YnNrSE1NODJyb28xbWgt?oc=5",
-          "fonte": "Gazeta do Povo",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEpsb2xwb2E1eUdDOWFsdTBfU3RjSTlDNXNubTc1ZG40WFRlenhZS2YxSUxteHVRX3Jzd1dMbjh1MzI1clZkdDhYOVNadndXWnZiUDNRb2FaZGJPYU9JLXZoLWNYdnBjT0pQaXduZ2x5ajdjYTBSTXAxVGRkeS1UcmVhMEt3dkpwc1VhNg?oc=5",
+          "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-14T05:01:00.000Z",
+          "data": "2026-12-14T12:11:15.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
+        },
+        {
+          "id": "a9a02a9a3d9e",
+          "outrosIds": [],
+          "titulo": "IA na recomendação de investimentos: da programação à governança",
+          "resumo": "Com a inteligência artificial avançando mais rápido que as regras, o mercado financeiro busca caminhos para garantir inovação com responsabilidade The post IA na recomendação de investimentos: da programação à governança appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/colunistas/tatiana-itikawa/ia-na-recomendacao-de-investimentos-da-programacao-a-governanca/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Finteligencia-artificial-demissao-trabalho-01.jpg%3Ffit%3D1100%252C700%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "a4e778b3219a",
@@ -301,23 +327,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2023%2F02%2Fshutterstock_1797933301.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "6e1e4d0f3db1",
-          "outrosIds": [],
-          "titulo": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
-          "resumo": "7 dicas que transformam o ChatGPT em um assistente completo no Android O ChatGPT possui uma s&eacute;rie de funcionalidades que permitem transformar a intelig&ecirc;ncia artificial (IA) em um assistente pessoal no Android. Al&eacute;m de responder perguntas, a ferramenta da OpenAI pode monitorar…",
-          "link": "https://canaltech.com.br/software/dicas-transformar-chatgpt-em-assistente-completo-android/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-13T18:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F6mcxw-ipk2wcTxvCISVg9012lHY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F97152151-5f4c-428c-8a36-8807f9ba7465.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
         }
       ]
     }
@@ -411,7 +420,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 7,
+      "itens": 3,
       "erro": null
     },
     {
@@ -523,7 +532,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 38,
       "erro": null
     }
   ]
