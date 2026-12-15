@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T09:17:23.423Z",
+  "geradoEm": "2026-12-15T11:59:45.150Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -144,26 +144,6 @@
           "pontos": 27
         },
         {
-          "id": "7ae983813a7c",
-          "outrosIds": [
-            "79d99e9b91b0",
-            "68e3bab96a2f"
-          ],
-          "titulo": "Tempo real: Ibovespa reage à ata do Copom",
-          "resumo": "Resumo: O Ibovespa (IBOV) reage à ata da última decisão do Comitê de Política Monetária (Copom), com investidores em busca de novas pistas sobre a trajetória dos juros em 2027. Na semana passada, o colegiado manteve a Selic em 13,75% ao ano. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo…",
-          "link": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "4a67f5e77c00",
           "outrosIds": [
             "7830fba5de3e"
@@ -198,6 +178,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "9aaaeebfbe9f",
+          "outrosIds": [],
+          "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
+          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 2026, subiu, de 5,18% para 5,20%,…",
+          "link": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:39:37.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -224,7 +221,29 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
+        },
+        {
+          "id": "fcc87fca6580",
+          "outrosIds": [
+            "4fa23aa4d486",
+            "76de0921b6f3"
+          ],
+          "titulo": "Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)",
+          "resumo": "A taxa de juros no Brasil vai continuar em 13,75% ao ano por algum tempo. Mas quanto tempo? É a sinalização de uma resposta a essa pergunta que os investidores procuram hoje (15) na ata da última reunião do Comitê de Política Monetária (Copom) do Banco Central (BC). A expectativa é de que o documento […]",
+          "link": "https://www.moneytimes.com.br/bolsa-busca-recuperacao-com-investidores-de-olho-na-ata-do-copom-ibovespa-em-dolar-sobe-nesta-terca-feira-15-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T10:43:06.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fday-trade-4-1-1-2-1-1-2-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
         },
         {
           "id": "ea8bedf82256",
@@ -241,7 +260,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "5ef60a050ec7",
@@ -264,47 +283,22 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
-          "id": "6c3de0dcc4a4",
-          "outrosIds": [
-            "4fe7c3035e5b"
-          ],
-          "titulo": "Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes",
-          "resumo": "Confira os valores por ação e quem tem direito aos pagamentos The post Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T23:14:23.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "0448dc5ce0cd",
-          "outrosIds": [
-            "c604d0e20909"
-          ],
-          "titulo": "Fundo imobiliário pode levantar até R$ 850 milhões em nova emissão de cotas; IFIX amplia perdas em dezembro",
-          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) aprovou sua oitava emissão de cotas, com o objetivo de captar até R$ 850 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, serão emitidos, inicialmente, 38,88 milhões de novos papéis, ao preço de R$ 9 cada. A cifra corresponde ao último…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-pode-levantar-ate-r-850-milhoes-em-nova-emissao-de-cotas-ifix-amplia-perdas-em-dezembro-igdl/",
+          "id": "556ee75ca1d4",
+          "outrosIds": [],
+          "titulo": "Kinea e Brookfield colocam fundo imobiliário de R$ 1,64 bilhão em operação; IFIX sobe",
+          "resumo": "As gestoras de investimentos Kinea e Brookfield iniciaram, em conjunto, a operação do Kinea Plataforma Residencial (KNPL11), um fundo imobiliário que reúne 13 edifícios residenciais avaliados em R$ 1,64 bilhão e destinados à locação. Em comunicado divulgado à imprensa, as casas afirmaram que os empreendimentos somam…",
+          "link": "https://www.moneytimes.com.br/kinea-e-brookfield-colocam-fundo-imobiliario-de-r-164-bilhao-em-operacao-ifix-sobe-igdl/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-14T11:05:30.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "data": "2026-12-15T10:38:51.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -333,19 +327,25 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
-          "id": "f172e6706062",
-          "outrosIds": [],
-          "titulo": "Anthropic recusa entregar relatório de segurança de IA ao parlamento britânico",
+          "id": "50fe87434ff3",
+          "outrosIds": [
+            "e7ee05835c66",
+            "d27874593de5",
+            "b49177c0970e"
+          ],
+          "titulo": "‘Complexa e imprevisível’: CEO da Anthropic reforça alertas sobre riscos da IA",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHc4eW5GcEp1RW82NURfa0pFN2xFNURsNGE4LTBFZWVqSkoxbGx2MXNOS0JOeVFtcllnWnZLZ0dFOWVNeEpHSDM0OUlMUl92LVNla01scHFheERFTkV0ZHlWT2NJVktmTkowaGNPV213dS1Fd2NRam9JUUtmSW5oekpONFRLckZCVndJM2NhNUlCeml0ZjZSdmtQRnJRMFFoclNkTG1HcG1uVU1XdUVlSlU5X3JCaDl2Ylhkd2c1ZktreXNjVnlGODZIcTZYWkU?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdDT2F3cDJJaWxXX0VrNmlCR0ZCd042dkZ2Ri12ZHpJdGhrcExzWXh4dk4zenE1d3FkTHp3VUR3YnM0UXZYa3NjQ08xRGZyYmw3X0VRTy1iYTZUdGtUa3VtalhHM1V0WWxwMVQ3azJVMC01cVZnWm5lenJ3Q0lqT2ktOGxkNzlheENFa3k2YmV6cFFWMG5yeEdlUkFnSGRzVi1tQ3pWV3NmemNKNUcwUkR0TjJpWnItaDBwaFFvX0FfQkVkZENRYV9TYnJodDgtS1RkYW5ucEZHYXdx?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T04:57:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-14T16:06:31.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
           "foto": null,
           "pontos": 24
         },
@@ -436,7 +436,7 @@
       "id": "senado",
       "nome": "Agência Senado",
       "ok": true,
-      "itens": 11,
+      "itens": 14,
       "erro": null
     },
     {
@@ -604,7 +604,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 35,
       "erro": null
     }
   ]
