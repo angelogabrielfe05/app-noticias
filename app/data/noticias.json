@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T06:17:22.500Z",
+  "geradoEm": "2026-12-15T09:17:23.423Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "46bf1713fda4",
@@ -54,7 +54,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "b7730e597a42",
@@ -124,7 +124,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "62f55ca6a640",
@@ -142,6 +142,26 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 27
+        },
+        {
+          "id": "7ae983813a7c",
+          "outrosIds": [
+            "79d99e9b91b0",
+            "68e3bab96a2f"
+          ],
+          "titulo": "Tempo real: Ibovespa reage à ata do Copom",
+          "resumo": "Resumo: O Ibovespa (IBOV) reage à ata da última decisão do Comitê de Política Monetária (Copom), com investidores em busca de novas pistas sobre a trajetória dos juros em 2027. Na semana passada, o colegiado manteve a Selic em 13,75% ao ano. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo…",
+          "link": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "4a67f5e77c00",
@@ -176,23 +196,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "9aaaeebfbe9f",
-          "outrosIds": [],
-          "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
-          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 2026, subiu, de 5,18% para 5,20%,…",
-          "link": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T11:39:37.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -347,6 +350,23 @@
           "pontos": 24
         },
         {
+          "id": "38ed1b5675f0",
+          "outrosIds": [],
+          "titulo": "Dow Jones futuro sobe após balanço da Oracle aliviar temores com IA; Bitcoin cai 5%",
+          "resumo": "Resultados da Oracle trouxeram algum alívio aos investidores abalados por dúvidas sobre a sustentabilidade do boom da inteligência artificial (IA) The post Dow Jones futuro sobe após balanço da Oracle aliviar temores com IA; Bitcoin cai 5% appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T08:46:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-08-01T084507Z_1985370783_RC27YFAI0042_RTRMADP_3_INDIA-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "167416d50bd6",
           "outrosIds": [],
           "titulo": "Coreia do Sul lança IA gratuita para competir com rivais estrangeiros",
@@ -361,7 +381,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcoreia_do_sul_ia.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcoreia_do_sul_ia.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "23237ff1523a",
@@ -377,23 +397,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7hsADN3QG0FIBwnr3-J9B_yMLUw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c03a197-4217-4ac2-aba7-761c16cb8d12.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7hsADN3QG0FIBwnr3-J9B_yMLUw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c03a197-4217-4ac2-aba7-761c16cb8d12.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "db406f38c242",
-          "outrosIds": [],
-          "titulo": "OpenAI lança Skydive, ferramenta que controla o computador por comandos de voz e texto",
-          "resumo": "Integrada ao aplicativo de desktop do ChatGPT, a ferramenta consegue interagir com programas, clicar em elementos da tela, digitar e navegar entre aplicativos em tempo real O post OpenAI lança Skydive, ferramenta que controla o computador por comandos de voz e texto apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/openai-lanca-skydive-ferramenta-que-controla-o-computador-por-comandos-de-voz-e-texto/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T19:18:21.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fskydive-macos-dock-hover.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fskydive-macos-dock-hover.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -489,7 +492,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 6,
+      "itens": 7,
       "erro": null
     },
     {
@@ -601,7 +604,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 41,
+      "itens": 38,
       "erro": null
     }
   ]
