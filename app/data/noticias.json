@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T15:17:25.416Z",
+  "geradoEm": "2026-12-15T18:17:24.346Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -145,7 +145,7 @@
           "id": "fe80e8818d58",
           "outrosIds": [],
           "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-          "resumo": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer apenas 0,5% em 2027, segundo uma projeção feita pela Confederação Nacional da Indústria (CNI) e divulgada nesta terça-feira (15). A estimativa aponta desaceleração em todos os setores, com estagnação da…",
+          "resumo": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer 0,5% em 2027, segundo uma projeção feita pela Confederação Nacional da Indústria (CNI) e divulgada nesta terça-feira (15). A estimativa aponta desaceleração em todos os setores, com estagnação da…",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
           "fonte": "Agência Brasil",
           "oficial": true,
@@ -226,6 +226,30 @@
           "pontos": 30
         },
         {
+          "id": "4c11b608bc98",
+          "outrosIds": [
+            "5ef60a050ec7",
+            "9186da5c8d8c",
+            "470cad477fc1"
+          ],
+          "titulo": "Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?",
+          "resumo": "Banco vê menos espaço para valorização depois do rali e lucro em ritmo mais lento The post Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/fleury-flry3-perde-recomendacao-de-compra-do-itau-bba-mas-ainda-promete-bons-dividendos-vale-a-pena-ficar-com-a-acao-mazv/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T15:45:00.000Z",
+          "tambemEm": [
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "7b2ce4105eb2",
           "outrosIds": [
             "489040d59949"
@@ -264,42 +288,19 @@
           "pontos": 26
         },
         {
-          "id": "5ef60a050ec7",
-          "outrosIds": [
-            "9186da5c8d8c",
-            "470cad477fc1"
-          ],
-          "titulo": "Rali à vista, mas sem euforia: Santander projeta Ibovespa a 190 mil pontos e revela onde colocar o dinheiro em 2027",
-          "resumo": "Banco corta preço-alvo do Ibovespa, mas ainda vê espaço para um rali de curto prazo; renda fixa e empresas boas pagadoras de dividendos lideram as apostas para o ano que vem The post Rali à vista, mas sem euforia: Santander projeta Ibovespa a 190 mil pontos e revela onde colocar o dinheiro em 2027 appeared first on…",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/rali-a-vista-na-bolsa-mas-sem-euforia-santander-projeta-ibovespa-a-190-mil-pontos-e-revela-onde-colocar-o-dinheiro-em-2027-miql/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T22:01:00.000Z",
-          "tambemEm": [
-            "Valor Investe",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "556ee75ca1d4",
+          "id": "8c88cb3c0d33",
           "outrosIds": [],
-          "titulo": "Kinea e Brookfield colocam fundo imobiliário de R$ 1,64 bilhão em operação; IFIX sobe",
-          "resumo": "As gestoras de investimentos Kinea e Brookfield iniciaram, em conjunto, a operação do Kinea Plataforma Residencial (KNPL11), um fundo imobiliário que reúne 13 edifícios residenciais avaliados em R$ 1,64 bilhão e destinados à locação. Em comunicado divulgado à imprensa, as casas afirmaram que os empreendimentos somam…",
-          "link": "https://www.moneytimes.com.br/kinea-e-brookfield-colocam-fundo-imobiliario-de-r-164-bilhao-em-operacao-ifix-sobe-igdl/",
-          "fonte": "Money Times",
+          "titulo": "Melhores ações para dividendos: o que analisar antes de investir em 2027?",
+          "resumo": "Ranking gratuito reúne empresas que se destacaram na distribuição de proventos e ajuda investidores a identificar oportunidades além do dividend yield The post Melhores ações para dividendos: o que analisar antes de investir em 2027? appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/melhores-acoes-para-dividendos-o-que-analisar-antes-de-investir-em-2027/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T10:38:51.000Z",
+          "data": "2026-12-15T18:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffundos-imobiliarios-fiis-imagem-cherdchai-chawienghong-istockphoto-id-da-foto2193626844.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -332,6 +333,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
+        },
+        {
+          "id": "739c6c198582",
+          "outrosIds": [],
+          "titulo": "Veja como conectar sua conta do Nubank ao ChatGPT e ao Claude",
+          "resumo": "Com o Nubank para IAs, ChatGPT e Claude podem consultar saldo, faturas e movimentações, além de ajudar a preparar pagamentos via Pix O post Veja como conectar sua conta do Nubank ao ChatGPT e ao Claude apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/veja-como-conectar-sua-conta-do-nubank-ao-chatgpt-e-ao-claude/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T17:45:38.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnubank.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnubank.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "14feb8ae2572",
@@ -379,27 +397,6 @@
           "data": "2026-12-15T14:00:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
-        },
-        {
-          "id": "f6eae1772e7b",
-          "outrosIds": [
-            "32b71cb86644"
-          ],
-          "titulo": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
-          "resumo": "Novo recurso do Gemini pode executar tarefas em segundo plano, comparar preços e acompanhar ofertas, mas exige aprovação do usuário para enviar mensagens e realizar pagamentos The post Google lança agente de IA que responde e-mails, organiza agenda e faz compras appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T21:21:15.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 24
         }
       ]
@@ -494,7 +491,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 13,
+      "itens": 10,
       "erro": null
     },
     {
@@ -578,7 +575,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1467,
+      "itens": 1468,
       "erro": null
     },
     {
@@ -606,7 +603,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 41,
+      "itens": 43,
       "erro": null
     }
   ]
