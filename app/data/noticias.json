@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T21:17:31.986Z",
+  "geradoEm": "2026-12-15T00:17:30.898Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -57,6 +57,26 @@
           "pontos": 23
         },
         {
+          "id": "b7730e597a42",
+          "outrosIds": [
+            "db581d5319b4",
+            "4616a85f7159"
+          ],
+          "titulo": "Câmara aprova acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações",
+          "resumo": "Texto será encaminhado para votação no Senado",
+          "link": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T00:09:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261214195930368-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261214195930368-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
           "id": "4c6ac49ad2fa",
           "outrosIds": [
             "89b3118cf36c"
@@ -82,6 +102,31 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "6c4e275e77b0",
+          "outrosIds": [
+            "7645c1242146",
+            "55ca4eed2365",
+            "e0de0e129ce1"
+          ],
+          "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
+          "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera os efeitos das mudanças tributárias incluídas no pacote de ajuste fiscal aprovado pelo Congresso Nacional na semana…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T20:18:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Câmara",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 33
+        },
+        {
           "id": "62f55ca6a640",
           "outrosIds": [],
           "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
@@ -97,42 +142,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
-        },
-        {
-          "id": "6c4e275e77b0",
-          "outrosIds": [],
-          "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
-          "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera os efeitos das mudanças tributárias incluídas no pacote de ajuste fiscal aprovado pelo Congresso Nacional na semana…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T20:18:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
-          "id": "57f10b49a0fc",
-          "outrosIds": [
-            "88098a08338a"
-          ],
-          "titulo": "Dólar fecha em alta de 0,41% com pressão fiscal no Brasil e expectativa de aperto monetário nos EUA",
-          "resumo": "O dólar à vista encerrou a sessão desta segunda-feira (14) em alta de 0,41%, cotado a R$ 5,7739. O avanço da moeda norte-americana frente ao real foi impulsionado pelas perspectivas de novas altas de juros nos EUA e as dúvidas sobre a trajetória da dívida pública local. A alta da divisa também acompanhou a valorização…",
-          "link": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-041-com-pressao-fiscal-no-brasil-e-expectativa-de-aperto-monetario-nos-eua-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T20:26:23.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         },
         {
           "id": "4a67f5e77c00",
@@ -169,6 +178,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fgettyimages-1486727512-red.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "9aaaeebfbe9f",
+          "outrosIds": [],
+          "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
+          "resumo": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 2026, subiu, de 5,18% para 5,20%,…",
+          "link": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T11:39:37.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -176,6 +202,88 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "7b2ce4105eb2",
+          "outrosIds": [
+            "489040d59949"
+          ],
+          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+          "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T22:44:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "ea8bedf82256",
+          "outrosIds": [],
+          "titulo": "Ibovespa B3 recua 0,98%, puxada por Vale e cautela no exterior; dólar vai a R$ 5,77",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (14) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T22:04:32.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "5ef60a050ec7",
+          "outrosIds": [
+            "9186da5c8d8c",
+            "470cad477fc1"
+          ],
+          "titulo": "Rali à vista, mas sem euforia: Santander projeta Ibovespa a 190 mil pontos e revela onde colocar o dinheiro em 2027",
+          "resumo": "Banco corta preço-alvo do Ibovespa, mas ainda vê espaço para um rali de curto prazo; renda fixa e empresas boas pagadoras de dividendos lideram as apostas para o ano que vem The post Rali à vista, mas sem euforia: Santander projeta Ibovespa a 190 mil pontos e revela onde colocar o dinheiro em 2027 appeared first on…",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/rali-a-vista-na-bolsa-mas-sem-euforia-santander-projeta-ibovespa-a-190-mil-pontos-e-revela-onde-colocar-o-dinheiro-em-2027-miql/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T22:01:00.000Z",
+          "tambemEm": [
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FExecutivos-do-Santander-revelam-perspectivas-e-estrategias-para-bolsa-dolar-e-renda-fixa-em-2027.-Foto_-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "6c3de0dcc4a4",
+          "outrosIds": [
+            "4fe7c3035e5b"
+          ],
+          "titulo": "Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes",
+          "resumo": "Confira os valores por ação e quem tem direito aos pagamentos The post Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T23:14:23.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
         {
           "id": "0448dc5ce0cd",
           "outrosIds": [
@@ -195,75 +303,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "2fc6ab8e4f92",
-          "outrosIds": [],
-          "titulo": "Cautela, mas oportunidade: o que as maiores gestoras esperam dos FIIs em 2027, segundo o BTG Pactual",
-          "resumo": "Os fundos imobiliários devem entrar em 2027 sob maior cautela dos gestores, segundo pesquisa do BTG Pactual realizada em parceria com a Empiricus Research, que identificou uma deterioração nas perspectivas para o mercado de imóveis brasileiro. De acordo com os dados compilados pelos analistas Caio Nabuco de Araujo e…",
-          "link": "https://www.moneytimes.com.br/cautela-mas-oportunidade-o-que-as-maiores-gestoras-esperam-dos-fiis-em-2027-segundo-o-btg-pactual-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T17:29:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F11%2Ffiis-fundos-imobiliarios-imagem-microstockhubistock.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "bde9ae4f8e70",
-          "outrosIds": [],
-          "titulo": "Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA",
-          "resumo": "Levantamento com 119 investidores aponta Ibovespa aos 181 mil pontos, caixa recorde nos fundos e menor disposição para comprar ações; Sabesp, Equatorial e Axia lideram preferências The post Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/investidores-reduzem-otimismo-com-bolsa-para-2027-veja-acoes-favoritas-segundo-bba/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T11:24:22.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2FChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "ad155db3eea8",
-          "outrosIds": [],
-          "titulo": "LCI e LCA com imposto de 5%: em que prazos elas ainda ganham do CDB",
-          "resumo": "Levantamento com 1.176 ofertas compara letras e CDBs de 6 meses a 3 anos",
-          "link": "https://exame.com/invest/minhas-financas/lci-e-lca-com-imposto-de-5-em-que-prazos-elas-ainda-ganham-do-cdb/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T09:59:07.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F09%2Flci-lca-cdb.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "edb6be5ecff4",
-          "outrosIds": [],
-          "titulo": "Debêntures incentivadas escapam do imposto de renda: serão elas o novo destino do dinheiro isento em 2027?",
-          "resumo": "Com LCI, LCA, CRI e CRA na mira da tributação, as debêntures de infraestrutura ganham vantagem uma competitiva no universo da renda fixa The post Debêntures incentivadas escapam do imposto de renda: serão elas o novo destino do dinheiro isento em 2027? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/renda-fixa/debentures-incentivadas-escaparam-do-imposto-de-renda-serao-elas-o-novo-destino-do-dinheiro-isento-em-2027-mlim/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T19:02:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-Zud7r5MeA532.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-Zud7r5MeA532.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "pontos": 24
         }
       ]
     },
@@ -272,21 +312,24 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "081664d5a1ba",
+          "id": "f6eae1772e7b",
           "outrosIds": [
             "32b71cb86644"
           ],
-          "titulo": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
-          "resumo": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano. Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
-          "link": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
-          "fonte": "Tecnoblog",
+          "titulo": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
+          "resumo": "Novo recurso do Gemini pode executar tarefas em segundo plano, comparar preços e acompanhar ofertas, mas exige aprovação do usuário para enviar mensagens e realizar pagamentos The post Google lança agente de IA que responde e-mails, organiza agenda e faz compras appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-14T19:58:40.000Z",
+          "data": "2026-12-14T21:21:15.000Z",
           "tambemEm": [
             "Olhar Digital"
           ],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 26
         },
         {
@@ -307,7 +350,7 @@
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "167416d50bd6",
@@ -374,29 +417,29 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
       "ok": true,
-      "itens": 15,
+      "itens": 9,
       "erro": null
     },
     {
@@ -452,7 +495,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 5,
+      "itens": 6,
       "erro": null
     },
     {
@@ -536,7 +579,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1462,
+      "itens": 1465,
       "erro": null
     },
     {
@@ -564,7 +607,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 36,
       "erro": null
     }
   ]
