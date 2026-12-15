@@ -1,13 +1,35 @@
 {
-  "geradoEm": "2026-12-15T18:17:24.346Z",
+  "geradoEm": "2026-12-15T21:17:33.262Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "f12e1b62a3be",
+          "outrosIds": [
+            "4c6ac49ad2fa",
+            "89b3118cf36c"
+          ],
+          "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
+          "resumo": "A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 de dezembro . Dino,…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T19:47:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
           "id": "284f21dad181",
-          "outrosIds": [],
+          "outrosIds": [
+            "f2c3d82699b3"
+          ],
           "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
           "resumo": "O senador Izalci Lucas (PL-DF) em pronunciamento no Plenário nesta segunda-feira (14), defendeu a aprovação da proposta de emenda à Constituição (PEC 1/2025) que altera as regras de gestão do Fundo Constitucional do Distrito Federal (FCDF). O texto prevê que o governo do Distrito Federal tenha autonomia para decidir…",
           "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/para-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df",
@@ -20,7 +42,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 25
         },
         {
           "id": "46bf1713fda4",
@@ -38,23 +60,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fplenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos%2F20261208_06651jp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "546ca1dcbbfb",
-          "outrosIds": [],
-          "titulo": "STF forma maioria contra delegados em gabinetes de ministros",
-          "resumo": "O Supremo Tribunal Federal (STF) formou maioria, nesta segunda-feira (14), para validar uma proposta do ministro Gilmar Mendes que proíbe policiais, delegados da Polícia Federal e militares de atuarem como assessores em gabinetes de ministros da Corte. A exceção vale para casos em que esses profissionais atuem na…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T19:26:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         },
         {
           "id": "b7730e597a42",
@@ -77,21 +82,21 @@
           "pontos": 19
         },
         {
-          "id": "ad54c73a968c",
+          "id": "546ca1dcbbfb",
           "outrosIds": [],
-          "titulo": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, defendeu nesta terça-feira (15) o diálogo entre os Três Poderes sobre responsabilidade fiscal, em meio à discussão de propostas para limitar os chamados supersalários na administração pública. O pagamento de salários acima do teto constitucional…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal",
+          "titulo": "STF forma maioria contra delegados em gabinetes de ministros",
+          "resumo": "O Supremo Tribunal Federal (STF) formou maioria, nesta segunda-feira (14), para validar uma proposta do ministro Gilmar Mendes que proíbe policiais, delegados da Polícia Federal e militares de atuarem como assessores em gabinetes de ministros da Corte. A exceção vale para casos em que esses profissionais atuem na…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T14:34:00.000Z",
+          "data": "2026-12-14T19:26:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPjUXz7gMw8YGfU9keC_PdPCzPNc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F04%2F55506386528_e6d3068cf0_6k.jpg%3Fitok%3D1qlIWikQ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPjUXz7gMw8YGfU9keC_PdPCzPNc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F09%2F04%2F55506386528_e6d3068cf0_6k.jpg%3Fitok%3D1qlIWikQ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 17
+          "pontos": 19
         }
       ]
     },
@@ -99,6 +104,23 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "fab118844931",
+          "outrosIds": [],
+          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T13:55:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
         {
           "id": "6c4e275e77b0",
           "outrosIds": [
@@ -122,24 +144,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
-        },
-        {
-          "id": "fab118844931",
-          "outrosIds": [],
-          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T13:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "fe80e8818d58",
@@ -156,7 +161,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "1d94e023c8f5",
@@ -177,30 +182,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
-          "id": "7ae983813a7c",
-          "outrosIds": [
-            "4069283e4eac",
-            "83c0c0df3d3f",
-            "79d99e9b91b0"
-          ],
-          "titulo": "Tempo real: Ibovespa reage à ata do Copom",
-          "resumo": "Resumo: O Ibovespa (IBOV) reage à ata da última decisão do Comitê de Política Monetária (Copom), com investidores em busca de novas pistas sobre a trajetória dos juros em 2027. Na semana passada, o colegiado manteve a Selic em 13,75% ao ano. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo…",
-          "link": "https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/",
+          "id": "3c560575eaff",
+          "outrosIds": [],
+          "titulo": "Dólar tem ligeira queda e fecha a R$ 5,77 em dia de ata de Copom e inflação nos EUA",
+          "resumo": "O dólar perdeu o fôlego na reta final de uma sessão marcada pela volatilidade, em meio às perspectivas de juros elevados por mais tempo no Brasil e nos Estados Unidos. Nesta terça-feira (15), a divisa encerrou a R$ 5,7724, com leve queda de 0,03%, no mercado à vista. Na máxima intradia, a moeda atingiu R$ […]",
+          "link": "https://www.moneytimes.com.br/dolar-15-12-26-lils/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T09:00:00.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "data": "2026-12-15T20:05:45.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fpictures-anna-10-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fpictures-anna-10-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -223,7 +222,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "4c11b608bc98",
@@ -250,40 +249,19 @@
           "pontos": 28
         },
         {
-          "id": "7b2ce4105eb2",
-          "outrosIds": [
-            "489040d59949"
-          ],
-          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-          "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T22:44:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "751346e3e37a",
+          "id": "ea8bedf82256",
           "outrosIds": [],
-          "titulo": "Índices prefixados de longo prazo lideram valorização da renda fixa na B3 em novembro",
-          "resumo": "Indicadores de renda fixa com maior destaque tiveram alta de dois dígitos no período",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/indices-prefixados-de-longo-prazo-lideram-valorizacao-da-renda-fixa-na-b3-em-novembro/",
+          "titulo": "Ibovespa B3 recua 0,98%, puxada por Vale e cautela no exterior; dólar vai a R$ 5,77",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (14) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T14:54:40.000Z",
+          "data": "2026-12-14T22:04:32.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2Fborainvestir%2F2022%2F08%2F20093928%2FETFs-Fundos-de-indices-1200x675.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2Fborainvestir%2F2022%2F08%2F20093928%2FETFs-Fundos-de-indices-1200x675.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -303,6 +281,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "6c3de0dcc4a4",
+          "outrosIds": [
+            "4fe7c3035e5b"
+          ],
+          "titulo": "Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes",
+          "resumo": "Confira os valores por ação e quem tem direito aos pagamentos The post Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-14T23:14:23.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     },
@@ -311,10 +310,27 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "3263a93e87cd",
+          "outrosIds": [
+            "70b865b5272b"
+          ],
+          "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2N3Nkc1U3FCR0pYQU5iTkQxU2dYV1NjRzQ3czhpYzQ4QmVtNWs0akE4ZUVhaTNocllHWHY4Y2ZSWmF4a0ZxWmdVUDMxMXltMllFQTVmZ3hSamZhTWxSYklqN2taNDl2bEhFMnZJSHEwU1ZxMHhEU3pDR1RSS3pKUnFiTkhKMWNOTnZwSkFBa05GUEZ2QmxXNkVGdUFuajNhWXIxYlR3dVh2ZmhHbXljU1ZDZjZYZkthZFp3R1lDSXNKYXlCbGU3ZzlzaDBPbVpONEFDMWZCYmJtUFlWTkxuQmU5Wl80X2k20gH3AUFVX3lxTE1QSnRZV05UZ3lmbmhOejVEWklwTVA2cU40UzFlaTFrSXBtdWtXUXZIcldIdk1ackNjcE12Mm9iTl9QX1dtWEQzLXVDZkZMMjBVSVpFdExNN3VRT3ZoLVJpcWY1S1RVRFJjNV96dGJ3WVF6Q0RlZ3ZHR3Fhb1ozVkRwMklPUF84d0VGZW1sZjlBYURmZzRvNksyc2V4UHVFaTNCZXdseUcyaVpfSHYyc1hMWkI4cUdETTdXREtTaEoySWpzV2hhRHo3emJYR2JKaklWcnhQcEVkSEkxRFVLRnRYdjhGV05lcDFtdkJXYU14cnBfMkg5dUU?oc=5",
+          "fonte": "G1",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T18:20:02.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": null,
+          "pontos": 26
+        },
+        {
           "id": "08bb540c3a2b",
           "outrosIds": [
             "4fb25b67ecdf",
-            "db406f38c242",
             "23237ff1523a"
           ],
           "titulo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio",
@@ -325,14 +341,30 @@
           "categoria": "imprensa",
           "data": "2026-12-15T13:02:00.000Z",
           "tambemEm": [
-            "Olhar Digital",
             "Tecnoblog"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 25
+        },
+        {
+          "id": "1e0d6ea8049c",
+          "outrosIds": [],
+          "titulo": "Muse e Dots: Agentes de IA já movimentaram R$ 50 milhões em vendas na Nuvemshop",
+          "resumo": "Plataforma diz que pedidos originados por assistentes cresceram 8,1 vezes no primeiro semestre; ChatGPT respondeu por 96,3% das vendas recomendadas por IA The post Muse e Dots: Agentes de IA já movimentaram R$ 50 milhões em vendas na Nuvemshop appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/muse-e-dots-agentes-de-ia-ja-movimentaram-r-50-milhoes-em-vendas-na-nuvemshop/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T20:12:03.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "739c6c198582",
@@ -352,51 +384,24 @@
           "pontos": 24
         },
         {
-          "id": "14feb8ae2572",
-          "outrosIds": [],
-          "titulo": "Câmara prevê votar projeto que regulamenta a inteligência artificial",
-          "resumo": "Com previsão de análise em plenário entre terça e quarta-feira, a regulação da IA integra as prioridades do governo antes do fim da Legislatura O post Câmara prevê votar projeto que regulamenta a inteligência artificial apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial/",
-          "fonte": "Olhar Digital",
+          "id": "f6eae1772e7b",
+          "outrosIds": [
+            "32b71cb86644"
+          ],
+          "titulo": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
+          "resumo": "Novo recurso do Gemini pode executar tarefas em segundo plano, comparar preços e acompanhar ofertas, mas exige aprovação do usuário para enviar mensagens e realizar pagamentos The post Google lança agente de IA que responde e-mails, organiza agenda e faz compras appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T14:14:33.000Z",
-          "tambemEm": [],
+          "data": "2026-12-14T21:21:15.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2Fcamara-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2Fcamara-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "484c7b0299b6",
-          "outrosIds": [],
-          "titulo": "Nubank ganha integração com o ChatGPT para organizar despesas pela IA",
-          "resumo": "Nubank ganha integração com o ChatGPT para organizar despesas pela IA O Nubank para IAs &eacute; uma novidade no qual &eacute; poss&iacute;vel conectar a conta do Nubank com agentes e assistentes externos de IA , como o ChatGPT. A intelig&ecirc;ncia artificial consegue analisar dados de receitas e despesas, procurar…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/nubank-ganha-integracao-com-o-chatgpt-para-organizar-despesas-pela-ia/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T14:10:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FzUCNYLad72e5kmabPRmOXD0EZCI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F50b8b628-7858-4ec6-bd91-f84e7fd6df29.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FzUCNYLad72e5kmabPRmOXD0EZCI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F50b8b628-7858-4ec6-bd91-f84e7fd6df29.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "4489692492cb",
-          "outrosIds": [],
-          "titulo": "Kyndryl lança serviço de segurança com IA da Anthropic",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXZaWlVCR1RzczhMOGRieDNtRl9qRmtfMjJMWkJnZmk3RWRBRVNUejRzekZveWc2R190ZkZCVVZJelZ3ajZYNkptUGRHNW1EQjdOODJmWHp0bkYyTF9IS3d3UnRIS0pmWVA2cnBaQ1V4YXZkYmYySWgxSkhCTHhWRkRpaUt2aDhlOG5vSnFjdk1KT3NaNlFxdGVQT2FVbDN3MGY3em93cHlrakl5Yi1V?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T14:00:00.000Z",
-          "tambemEm": [],
-          "foto": null,
           "pontos": 24
         }
       ]
@@ -575,7 +580,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1468,
+      "itens": 1470,
       "erro": null
     },
     {
@@ -603,7 +608,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 43,
+      "itens": 42,
       "erro": null
     }
   ]
