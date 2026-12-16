@@ -1,10 +1,44 @@
 {
-  "geradoEm": "2026-12-15T21:17:33.262Z",
+  "geradoEm": "2026-12-16T00:17:23.905Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "e5e58b9ca2c7",
+          "outrosIds": [],
+          "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
+          "resumo": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026) . O voto da ministra foi depositado nesta terça-feira (15), no plenário virtual, deixando o placar em sete votos a zero pela validade da legislação. O STF…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T22:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FW1RPMajjBFSfQEnyOHplClxPlbk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ftrbr7167.jpg%3Fitok%3D8YoEQNHc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FW1RPMajjBFSfQEnyOHplClxPlbk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ftrbr7167.jpg%3Fitok%3D8YoEQNHc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "bf42c2e88e31",
+          "outrosIds": [],
+          "titulo": "Senado aprova divulgação de imagens de crimes no comércio; texto volta à Câmara",
+          "resumo": "O Senado aprovou nesta terça-feira (15) o projeto de lei que permite a divulgação de imagens e áudios de flagrantes de crimes registrados em estabelecimentos comerciais. O projeto (PL 3.630/2025) altera a Lei Geral de Proteção de Dados Pessoais (LGPD). Como foi alterado pelos senadores, o texto retornará à Câmara dos…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T22:37:17.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara%2F20261215_05262w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara%2F20261215_05262w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
         {
           "id": "f12e1b62a3be",
           "outrosIds": [
@@ -28,6 +62,7 @@
         {
           "id": "284f21dad181",
           "outrosIds": [
+            "bb64bcb8f09a",
             "f2c3d82699b3"
           ],
           "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
@@ -45,58 +80,21 @@
           "pontos": 25
         },
         {
-          "id": "46bf1713fda4",
+          "id": "554138982a07",
           "outrosIds": [],
-          "titulo": "Plenário vota na terça sanção a bancos que recusarem contas de políticos",
-          "resumo": "O Plenário do Senado se reúne na terça-feira (15), a partir das 14h, para analisar pauta com 10 itens. Entre eles, estão um projeto que busca impedir a discriminação bancária contra pessoas expostas politicamente e outro que estabelece novas regras para os sistemas responsáveis por pagamentos, transferências de…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T14:44:39.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fplenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos%2F20261208_06651jp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fplenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos%2F20261208_06651jp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "b7730e597a42",
-          "outrosIds": [
-            "db581d5319b4",
-            "4616a85f7159"
-          ],
-          "titulo": "Câmara aprova acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações",
-          "resumo": "Texto será encaminhado para votação no Senado",
-          "link": "https://www.camara.leg.br/noticias/1329436-camara-aprova-acordo-entre-brasil-e-mauritania-sobre-troca-e-protecao-mutua-de-informacoes",
+          "titulo": "Deputados iniciam votações em Plenário; acompanhe",
+          "resumo": "Bruno Spada / Câmara dos Deputados Deputados analisam propostas no Plenário nesta terça-feira(15) A Câmara dos Deputados iniciou a Ordem do Dia do Plenário e analisa agora o Projeto de Lei 2500/25, do deputado Capitão Alden (PL-BA), que aumenta o tempo de cumprimento de pena em regime fechado para o reincidente em…",
+          "link": "https://www.camara.leg.br/noticias/1329811-deputados-iniciam-votacoes-em-plenario-acompanhe",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T00:09:00.000Z",
+          "data": "2026-12-15T21:51:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261214195930368-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261214195930368-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215134512669-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215134512669-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
-        },
-        {
-          "id": "546ca1dcbbfb",
-          "outrosIds": [],
-          "titulo": "STF forma maioria contra delegados em gabinetes de ministros",
-          "resumo": "O Supremo Tribunal Federal (STF) formou maioria, nesta segunda-feira (14), para validar uma proposta do ministro Gilmar Mendes que proíbe policiais, delegados da Polícia Federal e militares de atuarem como assessores em gabinetes de ministros da Corte. A exceção vale para casos em que esses profissionais atuem na…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-contra-delegados-em-gabinetes-de-ministros",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T19:26:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FB90kyWKQpGBsoAP7l7Mya5u4FaI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200971.jpg%3Fitok%3DFvIE0SXv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
+          "pontos": 21
         }
       ]
     },
@@ -104,6 +102,23 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "b1b78c2ecb3d",
+          "outrosIds": [],
+          "titulo": "Senado torna permanente incentivo fiscal à indústria da reciclagem",
+          "resumo": "Pessoas e empresas que financiam projetos de reciclagem poderão continuar a deduzir parte do Imposto de Renda mesmo depois de 2026, quando o benefício terminaria. O Plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que torna permanente o incentivo fiscal previsto na Lei de Incentivo à Reciclagem e…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T21:20:03.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
         {
           "id": "fab118844931",
           "outrosIds": [],
@@ -183,23 +198,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "3c560575eaff",
-          "outrosIds": [],
-          "titulo": "Dólar tem ligeira queda e fecha a R$ 5,77 em dia de ata de Copom e inflação nos EUA",
-          "resumo": "O dólar perdeu o fôlego na reta final de uma sessão marcada pela volatilidade, em meio às perspectivas de juros elevados por mais tempo no Brasil e nos Estados Unidos. Nesta terça-feira (15), a divisa encerrou a R$ 5,7724, com leve queda de 0,03%, no mercado à vista. Na máxima intradia, a moeda atingiu R$ […]",
-          "link": "https://www.moneytimes.com.br/dolar-15-12-26-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T20:05:45.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fpictures-anna-10-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F05%2Fpictures-anna-10-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -207,6 +205,25 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "4290ae95b9a4",
+          "outrosIds": [
+            "ea8bedf82256"
+          ],
+          "titulo": "Ibovespa B3 recua 0,66%, puxada por baixa no mercado global; dólar fica em R$ 5,77",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (15) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-066-puxada-por-baixa-no-mercado-global-dolar-fica-em-r-577/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T21:41:12.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "77122c21a00b",
           "outrosIds": [],
@@ -223,6 +240,37 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 29
+        },
+        {
+          "id": "ada97a596e23",
+          "outrosIds": [
+            "afe8c6216b6b",
+            "e24d002096de",
+            "1fc206abf445",
+            "6c3de0dcc4a4",
+            "3d73a6614d90",
+            "5fcf8dbb1855",
+            "3f349b6e0fc8",
+            "1dc775f75514",
+            "cdf3095d3580",
+            "4fe7c3035e5b"
+          ],
+          "titulo": "Três empresas da Bolsa anunciam mais de R$ 1,3 bilhão em dividendos e JCP; veja quem recebe",
+          "resumo": "Confira os valores e quem tem direito aos pagamentos The post Três empresas da Bolsa anunciam mais de R$ 1,3 bilhão em dividendos e JCP; veja quem recebe appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/tres-empresas-da-bolsa-anunciam-mais-de-r-13-bilhao-em-dividendos-e-jcp-veja-quem-recebe/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-15T22:26:25.000Z",
+          "tambemEm": [
+            "Money Times",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "4c11b608bc98",
@@ -246,62 +294,29 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
-          "id": "ea8bedf82256",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 recua 0,98%, puxada por Vale e cautela no exterior; dólar vai a R$ 5,77",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (14) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577/",
-          "fonte": "B3 Bora Investir",
+          "id": "7b2ce4105eb2",
+          "outrosIds": [
+            "ea3433c1b617",
+            "489040d59949"
+          ],
+          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+          "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-14T22:04:32.000Z",
-          "tambemEm": [],
+          "data": "2026-12-14T22:44:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F14190308%2Fibovespa-b3-recua-098-puxada-por-vale-e-cautela-no-exterior-dolar-vai-a-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
-        },
-        {
-          "id": "8c88cb3c0d33",
-          "outrosIds": [],
-          "titulo": "Melhores ações para dividendos: o que analisar antes de investir em 2027?",
-          "resumo": "Ranking gratuito reúne empresas que se destacaram na distribuição de proventos e ajuda investidores a identificar oportunidades além do dividend yield The post Melhores ações para dividendos: o que analisar antes de investir em 2027? appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/melhores-acoes-para-dividendos-o-que-analisar-antes-de-investir-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T18:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2Fcropped-acoes-dividendos-bc.jpeg%3Ffit%3D640%252C853%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "6c3de0dcc4a4",
-          "outrosIds": [
-            "4fe7c3035e5b"
-          ],
-          "titulo": "Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes",
-          "resumo": "Confira os valores por ação e quem tem direito aos pagamentos The post Chuva de proventos: Vivo (VIVT3), TIM (TIMS3) e mais três empresas pagam R$ 2,2 bilhões em JCP; veja detalhes appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/chuva-de-proventos-vivo-vivt3-tim-tims3-e-mais-tres-empresas-pagam-r-22-bilhoes-em-jcp-veja-detalhes/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T23:14:23.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-gbQOweUv8xlx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -309,6 +324,23 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "0f8b2a50c663",
+          "outrosIds": [],
+          "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação",
+          "resumo": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica",
+          "link": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T22:52:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
         {
           "id": "3263a93e87cd",
           "outrosIds": [
@@ -381,28 +413,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnubank.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnubank.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "f6eae1772e7b",
-          "outrosIds": [
-            "32b71cb86644"
-          ],
-          "titulo": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
-          "resumo": "Novo recurso do Gemini pode executar tarefas em segundo plano, comparar preços e acompanhar ofertas, mas exige aprovação do usuário para enviar mensagens e realizar pagamentos The post Google lança agente de IA que responde e-mails, organiza agenda e faz compras appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-14T21:21:15.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-14T182233Z_1924724438_RC2JHMAV9E1C_RTRMADP_3_GOOGLE-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -496,7 +507,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 10,
+      "itens": 12,
       "erro": null
     },
     {
@@ -608,7 +619,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 41,
       "erro": null
     }
   ]
