@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
+    "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
+    "resumo": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações O post Nvidia lança modelo de IA que toma decisões sem precisar escrever textos apareceu primeiro em Olhar Digital .",
+    "data": "2026-12-16T03:45:02.000Z",
+    "imagemFeed": "https://olhardigital.com.br/wp-content/uploads/2026/12/nvidia-4-1024x576.jpg",
+    "fonteId": "olhar-digital-ia",
+    "fonte": "Olhar Digital",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Câmara aprova punição para quem induzir ao suicídio mulher em situação de violência doméstica",
     "link": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
     "resumo": "Proposta será enviada ao Senado",
@@ -245,6 +255,16 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
+    "link": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas",
+    "resumo": "A MP seguirá para análise no Senado",
+    "data": "2026-12-16T01:42:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261215190946440-768x473.jpg",
+    "fonteId": "camara-economia",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Câmara aprova incentivos para compra de recicláveis e para setores como cultura, saúde e transporte aéreo",
     "link": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo",
     "resumo": "Projeto segue para o Senado",
@@ -293,6 +313,17 @@
     "fonteId": "agencia-brasil-justica",
     "fonte": "Agência Brasil",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "Active concealment of information",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5",
+    "resumo": "",
+    "data": "2026-12-16T00:40:09.000Z",
+    "origem": "Anthropic Alignment Blog",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "EUA querem investir R$ 275 bilhões em infraestrutura de IA para uso militar",
@@ -6342,6 +6373,17 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "‘Complexa e imprevisível’: CEO da Anthropic reforça alertas sobre riscos da IA",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdDT2F3cDJJaWxXX0VrNmlCR0ZCd042dkZ2Ri12ZHpJdGhrcExzWXh4dk4zenE1d3FkTHp3VUR3YnM0UXZYa3NjQ08xRGZyYmw3X0VRTy1iYTZUdGtUa3VtalhHM1V0WWxwMVQ3azJVMC01cVZnWm5lenJ3Q0lqT2ktOGxkNzlheENFa3k2YmV6cFFWMG5yeEdlUkFnSGRzVi1tQ3pWV3NmemNKNUcwUkR0TjJpWnItaDBwaFFvX0FfQkVkZENRYV9TYnJodDgtS1RkYW5ucEZHYXdx?oc=5",
+    "resumo": "",
+    "data": "2026-12-14T16:07:16.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Áudio: Comissões do Senado: veja as principais matérias em análise nesta semana",
     "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissoes-do-senado-veja-as-principais-materias-em-analise-nesta-semana",
     "resumo": "Drones, divisão da faixa de fronteira e acesso de refugiados ao SUS estão entre os assuntos a serem analisados pelas comissões do Senado nesta semana. Ouça o áudio.",
@@ -6351,17 +6393,6 @@
     "fonteId": "senado",
     "fonte": "Agência Senado",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "‘Complexa e imprevisível’: CEO da Anthropic reforça alertas sobre riscos da IA",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdDT2F3cDJJaWxXX0VrNmlCR0ZCd042dkZ2Ri12ZHpJdGhrcExzWXh4dk4zenE1d3FkTHp3VUR3YnM0UXZYa3NjQ08xRGZyYmw3X0VRTy1iYTZUdGtUa3VtalhHM1V0WWxwMVQ3azJVMC01cVZnWm5lenJ3Q0lqT2ktOGxkNzlheENFa3k2YmV6cFFWMG5yeEdlUkFnSGRzVi1tQ3pWV3NmemNKNUcwUkR0TjJpWnItaDBwaFFvX0FfQkVkZENRYV9TYnJodDgtS1RkYW5ucEZHYXdx?oc=5",
-    "resumo": "",
-    "data": "2026-12-14T16:06:31.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
-    "categoria": "imprensa"
   },
   {
     "titulo": "Anthropic sobe com recomendações otimistas compensando receios com fim de restrições",
