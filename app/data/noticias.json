@@ -1,10 +1,44 @@
 {
-  "geradoEm": "2026-12-16T15:17:26.281Z",
+  "geradoEm": "2026-12-16T18:17:25.729Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "269a4f0b580d",
+          "outrosIds": [],
+          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
+          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T17:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "1217e46decfa",
+          "outrosIds": [],
+          "titulo": "Sancionada taxação de big techs e de investimentos hoje isentos",
+          "resumo": "O presidente da República em exercício, Geraldo Alckmin, sancionou sem vetos na terça-feira (15) a lei que institui um taxação de 5% sobre as big techs, aumenta imposto pago pelos bancos de 20% para 25% e tributa em 5% os rendimentos com letras de crédito até então isentas, como LCA e LCI. O objetivo da Lei 15.588 —…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T17:46:16.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
         {
           "id": "af200c5ebb81",
           "outrosIds": [
@@ -39,44 +73,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres%2Fanimais_silvestres_03.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres%2Fanimais_silvestres_03.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "d987c67976ee",
-          "outrosIds": [
-            "4fc0d9f0aa27",
-            "9e3f7033da63",
-            "bf42c2e88e31"
-          ],
-          "titulo": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
-          "resumo": "As instituições que processam pagamentos, transferências de recursos e negociações de ativos financeiros terão novas regras de segurança, fiscalização e gerenciamento de riscos. É o que prevê o projeto de lei aprovado nesta terça-feira (15) pelo Plenário do Senado para modernizar o Sistema de Pagamentos Brasileiro…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T01:44:07.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "e5e58b9ca2c7",
-          "outrosIds": [],
-          "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
-          "resumo": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026) . O voto da ministra foi depositado nesta terça-feira (15), no plenário virtual, deixando o placar em sete votos a zero pela validade da legislação. O STF…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T22:19:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FW1RPMajjBFSfQEnyOHplClxPlbk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ftrbr7167.jpg%3Fitok%3D8YoEQNHc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FW1RPMajjBFSfQEnyOHplClxPlbk%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ftrbr7167.jpg%3Fitok%3D8YoEQNHc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
         },
@@ -244,27 +240,6 @@
           "pontos": 28
         },
         {
-          "id": "65a10e2649e5",
-          "outrosIds": [
-            "94ae6a55fb73"
-          ],
-          "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
-          "resumo": "Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do ano reduz a…",
-          "link": "https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T10:46:12.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "ada97a596e23",
           "outrosIds": [
             "afe8c6216b6b",
@@ -314,6 +289,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "65a10e2649e5",
+          "outrosIds": [
+            "94ae6a55fb73"
+          ],
+          "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
+          "resumo": "Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do ano reduz a…",
+          "link": "https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T10:46:12.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         }
       ]
     },
@@ -343,6 +339,28 @@
           "pontos": 32
         },
         {
+          "id": "8e132540732c",
+          "outrosIds": [
+            "daf5543b272a",
+            "2788976a2b7d"
+          ],
+          "titulo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
+          "resumo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo O GPT-6.3 Astra, novo modelo de intelig&ecirc;ncia artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco v&iacute;deos de pessoas digitando o c&oacute;digo, mesmo com a tela do aparelho…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T16:02:00.000Z",
+          "tambemEm": [
+            "Tecnoblog"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "0f8b2a50c663",
           "outrosIds": [],
           "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação",
@@ -360,15 +378,15 @@
           "pontos": 26
         },
         {
-          "id": "b49e46b81144",
+          "id": "a031c8603031",
           "outrosIds": [],
-          "titulo": "Oito agentes de IA por funcionário: o novo organograma da Anthropic",
+          "titulo": "OpenAI considera IPO na primavera após estreia bem-sucedida da Anthropic",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0RWTFBDdTNzNE9HY0xJUUZBdmxaWnI2VUN2LXJPQzhJZk55VWUxWVhZeGNLVmg5ZE56ajJDZXVxQzNMS0ctdF9BVmtVeEdONTBBWEhRZkZzdHkzNjhCTVhLVk1jTTlhaTh0OU04MjlMZmVYSkhUQktyWDQzTGFnVWZzd2hWVl9SUHkwZ2ZTTlhSMS1aNWdNZjVxUW1waFdf?oc=5",
-          "fonte": "StartSe",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakViZmsyNEstTEt4VmVRbGtGYnZvZ0Fzc3lLdF84bGNfTFVEX3lTZ1ZyODVyYnB2ZGtQcWJDczFNZGw2MG9sRzlNdTVCWlJITTVLRWhsNjBINXFzNFhlZmk5UDZCWXlaSTFmaktJQWtBTjRJY3U0cU11QUVHYlZIb1NlRmo5U2hJaW5KU2MzQllsYVVidkdJN0sxSHJkd3pDaXQ1OGtaaDlfZExtWGhlTDRKMjl5WkJRR2JWYWRFTHFCQ2FMeVE?oc=5",
+          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-16T15:12:01.000Z",
+          "data": "2026-12-16T17:05:00.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
@@ -389,25 +407,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "cc94b85912c3",
-          "outrosIds": [
-            "c647c79549eb"
-          ],
-          "titulo": "Nvidia lança modelo de IA que toma decisões sem precisar escrever textos",
-          "resumo": "Chamado Nemotron 3.5 Decision, o sistema tem 8 bilhões de parâmetros, disponibiliza pesos abertos e pode ser personalizado por desenvolvedores para diferentes aplicações O post Nvidia lança modelo de IA que toma decisões sem precisar escrever textos apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T03:45:02.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnvidia-5.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnvidia-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     }
@@ -501,7 +500,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 14,
+      "itens": 16,
       "erro": null
     },
     {
@@ -585,7 +584,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1471,
+      "itens": 1472,
       "erro": null
     },
     {
@@ -613,7 +612,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 36,
       "erro": null
     }
   ]
