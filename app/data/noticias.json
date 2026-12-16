@@ -1,10 +1,32 @@
 {
-  "geradoEm": "2026-12-16T00:17:23.905Z",
+  "geradoEm": "2026-12-16T03:17:24.472Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "d987c67976ee",
+          "outrosIds": [
+            "4fc0d9f0aa27",
+            "9e3f7033da63",
+            "bf42c2e88e31",
+            "46bf1713fda4"
+          ],
+          "titulo": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
+          "resumo": "As instituições que processam pagamentos, transferências de recursos e negociações de ativos financeiros terão novas regras de segurança, fiscalização e gerenciamento de riscos. É o que prevê o projeto de lei aprovado nesta terça-feira (15) pelo Plenário do Senado para modernizar o Sistema de Pagamentos Brasileiro…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/projeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T01:44:07.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "e5e58b9ca2c7",
           "outrosIds": [],
@@ -23,19 +45,19 @@
           "pontos": 30
         },
         {
-          "id": "bf42c2e88e31",
+          "id": "6f4f418602bf",
           "outrosIds": [],
-          "titulo": "Senado aprova divulgação de imagens de crimes no comércio; texto volta à Câmara",
-          "resumo": "O Senado aprovou nesta terça-feira (15) o projeto de lei que permite a divulgação de imagens e áudios de flagrantes de crimes registrados em estabelecimentos comerciais. O projeto (PL 3.630/2025) altera a Lei Geral de Proteção de Dados Pessoais (LGPD). Como foi alterado pelos senadores, o texto retornará à Câmara dos…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara",
+          "titulo": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+          "resumo": "O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo Castro (MDB-PI). — O senador Marcelo Castro está…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T22:37:17.000Z",
+          "data": "2026-12-16T02:34:45.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara%2F20261215_05262w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-aprova-divulgacao-de-imagens-de-crimes-no-comercio-texto-volta-a-camara%2F20261215_05262w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fpec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi%2F20261215_06839cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fpec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi%2F20261215_06839cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
         },
@@ -57,44 +79,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
-          "id": "284f21dad181",
-          "outrosIds": [
-            "bb64bcb8f09a",
-            "f2c3d82699b3"
-          ],
-          "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
-          "resumo": "O senador Izalci Lucas (PL-DF) em pronunciamento no Plenário nesta segunda-feira (14), defendeu a aprovação da proposta de emenda à Constituição (PEC 1/2025) que altera as regras de gestão do Fundo Constitucional do Distrito Federal (FCDF). O texto prevê que o governo do Distrito Federal tenha autonomia para decidir…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/para-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T19:30:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "554138982a07",
+          "id": "4823103e6991",
           "outrosIds": [],
-          "titulo": "Deputados iniciam votações em Plenário; acompanhe",
-          "resumo": "Bruno Spada / Câmara dos Deputados Deputados analisam propostas no Plenário nesta terça-feira(15) A Câmara dos Deputados iniciou a Ordem do Dia do Plenário e analisa agora o Projeto de Lei 2500/25, do deputado Capitão Alden (PL-BA), que aumenta o tempo de cumprimento de pena em regime fechado para o reincidente em…",
-          "link": "https://www.camara.leg.br/noticias/1329811-deputados-iniciam-votacoes-em-plenario-acompanhe",
+          "titulo": "Câmara aprova projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA",
+          "resumo": "Texto segue para votação no Senado; proposta vai dar origem à Lei Fernanda Fialho",
+          "link": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T21:51:00.000Z",
+          "data": "2026-12-16T02:23:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215134512669-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215134512669-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 23
         }
       ]
     },
@@ -116,23 +118,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
-        },
-        {
-          "id": "fab118844931",
-          "outrosIds": [],
-          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T13:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 29
         },
@@ -162,6 +147,23 @@
           "pontos": 29
         },
         {
+          "id": "fab118844931",
+          "outrosIds": [],
+          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T13:55:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "fe80e8818d58",
           "outrosIds": [],
           "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
@@ -176,7 +178,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "1d94e023c8f5",
@@ -197,7 +199,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -223,23 +225,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
-        },
-        {
-          "id": "77122c21a00b",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira os fundos que pagam na terceira semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-na-terceira-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T12:59:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
         },
         {
           "id": "ada97a596e23",
@@ -269,6 +254,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "77122c21a00b",
+          "outrosIds": [],
+          "titulo": "Dividendos dos FIIs: confira os fundos que pagam na terceira semana de dezembro",
+          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-na-terceira-semana-de-dezembro/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T12:59:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
         },
@@ -357,7 +359,7 @@
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "08bb540c3a2b",
@@ -379,7 +381,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "1e0d6ea8049c",
@@ -396,7 +398,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "739c6c198582",
@@ -619,7 +621,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 41,
+      "itens": 39,
       "erro": null
     }
   ]
