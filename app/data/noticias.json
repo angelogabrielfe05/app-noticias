@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T05:55:55.254Z",
+  "geradoEm": "2026-12-16T06:17:21.783Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -511,7 +511,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 12,
+      "itens": 13,
       "erro": null
     },
     {
@@ -623,7 +623,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 41,
+      "itens": 42,
       "erro": null
     }
   ]
