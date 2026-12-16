@@ -1,17 +1,53 @@
 {
-  "geradoEm": "2026-12-16T12:17:35.376Z",
+  "geradoEm": "2026-12-16T15:17:26.281Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "af200c5ebb81",
+          "outrosIds": [
+            "976acdbaba67",
+            "f12e1b62a3be"
+          ],
+          "titulo": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
+          "resumo": "O plenário do Supremo Tribunal Federal (STF) decidiu, por 8 votos a 2, manter a entrada em vigor nesta quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana e uma jornada semanal de 40h. Prevaleceu o voto do relator, ministro Flávio Dino, no sentido de manter a entrada em…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T13:29:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FEvAF8s7JLu3dAOSTG8vSm2eG1K0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_numero_de_serie_de_4_digitos_090620_5.jpg%3Fitok%3D7lrtpBjg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FEvAF8s7JLu3dAOSTG8vSm2eG1K0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_numero_de_serie_de_4_digitos_090620_5.jpg%3Fitok%3D7lrtpBjg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
+          "id": "2608ad10e57d",
+          "outrosIds": [],
+          "titulo": "Sancionada lei que aumenta penas para tráfico de animais silvestres",
+          "resumo": "Foi sancionada, com veto parcial, a lei que cria um crime específico para o tráfico de animais silvestres e aumenta as penas para caça ilegal, maus-tratos e exportação irregular de peles e couros de animais. A Lei 15.587, de 2026, foi publicada na edição do Diário Oficial da União (DOU) desta quarta-feira (16). O…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T13:47:45.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres%2Fanimais_silvestres_03.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-lei-que-aumenta-penas-para-trafico-de-animais-silvestres%2Fanimais_silvestres_03.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "d987c67976ee",
           "outrosIds": [
             "4fc0d9f0aa27",
             "9e3f7033da63",
-            "bf42c2e88e31",
-            "46bf1713fda4"
+            "bf42c2e88e31"
           ],
           "titulo": "Projeto que moderniza Sistema de Pagamentos Brasileiro vai à sanção",
           "resumo": "As instituições que processam pagamentos, transferências de recursos e negociações de ativos financeiros terão novas regras de segurança, fiscalização e gerenciamento de riscos. É o que prevê o projeto de lei aprovado nesta terça-feira (15) pelo Plenário do Senado para modernizar o Sistema de Pagamentos Brasileiro…",
@@ -25,7 +61,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "e5e58b9ca2c7",
@@ -45,61 +81,21 @@
           "pontos": 28
         },
         {
-          "id": "284f21dad181",
-          "outrosIds": [
-            "bb64bcb8f09a",
-            "f2c3d82699b3"
-          ],
-          "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
-          "resumo": "O senador Izalci Lucas (PL-DF) em pronunciamento no Plenário nesta segunda-feira (14), defendeu a aprovação da proposta de emenda à Constituição (PEC 1/2025) que altera as regras de gestão do Fundo Constitucional do Distrito Federal (FCDF). O texto prevê que o governo do Distrito Federal tenha autonomia para decidir…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/para-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T19:30:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "f12e1b62a3be",
-          "outrosIds": [
-            "4c6ac49ad2fa",
-            "89b3118cf36c"
-          ],
-          "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
-          "resumo": "A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 de dezembro . Dino,…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T19:47:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "4823103e6991",
+          "id": "9fc164b3bd00",
           "outrosIds": [],
-          "titulo": "Câmara aprova projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA",
-          "resumo": "Texto segue para votação no Senado; proposta vai dar origem à Lei Fernanda Fialho",
-          "link": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
+          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
+          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T02:23:00.000Z",
+          "data": "2026-12-16T15:03:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 27
         }
       ]
     },
@@ -110,6 +106,7 @@
         {
           "id": "6c4e275e77b0",
           "outrosIds": [
+            "6b01104d0e14",
             "7645c1242146",
             "55ca4eed2365",
             "e0de0e129ce1"
@@ -130,24 +127,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwKZpkfza4c5nF_P8FE4iIM2_ZP0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F14%2Fimg20261214155231005.jpg%3Fitok%3D-MiHHg0S&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
-        },
-        {
-          "id": "fab118844931",
-          "outrosIds": [],
-          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T13:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
+          "pontos": 32
         },
         {
           "id": "b1b78c2ecb3d",
@@ -167,6 +147,40 @@
           "pontos": 27
         },
         {
+          "id": "fab118844931",
+          "outrosIds": [],
+          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T13:55:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "1270e73fd560",
+          "outrosIds": [],
+          "titulo": "Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo",
+          "resumo": "As mudanças mais importantes começam em 2027, com a substituição gradual dos tributos atuais pelo sistema de Imposto sobre Valor Agregado (IVA) dual The post Reforma tributária vira dor de cabeça para Localiza e saneamento, mas favorece Rumo appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-vira-dor-de-cabeca-para-localiza-e-saneamento-mas-favorece-rumo/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T15:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Freforma_tributaria.png%3Ffit%3D1106%252C704%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Freforma_tributaria.png%3Ffit%3D1106%252C704%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "fe80e8818d58",
           "outrosIds": [],
           "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
@@ -181,28 +195,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "1d94e023c8f5",
-          "outrosIds": [
-            "d2331d3af686"
-          ],
-          "titulo": "Ata do Copom: O que realmente importa para os investidores",
-          "resumo": "A ata do Comitê de Política Monetária (Copom) do Banco Central divulgada nesta terça-feira (15) trouxe um recado importante para os investidores: os juros seguirão altos por um bom tempo, porque não basta a desaceleração da economia até agora para a autoridade monetária reduzir Selic. Significa que os investidores…",
-          "link": "https://valorinveste.globo.com/mercados/moedas-e-juros/noticia/2026/12/15/ata-do-copom-o-que-realmente-importa-para-os-investidores.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T12:41:51.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FYqJWdQhYh6ip_AAUgaExQfNgS8Q%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2025%2F2%2F4%2F4tVmlvSEq4AQYsKCAf7g%2Fgettyimages-2158940599.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -210,6 +203,27 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "18c7028f6fa3",
+          "outrosIds": [
+            "c13debbd5733"
+          ],
+          "titulo": "ETFs de renda fixa crescem 126% e alcançam R$ 76,3 bilhões em patrimônio",
+          "resumo": "Número de ETFs em negociação aumentou de 43 para 84 entre janeiro e novembro",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/etfs-de-renda-fixa-crescem-126-e-alcancam-r-763-bilhoes-em-patrimonio/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T14:46:38.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 31
+        },
         {
           "id": "4290ae95b9a4",
           "outrosIds": [
@@ -230,28 +244,9 @@
           "pontos": 28
         },
         {
-          "id": "77122c21a00b",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira os fundos que pagam na terceira semana de dezembro",
-          "resumo": "Os rendimentos dos FIIs são distribuídos periodicamente aos cotistas e servem como renda passiva",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-na-terceira-semana-de-dezembro/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T12:59:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F08151429%2Fvoce-sabe-diferenciar-fundos-imobiliarios-de-baixo-medio-e-alto-risco.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
           "id": "65a10e2649e5",
           "outrosIds": [
-            "bde3c0b9fc8a",
-            "4fa23aa4d486",
-            "76de0921b6f3"
+            "94ae6a55fb73"
           ],
           "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
           "resumo": "Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do ano reduz a…",
@@ -261,7 +256,7 @@
           "categoria": "imprensa",
           "data": "2026-12-16T10:46:12.000Z",
           "tambemEm": [
-            "InfoMoney"
+            "Seu Dinheiro"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -299,26 +294,24 @@
           "pontos": 26
         },
         {
-          "id": "4c11b608bc98",
+          "id": "7b2ce4105eb2",
           "outrosIds": [
-            "5ef60a050ec7",
-            "9186da5c8d8c",
-            "470cad477fc1"
+            "ea3433c1b617",
+            "489040d59949"
           ],
-          "titulo": "Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?",
-          "resumo": "Banco vê menos espaço para valorização depois do rali e lucro em ritmo mais lento The post Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/fleury-flry3-perde-recomendacao-de-compra-do-itau-bba-mas-ainda-promete-bons-dividendos-vale-a-pena-ficar-com-a-acao-mazv/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T15:45:00.000Z",
+          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+          "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-14T22:44:00.000Z",
           "tambemEm": [
-            "Valor Investe",
             "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F10%2FGrupo-Fleury.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         }
@@ -328,6 +321,27 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "1d0731653ad3",
+          "outrosIds": [
+            "14feb8ae2572"
+          ],
+          "titulo": "Câmara pode votar nesta quarta-feira projetos sobre inteligência artificial, misoginia e MEIs",
+          "resumo": "Sessão do Plenário está marcada para o meio-dia",
+          "link": "https://www.camara.leg.br/noticias/1330183-camara-pode-votar-nesta-quarta-feira-projetos-sobre-inteligencia-artificial-misoginia-e-meis",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T13:34:00.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
         {
           "id": "0f8b2a50c663",
           "outrosIds": [],
@@ -346,38 +360,33 @@
           "pontos": 26
         },
         {
-          "id": "70c4c6b8c0e3",
+          "id": "b49e46b81144",
           "outrosIds": [],
-          "titulo": "Gasto de empresas brasileiras com IA quadruplica em 2026, e Anthropic supera OpenAI",
+          "titulo": "Oito agentes de IA por funcionário: o novo organograma da Anthropic",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFJrb0p2WDQxbmpDVmdYVm5HamJKenlqazN1U3FnTmd3MkQteHJhMDQ0UFdyS1lqTExDN3NVcFZzZmxmc1lpczVtMlU3bzJvbFVxSjlpWjh2VDVIUE5iSzV6M0VRQ3VHbUJaQ2N4eVdrRllOWHE4VFp1b0xlRmhFUk5kYUtkWXhZQXBzVjY0RXhPNHFBcGRBY3dqalh3RERuRUgwdVN1dWhtbVF1WDBPT21wSFYzM0t2c2NFSWdhM29EN21tNTNvT3FWbS1lcHVqXzg5VlpINNIB5gFBVV95cUxNRVpSMms3SkNHRGlrNEYtVUNJTTIxQjlHMDNKQW4xb3pHR1ZiMGszOXBrN0FsZDFxNGZwenlWYWt6VVN5YjVmNEo1NjhndFZNSk5ETFo1dXdMblVGY0Q1Qk4zLW51ajFUSG0yVlpfSzJiSjBhbllMdWtTeGc5QjhMLUYzTFl3VDJQNTgtdmtmZmY3bE1sZXhvN05QeFh4dTZ5M0N4WVdKNWJvZXpGaG9yMXlmU1JQZnhnYWE4anR2Zk8tdHhIQnczOXJNbXlvZEp1TDRsZjdMcVR4UzZnZXZtVTFTRXlIUQ?oc=5",
-          "fonte": "Valor Econômico",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0RWTFBDdTNzNE9HY0xJUUZBdmxaWnI2VUN2LXJPQzhJZk55VWUxWVhZeGNLVmg5ZE56ajJDZXVxQzNMS0ctdF9BVmtVeEdONTBBWEhRZkZzdHkzNjhCTVhLVk1jTTlhaTh0OU04MjlMZmVYSkhUQktyWDQzTGFnVWZzd2hWVl9SUHkwZ2ZTTlhSMS1aNWdNZjVxUW1waFdf?oc=5",
+          "fonte": "StartSe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-16T09:00:01.000Z",
+          "data": "2026-12-16T15:12:01.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
         },
         {
-          "id": "08bb540c3a2b",
-          "outrosIds": [
-            "4fb25b67ecdf",
-            "23237ff1523a"
-          ],
-          "titulo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio",
-          "resumo": "Skydive: nova IA da OpenAI consegue controlar seu PC por texto ou áudio A OpenAI lan&ccedil;ou nesta segunda-feira (14) o Skydive , um recurso de intelig&ecirc;ncia artificial (IA) que permite ao ChatGPT controlar o computador a partir de comandos de voz ou texto. A ferramenta consegue movimentar o mouse, digitar,…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/skydive-nova-ia-da-openai-consegue-controlar-seu-pc-por-texto-ou-audio/",
-          "fonte": "Canaltech",
+          "id": "5cb09a4318b4",
+          "outrosIds": [],
+          "titulo": "Trump rejeita regulação global da IA no G20, mas admite discutir diretrizes com China",
+          "resumo": "Trump sugeriu que os Estados Unidos e a China, as duas maiores potências no campo da inteligência artificial, deveriam liderar as discussões sobre possíveis diretrizes The post Trump rejeita regulação global da IA no G20, mas admite discutir diretrizes com China appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/trump-rejeita-regulacao-global-da-ia-no-g20-mas-admite-discutir-diretrizes-com-china/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T13:02:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
+          "data": "2026-12-16T13:16:04.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Ft5iVOs3MkaHQ5xDXzloUQxkPY1M%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F6d71e73c-b2d9-4247-b289-b52dc0c48c64.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -399,23 +408,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fnvidia-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "1e0d6ea8049c",
-          "outrosIds": [],
-          "titulo": "Muse e Dots: Agentes de IA já movimentaram R$ 50 milhões em vendas na Nuvemshop",
-          "resumo": "Plataforma diz que pedidos originados por assistentes cresceram 8,1 vezes no primeiro semestre; ChatGPT respondeu por 96,3% das vendas recomendadas por IA The post Muse e Dots: Agentes de IA já movimentaram R$ 50 milhões em vendas na Nuvemshop appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/muse-e-dots-agentes-de-ia-ja-movimentaram-r-50-milhoes-em-vendas-na-nuvemshop/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-15T20:12:03.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -509,7 +501,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 13,
+      "itens": 14,
       "erro": null
     },
     {
@@ -621,7 +613,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 40,
+      "itens": 39,
       "erro": null
     }
   ]
