@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T06:17:21.783Z",
+  "geradoEm": "2026-12-16T09:17:25.008Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -25,7 +25,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fprojeto-que-moderniza-sistema-de-pagamentos-brasileiro-vai-a-sancao%2F20261210_00216g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "e5e58b9ca2c7",
@@ -45,19 +45,22 @@
           "pontos": 29
         },
         {
-          "id": "6f4f418602bf",
-          "outrosIds": [],
-          "titulo": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
-          "resumo": "O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo Castro (MDB-PI). — O senador Marcelo Castro está…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+          "id": "284f21dad181",
+          "outrosIds": [
+            "bb64bcb8f09a",
+            "f2c3d82699b3"
+          ],
+          "titulo": "Para Izalci, PEC enviada à Câmara é fundamental para autonomia do DF",
+          "resumo": "O senador Izalci Lucas (PL-DF) em pronunciamento no Plenário nesta segunda-feira (14), defendeu a aprovação da proposta de emenda à Constituição (PEC 1/2025) que altera as regras de gestão do Fundo Constitucional do Distrito Federal (FCDF). O texto prevê que o governo do Distrito Federal tenha autonomia para decidir…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/para-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T02:34:45.000Z",
+          "data": "2026-12-14T19:30:24.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fpec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi%2F20261215_06839cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fpec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi%2F20261215_06839cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fpara-izalci-pec-enviada-a-camara-e-fundamental-para-autonomia-do-df%2F20261214_01582cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
         },
@@ -79,7 +82,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "4823103e6991",
@@ -96,7 +99,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215201110779-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -344,22 +347,18 @@
           "pontos": 27
         },
         {
-          "id": "3263a93e87cd",
-          "outrosIds": [
-            "70b865b5272b"
-          ],
-          "titulo": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
+          "id": "70c4c6b8c0e3",
+          "outrosIds": [],
+          "titulo": "Gasto de empresas brasileiras com IA quadruplica em 2026, e Anthropic supera OpenAI",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2N3Nkc1U3FCR0pYQU5iTkQxU2dYV1NjRzQ3czhpYzQ4QmVtNWs0akE4ZUVhaTNocllHWHY4Y2ZSWmF4a0ZxWmdVUDMxMXltMllFQTVmZ3hSamZhTWxSYklqN2taNDl2bEhFMnZJSHEwU1ZxMHhEU3pDR1RSS3pKUnFiTkhKMWNOTnZwSkFBa05GUEZ2QmxXNkVGdUFuajNhWXIxYlR3dVh2ZmhHbXljU1ZDZjZYZkthZFp3R1lDSXNKYXlCbGU3ZzlzaDBPbVpONEFDMWZCYmJtUFlWTkxuQmU5Wl80X2k20gH3AUFVX3lxTE1QSnRZV05UZ3lmbmhOejVEWklwTVA2cU40UzFlaTFrSXBtdWtXUXZIcldIdk1ackNjcE12Mm9iTl9QX1dtWEQzLXVDZkZMMjBVSVpFdExNN3VRT3ZoLVJpcWY1S1RVRFJjNV96dGJ3WVF6Q0RlZ3ZHR3Fhb1ozVkRwMklPUF84d0VGZW1sZjlBYURmZzRvNksyc2V4UHVFaTNCZXdseUcyaVpfSHYyc1hMWkI4cUdETTdXREtTaEoySWpzV2hhRHo3emJYR2JKaklWcnhQcEVkSEkxRFVLRnRYdjhGV05lcDFtdkJXYU14cnBfMkg5dUU?oc=5",
-          "fonte": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFJrb0p2WDQxbmpDVmdYVm5HamJKenlqazN1U3FnTmd3MkQteHJhMDQ0UFdyS1lqTExDN3NVcFZzZmxmc1lpczVtMlU3bzJvbFVxSjlpWjh2VDVIUE5iSzV6M0VRQ3VHbUJaQ2N4eVdrRllOWHE4VFp1b0xlRmhFUk5kYUtkWXhZQXBzVjY0RXhPNHFBcGRBY3dqalh3RERuRUgwdVN1dWhtbVF1WDBPT21wSFYzM0t2c2NFSWdhM29EN21tNTNvT3FWbS1lcHVqXzg5VlpINNIB5gFBVV95cUxNRVpSMms3SkNHRGlrNEYtVUNJTTIxQjlHMDNKQW4xb3pHR1ZiMGszOXBrN0FsZDFxNGZwenlWYWt6VVN5YjVmNEo1NjhndFZNSk5ETFo1dXdMblVGY0Q1Qk4zLW51ajFUSG0yVlpfSzJiSjBhbllMdWtTeGc5QjhMLUYzTFl3VDJQNTgtdmtmZmY3bE1sZXhvN05QeFh4dTZ5M0N4WVdKNWJvZXpGaG9yMXlmU1JQZnhnYWE4anR2Zk8tdHhIQnczOXJNbXlvZEp1TDRsZjdMcVR4UzZnZXZtVTFTRXlIUQ?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T18:20:02.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
+          "data": "2026-12-16T09:00:01.000Z",
+          "tambemEm": [],
           "foto": null,
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "cc94b85912c3",
@@ -417,7 +416,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F2026-10-06T135019Z_94772462_RC23PNAXH1U3_RTRMADP_3_META-PLATFORMS-AI-CITI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -623,7 +622,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 42,
+      "itens": 39,
       "erro": null
     }
   ]
