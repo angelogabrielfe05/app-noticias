@@ -1,52 +1,34 @@
 {
-  "geradoEm": "2026-12-16T21:17:33.912Z",
+  "geradoEm": "2026-12-17T00:03:15.521Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "d119223fca8b",
+          "id": "8954cf8a25d6",
           "outrosIds": [
-            "4823103e6991",
+            "05ae7ca341bf",
             "4fc0d9f0aa27",
             "9e3f7033da63",
             "d987c67976ee",
             "bf42c2e88e31"
           ],
-          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+          "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 4.675/2025, conhecido como PL dos Mercados Digitais. Foram 39 votos favoráveis, ante 34 contrários e nenhuma abstenção. Entre outros pontos, o texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T19:07:00.000Z",
+          "data": "2026-12-16T23:06:00.000Z",
           "tambemEm": [
-            "Agência Senado",
-            "Agência Câmara"
+            "Agência Senado"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
-        },
-        {
-          "id": "269a4f0b580d",
-          "outrosIds": [],
-          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
-          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T17:56:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
+          "pontos": 32
         },
         {
           "id": "ea2ed45c7e6b",
@@ -71,6 +53,23 @@
           "pontos": 29
         },
         {
+          "id": "269a4f0b580d",
+          "outrosIds": [],
+          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
+          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T17:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "1217e46decfa",
           "outrosIds": [],
           "titulo": "Sancionada taxação de big techs e de investimentos hoje isentos",
@@ -85,22 +84,22 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
-          "id": "117b1c4d3927",
+          "id": "9fc164b3bd00",
           "outrosIds": [],
-          "titulo": "Plenário aprova urgência para cinco projetos de lei; acompanhe",
-          "resumo": "Bruno Spada / Câmara dos Deputados Sessão do Plenário da Câmara A Câmara dos Deputados aprovou nesta quarta-feira (16) a tramitação em regime de urgência para cinco projetos de lei: PL 3053/15, da ex-deputada Christiane de Souza Yared, que obriga o condenado por crime de trânsito a pagar os gastos do Sistema Único de…",
-          "link": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe",
+          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
+          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T17:27:00.000Z",
+          "data": "2026-12-16T15:03:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         }
@@ -145,26 +144,21 @@
           "pontos": 30
         },
         {
-          "id": "55ca4eed2365",
-          "outrosIds": [
-            "6b01104d0e14",
-            "7645c1242146"
-          ],
-          "titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
-          "resumo": "A previsão de receitas primárias da União para 2027 ficou R$ 15,1 bilhões maior, principalmente por causa da contribuição sobre plataformas digitais criada pelo projeto de ajuste fiscal. A revisão foi aprovada nesta segunda-feira (14) pela Comissão Mista de Orçamento (CMO). Com ela, a estimativa supera em R$ 52,2…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027",
-          "fonte": "Agência Senado",
+          "id": "fab118844931",
+          "outrosIds": [],
+          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-14T21:26:17.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "data": "2026-12-15T13:55:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fcmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027%2F20261214_01760t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F14%2Fcmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027%2F20261214_01760t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "b1b78c2ecb3d",
@@ -181,24 +175,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 25
         },
         {
-          "id": "fab118844931",
+          "id": "6b01104d0e14",
           "outrosIds": [],
-          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T13:55:00.000Z",
+          "titulo": "Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar",
+          "resumo": "IPCA+ 2050 chega a subir 6 pontos-base na abertura, mas volta a pagar IPCA + 7,17% ao ano, perto do fechamento de terça-feira, enquanto o governo sanciona a lei que eleva a CSLL dos bancos e a CMO vota o Orçamento de 2027 The post Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar appeared first on…",
+          "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-16122026/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T15:13:09.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2F2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2F2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 23
         }
       ]
     },
@@ -206,6 +200,31 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ad6961b47d87",
+          "outrosIds": [
+            "4c599e1ca343",
+            "02623c272ed2",
+            "6a91c60e6d95"
+          ],
+          "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+          "resumo": "O mercado financeiro brasileiro teve um dia de recuperação nesta quarta-feira (16). O Ibovespa subiu cerca de 0,7% e voltou a superar os 163 mil pontos. O indicador interrompeu uma sequência de quatro sessões de queda, apoiado principalmente pelas ações de bancos e pela melhora das bolsas internacionais. O dólar…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T22:52:00.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Exame Invest",
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 36
+        },
         {
           "id": "fef946d8f063",
           "outrosIds": [
@@ -251,54 +270,28 @@
           "pontos": 30
         },
         {
-          "id": "7b2ce4105eb2",
+          "id": "a4459f98428f",
           "outrosIds": [
-            "6a91c60e6d95",
-            "489040d59949"
-          ],
-          "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-          "resumo": "O dólar fechou em alta nesta segunda-feira (14), acompanhando a valorização da moeda estadunidense no mercado internacional. A bolsa brasileira teve mais um pregão de perdas, pressionada principalmente pelas ações de mineradoras. O Ibovespa recuou quase 1%, para a faixa dos 163 mil pontos, e renovou a mínima de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-14T22:44:00.000Z",
-          "tambemEm": [
-            "Money Times",
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FmrDjTR2zqhBRdsHsB9DYyyoKlEs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221206.jpg%3Fitok%3DLfnkvs7j&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
-          "id": "ada97a596e23",
-          "outrosIds": [
-            "afe8c6216b6b",
+            "47a303fba152",
+            "3138de61e76c",
             "e24d002096de",
             "1fc206abf445",
-            "6c3de0dcc4a4",
-            "3d73a6614d90",
-            "5fcf8dbb1855",
-            "3f349b6e0fc8",
-            "1dc775f75514"
+            "2876ad95fec8",
+            "1f8681afc303"
           ],
-          "titulo": "Três empresas da Bolsa anunciam mais de R$ 1,3 bilhão em dividendos e JCP; veja quem recebe",
-          "resumo": "Confira os valores e quem tem direito aos pagamentos The post Três empresas da Bolsa anunciam mais de R$ 1,3 bilhão em dividendos e JCP; veja quem recebe appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/tres-empresas-da-bolsa-anunciam-mais-de-r-13-bilhao-em-dividendos-e-jcp-veja-quem-recebe/",
-          "fonte": "Seu Dinheiro",
+          "titulo": "Banco Bmg (BMGB4) pagará R$ 191,9 milhões em JCP; veja quem tem direito",
+          "resumo": "O Banco Bmg (BMGB4) anunciou nesta quarta-feira (16) o pagamento de R$ 191,9 milhões em juros sobre o capital próprio (JCP), referentes ao quarto trimestre de 2026. Segundo fato relevante divulgado ao mercado, o valor corresponde a R$ 0,30 por ação ordinária e preferencial. Com a retenção de 17,5% de Imposto de Renda…",
+          "link": "https://www.moneytimes.com.br/banco-bmg-bmgb4-pagara-r-1919-milhoes-em-jcp-veja-quem-tem-direito/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-15T22:26:25.000Z",
+          "data": "2026-12-16T21:30:15.000Z",
           "tambemEm": [
-            "Money Times",
-            "InfoMoney"
+            "Seu Dinheiro"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-investir-2025.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -321,7 +314,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -349,24 +342,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "0f8b2a50c663",
-          "outrosIds": [],
-          "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação",
-          "resumo": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica",
-          "link": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T22:52:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "91c6f61b2ed5",
@@ -397,6 +373,23 @@
           "data": "2026-12-16T18:47:41.000Z",
           "tambemEm": [],
           "foto": null,
+          "pontos": 24
+        },
+        {
+          "id": "0f8b2a50c663",
+          "outrosIds": [],
+          "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 milhões de empregos e cobram regulação",
+          "resumo": "Especialistas e representantes do governo defendem requalificação urgente de jovens e mulheres e a aprovação de marco legal para proteger trabalhadores da gestão algorítmica",
+          "link": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-15T22:52:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         },
         {
@@ -620,7 +613,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 34,
       "erro": null
     }
   ]
