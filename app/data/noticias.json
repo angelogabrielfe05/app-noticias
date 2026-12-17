@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T12:17:25.529Z",
+  "geradoEm": "2026-12-17T15:17:22.919Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -31,21 +31,29 @@
           "pontos": 32
         },
         {
-          "id": "463f96566965",
-          "outrosIds": [],
-          "titulo": "Senado aprova política de diagnóstico e novas regras de compras no SUS",
-          "resumo": "O Senado aprovou nesta quarta-feira (16) um projeto de lei que busca ampliar o acesso a exames laboratoriais no Sistema Único de Saúde (SUS) e autoriza o Ministério da Saúde a centralizar licitações para atender às demandas de estados e municípios. O PL 5.478/2025 recebeu parecer favorável da senadora Dra. Eudócia…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus",
-          "fonte": "Agência Senado",
+          "id": "f9167f54e7ee",
+          "outrosIds": [
+            "4e5e94ad8c70",
+            "8f25d8bd9524",
+            "9790ec86da90",
+            "f07504d89d5d"
+          ],
+          "titulo": "Câmara aprova projeto que institui em lei a Política Nacional de Educação Especial Inclusiva",
+          "resumo": "Tema atualmente é regulamentado por decreto; texto será enviado ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1330762-camara-aprova-projeto-que-institui-em-lei-a-politica-nacional-de-educacao-especial-inclusiva",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T01:29:46.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T02:23:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Brasil"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 30
         },
         {
           "id": "8954cf8a25d6",
@@ -110,6 +118,30 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "43a4de6e44fd",
+          "outrosIds": [
+            "d6eac248f352",
+            "5adb2d6db8e7",
+            "9afa5aa31493"
+          ],
+          "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T03:15:25.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "203fadf7c7a6",
           "outrosIds": [],
           "titulo": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
@@ -144,19 +176,19 @@
           "pontos": 28
         },
         {
-          "id": "fab118844931",
+          "id": "d08eb8b86868",
           "outrosIds": [],
-          "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-          "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-          "fonte": "Agência Gov",
+          "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+          "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que também levou a instituição a diminuir de 1,8% para 1,7% a estimativa de expansão do Produto Interno Bruto - PIB (soma de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-15T13:55:00.000Z",
+          "data": "2026-12-17T13:44:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Ftoda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra%2F%40%40download%2Fimage%2F_raf0110-15.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -176,23 +208,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "49bcb03243da",
-          "outrosIds": [],
-          "titulo": "Tesouro IPCA e dólar na carteira; o que a FGV recomenda comprar e evitar em 2027",
-          "resumo": "O Tesouro IPCA+ com vencimento entre 2029 e 2035 é a preferência do Centro de Estudos em Finanças da Fundação Getulio Vargas (FGVcef) na renda fixa para os investimentos em 2027. Com juros reais próximos de 7,5% ao ano, o título público garante ganho acima da inflação a quem o leva até o vencimento. Em […]",
-          "link": "https://www.moneytimes.com.br/tesouro-ipca-e-dolar-na-carteira-o-que-a-fgv-recomenda-comprar-e-evitar-em-2027-rmjk/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T11:43:07.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftesouro-direto.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftesouro-direto.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         }
       ]
     },
@@ -254,7 +269,6 @@
             "d9958cde7c3f",
             "54e01a77a9f1",
             "b198af9a23c0",
-            "164ebe7671dd",
             "d2c6e25aae3a",
             "70d9c3521e91"
           ],
@@ -267,53 +281,53 @@
           "data": "2026-12-15T21:41:12.000Z",
           "tambemEm": [
             "Money Times",
-            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 30
         },
         {
-          "id": "e3c5422db5b8",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário vende agência do Banco do Brasil (BBAS3) por R$ 32 milhões; IFIX cai",
-          "resumo": "O fundo imobiliário Tivio Renda (TVRI11) vendeu um dos imóveis de seu portfólio, localizado em Fortaleza (CE), por R$ 32 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o ativo, atualmente locado ao Banco do Brasil (BBAS3), com contrato vigente até novembro de 2036, possui 3.306 metros…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-agencia-do-banco-do-brasil-bbas3-por-r-32-milhoes-ifix-cai-igdl/",
+          "id": "a6200fac7975",
+          "outrosIds": [
+            "e3c5422db5b8"
+          ],
+          "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
+          "resumo": "TVRI11 se desfaz de imóvel em Fortaleza (CE) após estender contrato de locação até 2036, mas instituição financeira segue como principal inquilina do portfólio The post FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T12:30:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "b82d78d67111",
+          "outrosIds": [
+            "18bcbb1243dd"
+          ],
+          "titulo": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
+          "resumo": "Os índices de Wall Street engatam o segundo de ganhos consecutivos com impulso do setor de tecnologia, em meio à recuperação das ações da Nvidia (NDVA). Por volta de 11h40 (horário de Brasília), Dow Jones subia 1,03%, aos 48.411,62 pontos; S&P 500 operava com alta de 1,92%, aos 7.108,75 pontos e Nasdaq tinha ganho de…",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-17-12-26-lils/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T10:35:05.000Z",
+          "data": "2026-12-17T14:50:43.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbanco-do-brasil.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbanco-do-brasil.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "a4459f98428f",
-          "outrosIds": [
-            "eb12e18fcfc7",
-            "79c94165cdea",
-            "e24d002096de",
-            "1fc206abf445"
-          ],
-          "titulo": "Banco Bmg (BMGB4) pagará R$ 191,9 milhões em JCP; veja quem tem direito",
-          "resumo": "O Banco Bmg (BMGB4) anunciou nesta quarta-feira (16) o pagamento de R$ 191,9 milhões em juros sobre o capital próprio (JCP), referentes ao quarto trimestre de 2026. Segundo fato relevante divulgado ao mercado, o valor corresponde a R$ 0,30 por ação ordinária e preferencial. Com a retenção de 17,5% de Imposto de Renda…",
-          "link": "https://www.moneytimes.com.br/banco-bmg-bmgb4-pagara-r-1919-milhoes-em-jcp-veja-quem-tem-direito/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T21:30:15.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -322,19 +336,38 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "db7618e40b9d",
+          "id": "a40e51f8c249",
           "outrosIds": [
-            "60a1b92664aa"
+            "8868e20d651f"
           ],
-          "titulo": "Anthropic acusa Rússia de usar Claude em golpe para recrutar soldados estrangeiros",
+          "titulo": "Estados dos EUA processam OpenAI, Anthropic e Google para conter ‘perigo imediato’ da IA",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU1VWW1IUFd6ejRRc3VvQXRaZUh4ZHFvMjFpTXRmRzVKRXk1UUpkdTRfUmJSOXVCUnJKcFNfbjRXdktPaXZ3QzdMT0pBdUctZzlxUXlmSXVTSHZoODVxeFhkV3U5TDZxRThyYkFLOXhZSy1GMXJUZzRDSW85WTlmQW5IeUJNdG1EMTJXeXFHTVN4S3VMS2xOQUdJUjliSXlGNFhRb1Y2X2pNVEwtemdabHJPVWxZakd2aUdsRmRkbUdvTE1kTzU0czB6ZU9mQkRVWGJBcmdwN3ZyZw?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHZ5R2VXVHRoVlNFUm1sSTc5MEdiODY4UUd4NFlOeHFlUDd5ZVBaaXZvSEVXMnhJVmhzUEgtcUdPSTZFb1BLS0ZwMDZmNUdyd3FBbmM0Q1BzUVozVU9iOVVNYmhDckpOSkF5WTc3dFlJMHVubEQ4VWx1cGRxSks0aXlfTWVXazBtMGR4dGhZTUZJNlhUQm1rdnNBbzM5TWdxcF9sdU9CbkFIcVpicXptZ05HR2wtYW9Hcnc?oc=5",
+          "fonte": "VEJA",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T12:04:23.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T13:46:44.000Z",
+          "tambemEm": [
+            "Gazeta do Povo"
+          ],
           "foto": null,
+          "pontos": 26
+        },
+        {
+          "id": "689dd7e91e29",
+          "outrosIds": [],
+          "titulo": "“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
+          "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
+          "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T15:14:56.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         },
         {
@@ -375,23 +408,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261208181341675-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "a514a81ec026",
-          "outrosIds": [],
-          "titulo": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
-          "resumo": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos O post Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T01:33:57.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fhacker_medicina.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fhacker_medicina.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         },
         {
           "id": "3bf7f4bcfffb",
@@ -502,7 +518,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 13,
       "erro": null
     },
     {
@@ -614,7 +630,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 32,
       "erro": null
     }
   ]
