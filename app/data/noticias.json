@@ -1,34 +1,53 @@
 {
-  "geradoEm": "2026-12-17T00:17:22.753Z",
+  "geradoEm": "2026-12-17T03:17:28.170Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8954cf8a25d6",
+          "id": "d119223fca8b",
           "outrosIds": [
-            "05ae7ca341bf",
+            "87bf4fe5feed",
+            "4823103e6991",
             "4fc0d9f0aa27",
             "9e3f7033da63",
             "d987c67976ee",
             "bf42c2e88e31"
           ],
-          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
-          "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 4.675/2025, conhecido como PL dos Mercados Digitais. Foram 39 votos favoráveis, ante 34 contrários e nenhuma abstenção. Entre outros pontos, o texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
+          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T23:06:00.000Z",
+          "data": "2026-12-16T19:07:00.000Z",
           "tambemEm": [
-            "Agência Senado"
+            "Agência Senado",
+            "Agência Câmara"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 33
+        },
+        {
+          "id": "269a4f0b580d",
+          "outrosIds": [],
+          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
+          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T17:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
         },
         {
           "id": "ea2ed45c7e6b",
@@ -50,24 +69,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fgirao-acusa-stf-de-perseguicao-politica-a-parlamentares%2F20261216_02984g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fgirao-acusa-stf-de-perseguicao-politica-a-parlamentares%2F20261216_02984g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
-        },
-        {
-          "id": "269a4f0b580d",
-          "outrosIds": [],
-          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
-          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T17:56:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "1217e46decfa",
@@ -87,21 +89,21 @@
           "pontos": 28
         },
         {
-          "id": "9fc164b3bd00",
+          "id": "117b1c4d3927",
           "outrosIds": [],
-          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
-          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
-          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
+          "titulo": "Plenário aprova urgência para cinco projetos de lei; acompanhe",
+          "resumo": "Bruno Spada / Câmara dos Deputados Sessão do Plenário da Câmara A Câmara dos Deputados aprovou nesta quarta-feira (16) a tramitação em regime de urgência para cinco projetos de lei: PL 3053/15, da ex-deputada Christiane de Souza Yared, que obriga o condenado por crime de trânsito a pagar os gastos do Sistema Único de…",
+          "link": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T15:03:00.000Z",
+          "data": "2026-12-16T17:27:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215191918817-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         }
       ]
     },
@@ -124,7 +126,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2F55708941960-f405e8e01f-b-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2F55708941960-f405e8e01f-b-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "c56966640439",
@@ -141,7 +143,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216101050760-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216101050760-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "fab118844931",
@@ -178,19 +180,19 @@
           "pontos": 25
         },
         {
-          "id": "6b01104d0e14",
+          "id": "43a4de6e44fd",
           "outrosIds": [],
-          "titulo": "Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar",
-          "resumo": "IPCA+ 2050 chega a subir 6 pontos-base na abertura, mas volta a pagar IPCA + 7,17% ao ano, perto do fechamento de terça-feira, enquanto o governo sanciona a lei que eleva a CSLL dos bancos e a CMO vota o Orçamento de 2027 The post Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar appeared first on…",
-          "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-16122026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T15:13:09.000Z",
+          "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+          "resumo": "O Plenário do Senado aprovou, por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto (PLP 342/2026) foi…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T03:15:25.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2F2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F10%2F2025-10-27T215425Z_1_LYNXMPEL9Q0VS_RTROPTP_4_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         }
@@ -246,7 +248,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "18c7028f6fa3",
@@ -267,7 +269,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "a4459f98428f",
@@ -345,34 +347,20 @@
           "pontos": 25
         },
         {
-          "id": "91c6f61b2ed5",
+          "id": "a514a81ec026",
           "outrosIds": [],
-          "titulo": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
-          "resumo": "Modelo ajudou pesquisadores a identificar mais de 100 vulnerabilidades em apenas 48 horas; acesso será restrito a empresas e especialistas aprovados pelo Google O post Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
+          "titulo": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
+          "resumo": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos O post Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
           "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-16T20:52:24.000Z",
+          "data": "2026-12-17T01:33:57.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fhacker_medicina.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fhacker_medicina.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "b49e46b81144",
-          "outrosIds": [],
-          "titulo": "Oito agentes de IA por funcionário: o novo organograma da Anthropic",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0RWTFBDdTNzNE9HY0xJUUZBdmxaWnI2VUN2LXJPQzhJZk55VWUxWVhZeGNLVmg5ZE56ajJDZXVxQzNMS0ctdF9BVmtVeEdONTBBWEhRZkZzdHkzNjhCTVhLVk1jTTlhaTh0OU04MjlMZmVYSkhUQktyWDQzTGFnVWZzd2hWVl9SUHkwZ2ZTTlhSMS1aNWdNZjVxUW1waFdf?oc=5",
-          "fonte": "StartSe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T18:47:41.000Z",
-          "tambemEm": [],
-          "foto": null,
           "pontos": 24
         },
         {
@@ -393,20 +381,34 @@
           "pontos": 24
         },
         {
-          "id": "5cb09a4318b4",
+          "id": "91c6f61b2ed5",
           "outrosIds": [],
-          "titulo": "Trump rejeita regulação global da IA no G20, mas admite discutir diretrizes com China",
-          "resumo": "Trump sugeriu que os Estados Unidos e a China, as duas maiores potências no campo da inteligência artificial, deveriam liderar as discussões sobre possíveis diretrizes The post Trump rejeita regulação global da IA no G20, mas admite discutir diretrizes com China appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/trump-rejeita-regulacao-global-da-ia-no-g20-mas-admite-discutir-diretrizes-com-china/",
-          "fonte": "InfoMoney",
+          "titulo": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
+          "resumo": "Modelo ajudou pesquisadores a identificar mais de 100 vulnerabilidades em apenas 48 horas; acesso será restrito a empresas e especialistas aprovados pelo Google O post Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-16T13:16:04.000Z",
+          "data": "2026-12-16T20:52:24.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2F2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 23
+        },
+        {
+          "id": "b49e46b81144",
+          "outrosIds": [],
+          "titulo": "Oito agentes de IA por funcionário: o novo organograma da Anthropic",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM0RWTFBDdTNzNE9HY0xJUUZBdmxaWnI2VUN2LXJPQzhJZk55VWUxWVhZeGNLVmg5ZE56ajJDZXVxQzNMS0ctdF9BVmtVeEdONTBBWEhRZkZzdHkzNjhCTVhLVk1jTTlhaTh0OU04MjlMZmVYSkhUQktyWDQzTGFnVWZzd2hWVl9SUHkwZ2ZTTlhSMS1aNWdNZjVxUW1waFdf?oc=5",
+          "fonte": "StartSe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T18:47:41.000Z",
+          "tambemEm": [],
+          "foto": null,
           "pontos": 23
         }
       ]
@@ -613,7 +615,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 35,
       "erro": null
     }
   ]
