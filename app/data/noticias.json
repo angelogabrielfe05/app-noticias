@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T05:49:50.623Z",
+  "geradoEm": "2026-12-17T06:17:29.699Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,12 +8,10 @@
         {
           "id": "d119223fca8b",
           "outrosIds": [
+            "b63b43af52d4",
+            "e93a57fcc0ee",
             "87bf4fe5feed",
-            "4823103e6991",
-            "4fc0d9f0aa27",
-            "9e3f7033da63",
-            "d987c67976ee",
-            "bf42c2e88e31"
+            "4823103e6991"
           ],
           "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
           "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
@@ -33,19 +31,36 @@
           "pontos": 33
         },
         {
-          "id": "269a4f0b580d",
+          "id": "463f96566965",
           "outrosIds": [],
-          "titulo": "Ao validar Lei da Dosimetria, STF abre caminho para reduções de pena",
-          "resumo": "O plenário do Supremo Tribunal Federal (STF) concluiu o julgamento sobre a Lei da Dosimetria, legislação que altera as regras para o cálculo de penas de crimes contra o Estado Democrático de Direito. A legislação deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+          "titulo": "Senado aprova política de diagnóstico e novas regras de compras no SUS",
+          "resumo": "O Senado aprovou nesta quarta-feira (16) um projeto de lei que busca ampliar o acesso a exames laboratoriais no Sistema Único de Saúde (SUS) e autoriza o Ministério da Saúde a centralizar licitações para atender às demandas de estados e municípios. O PL 5.478/2025 recebeu parecer favorável da senadora Dra. Eudócia…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T01:29:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "8954cf8a25d6",
+          "outrosIds": [],
+          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
+          "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 4.675/2025, conhecido como PL dos Mercados Digitais. Foram 39 votos favoráveis, ante 34 contrários e nenhuma abstenção. Entre outros pontos, o texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T17:56:00.000Z",
+          "data": "2026-12-16T23:06:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FK-LHa2iu_ZeORwFUS4y-LeXcLKs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9256.jpg%3Fitok%3D9EtzfhoB&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 29
         },
@@ -72,38 +87,21 @@
           "pontos": 28
         },
         {
-          "id": "1217e46decfa",
+          "id": "110980841763",
           "outrosIds": [],
-          "titulo": "Sancionada taxação de big techs e de investimentos hoje isentos",
-          "resumo": "O presidente da República em exercício, Geraldo Alckmin, sancionou sem vetos na terça-feira (15) a lei que institui um taxação de 5% sobre as big techs, aumenta imposto pago pelos bancos de 20% para 25% e tributa em 5% os rendimentos com letras de crédito até então isentas, como LCA e LCI. O objetivo da Lei 15.588 —…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T17:46:16.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos%2F20240124_00007leo-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
-          "id": "9fc164b3bd00",
-          "outrosIds": [],
-          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
-          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
-          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
+          "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+          "resumo": "Thiago Cristino/Câmara dos Deputados Rodrigo de Castro, relator do projeto A Câmara dos Deputados aprovou o texto-base do Projeto de Lei 3024/26, que cria regras para a representação digital de direitos ligados a imóveis. De autoria do deputado Leur Lomanto Júnior (União-BA), o projeto altera a Lei de Registros…",
+          "link": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T15:03:00.000Z",
+          "data": "2026-12-17T05:33:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215185531027-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215185531027-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 26
         }
       ]
     },
@@ -183,7 +181,7 @@
           "id": "43a4de6e44fd",
           "outrosIds": [],
           "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
-          "resumo": "O Plenário do Senado aprovou, por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto (PLP 342/2026) foi…",
+          "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto…",
           "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
           "fonte": "Agência Senado",
           "oficial": true,
@@ -425,30 +423,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -495,23 +493,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 17,
+      "itens": 18,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
