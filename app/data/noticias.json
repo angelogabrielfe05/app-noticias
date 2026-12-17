@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T09:17:32.262Z",
+  "geradoEm": "2026-12-17T12:17:25.529Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -62,7 +62,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
+        },
+        {
+          "id": "9fc164b3bd00",
+          "outrosIds": [],
+          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
+          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
+          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T10:54:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
         },
         {
           "id": "ea2ed45c7e6b",
@@ -85,23 +102,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fgirao-acusa-stf-de-perseguicao-politica-a-parlamentares%2F20261216_02984g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 27
-        },
-        {
-          "id": "110980841763",
-          "outrosIds": [],
-          "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
-          "resumo": "Thiago Cristino/Câmara dos Deputados Rodrigo de Castro, relator do projeto A Câmara dos Deputados aprovou o texto-base do Projeto de Lei 3024/26, que cria regras para a representação digital de direitos ligados a imóveis. De autoria do deputado Leur Lomanto Júnior (União-BA), o projeto altera a Lei de Registros…",
-          "link": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T05:33:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215185531027-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215185531027-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
         }
       ]
     },
@@ -178,21 +178,21 @@
           "pontos": 25
         },
         {
-          "id": "fe80e8818d58",
+          "id": "49bcb03243da",
           "outrosIds": [],
-          "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
-          "resumo": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer 0,5% em 2027, segundo uma projeção feita pela Confederação Nacional da Indústria (CNI) e divulgada nesta terça-feira (15). A estimativa aponta desaceleração em todos os setores, com estagnação da…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T14:53:00.000Z",
+          "titulo": "Tesouro IPCA e dólar na carteira; o que a FGV recomenda comprar e evitar em 2027",
+          "resumo": "O Tesouro IPCA+ com vencimento entre 2029 e 2035 é a preferência do Centro de Estudos em Finanças da Fundação Getulio Vargas (FGVcef) na renda fixa para os investimentos em 2027. Com juros reais próximos de 7,5% ao ano, o título público garante ganho acima da inflação a quem o leva até o vencimento. Em […]",
+          "link": "https://www.moneytimes.com.br/tesouro-ipca-e-dolar-na-carteira-o-que-a-fgv-recomenda-comprar-e-evitar-em-2027-rmjk/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T11:43:07.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FediqFyG2Rh4KmuxXy51thxDe0Sg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F16%2F1_12514-fachada-7-66920695_copy.jpg%3Fitok%3DQpXsGzIT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftesouro-direto.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftesouro-direto.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         }
       ]
     },
@@ -223,7 +223,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 35
+          "pontos": 34
         },
         {
           "id": "fef946d8f063",
@@ -249,35 +249,57 @@
           "pontos": 32
         },
         {
-          "id": "18c7028f6fa3",
+          "id": "4290ae95b9a4",
           "outrosIds": [
-            "c13debbd5733"
+            "d9958cde7c3f",
+            "54e01a77a9f1",
+            "b198af9a23c0",
+            "164ebe7671dd",
+            "d2c6e25aae3a",
+            "70d9c3521e91"
           ],
-          "titulo": "ETFs de renda fixa crescem 126% e alcançam R$ 76,3 bilhões em patrimônio",
-          "resumo": "Número de ETFs em negociação aumentou de 43 para 84 entre janeiro e novembro",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/etfs-de-renda-fixa-crescem-126-e-alcancam-r-763-bilhoes-em-patrimonio/",
+          "titulo": "Ibovespa B3 recua 0,66%, puxada por baixa no mercado global; dólar fica em R$ 5,77",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (15) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-066-puxada-por-baixa-no-mercado-global-dolar-fica-em-r-577/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T14:46:38.000Z",
+          "data": "2026-12-15T21:41:12.000Z",
           "tambemEm": [
+            "Money Times",
+            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F11%2F13165925%2Fexperimentando-bolsa.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 32
+        },
+        {
+          "id": "e3c5422db5b8",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário vende agência do Banco do Brasil (BBAS3) por R$ 32 milhões; IFIX cai",
+          "resumo": "O fundo imobiliário Tivio Renda (TVRI11) vendeu um dos imóveis de seu portfólio, localizado em Fortaleza (CE), por R$ 32 milhões, mostra fato relevante divulgado ao mercado. De acordo com o documento, o ativo, atualmente locado ao Banco do Brasil (BBAS3), com contrato vigente até novembro de 2036, possui 3.306 metros…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-vende-agencia-do-banco-do-brasil-bbas3-por-r-32-milhoes-ifix-cai-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T10:35:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbanco-do-brasil.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbanco-do-brasil.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "a4459f98428f",
           "outrosIds": [
-            "47a303fba152",
-            "3138de61e76c",
+            "eb12e18fcfc7",
+            "79c94165cdea",
             "e24d002096de",
-            "1fc206abf445",
-            "2876ad95fec8",
-            "1f8681afc303"
+            "1fc206abf445"
           ],
           "titulo": "Banco Bmg (BMGB4) pagará R$ 191,9 milhões em JCP; veja quem tem direito",
           "resumo": "O Banco Bmg (BMGB4) anunciou nesta quarta-feira (16) o pagamento de R$ 191,9 milhões em juros sobre o capital próprio (JCP), referentes ao quarto trimestre de 2026. Segundo fato relevante divulgado ao mercado, o valor corresponde a R$ 0,30 por ação ordinária e preferencial. Com a retenção de 17,5% de Imposto de Renda…",
@@ -286,35 +308,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-16T21:30:15.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2023%2F11%2Fbanco-bmg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "65a10e2649e5",
-          "outrosIds": [
-            "94ae6a55fb73"
-          ],
-          "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
-          "resumo": "Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do ano reduz a…",
-          "link": "https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T10:46:12.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Finvestimentos-mercados-real-moeda-mercado-financeiro-e1785526859381.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 22
         }
       ]
     },
@@ -322,6 +321,22 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "db7618e40b9d",
+          "outrosIds": [
+            "60a1b92664aa"
+          ],
+          "titulo": "Anthropic acusa Rússia de usar Claude em golpe para recrutar soldados estrangeiros",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU1VWW1IUFd6ejRRc3VvQXRaZUh4ZHFvMjFpTXRmRzVKRXk1UUpkdTRfUmJSOXVCUnJKcFNfbjRXdktPaXZ3QzdMT0pBdUctZzlxUXlmSXVTSHZoODVxeFhkV3U5TDZxRThyYkFLOXhZSy1GMXJUZzRDSW85WTlmQW5IeUJNdG1EMTJXeXFHTVN4S3VMS2xOQUdJUjliSXlGNFhRb1Y2X2pNVEwtemdabHJPVWxZakd2aUdsRmRkbUdvTE1kTzU0czB6ZU9mQkRVWGJBcmdwN3ZyZw?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T12:04:23.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
+        },
         {
           "id": "8e132540732c",
           "outrosIds": [
@@ -379,42 +394,21 @@
           "pontos": 23
         },
         {
-          "id": "b010f16bf99f",
-          "outrosIds": [
-            "909e2ac8099f"
-          ],
-          "titulo": "Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência",
-          "resumo": "Serviço usa modelos de IA desenvolvidos no país e funciona por telefone, SMS, aplicativos e TV, mas avaliação independente mostra que eles ficam muito atrás dos líderes globais The post Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/agentes-de-ia-de-graca-coreia-do-sul-quer-ser-potencia-em-inteligencia-artificial/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T08:00:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSeul.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSeul.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "91c6f61b2ed5",
+          "id": "3bf7f4bcfffb",
           "outrosIds": [],
-          "titulo": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança",
-          "resumo": "Modelo ajudou pesquisadores a identificar mais de 100 vulnerabilidades em apenas 48 horas; acesso será restrito a empresas e especialistas aprovados pelo Google O post Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
-          "fonte": "Olhar Digital",
+          "titulo": "PerfectTed is making AI everyone’s advantage",
+          "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "link": "https://openai.com/business/customer-stories/perfectted",
+          "fonte": "OpenAI (blog oficial)",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T20:52:24.000Z",
+          "categoria": "empresa",
+          "data": "2026-12-17T00:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini_titanium.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3kRSpMssDsj2roQwcMpnCp%2F6398dae8b98033ed84cfaf6a7ec747de%2FPerfectTed-SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3kRSpMssDsj2roQwcMpnCp%2F6398dae8b98033ed84cfaf6a7ec747de%2FPerfectTed-SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 23
         }
       ]
     }
@@ -508,7 +502,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 17,
+      "itens": 18,
       "erro": null
     },
     {
@@ -592,7 +586,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1472,
+      "itens": 1473,
       "erro": null
     },
     {
@@ -620,7 +614,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 35,
+      "itens": 37,
       "erro": null
     }
   ]
