@@ -1,35 +1,10 @@
 {
-  "geradoEm": "2026-12-17T18:17:24.877Z",
+  "geradoEm": "2026-12-17T21:17:27.491Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "d119223fca8b",
-          "outrosIds": [
-            "b63b43af52d4",
-            "e93a57fcc0ee",
-            "87bf4fe5feed",
-            "4823103e6991"
-          ],
-          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T19:07:00.000Z",
-          "tambemEm": [
-            "Agência Senado",
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "f9167f54e7ee",
           "outrosIds": [
@@ -52,6 +27,31 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "d119223fca8b",
+          "outrosIds": [
+            "b63b43af52d4",
+            "e93a57fcc0ee",
+            "87bf4fe5feed",
+            "4823103e6991"
+          ],
+          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T19:07:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
         },
@@ -90,26 +90,25 @@
           "pontos": 28
         },
         {
-          "id": "ea2ed45c7e6b",
+          "id": "7e82e18f3abb",
           "outrosIds": [
-            "471dcf7af0a5",
-            "60cf62d9bf9f"
+            "70c048e3d590"
           ],
-          "titulo": "Girão acusa STF de perseguição política a parlamentares",
-          "resumo": "Em pronunciamento no Plenário nesta quarta-feira (16), o senador Eduardo Girão (Novo-CE) questionou a atuação do Supremo Tribunal Federal (STF) em processos envolvendo parlamentares e políticos eleitos. Girão criticou decisão do ministro Flávio Dino de suspender a diplomação do senador eleito Deltan Dallagnol…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/girao-acusa-stf-de-perseguicao-politica-a-parlamentares",
-          "fonte": "Agência Senado",
+          "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS",
+          "resumo": "Evento no Palácio do Planalto também marcou a sanção da lei que institucionaliza a Força Nacional do SUS como política de Estado. Lula também entregou a Medalha do Mérito Oswaldo Cruz a pessoas e instituições que contribuem para o desenvolvimento da saúde pública no Brasil",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T20:12:14.000Z",
+          "data": "2026-12-17T16:17:00.000Z",
           "tambemEm": [
             "Agência Brasil"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fgirao-acusa-stf-de-perseguicao-politica-a-parlamentares%2F20261216_02984g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fgirao-acusa-stf-de-perseguicao-politica-a-parlamentares%2F20261216_02984g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         }
       ]
     },
@@ -156,7 +155,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2F55708941960-f405e8e01f-b-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2F55708941960-f405e8e01f-b-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "c56966640439",
@@ -173,7 +172,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216101050760-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216101050760-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
+        },
+        {
+          "id": "8536e798d63b",
+          "outrosIds": [],
+          "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+          "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Bruto (PIB, a soma dos bens e serviços…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T18:17:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "d08eb8b86868",
@@ -190,23 +206,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "b1b78c2ecb3d",
-          "outrosIds": [],
-          "titulo": "Senado torna permanente incentivo fiscal à indústria da reciclagem",
-          "resumo": "Pessoas e empresas que financiam projetos de reciclagem poderão continuar a deduzir parte do Imposto de Renda mesmo depois de 2026, quando o benefício terminaria. O Plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que torna permanente o incentivo fiscal previsto na Lei de Incentivo à Reciclagem e…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T21:20:03.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F15%2Fsenado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem%2F20261215_05180w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 25
         }
       ]
@@ -216,11 +215,31 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "bd3147547073",
+          "outrosIds": [
+            "de45f721e8d8"
+          ],
+          "titulo": "Fundos imobiliários de tijolo são os preferidos dos investidores na B3, segundo Datawise+",
+          "resumo": "TRX Real Estate mantém a liderança pelo quarto mês seguido, e quatro fundos entram na lista dos dez mais negociados em novembro",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/fundos-imobiliarios-de-tijolo-sao-os-preferidos-dos-investidores-na-b3-segundo-datawise/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T19:09:29.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
           "id": "ad6961b47d87",
           "outrosIds": [
             "4c599e1ca343",
-            "02623c272ed2",
-            "6a91c60e6d95"
+            "02623c272ed2"
           ],
           "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
           "resumo": "O mercado financeiro brasileiro teve um dia de recuperação nesta quarta-feira (16). O Ibovespa subiu cerca de 0,7% e voltou a superar os 163 mil pontos. O indicador interrompeu uma sequência de quatro sessões de queda, apoiado principalmente pelas ações de bancos e pela melhora das bolsas internacionais. O dólar…",
@@ -231,14 +250,13 @@
           "data": "2026-12-16T22:52:00.000Z",
           "tambemEm": [
             "Money Times",
-            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FaNPxSQvMJd1ttuJjkuvcrLDFM_I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2022-01-13t231757z_1_lynxmpei0c16j_rtroptp_4_brazil-headquarters-shift.jpg%3Fitok%3DRA5RUtML&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 32
         },
         {
           "id": "fef946d8f063",
@@ -261,32 +279,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
-        },
-        {
-          "id": "4290ae95b9a4",
-          "outrosIds": [
-            "d9958cde7c3f",
-            "54e01a77a9f1",
-            "b198af9a23c0",
-            "d2c6e25aae3a",
-            "70d9c3521e91"
-          ],
-          "titulo": "Ibovespa B3 recua 0,66%, puxada por baixa no mercado global; dólar fica em R$ 5,77",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (15) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-066-puxada-por-baixa-no-mercado-global-dolar-fica-em-r-577/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-15T21:41:12.000Z",
-          "tambemEm": [
-            "Money Times",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F15184005%2Fibovespa-b3-recua-066-puxada-baixa-no-mercado-global-dolar-fica-em-r-577.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 30
         },
         {
@@ -308,7 +300,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "9d2b36c1cae1",
@@ -334,18 +326,27 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "d63a19aed4b5",
-          "outrosIds": [],
-          "titulo": "Anthropic oferece até US$ 100 milhões para testar hipóteses do Claude em biologia",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmNJblBac2w2b1BRNmxveF9xeHJfV1l5SndDZ05EUFQxcW9GZWhOUWlkYThkbmp2c0poUFdQYkVDbGE5MmFjVnRqS3oxbndENDFDSFZud2Z5UTNwbnVhZVh3R3RNaDNqbUVxandMeWNsVUcybXlhUVI0VE92bjN3dFAxNnE?oc=5",
-          "fonte": "Exame",
+          "id": "b9a4ec08e692",
+          "outrosIds": [
+            "89e0ac097134",
+            "d63a19aed4b5"
+          ],
+          "titulo": "Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA",
+          "resumo": "Claude Conjectures reúne centenas de hipóteses ainda não comprovadas; projetos selecionados poderão receber financiamento e créditos para usar a ferramenta da empresa The post Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/anthropic-oferece-us-100-milhoes-para-testar-descobertas-biologicas-sugeridas-por-ia/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T17:51:45.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 24
+          "data": "2026-12-17T21:17:01.000Z",
+          "tambemEm": [
+            "Exame",
+            "Valor Econômico"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "22fdcc7c5185",
@@ -361,23 +362,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "689dd7e91e29",
-          "outrosIds": [],
-          "titulo": "“P*to com a OpenAI”: ChatGPT causa revolta entre usuários após mudança",
-          "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: ChatGPT causa revolta entre usuários após mudança",
-          "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T15:14:56.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -408,6 +392,22 @@
           "oficial": false,
           "categoria": "empresa",
           "data": "2026-12-17T17:02:10.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 23
+        },
+        {
+          "id": "db7618e40b9d",
+          "outrosIds": [
+            "60a1b92664aa"
+          ],
+          "titulo": "Anthropic acusa Rússia de usar Claude em golpe para recrutar soldados estrangeiros",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU1VWW1IUFd6ejRRc3VvQXRaZUh4ZHFvMjFpTXRmRzVKRXk1UUpkdTRfUmJSOXVCUnJKcFNfbjRXdktPaXZ3QzdMT0pBdUctZzlxUXlmSXVTSHZoODVxeFhkV3U5TDZxRThyYkFLOXhZSy1GMXJUZzRDSW85WTlmQW5IeUJNdG1EMTJXeXFHTVN4S3VMS2xOQUdJUjliSXlGNFhRb1Y2X2pNVEwtemdabHJPVWxZakd2aUdsRmRkbUdvTE1kTzU0czB6ZU9mQkRVWGJBcmdwN3ZyZw?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T12:04:03.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 23
@@ -447,9 +447,9 @@
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -496,23 +496,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 16,
+      "itens": 17,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
