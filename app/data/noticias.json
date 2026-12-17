@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T15:17:22.919Z",
+  "geradoEm": "2026-12-17T18:17:24.877Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -56,6 +56,23 @@
           "pontos": 30
         },
         {
+          "id": "34c86e99e2c3",
+          "outrosIds": [],
+          "titulo": "Izalci cobra votação de medida provisória que proíbe bets",
+          "resumo": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Izalci Lucas (PL-DF) cobrou a votação da medida provisória que proíbe o funcionamento das plataformas regulamentadas de apostas eletrônicas no Brasil. O parlamentar alertou para o risco de a MP 1.394/2026 perder a validade sem a aprovação do Congresso…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T15:45:41.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "8954cf8a25d6",
           "outrosIds": [],
           "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
@@ -71,23 +88,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 28
-        },
-        {
-          "id": "9fc164b3bd00",
-          "outrosIds": [],
-          "titulo": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
-          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Congresso Nacional O Congresso Nacional reúne-se nesta quinta-feira (17), a partir das 12 horas, para analisar os projetos da Lei de Diretrizes Orçamentárias (LDO - PLN 2/26 ) e da Lei Orçamentária Anual (LOA - PLN 24/26 ) de 2027. Deputados e senadores também podem…",
-          "link": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T10:54:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2025%2F11%2Fimg20251127110419599-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
         },
         {
           "id": "ea2ed45c7e6b",
@@ -311,21 +311,19 @@
           "pontos": 26
         },
         {
-          "id": "b82d78d67111",
-          "outrosIds": [
-            "18bcbb1243dd"
-          ],
-          "titulo": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
-          "resumo": "Os índices de Wall Street engatam o segundo de ganhos consecutivos com impulso do setor de tecnologia, em meio à recuperação das ações da Nvidia (NDVA). Por volta de 11h40 (horário de Brasília), Dow Jones subia 1,03%, aos 48.411,62 pontos; S&P 500 operava com alta de 1,92%, aos 7.108,75 pontos e Nasdaq tinha ganho de…",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-17-12-26-lils/",
-          "fonte": "Money Times",
+          "id": "9d2b36c1cae1",
+          "outrosIds": [],
+          "titulo": "Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel",
+          "resumo": "Estudo da EQI Research estima redução de até 5,3% nos rendimentos dos fundos imobiliários, mas com impacto gradual; entenda quem pode absorver o custo da taxa sobre o IR The post Quanto o novo imposto sobre CRIs pode tirar dos dividendos dos FIIs de papel appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nova-tributacao-dos-cris-ameaca-os-dividendos-dos-fiis-de-papel-analista-faz-as-contas-igdl/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T14:50:43.000Z",
+          "data": "2026-12-17T17:46:18.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fai-insights-s6To249nPeA1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fai-insights-s6To249nPeA1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -336,28 +334,41 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "a40e51f8c249",
-          "outrosIds": [
-            "8868e20d651f"
-          ],
-          "titulo": "Estados dos EUA processam OpenAI, Anthropic e Google para conter ‘perigo imediato’ da IA",
+          "id": "d63a19aed4b5",
+          "outrosIds": [],
+          "titulo": "Anthropic oferece até US$ 100 milhões para testar hipóteses do Claude em biologia",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHZ5R2VXVHRoVlNFUm1sSTc5MEdiODY4UUd4NFlOeHFlUDd5ZVBaaXZvSEVXMnhJVmhzUEgtcUdPSTZFb1BLS0ZwMDZmNUdyd3FBbmM0Q1BzUVozVU9iOVVNYmhDckpOSkF5WTc3dFlJMHVubEQ4VWx1cGRxSks0aXlfTWVXazBtMGR4dGhZTUZJNlhUQm1rdnNBbzM5TWdxcF9sdU9CbkFIcVpicXptZ05HR2wtYW9Hcnc?oc=5",
-          "fonte": "VEJA",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmNJblBac2w2b1BRNmxveF9xeHJfV1l5SndDZ05EUFQxcW9GZWhOUWlkYThkbmp2c0poUFdQYkVDbGE5MmFjVnRqS3oxbndENDFDSFZud2Z5UTNwbnVhZVh3R3RNaDNqbUVxandMeWNsVUcybXlhUVI0VE92bjN3dFAxNnE?oc=5",
+          "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T13:46:44.000Z",
-          "tambemEm": [
-            "Gazeta do Povo"
-          ],
+          "data": "2026-12-17T17:51:45.000Z",
+          "tambemEm": [],
           "foto": null,
-          "pontos": 26
+          "pontos": 24
+        },
+        {
+          "id": "22fdcc7c5185",
+          "outrosIds": [],
+          "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T17:30:24.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "689dd7e91e29",
           "outrosIds": [],
-          "titulo": "“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
-          "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
+          "titulo": "“P*to com a OpenAI”: ChatGPT causa revolta entre usuários após mudança",
+          "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: ChatGPT causa revolta entre usuários após mudança",
           "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
           "fonte": "Tecnoblog",
           "oficial": false,
@@ -367,28 +378,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-chatgpt-revolta-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "8e132540732c",
-          "outrosIds": [
-            "daf5543b272a",
-            "2788976a2b7d"
-          ],
-          "titulo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
-          "resumo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo O GPT-6.3 Astra, novo modelo de intelig&ecirc;ncia artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco v&iacute;deos de pessoas digitando o c&oacute;digo, mesmo com a tela do aparelho…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-16T16:02:00.000Z",
-          "tambemEm": [
-            "Tecnoblog"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -410,20 +399,17 @@
           "pontos": 24
         },
         {
-          "id": "3bf7f4bcfffb",
+          "id": "b40faa89a455",
           "outrosIds": [],
-          "titulo": "PerfectTed is making AI everyone’s advantage",
-          "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-          "link": "https://openai.com/business/customer-stories/perfectted",
-          "fonte": "OpenAI (blog oficial)",
+          "titulo": "Introducing Claude Conjectures",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-17T00:00:00.000Z",
+          "data": "2026-12-17T17:02:10.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3kRSpMssDsj2roQwcMpnCp%2F6398dae8b98033ed84cfaf6a7ec747de%2FPerfectTed-SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F3kRSpMssDsj2roQwcMpnCp%2F6398dae8b98033ed84cfaf6a7ec747de%2FPerfectTed-SEO.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "foto": null,
           "pontos": 23
         }
       ]
@@ -518,7 +504,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 13,
+      "itens": 16,
       "erro": null
     },
     {
@@ -602,7 +588,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1473,
+      "itens": 1474,
       "erro": null
     },
     {
@@ -630,7 +616,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 31,
       "erro": null
     }
   ]
