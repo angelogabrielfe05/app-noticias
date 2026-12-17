@@ -1,5 +1,16 @@
 [
   {
+    "titulo": "Anthropic negocia compra de chips da Nvidia por US$ 17 bilhões",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLTNDNTJfcEN1UkFHbno4TjdsSXYwVTJsMkpSeVF0RzhickFmTmRreGRuX3lIZlotY0kzYkVxSGl0eTF5OThyb2NRN0txQmcwdnF5eHQyYlF3SVpKRU8zVzJDNjVuV2VlXzFUX2hhS1hqWE16OFhoRmpaa2I4SU13NUxydGN3cVFOYmYzdGtZeDVlSXBOUF9FNkNWaElwcEdOUFFlYnIyYm9TOWhIa3ZZY001MjE2N3Ay?oc=5",
+    "resumo": "",
+    "data": "2026-12-17T05:15:00.000Z",
+    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
     "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
     "resumo": "O Plenário do Senado aprovou, por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto (PLP 342/2026) foi…",
@@ -146,6 +157,17 @@
     "fonteId": "senado",
     "fonte": "Agência Senado",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-17T02:32:10.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
@@ -435,17 +457,6 @@
     "fonteId": "senado",
     "fonte": "Agência Senado",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-    "resumo": "",
-    "data": "2026-12-16T23:29:19.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Câmara aprova PL que proíbe recusa de abertura de conta a políticos",
