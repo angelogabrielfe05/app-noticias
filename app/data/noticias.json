@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T03:17:27.511Z",
+  "geradoEm": "2026-12-18T06:17:30.630Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -95,24 +95,27 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
-          "id": "aaae2195df9d",
+          "id": "d73bac4f167c",
           "outrosIds": [
-            "c0b6b50a0508"
+            "77964da451b5",
+            "864f2f2118e0"
           ],
-          "titulo": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU",
-          "resumo": "O Congresso Nacional derrubou nesta quinta-feira (17) quatro vetos presidenciais que atingem reajustes salariais e benefícios de servidores do Judiciário (VET 45/2025), do Ministério Público da União (VET 17/2026), do Senado (VET 12/2026) e do Tribunal de Contas da União (VET 13/2026). Para os servidores do Judiciário…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu",
+          "titulo": "Senado aprova redução da área mínima para parcelamento de imóveis rurais",
+          "resumo": "A área mínima para o parcelamento de imóveis rurais poderá ser reduzida para 5 mil metros quadrados, o equivalente a meio hectare, em todo o país. É o que prevê o Projeto de Lei (PL) 6.088/2023, aprovado pelo Senado nesta quarta-feira (16). O texto retornará à Câmara dos Deputados, onde teve origem, em razão de uma…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-reducao-da-area-minima-para-parcelamento-de-imoveis-rurais",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T22:51:23.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T02:01:52.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-reducao-da-area-minima-para-parcelamento-de-imoveis-rurais%2F20261216_04259cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-reducao-da-area-minima-para-parcelamento-de-imoveis-rurais%2F20261216_04259cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
         }
@@ -181,23 +184,6 @@
           "pontos": 26
         },
         {
-          "id": "8536e798d63b",
-          "outrosIds": [],
-          "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-          "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Bruto (PIB, a soma dos bens e serviços…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T18:17:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "d08eb8b86868",
           "outrosIds": [],
           "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
@@ -213,6 +199,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "8536e798d63b",
+          "outrosIds": [],
+          "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+          "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Bruto (PIB, a soma dos bens e serviços…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T18:17:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         }
       ]
     },
@@ -220,28 +223,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "ed1fe83d6fb7",
-          "outrosIds": [
-            "d2c6e25aae3a",
-            "6a91c60e6d95"
-          ],
-          "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (17) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T21:23:41.000Z",
-          "tambemEm": [
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 32
-        },
         {
           "id": "bd3147547073",
           "outrosIds": [
@@ -262,6 +243,29 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 31
+        },
+        {
+          "id": "fef946d8f063",
+          "outrosIds": [
+            "925f7b1cfc9b",
+            "92744d53791c"
+          ],
+          "titulo": "Segunda prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com duas entradas",
+          "resumo": "ITUB3 e MOVI3 aparecem entre as novidades; bolsa também divulga a segunda prévia de outros 40 indicadores",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/indices/segunda-previa-da-carteira-do-ibovespa-b3-que-entra-em-vigor-em-janeiro-conta-com-duas-entradas/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T20:27:51.000Z",
+          "tambemEm": [
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F02191523%2Fibovespa-fecha-em-leve-queda-no-1o-pregao-do-ano-dolar-cai-028-e-encerra-1a-sessao-de-2025-a-r-616.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
         },
         {
           "id": "89448b4daa77",
@@ -290,41 +294,49 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
-          "id": "1e42f3db0c15",
-          "outrosIds": [],
-          "titulo": "R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia",
-          "resumo": "Empresas anunciaram pagamentos de dividendos e juros sobre capital próprio, com datas de corte ainda em dezembro; confira os valores por ação e quando o dinheiro cai na conta. The post R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
+          "id": "a6200fac7975",
+          "outrosIds": [
+            "e3c5422db5b8"
+          ],
+          "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
+          "resumo": "TVRI11 se desfaz de imóvel em Fortaleza (CE) após estender contrato de locação até 2036, mas instituição financeira segue como principal inquilina do portfólio The post FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T23:19:42.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T12:30:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "243f281a2176",
+          "id": "54e01a77a9f1",
           "outrosIds": [
-            "02623c272ed2"
+            "d9958cde7c3f",
+            "b198af9a23c0",
+            "70d9c3521e91"
           ],
-          "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
-          "resumo": "O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras (PETR4; PETR3). O Ibovespa fechou a…",
-          "link": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
+          "titulo": "RPM e decisões de juro na Europa dão o tom dos negócios; Ibovespa em dólar sobe nesta quinta-feira (17)",
+          "resumo": "O rumo das taxas de juros no Brasil e no exterior dita o caminho dos ativos financeiros nesta quinta-feira (17). O Relatório de Política Monetária (RPM) do Banco Central (BC) referente ao quarto trimestre de 2026 vem à tona em um momento no qual os participantes do mercado buscam pistas referentes a quando os juros […]",
+          "link": "https://www.moneytimes.com.br/rpm-e-decisoes-de-juro-na-europa-dao-o-tom-dos-negocios-ibovespa-em-dolar-sobe-nesta-quinta-feira-17-jcav/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T21:34:53.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T10:40:29.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjuros-selic-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjuros-selic-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -335,31 +347,30 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "b9a4ec08e692",
+          "id": "4ddc5a45fc65",
           "outrosIds": [
             "b150dc3fcd1e",
             "f28f749df296",
+            "b9a4ec08e692",
             "b964640dbedd",
             "89e0ac097134",
             "d63a19aed4b5"
           ],
-          "titulo": "Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA",
-          "resumo": "Claude Conjectures reúne centenas de hipóteses ainda não comprovadas; projetos selecionados poderão receber financiamento e créditos para usar a ferramenta da empresa The post Anthropic oferece US$ 100 milhões para testar descobertas biológicas sugeridas por IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/anthropic-oferece-us-100-milhoes-para-testar-descobertas-biologicas-sugeridas-por-ia/",
-          "fonte": "InfoMoney",
+          "titulo": "Anthropic oferece US$ 100 mi para quem ajudar a comprovar hipóteses na área da biologia formuladas por sua IA",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYno5d1BNVUdFQU1nbFBvLTZHUFRpNXdIUU9XQ0hNNDQ3SEE2WTNreXVJck5rS0FydVEyeFBfdWhOa3M5RktvOGdwVER3Q21mNkV3YzlTNkFJUl9fanZpR1Q0M1VQb1VJWHRiUVFYb2g3bXVhQjd6bmlUWTE0alZ2eDF4dXB4NFZJZ0lLTkdQUzMteThESV9ycHNpZ0tjVHZWQW9LaFVQdmlUQXp1T0kwUjJHSjNfS09IdjNqaWJubWx3UWloTFgyTzZlMUMzdmhwLTZNMnMtQ1ZWY0p2S1FRTE0tWlJEUG9aZ1lSWjVUWldBalpkOF9OUGZpWkROV1VIWXFMRHpfTWZFd9IBmAJBVV95cUxOQ1RtRWhlTklUZ3VLRGJ5LXl1Q3VVb2JaZ1J4S3JocDB5NXc0ejZLSE15WFRtV3JOTkhpeVR0MHNMdHF6QVpZN0hxS2Fqd0dlc1dYcjhhcTRiYWdiNS1oU1NCdFFRTFlOSlpQREpabVVWVUJVNFZPV0d2dFpkVmY1dUNPXy04aHBMLW56c3BTUDZLT1pCZjFtWUI4WmVfSkNEMWVoMEtHYUNFRzE0ZFg0OTd3Y1BPTDd3cmNFbXlXTGh0Vl9NUjJWak80UzAtekFkRjF6eVVqTld2a0VOZkZfSDJxeW9nVHdfbFZKXzNRUFRjV0VCUno3VnI5RnUxVnZlRmQxMEpGenJVMEpYamxaYWQ2Y1V3cDF1?oc=5",
+          "fonte": "O GLOBO",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T21:17:01.000Z",
+          "data": "2026-12-18T04:58:53.000Z",
           "tambemEm": [
+            "InfoMoney",
             "Exame",
             "Estadão",
             "Valor Econômico"
           ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 29
+          "foto": null,
+          "pontos": 30
         },
         {
           "id": "c61f532d5f93",
@@ -382,24 +393,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fm0OHh6IfwUgE58WeTcR8SSSP7hM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1b01f808-ac6a-495e-930b-ffb80bfd101e.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fm0OHh6IfwUgE58WeTcR8SSSP7hM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1b01f808-ac6a-495e-930b-ffb80bfd101e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "22fdcc7c5185",
-          "outrosIds": [],
-          "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-          "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-          "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T17:30:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 25
         },
         {
           "id": "0dcf54070e03",
@@ -419,17 +413,41 @@
           "pontos": 22
         },
         {
-          "id": "b40faa89a455",
+          "id": "22fdcc7c5185",
           "outrosIds": [],
-          "titulo": "Introducing Claude Conjectures",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
-          "fonte": "Anthropic (site oficial)",
+          "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+          "fonte": "Tecnoblog",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-17T17:02:10.000Z",
+          "categoria": "imprensa",
+          "data": "2026-12-17T17:30:24.000Z",
           "tambemEm": [],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "8e132540732c",
+          "outrosIds": [
+            "daf5543b272a"
+          ],
+          "titulo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
+          "resumo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo O GPT-6.3 Astra, novo modelo de intelig&ecirc;ncia artificial (IA) da OpenAI, conseguiu descobrir a senha de desbloqueio de um celular em quatro de cinco v&iacute;deos de pessoas digitando o c&oacute;digo, mesmo com a tela do aparelho…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-16T16:02:00.000Z",
+          "tambemEm": [
+            "Tecnoblog"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FEfgG5KZ0w-Z8FtNmxnLsiMClZOI%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Faacd2d74-2340-4f30-85f0-f6aae8d7b587.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 22
         }
       ]
