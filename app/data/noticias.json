@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T06:17:30.630Z",
+  "geradoEm": "2026-12-18T09:17:54.646Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -29,7 +29,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "d119223fca8b",
@@ -242,7 +242,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "fef946d8f063",
@@ -320,9 +320,7 @@
         {
           "id": "54e01a77a9f1",
           "outrosIds": [
-            "d9958cde7c3f",
-            "b198af9a23c0",
-            "70d9c3521e91"
+            "d9958cde7c3f"
           ],
           "titulo": "RPM e decisões de juro na Europa dão o tom dos negócios; Ibovespa em dólar sobe nesta quinta-feira (17)",
           "resumo": "O rumo das taxas de juros no Brasil e no exterior dita o caminho dos ativos financeiros nesta quinta-feira (17). O Relatório de Política Monetária (RPM) do Banco Central (BC) referente ao quarto trimestre de 2026 vem à tona em um momento no qual os participantes do mercado buscam pistas referentes a quando os juros […]",
@@ -396,19 +394,19 @@
           "pontos": 25
         },
         {
-          "id": "0dcf54070e03",
+          "id": "799f01dbf307",
           "outrosIds": [],
-          "titulo": "Congresso terá comissão sobre segurança cibernética e inteligência artificial",
-          "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T02:05:10.000Z",
+          "titulo": "IA e computação quântica e a nova etapa da segurança",
+          "resumo": "A inteligência artificial e a computação quântica estão mudando a maneira como pensamos sobre segurança digital. No mercado de ativos digitais, esses avanços levantam questões importantes sobre a proteção de ativos e a capacidade das redes blockchain de acompanhar as mudanças tecnológicas. Embora ainda não exista uma…",
+          "link": "https://valorinveste.globo.com/blogs/fabio-plein/coluna/ia-e-computacao-quantica-e-a-nova-etapa-da-seguranca.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T09:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial%2F20261217_02973cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial%2F20261217_02973cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fb4oGZAt2zLHJJGJW6osGlLGY0gE%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FC%2FgMp4PJTleATngZHPBMmg%2Ffabio-plein.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fb4oGZAt2zLHJJGJW6osGlLGY0gE%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FC%2FgMp4PJTleATngZHPBMmg%2Ffabio-plein.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -485,9 +483,9 @@
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -541,9 +539,9 @@
     {
       "id": "ibge-google",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     },
     {
       "id": "receita",
@@ -646,16 +644,16 @@
     {
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
-      "ok": true,
-      "itens": 100,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     }
   ]
 }
