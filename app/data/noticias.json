@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T15:17:31.802Z",
+  "geradoEm": "2026-12-18T17:42:30.763Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -81,21 +81,21 @@
           "pontos": 28
         },
         {
-          "id": "34c86e99e2c3",
+          "id": "382602d59439",
           "outrosIds": [],
-          "titulo": "Izalci cobra votação de medida provisória que proíbe bets",
-          "resumo": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Izalci Lucas (PL-DF) cobrou a votação da medida provisória que proíbe o funcionamento das plataformas regulamentadas de apostas eletrônicas no Brasil. O parlamentar alertou para o risco de a MP 1.394/2026 perder a validade sem a aprovação do Congresso…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
+          "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+          "resumo": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T15:45:41.000Z",
+          "data": "2026-12-18T15:42:08.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "d73bac4f167c",
@@ -279,6 +279,23 @@
           "pontos": 30
         },
         {
+          "id": "62d5991340ff",
+          "outrosIds": [],
+          "titulo": "Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário?",
+          "resumo": "Após reação negativa do mercado, FII RECR11 cancelou captação de R$ 280 milhões, mas riscos na carteira de crédito seguem no radar The post Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T15:51:51.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "8b3bbf6d5611",
           "outrosIds": [
             "b82d78d67111"
@@ -298,38 +315,33 @@
           "pontos": 24
         },
         {
-          "id": "10c642d78f34",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário cancela emissão de R$ 280 milhões após cotas despencarem 32% em um mês; IFIX recua",
-          "resumo": "O fundo imobiliário REC Recebíveis Imobiliários (RECR11) anunciou, por meio de fato relevante, que cancelou sua 14ª emissão de cotas, que previa levantar inicialmente R$ 280 milhões. Segundo a gestão, a decisão ocorreu após “mudanças substanciais e imprevisíveis nas condições e perspectivas do mercado, identificadas…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-cancela-emissao-de-r-280-milhoes-apos-cotas-despencarem-32-em-um-mes-ifix-recua-igdl/",
+          "id": "89448b4daa77",
+          "outrosIds": [
+            "16f368a8ba37",
+            "76e1fdf96c3e",
+            "fa9443c0a352",
+            "414a880bf376",
+            "eb12e18fcfc7",
+            "3138de61e76c",
+            "0275c75ec532",
+            "79c94165cdea",
+            "a4459f98428f"
+          ],
+          "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
+          "resumo": "A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria. Para ter direito aos proventos,…",
+          "link": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T11:15:53.000Z",
-          "tambemEm": [],
+          "data": "2026-12-17T23:06:17.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "1e42f3db0c15",
-          "outrosIds": [],
-          "titulo": "R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia",
-          "resumo": "Empresas anunciaram pagamentos de dividendos e juros sobre capital próprio, com datas de corte ainda em dezembro; confira os valores por ação e quando o dinheiro cai na conta. The post R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T23:19:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -372,6 +384,40 @@
           "pontos": 30
         },
         {
+          "id": "3aeade938fba",
+          "outrosIds": [],
+          "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+          "resumo": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-18T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F6ovMGFKAgBbIuf1Mm3ScD0%2F1df26d1f3c8dad304b3451ec3dee6e3f%2Fchatgpt-voice-cup-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F6ovMGFKAgBbIuf1Mm3ScD0%2F1df26d1f3c8dad304b3451ec3dee6e3f%2Fchatgpt-voice-cup-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "2a4aa8db7b07",
+          "outrosIds": [],
+          "titulo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
+          "resumo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz A Anthropic anunciou uma atualiza&ccedil;&atilde;o para o Claude que amplia as tarefas realizadas por comando de voz . Com a novidade, o assistente de IA pode criar apresenta&ccedil;&otilde;es, redigir documentos e atualizar planilhas…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T15:33:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "e30aa0db7d0d",
           "outrosIds": [],
           "titulo": "Quais números jogar na Mega da Virada 2026? Testamos ChatGPT, Gemini e Claude",
@@ -392,8 +438,7 @@
           "id": "c61f532d5f93",
           "outrosIds": [
             "cca851da00ca",
-            "91c6f61b2ed5",
-            "a518db93c3ba"
+            "91c6f61b2ed5"
           ],
           "titulo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
           "resumo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers O Google lan&ccedil;ou nesta quarta-feira (16) o Gemini Titanium , modelo de intelig&ecirc;ncia artificial (IA) especializado em ciberseguran&ccedil;a, capaz de identificar vulnerabilidades em sistemas, sugerir corre&ccedil;&otilde;es e…",
@@ -410,40 +455,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2Fm0OHh6IfwUgE58WeTcR8SSSP7hM%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1b01f808-ac6a-495e-930b-ffb80bfd101e.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "b4dbfa9e50ce",
-          "outrosIds": [],
-          "titulo": "Metade dos jovens investidores deixaria que a IA negociasse em seu nome",
-          "resumo": "Metade dos pequenos investidores entre 18 e 34 anos daria \"carta branca\" a um sistema de inteligência artificial (IA) para comprar e vender aplicações financeiras - mostra pesquisa encomendada pela Bridgewise, companhia global de tecnologia que usa IA para analisar ativos. Entre os investidores de todas as idades,…",
-          "link": "https://valorinveste.globo.com/objetivo/hora-de-investir/noticia/2026/12/18/metade-dos-jovens-investidores-deixaria-que-a-ia-negociasse-em-seu-nome.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T10:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FgE6IG8hsKSPkoTCNM6NfCVShWmo%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F4%2FLoSaiXRdWIS3RPAPLQ0w%2Fgettyimages-2240509758.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FgE6IG8hsKSPkoTCNM6NfCVShWmo%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2FE%2F4%2FLoSaiXRdWIS3RPAPLQ0w%2Fgettyimages-2240509758.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "22fdcc7c5185",
-          "outrosIds": [],
-          "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-          "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-          "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T17:30:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -621,7 +632,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1474,
+      "itens": 1477,
       "erro": null
     },
     {
