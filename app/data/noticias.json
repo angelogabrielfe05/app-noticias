@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T12:17:24.423Z",
+  "geradoEm": "2026-12-18T15:17:31.802Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -29,7 +29,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "d119223fca8b",
@@ -126,6 +126,27 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "74f2d72feb14",
+          "outrosIds": [
+            "b910b2119d23"
+          ],
+          "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+          "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T14:52:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
           "id": "43a4de6e44fd",
           "outrosIds": [
             "d6eac248f352",
@@ -184,38 +205,27 @@
           "pontos": 26
         },
         {
-          "id": "335968946452",
-          "outrosIds": [],
-          "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
-          "resumo": "O Banco Central do Japão (BoJ) elevou a taxa de juros nesta sexta-feira (18) para o nível mais alto em 31 anos, sinalizando mais medidas de aperto monetário no futuro, enquanto o presidente Kazuo Ueda alertou que a nova queda do iene está alimentando cada vez mais a inflação. A medida alinha o Banco do […]",
-          "link": "https://www.moneytimes.com.br/banco-central-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas-em-meio-a-riscos-para-o-iene-mlem/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T12:05:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "d08eb8b86868",
-          "outrosIds": [],
-          "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
-          "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que também levou a instituição a diminuir de 1,8% para 1,7% a estimativa de expansão do Produto Interno Bruto - PIB (soma de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+          "id": "9ac6f666979f",
+          "outrosIds": [
+            "ef29226c8f1f",
+            "43774b01db4e"
+          ],
+          "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+          "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na comparação anual, alcançando US$ 35,2 bilhões.…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T13:44:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-18T13:27:00.000Z",
+          "tambemEm": [
+            "Money Times",
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGF-n7EFk-mkpWaoA9OjBMjPKh9I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2Fdolar_16.jpg%3Fitok%3DZIFgY_m3&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGF-n7EFk-mkpWaoA9OjBMjPKh9I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2Fdolar_16.jpg%3Fitok%3DZIFgY_m3&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 25
         }
       ]
     },
@@ -245,23 +255,47 @@
           "pontos": 30
         },
         {
-          "id": "ed1fe83d6fb7",
+          "id": "d2c6e25aae3a",
           "outrosIds": [
-            "d2c6e25aae3a"
+            "0729327c865b",
+            "243f281a2176",
+            "02623c272ed2"
           ],
-          "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (17) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/",
+          "titulo": "Ibovespa B3 sobe 0,70%, com apoio do exterior e Petrobras; dólar fica em R$ 5,77 novamente",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (16) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T21:23:41.000Z",
+          "data": "2026-12-16T21:53:39.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Exame Invest"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "8b3bbf6d5611",
+          "outrosIds": [
+            "b82d78d67111"
+          ],
+          "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+          "resumo": "Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de ‘triple witching‘ (“bruxaria tripla”, na tradução literal). Por volta de 11h40 (horário de Brasília), Dow Jones subia 0,24%,…",
+          "link": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T14:41:28.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 24
         },
         {
           "id": "10c642d78f34",
@@ -281,54 +315,21 @@
           "pontos": 24
         },
         {
-          "id": "89448b4daa77",
-          "outrosIds": [
-            "16f368a8ba37",
-            "76e1fdf96c3e",
-            "fa9443c0a352",
-            "414a880bf376",
-            "eb12e18fcfc7",
-            "3138de61e76c",
-            "0275c75ec532",
-            "79c94165cdea",
-            "a4459f98428f"
-          ],
-          "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
-          "resumo": "A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria. Para ter direito aos proventos,…",
-          "link": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T23:06:17.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "a6200fac7975",
-          "outrosIds": [
-            "e3c5422db5b8"
-          ],
-          "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
-          "resumo": "TVRI11 se desfaz de imóvel em Fortaleza (CE) após estender contrato de locação até 2036, mas instituição financeira segue como principal inquilina do portfólio The post FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
+          "id": "1e42f3db0c15",
+          "outrosIds": [],
+          "titulo": "R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia",
+          "resumo": "Empresas anunciaram pagamentos de dividendos e juros sobre capital próprio, com datas de corte ainda em dezembro; confira os valores por ação e quando o dinheiro cai na conta. The post R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia appeared first on Seu…",
+          "link": "https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T12:30:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "data": "2026-12-17T23:19:42.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
         }
       ]
     },
@@ -337,8 +338,11 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "747622647465",
+          "id": "912ddfd8da8f",
           "outrosIds": [
+            "0461bc11724d",
+            "0027b35e77fd",
+            "747622647465",
             "61e9d338a058",
             "4ddc5a45fc65",
             "b150dc3fcd1e",
@@ -348,18 +352,19 @@
             "89e0ac097134",
             "d63a19aed4b5"
           ],
-          "titulo": "Anthropic divulga centenas de hipóteses de biologia criadas com IA e oferece até US$ 100 milhões para cientistas testarem",
+          "titulo": "Anthropic oferece US$ 100 milhões para testar descobertas científicas sugeridas por IA",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOT2hWNVJzd2hGaGZ5eHBnS0Z3a1FhcG56a3JxYmdZN0JYX2YyamxSSmVMVnpvN1NPWlhXWkJWT2w3YzA4aVNfaFJxZTl4R0dqM3BuczVhYm5OOUFFcWFFMXY5SEtRYllJSkNTQUVfU1lrMTNpT3FrcG1OYTdGdDZVUHlqbzJ6U3JSQ1FPMTJFa2pRVldySHZfbmdSS0VfZ3FSSkVyRUs3WTdyR1BXUmZMWXFCb3hYSkpfVmg1dW1HZFRUUHAyZ2NLWHNYaVpDNzBGYmxBZzZIVm1ieXV5Z25aSGQ4bzlnVmhpWVQ3bWZ3ODBLVVdiMUcyWXdlajhnUkZmbHF1QdIBkwJBVV95cUxNRTl4UFVWM3ZFbldwV2xrZ3VRUXc4QXBDSml5ajRrbEVjRzVZZ0F1LVVwN0ZLcElBTzNaRlVQWXg4dWZWZk90NThwM1VqLU1HZEtWWUlCb28wRVJaYThITXBmbmR0QnRoM0Z5ekZteTNHVklYTmEycEctVU1CaDg4RzFKYm55eC0zUHBPOGF1RkRLem9aWDlsblczZnVhY3BuRUJ2NnJ1TTJsS0N4Z05NVDB2Q1BxMWRjbWc5bkRhRW1UN0J0N0I0WE5NWnNPWWtsTGxuUjlKZmpfT0dkaGUxdkY5RndpZGhwZHBOSC1hMFc5RmpMbGxIZmh0M1cwNVh1NFNfRkRwTHNYNzBuUFQ4MnhvTQ?oc=5",
-          "fonte": "G1",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVctMjlCdEt6NUlTeDZOZ3I5RDZqQm8zZjRVUjNKU1pmbVhsbTc2bXJGQ19CLUJxTUZVQVFQanBkVDR3Q25UZzBBTGdnQTJ3NkpFR0Y4SzBvTzJ0cFBGRzdoWTBmOHI1elVDc0tCeW5mbUsyX3JlWEpjR2U3SVJjVWZyYlpreV9ieVlEVVdRTndpZENLWndrNEhua3h2YjE5QmdkLW43cHdLU2xZMGNoXy13?oc=5",
+          "fonte": "Exame",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T11:50:53.000Z",
+          "data": "2026-12-18T14:32:01.000Z",
           "tambemEm": [
+            "Olhar Digital",
+            "G1",
             "Folha de S.Paulo",
             "O GLOBO",
             "InfoMoney",
-            "Exame",
             "Estadão",
             "Valor Econômico"
           ],
@@ -424,19 +429,19 @@
           "pontos": 22
         },
         {
-          "id": "799f01dbf307",
+          "id": "22fdcc7c5185",
           "outrosIds": [],
-          "titulo": "IA e computação quântica e a nova etapa da segurança",
-          "resumo": "A inteligência artificial e a computação quântica estão mudando a maneira como pensamos sobre segurança digital. No mercado de ativos digitais, esses avanços levantam questões importantes sobre a proteção de ativos e a capacidade das redes blockchain de acompanhar as mudanças tecnológicas. Embora ainda não exista uma…",
-          "link": "https://valorinveste.globo.com/blogs/fabio-plein/coluna/ia-e-computacao-quantica-e-a-nova-etapa-da-seguranca.ghtml",
-          "fonte": "Valor Investe",
+          "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+          "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+          "fonte": "Tecnoblog",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T09:00:00.000Z",
+          "data": "2026-12-17T17:30:24.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fb4oGZAt2zLHJJGJW6osGlLGY0gE%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FC%2FgMp4PJTleATngZHPBMmg%2Ffabio-plein.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2Fb4oGZAt2zLHJJGJW6osGlLGY0gE%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FA%2FC%2FgMp4PJTleATngZHPBMmg%2Ffabio-plein.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcapa-muse-usando-claro.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -532,7 +537,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 17,
+      "itens": 15,
       "erro": null
     },
     {
@@ -644,7 +649,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 33,
       "erro": null
     }
   ]
