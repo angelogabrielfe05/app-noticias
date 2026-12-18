@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T17:42:30.763Z",
+  "geradoEm": "2026-12-18T18:17:35.631Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -401,6 +401,23 @@
           "pontos": 26
         },
         {
+          "id": "580b64853e9f",
+          "outrosIds": [],
+          "titulo": "Novo ChatGPT consegue ver a câmera e ouvir ao mesmo tempo no app",
+          "resumo": "A OpenAI começou a distribuir o GPT-Live-1.2, novo modelo de voz do ChatGPT para iOS e Android. A atualização permite que a inteligência artificial processe imagens da câmera ou da tela do celular enquanto escuta o usuário e responde em tempo real. A novidade reúne recursos que antes estavam separados, incluindo vídeo…",
+          "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/novo-chatgpt-consegue-ver-a-camera-e-ouvir-ao-mesmo-tempo-no-app/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T18:00:32.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgpt-live.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgpt-live.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "2a4aa8db7b07",
           "outrosIds": [],
           "titulo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
@@ -414,23 +431,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "e30aa0db7d0d",
-          "outrosIds": [],
-          "titulo": "Quais números jogar na Mega da Virada 2026? Testamos ChatGPT, Gemini e Claude",
-          "resumo": "Cada chatbot usou um critério diferente para escolher as dezenas, mas os três concordam: nenhuma combinação tem mais chance de sair The post Quais números jogar na Mega da Virada 2026? Testamos ChatGPT, Gemini e Claude appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/consumo/quais-numeros-jogar-na-mega-da-virada-2026-segundo-chatgpt-gemini-e-claude/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T12:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fpzzb6613-1.jpg%3Ffit%3D5905%252C3937%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fpzzb6613-1.jpg%3Ffit%3D5905%252C3937%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -548,7 +548,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 16,
       "erro": null
     },
     {
@@ -660,7 +660,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
