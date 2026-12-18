@@ -1,10 +1,60 @@
 {
-  "geradoEm": "2026-12-18T00:17:31.316Z",
+  "geradoEm": "2026-12-18T03:17:27.511Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "eb0811b27055",
+          "outrosIds": [
+            "d228d74f88db",
+            "fb74ba3af986",
+            "8d9a069f71f4",
+            "cf854ad062f1",
+            "9fc164b3bd00"
+          ],
+          "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+          "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas:…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T01:41:00.000Z",
+          "tambemEm": [
+            "Agência Câmara",
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
+          "id": "d119223fca8b",
+          "outrosIds": [
+            "b63b43af52d4",
+            "e93a57fcc0ee",
+            "87bf4fe5feed"
+          ],
+          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-16T19:07:00.000Z",
+          "tambemEm": [
+            "Agência Senado",
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "f9167f54e7ee",
           "outrosIds": [
@@ -28,32 +78,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
-        },
-        {
-          "id": "d119223fca8b",
-          "outrosIds": [
-            "b63b43af52d4",
-            "e93a57fcc0ee",
-            "87bf4fe5feed",
-            "4823103e6991"
-          ],
-          "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
-          "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a partir de 14 anos, jovens com até 24 anos incompletos e pessoas com deficiência sem limite de idade. O texto segue…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T19:07:00.000Z",
-          "tambemEm": [
-            "Agência Senado",
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FcDCbl24Ks81tpkXbCGQS_EeFrCw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcmgo_abr_210620194930df.jpg%3Fitok%3D90Kuxht_&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 30
+          "pontos": 28
         },
         {
           "id": "34c86e99e2c3",
@@ -71,23 +96,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 27
-        },
-        {
-          "id": "8954cf8a25d6",
-          "outrosIds": [],
-          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
-          "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 4.675/2025, conhecido como PL dos Mercados Digitais. Foram 39 votos favoráveis, ante 34 contrários e nenhuma abstenção. Entre outros pontos, o texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T23:06:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
         },
         {
           "id": "aaae2195df9d",
@@ -136,7 +144,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fprojeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura%2F20261216_06071t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 27
         },
         {
           "id": "203fadf7c7a6",
@@ -173,23 +181,6 @@
           "pontos": 26
         },
         {
-          "id": "d08eb8b86868",
-          "outrosIds": [],
-          "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
-          "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que também levou a instituição a diminuir de 1,8% para 1,7% a estimativa de expansão do Produto Interno Bruto - PIB (soma de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T13:44:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "8536e798d63b",
           "outrosIds": [],
           "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
@@ -203,6 +194,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0e5mgXoG_kd_r1v3016XXJqrgf4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fpzzb3077.jpg%3Fitok%3DXVr5d8bD&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "d08eb8b86868",
+          "outrosIds": [],
+          "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+          "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que também levou a instituição a diminuir de 1,8% para 1,7% a estimativa de expansão do Produto Interno Bruto - PIB (soma de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T13:44:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FraQ9qbHuz5_JaO1QQsBxt92CC7Q%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211140414_0352_d-7.jpg%3Fitok%3D_HBrLvf9&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -253,7 +261,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "89448b4daa77",
@@ -285,27 +293,6 @@
           "pontos": 26
         },
         {
-          "id": "a6200fac7975",
-          "outrosIds": [
-            "e3c5422db5b8"
-          ],
-          "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
-          "resumo": "TVRI11 se desfaz de imóvel em Fortaleza (CE) após estender contrato de locação até 2036, mas instituição financeira segue como principal inquilina do portfólio The post FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T12:30:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F10%2FFachada-do-Banco-do-Brasil-BBAS3.-DivulgacaoGiovanni-Nobile.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "1e42f3db0c15",
           "outrosIds": [],
           "titulo": "R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia",
@@ -321,6 +308,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-3BkmkuYY1LPz.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "243f281a2176",
+          "outrosIds": [
+            "02623c272ed2"
+          ],
+          "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+          "resumo": "O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras (PETR4; PETR3). O Ibovespa fechou a…",
+          "link": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-17T21:34:53.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     },
@@ -331,6 +337,8 @@
         {
           "id": "b9a4ec08e692",
           "outrosIds": [
+            "b150dc3fcd1e",
+            "f28f749df296",
             "b964640dbedd",
             "89e0ac097134",
             "d63a19aed4b5"
@@ -344,13 +352,14 @@
           "data": "2026-12-17T21:17:01.000Z",
           "tambemEm": [
             "Exame",
+            "Estadão",
             "Valor Econômico"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-17T183559Z_1_LYNXNPEMBG1ZY_RTROPTP_4_ANTHROPIC-CHIP-DEBT.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 29
         },
         {
           "id": "c61f532d5f93",
@@ -393,38 +402,34 @@
           "pontos": 23
         },
         {
-          "id": "db7618e40b9d",
-          "outrosIds": [
-            "60a1b92664aa"
-          ],
-          "titulo": "Anthropic acusa Rússia de usar Claude em golpe para recrutar soldados estrangeiros",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLU1VWW1IUFd6ejRRc3VvQXRaZUh4ZHFvMjFpTXRmRzVKRXk1UUpkdTRfUmJSOXVCUnJKcFNfbjRXdktPaXZ3QzdMT0pBdUctZzlxUXlmSXVTSHZoODVxeFhkV3U5TDZxRThyYkFLOXhZSy1GMXJUZzRDSW85WTlmQW5IeUJNdG1EMTJXeXFHTVN4S3VMS2xOQUdJUjliSXlGNFhRb1Y2X2pNVEwtemdabHJPVWxZakd2aUdsRmRkbUdvTE1kTzU0czB6ZU9mQkRVWGJBcmdwN3ZyZw?oc=5",
-          "fonte": "Estadão",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T12:30:59.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 23
-        },
-        {
-          "id": "e9f3555dd97f",
-          "outrosIds": [
-            "473bf6d54aae"
-          ],
-          "titulo": "IA, data centers e crédito: Morgan aponta os grandes debates dos mercados para 2027",
-          "resumo": "Banco identifica 26 questões que devem movimentar as ações nos EUA, com destaque para os investimentos de US$ 1,6 trilhão em inteligência artificial e os riscos de monetização da tecnologia The post IA, data centers e crédito: Morgan aponta os grandes debates dos mercados para 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/ia-data-centers-e-credito-morgan-aponta-os-grandes-debates-dos-mercados-para-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-17T18:31:56.000Z",
+          "id": "0dcf54070e03",
+          "outrosIds": [],
+          "titulo": "Congresso terá comissão sobre segurança cibernética e inteligência artificial",
+          "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T02:05:10.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial%2F20261217_02973cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial%2F20261217_02973cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 22
+        },
+        {
+          "id": "b40faa89a455",
+          "outrosIds": [],
+          "titulo": "Introducing Claude Conjectures",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-17T17:02:10.000Z",
+          "tambemEm": [],
+          "foto": null,
           "pontos": 22
         }
       ]
@@ -519,7 +524,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 18,
+      "itens": 20,
       "erro": null
     },
     {
