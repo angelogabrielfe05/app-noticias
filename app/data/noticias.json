@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-18T21:17:29.686Z",
+  "geradoEm": "2026-12-19T00:17:33.537Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -32,6 +32,23 @@
           "pontos": 30
         },
         {
+          "id": "bf55488c6d7e",
+          "outrosIds": [],
+          "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+          "resumo": "Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança dos novos tributos. Com a decisão, fica…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T21:42:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "87bf4fe5feed",
           "outrosIds": [
             "b63b43af52d4",
@@ -54,11 +71,27 @@
           "pontos": 27
         },
         {
+          "id": "463f96566965",
+          "outrosIds": [],
+          "titulo": "Senado aprova política de diagnóstico e novas regras de compras no SUS",
+          "resumo": "O Senado aprovou nesta quarta-feira (16) um projeto de lei que busca ampliar o acesso a exames laboratoriais no Sistema Único de Saúde (SUS) e autoriza o Ministério da Saúde a centralizar licitações para atender às demandas de estados e municípios. O PL 5.478/2025 recebeu parecer favorável da senadora Dra. Eudócia…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T01:29:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F16%2Fsenado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus%2F20261216_06391cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "f9167f54e7ee",
           "outrosIds": [
             "4e5e94ad8c70",
-            "8f25d8bd9524",
-            "9790ec86da90"
+            "8f25d8bd9524"
           ],
           "titulo": "Câmara aprova projeto que institui em lei a Política Nacional de Educação Especial Inclusiva",
           "resumo": "Tema atualmente é regulamentado por decreto; texto será enviado ao Senado",
@@ -67,48 +100,12 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-17T02:23:00.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173105255-1-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "8954cf8a25d6",
-          "outrosIds": [],
-          "titulo": "PL dos Mercados Digitais é aprovado no Senado e segue para sanção",
-          "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de Lei (PL) 4.675/2025, conhecido como PL dos Mercados Digitais. Foram 39 votos favoráveis, ante 34 contrários e nenhuma abstenção. Entre outros pontos, o texto regulamenta a concorrência nos mercados digitais e amplia os poderes do Conselho Administrativo de Defesa…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-16T23:06:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FPqiNH7_kDq7Q8ArwufK751_Ncb0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fpzzb2009-2.jpg%3Fitok%3DnOJ4uP-G&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "382602d59439",
-          "outrosIds": [],
-          "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
-          "resumo": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T15:42:08.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     },
@@ -185,25 +182,6 @@
           "pontos": 24
         },
         {
-          "id": "62e63659d2f2",
-          "outrosIds": [
-            "50863387d14b"
-          ],
-          "titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
-          "resumo": "Decisão encerra ações movidas por confederações da agricultura e pecuária, comércio, transporte e serviços The post Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T20:42:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F09%2F2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F09%2F2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "f09c63119036",
           "outrosIds": [],
           "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
@@ -219,6 +197,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "335968946452",
+          "outrosIds": [],
+          "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
+          "resumo": "O Banco Central do Japão (BoJ) elevou a taxa de juros nesta sexta-feira (18) para o nível mais alto em 31 anos, sinalizando mais medidas de aperto monetário no futuro, enquanto o presidente Kazuo Ueda alertou que a nova queda do iene está alimentando cada vez mais a inflação. A medida alinha o Banco do […]",
+          "link": "https://www.moneytimes.com.br/banco-central-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas-em-meio-a-riscos-para-o-iene-mlem/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T12:05:40.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -227,34 +222,32 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "d2c6e25aae3a",
+          "id": "ed1fe83d6fb7",
           "outrosIds": [
-            "0729327c865b",
-            "243f281a2176",
-            "02623c272ed2"
+            "3c1b7234b548",
+            "68f3da061ff2",
+            "0729327c865b"
           ],
-          "titulo": "Ibovespa B3 sobe 0,70%, com apoio do exterior e Petrobras; dólar fica em R$ 5,77 novamente",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (16) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente/",
+          "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (17) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-16T21:53:39.000Z",
+          "data": "2026-12-17T21:23:41.000Z",
           "tambemEm": [
-            "Money Times",
+            "Agência Brasil",
             "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 30
         },
         {
           "id": "bd3147547073",
-          "outrosIds": [
-            "de45f721e8d8"
-          ],
+          "outrosIds": [],
           "titulo": "Fundos imobiliários de tijolo são os preferidos dos investidores na B3, segundo Datawise+",
           "resumo": "TRX Real Estate mantém a liderança pelo quarto mês seguido, e quatro fundos entram na lista dos dez mais negociados em novembro",
           "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/fundos-imobiliarios-de-tijolo-sao-os-preferidos-dos-investidores-na-b3-segundo-datawise/",
@@ -262,79 +255,67 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-17T19:09:29.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F03%2F19153143%2Ffiis.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
-          "id": "62d5991340ff",
+          "id": "5afb74658507",
           "outrosIds": [],
-          "titulo": "Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário?",
-          "resumo": "Após reação negativa do mercado, FII RECR11 cancelou captação de R$ 280 milhões, mas riscos na carteira de crédito seguem no radar The post Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
+          "titulo": "Quase US$ 1 bilhão em JCP: confira os detalhes dos proventos da B3 (B3SA3)",
+          "resumo": "O montante foi aprovado pelo conselho de administração da companhia e contempla duas parcelas The post Quase US$ 1 bilhão em JCP: confira os detalhes dos proventos da B3 (B3SA3) appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/empresas/quase-us-1-bilhao-em-jcp-confira-os-detalhes-dos-proventos-da-b3-b3sa3/",
           "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T15:51:51.000Z",
+          "data": "2026-12-18T22:02:38.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "89448b4daa77",
+          "id": "1d754731aac9",
           "outrosIds": [
-            "16f368a8ba37",
-            "76e1fdf96c3e",
-            "fa9443c0a352",
-            "414a880bf376",
-            "eb12e18fcfc7",
-            "3138de61e76c",
-            "0275c75ec532",
-            "79c94165cdea",
-            "a4459f98428f"
+            "f221ae269549"
           ],
-          "titulo": "Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe",
-          "resumo": "A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia. O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria. Para ter direito aos proventos,…",
-          "link": "https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/",
-          "fonte": "Money Times",
+          "titulo": "Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs",
+          "resumo": "Após um ano de desempenho superior ao das ações em mercados europeus, os dividendos devem enfrentar uma mudança na dinâmica em 2027 – e dois setores entram na berlinda The post Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-venceram-as-acoes-em-2026-mas-o-jogo-pode-mudar-no-proximo-ano-segundo-o-goldman-sachs/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-17T23:06:17.000Z",
+          "data": "2026-12-18T21:39:41.000Z",
           "tambemEm": [
-            "Seu Dinheiro"
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F09%2Fdirecional-dirr3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "8b3bbf6d5611",
-          "outrosIds": [
-            "b82d78d67111"
-          ],
-          "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
-          "resumo": "Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de ‘triple witching‘ (“bruxaria tripla”, na tradução literal). Por volta de 11h40 (horário de Brasília), Dow Jones subia 0,24%,…",
-          "link": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
+          "id": "6d0f4d5af23f",
+          "outrosIds": [],
+          "titulo": "BB Seguridade (BBSE3) vai despejar 100% do lucro de 2026 em dividendos; veja quando",
+          "resumo": "A BB Seguridade (BBSE3) anunciou nesta sexta-feira (18) que seu Conselho de Administração aprovou a distribuição de 100% do lucro líquido de 2026 em dividendos aos acionistas. Segundo a companhia, o montante será calculado após a dedução dos dividendos intercalares referentes ao primeiro semestre de 2026, pagos em 3…",
+          "link": "https://www.moneytimes.com.br/bb-seguridade-bbse3-vai-despejar-100-do-lucro-de-2026-em-dividendos-veja-quando/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T14:41:28.000Z",
+          "data": "2026-12-18T21:33:43.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fwall-street-offshore-investimentos-internacionais.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         }
       ]
     },
@@ -394,6 +375,23 @@
           "pontos": 25
         },
         {
+          "id": "fe0478466f42",
+          "outrosIds": [],
+          "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
+          "resumo": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T22:38:55.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "0f9ad6f46abe",
           "outrosIds": [],
           "titulo": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
@@ -425,24 +423,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "2a4aa8db7b07",
-          "outrosIds": [],
-          "titulo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz",
-          "resumo": "Adeus teclado: Claude agora edita planilhas e responde e-mails só com sua voz A Anthropic anunciou uma atualiza&ccedil;&atilde;o para o Claude que amplia as tarefas realizadas por comando de voz . Com a novidade, o assistente de IA pode criar apresenta&ccedil;&otilde;es, redigir documentos e atualizar planilhas…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/adeus-teclado-claude-agora-edita-planilhas-e-responde-e-mails-so-com-sua-voz/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T15:33:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FXlkkFDmYSGBFWNkXE1wRPmumhKA%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F60c53e74-9ff4-4239-b082-6c5431dd3005.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -536,7 +517,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 13,
       "erro": null
     },
     {
@@ -620,7 +601,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1478,
+      "itens": 1480,
       "erro": null
     },
     {
@@ -648,7 +629,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 30,
       "erro": null
     }
   ]
