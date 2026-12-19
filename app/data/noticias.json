@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T15:17:31.282Z",
+  "geradoEm": "2026-12-19T18:17:25.699Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -48,23 +48,6 @@
           "pontos": 26
         },
         {
-          "id": "34c86e99e2c3",
-          "outrosIds": [],
-          "titulo": "Izalci cobra votação de medida provisória que proíbe bets",
-          "resumo": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Izalci Lucas (PL-DF) cobrou a votação da medida provisória que proíbe o funcionamento das plataformas regulamentadas de apostas eletrônicas no Brasil. O parlamentar alertou para o risco de a MP 1.394/2026 perder a validade sem a aprovação do Congresso…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T15:45:41.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fizalci-cobra-votacao-de-medida-provisoria-que-proibe-bets%2F20261217_00151g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "382602d59439",
           "outrosIds": [],
           "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
@@ -79,28 +62,43 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 21
         },
         {
-          "id": "7e82e18f3abb",
+          "id": "aaae2195df9d",
           "outrosIds": [
-            "e7ed329244e3"
+            "c0b6b50a0508"
           ],
-          "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS",
-          "resumo": "Evento no Palácio do Planalto também marcou a sanção da lei que institucionaliza a Força Nacional do SUS como política de Estado. Lula também entregou a Medalha do Mérito Oswaldo Cruz a pessoas e instituições que contribuem para o desenvolvimento da saúde pública no Brasil",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes",
-          "fonte": "Agência Gov",
+          "titulo": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU",
+          "resumo": "O Congresso Nacional derrubou nesta quinta-feira (17) quatro vetos presidenciais que atingem reajustes salariais e benefícios de servidores do Judiciário (VET 45/2025), do Ministério Público da União (VET 17/2026), do Senado (VET 12/2026) e do Tribunal de Contas da União (VET 13/2026). Para os servidores do Judiciário…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T16:17:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "data": "2026-12-17T22:51:23.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
+        },
+        {
+          "id": "d2090a80ff9f",
+          "outrosIds": [],
+          "titulo": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+          "resumo": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego",
+          "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T00:54:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165629790-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165629790-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -123,7 +121,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "e8681692b350",
@@ -187,19 +185,19 @@
           "pontos": 21
         },
         {
-          "id": "74b55a39bfbc",
+          "id": "f09c63119036",
           "outrosIds": [],
-          "titulo": "Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?",
-          "resumo": "Marca deve ser batida nesta terça-feira (22), 85 dias após chegar aos R$ 3 trilhões; Inflação, emprego, juros e mudanças nas leis explicam a alta, diz economista da ACSP The post Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta? appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/",
-          "fonte": "InfoMoney",
+          "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
+          "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esforço necessário para estabilizar a…",
+          "link": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T18:00:00.000Z",
+          "data": "2026-12-18T14:32:09.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -273,7 +271,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "9c94b176a36c",
@@ -320,6 +318,28 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "63ab55d6915b",
+          "outrosIds": [
+            "b50de9d3c57c",
+            "e97c5f5881be"
+          ],
+          "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
+          "resumo": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem The post Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T16:18:00.000Z",
+          "tambemEm": [
+            "Estadão"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "912ddfd8da8f",
           "outrosIds": [
             "b150dc3fcd1e",
@@ -331,8 +351,7 @@
             "f28f749df296",
             "b9a4ec08e692",
             "b964640dbedd",
-            "89e0ac097134",
-            "d63a19aed4b5"
+            "89e0ac097134"
           ],
           "titulo": "Anthropic oferece US$ 100 milhões para testar descobertas científicas sugeridas por IA",
           "resumo": "",
@@ -401,23 +420,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-helium-1060x596.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-helium-1060x596.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "b20cd7eca1f7",
-          "outrosIds": [],
-          "titulo": "Câmara adia votação do marco legal da IA após críticas e pressão de entidades",
-          "resumo": "Projeto enfrenta críticas de parlamentares e de cerca de 70 entidades empresariais, que pedem mais transparência e tempo para discutir as regras da inteligência artificial no Brasil O post Câmara adia votação do marco legal da IA após críticas e pressão de entidades apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/camara-adia-votacao-do-marco-legal-da-ia-apos-criticas-e-pressao-de-entidades/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T17:35:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -513,7 +515,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 10,
       "erro": null
     },
     {
