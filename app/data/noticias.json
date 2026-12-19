@@ -1,27 +1,10 @@
 {
-  "geradoEm": "2026-12-19T03:17:33.123Z",
+  "geradoEm": "2026-12-19T06:17:31.091Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "bf55488c6d7e",
-          "outrosIds": [],
-          "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-          "resumo": "Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança dos novos tributos. Com a decisão, fica…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T21:42:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "eb0811b27055",
           "outrosIds": [
@@ -49,21 +32,21 @@
           "pontos": 28
         },
         {
-          "id": "382602d59439",
+          "id": "bf55488c6d7e",
           "outrosIds": [],
-          "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
-          "resumo": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
-          "fonte": "Agência Senado",
+          "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+          "resumo": "Por 7 votos a 3, o Supremo Tribunal Federal (STF) decidiu manter o início da reforma tributária em 1º de janeiro de 2027. O julgamento foi concluído nesta sexta-feira (18), no plenário virtual, e rejeitou o pedido de confederações empresariais que buscavam adiar a cobrança dos novos tributos. Com a decisão, fica…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-18T15:42:08.000Z",
+          "data": "2026-12-18T21:42:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 27
         },
         {
           "id": "34c86e99e2c3",
@@ -83,23 +66,42 @@
           "pontos": 24
         },
         {
-          "id": "b63b43af52d4",
-          "outrosIds": [
-            "e93a57fcc0ee"
-          ],
-          "titulo": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
-          "resumo": "Deputados rejeitaram alterações feitas pelos senadores",
-          "link": "https://www.camara.leg.br/noticias/1330842-camara-aprova-mp-do-desenrola-brasil-3-0-texto-segue-para-sancao-presidencial",
-          "fonte": "Agência Câmara",
+          "id": "382602d59439",
+          "outrosIds": [],
+          "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+          "resumo": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovação da proposta de emenda à Constituição…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T04:32:00.000Z",
+          "data": "2026-12-18T15:42:08.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173104439-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216173104439-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
+        },
+        {
+          "id": "7e82e18f3abb",
+          "outrosIds": [
+            "e7ed329244e3"
+          ],
+          "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS",
+          "resumo": "Evento no Palácio do Planalto também marcou a sanção da lei que institucionaliza a Força Nacional do SUS como política de Estado. Lula também entregou a Medalha do Mérito Oswaldo Cruz a pessoas e instituições que contribuem para o desenvolvimento da saúde pública no Brasil",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-17T16:17:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Flula-e-padilha-entregam-medalha-do-merito-oswaldo-cruz-a-137-personalidades-e-instituicoes%2F%40%40download%2Fimage%2FFNSUS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -200,7 +202,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -264,7 +266,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "1d754731aac9",
@@ -285,7 +287,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "6d0f4d5af23f",
@@ -302,7 +304,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -376,7 +378,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "0f9ad6f46abe",
@@ -410,7 +412,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F03%2Fia_brasil-e1710166145866.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -504,7 +506,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 13,
+      "itens": 12,
       "erro": null
     },
     {
@@ -616,7 +618,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 33,
       "erro": null
     }
   ]

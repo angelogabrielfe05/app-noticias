@@ -1,5 +1,38 @@
 [
   {
+    "titulo": "Anthropic restringe capacidades do Claude para frear avanços acelerados em IA",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPamk5cmhMZERwY3RsTEVtdkx2OUpJUEJISnE1Z1pmamZ0NjNwVUR3TFktREFBdElVZUhSMzNET1ROWXRyelFERGlsN3NYRjJwRUtjSzA4MFp6ekVuWE41OTNrV01pRlp5Q0JZR2dXWmhMbDQ0akxPWDVRM0lBNENiLVZXQjhya0ZKek9MX1NWQjRnU1lUMC05V3ljM3dGamVPb3BZdnNYbEFIemlEM2JaSEZsTXFmOXhsenJiNHUtVllYMVdDYTBN?oc=5",
+    "resumo": "",
+    "data": "2026-12-19T04:20:00.000Z",
+    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjZIS1UzOVFLWk5EVzI0WFZWWG1UcUY4allCV0p2a1dtUW96SWVrUGZFRmFSbnVTUHNDaFdvOUZLQVRvVTBZNy1GaEZIYWd4Z0hyeGV0YU1Ea0IzQWt1RE9RNW9HbURhcFNteHdNc2lTeXJIbWUzWDN5b3l4R3R1eU55dnZpN0dMaGVnVVpaOUlvbUZPeVJnbGp2LXhQUXJGZXg1WjllNUIwdEpMZk4xbmpJMUl1RnpwX2NVYzhrMTVYTWRkNDVkZk5iU2VtZUxqSmJz?oc=5",
+    "resumo": "",
+    "data": "2026-12-19T03:56:11.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-19T03:00:38.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Anthropic, criadora da IA Claude, ultrapassa pela primeira vez os US$ 2 trilhões em valor de mercado",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQlhkYzdNbHRCUnRJU210NlYzZ3AxaUdCQmRqaGpjUlhLR29NaVFEYzNLQlBqa3ZHR3B5YkxZdTVxTU43dkxWVTQ4U29rSzVySXV5Ung5cjVfZ0RkQ1Zhb2VHemFfSTVGNy11V0sxLVlJNjYwYV9LUTRjYUlfbVlOeTc4Z01YbC14SHlvS1RJeGdpaDU3VFEwSnRSaEZvWm9DamFtQU0xbEo5THREcEhSa3NuVnVSVjN3OFpUcHl6VkhaQ29FSHlPZm5CcDlmVmNmaHZQeVgtRUZPd05kLW1URXJLRlRkRTh4bjc5M3ZPODJVYm5zQUVkQUtVY9IBigJBVV95cUxPWnBieXc3QVFjLW5IRWFhRmQ1TWZHeFd0ZmViamktUUNwQVlxN05BdnFpZDkyY1dGN0hfSTkwTVkwSmZueEI1YWxTd2pacEJ4TkVjZmhTUUt3MFN0ZThRM2V3OG02aEMwWGZ0T1JRNXduWUw0SmZaUjZCWU9NR0ZHQS03TVBVb21HWnVTQ24xZUVfX2Z0bkdOM3Z6R2x4VGk3S21lUm1nYUtsSUJQQy00T3VPamVVN1U2N29OMEN0b04teXZHVXRIbWVEWFh0cUJpb0RjUFg0Z0ZFM3RWRDNPVTk0bTVoVFZ5UklYaGliaHNQOUhfRlp5ODJPZFVTVS0yMVR4Vkp2S3RDZw?oc=5",
     "resumo": "",
@@ -114,9 +147,9 @@
   },
   {
     "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
     "resumo": "",
-    "data": "2026-12-18T23:56:15.000Z",
+    "data": "2026-12-19T00:02:17.000Z",
     "origem": "Anthropic",
     "imagemFeed": null,
     "fonteId": "anthropic",
@@ -483,17 +516,6 @@
     "fonteId": "agencia-gov",
     "fonte": "Agência Gov",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-18T21:09:55.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Dividendos na Europa: Santander lidera, enquanto Volkswagen cai; saiba o que esperar de 2027",
@@ -11534,6 +11556,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "AI for Scientific Discovery: How Researchers Use Claude",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jS0RPUjlLOEFsaWNzQXVZeXRha0xUTWE0cWljcW5tM0hMMExOQ3JXd3U2eEVzd3p2Q2k4NEkyd0dmbnYxTVQ5bVRpNlhVdjI3TFh2ZnBuRGVXT1UxN1QtbEplN2dkS2hS?oc=5",
+    "resumo": "",
+    "data": "2026-12-16T08:00:00.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Petróleo sobe com queda dos estoques nos EUA e tensões no transporte marítimo",
     "link": "https://www.moneytimes.com.br/petroleo-sobe-com-queda-dos-estoques-nos-eua-e-tensoes-no-transporte-maritimo-fets/",
     "resumo": "Os preços do petróleo sobem nesta quarta-feira (16), recuperando-se das mínimas de quatro meses após dados mostrarem uma queda inesperada nos estoques de petróleo dos Estados Unidos e a continuidade das interrupções no fornecimento no Oriente Médio, embora as preocupações com uma perspectiva de enfraquecimento da…",
@@ -12390,17 +12423,6 @@
     "imagemFeed": null,
     "fonteId": "google-news-claude",
     "fonte": "Terra",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjZIS1UzOVFLWk5EVzI0WFZWWG1UcUY4allCV0p2a1dtUW96SWVrUGZFRmFSbnVTUHNDaFdvOUZLQVRvVTBZNy1GaEZIYWd4Z0hyeGV0YU1Ea0IzQWt1RE9RNW9HbURhcFNteHdNc2lTeXJIbWUzWDN5b3l4R3R1eU55dnZpN0dMaGVnVVpaOUlvbUZPeVJnbGp2LXhQUXJGZXg1WjllNUIwdEpMZk4xbmpJMUl1RnpwX2NVYzhrMTVYTWRkNDVkZk5iU2VtZUxqSmJz?oc=5",
-    "resumo": "",
-    "data": "2026-12-15T22:09:13.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
@@ -16165,90 +16187,6 @@
     "imagemFeed": null,
     "fonteId": "moneytimes",
     "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "AI use is accelerating. So is the gap between companies.",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "resumo": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "data": "2026-12-15T06:00:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "openai",
-    "fonte": "OpenAI (blog oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "Ibovespa cai à mínima desde janeiro; dólar chega a superar R$ 5,80, mas fecha estável",
-    "link": "https://exame.com/invest/mercados/ibovespa-hoje-15-12-2026/",
-    "resumo": "Juros elevados no Brasil, incertezas sobre as contas públicas, desaceleração da economia chinesa e queda do petróleo pressionaram o apetite pelas ações brasileiras",
-    "data": "2026-12-15T05:03:49.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Onde investir em 2027? Santander aposta em prefixados e debêntures de infraestrutura",
-    "link": "https://exame.com/invest/onde-investir/onde-investir-em-2027-santander-aposta-em-prefixados-e-debentures-de-infraestrutura/",
-    "resumo": "Banco vê pós-fixado no comando, mas taxas altas abrem espaço para diversificar",
-    "data": "2026-12-15T05:00:17.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Capital do Canadá no Brasil salta 38,8% e bate recorde em meio ao tarifaço de Trump",
-    "link": "https://exame.com/invest/mercados/capital-do-canada-no-brasil-salta-388-e-bate-recorde-em-meio-ao-tarifaco-de-trump/",
-    "resumo": "Fundos canadenses olham ações da B3 e cheques a partir de US$ 300 milhões",
-    "data": "2026-12-15T05:00:01.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Anthropic recusa entregar relatório de segurança de IA ao parlamento britânico",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHc4eW5GcEp1RW82NURfa0pFN2xFNURsNGE4LTBFZWVqSkoxbGx2MXNOS0JOeVFtcllnWnZLZ0dFOWVNeEpHSDM0OUlMUl92LVNla01scHFheERFTkV0ZHlWT2NJVktmTkowaGNPV213dS1Fd2NRam9JUUtmSW5oekpONFRLckZCVndJM2NhNUlCeml0ZjZSdmtQRnJRMFFoclNkTG1HcG1uVU1XdUVlSlU5X3JCaDl2Ylhkd2c1ZktreXNjVnlGODZIcTZYWkU?oc=5",
-    "resumo": "",
-    "data": "2026-12-15T04:57:00.000Z",
-    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Outubro 2026",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEZFVDVpZTNJTjRTWWNXRk91aXdVYkpWaGZiTmMyTGw5Z3RTdzQ1a0RHcHBpbkxiS21vV1hLTFliN2Zna0hlUkhsU1JpTFQyUWoyX1ZCRTF6S2tyNFFHcE92ZDQ4dm5xUGxRMV9VczEycUQzUkQxUkVOTGFMVllPNWtWNklVUnpjUGhNbFdzYWM3a1owSWdkRmhSQzRLSThYSjRWVUVrWQ?oc=5",
-    "resumo": "",
-    "data": "2026-12-15T04:56:13.000Z",
-    "origem": "Agência de Notícias - IBGE",
-    "imagemFeed": null,
-    "fonteId": "ibge-google",
-    "fonte": "IBGE",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Ações da Macquarie Technology disparam 26% após acordo de locação com Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTHFrUkpCWmhuU2pFOFk1ZTVSS2RCTklWY0JscEFtRjN2b1UyelhnR2xZQi1YazhjSV9nWnVxSlQ0aDdnQjZpRE5naktXV3FtRDdDbHRNODJTRVJNSGVYWEcxZmJjZThUdkxfOXl5T3dGVGR1N3dseWZGQjg5MXV3S3F5UW9yZkdIQzNQRWI5c3p2Zk9zUmtSTGhMUzZxaDZhZFNBVVJMZ1BGZmRpZXNhUkdnSS1QZWdwZEJ6S3l0N0tRUWVadUxRaFhDMzBIM19tQkVYLVNR?oc=5",
-    "resumo": "",
-    "data": "2026-12-15T03:42:00.000Z",
-    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Macquarie Tech assina contrato de US$ 709 milhões com Anthropic para data center",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWc0VXlVNHp4bnpvRnJmS1A4bkRxekxpQXBYY3NaNGxwREFuaVh4dVYwMzJjLUVhVVQtZGRXbzg5ekZvYVZlenBGOGRROHdSSzNQM2xPWl9KOENqdmJ3dlZ0eDRxWEY4RFlydk51dnBMaF9BMjVpbU92VTV4TW9zU1c3U0VyWkx4Z2F6R0pTZ0J1LTBsSDZMTWFPblN6ZmNvZGVHWmtYbXNkbm5FYlpVdXBXcUFOU1hVN0pLUTNHdVZsVjJaNEpkQU55VHhzOHZ1?oc=5",
-    "resumo": "",
-    "data": "2026-12-15T03:27:00.000Z",
-    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
     "categoria": "imprensa"
   }
 ]
