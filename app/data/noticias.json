@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T09:17:27.165Z",
+  "geradoEm": "2026-12-19T12:01:31.433Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -11,8 +11,7 @@
             "d228d74f88db",
             "fb74ba3af986",
             "8d9a069f71f4",
-            "cf854ad062f1",
-            "9fc164b3bd00"
+            "cf854ad062f1"
           ],
           "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
           "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas:…",
@@ -22,8 +21,8 @@
           "categoria": "oficial",
           "data": "2026-12-18T01:41:00.000Z",
           "tambemEm": [
-            "Agência Câmara",
-            "Agência Senado"
+            "Agência Senado",
+            "Agência Câmara"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -46,7 +45,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0yqzv30KG7TtRsn93L68PcB99NQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200974.jpg%3Fitok%3D52_tMlmZ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "34c86e99e2c3",
@@ -131,6 +130,23 @@
           "pontos": 25
         },
         {
+          "id": "d515ef951663",
+          "outrosIds": [],
+          "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
+          "resumo": "O ministro do Planejamento, Bruno Moretti, rebateu as projeções do Instituto Fiscal Independente (IFI) para o impacto das medidas fiscais do governo sobre as contas públicas. O órgão, ligado ao Senado, prevê uma melhora de R$ 21,6 bilhões no resultado primário em 2027, cerca de metade do que a equipe econômica…",
+          "link": "https://www.moneytimes.com.br/moretti-rebate-projecoes-do-ifi-e-ve-chance-de-superavit-de-r-80-bi-em-2027/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T11:53:54.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "e8681692b350",
           "outrosIds": [],
           "titulo": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
@@ -186,23 +202,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "335968946452",
-          "outrosIds": [],
-          "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
-          "resumo": "O Banco Central do Japão (BoJ) elevou a taxa de juros nesta sexta-feira (18) para o nível mais alto em 31 anos, sinalizando mais medidas de aperto monetário no futuro, enquanto o presidente Kazuo Ueda alertou que a nova queda do iene está alimentando cada vez mais a inflação. A medida alinha o Banco do […]",
-          "link": "https://www.moneytimes.com.br/banco-central-do-japao-eleva-juros-ao-maior-nivel-em-31-anos-e-sinaliza-novas-altas-em-meio-a-riscos-para-o-iene-mlem/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T12:05:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fiene-japao-banco-do-japao-boj.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -252,21 +251,29 @@
           "pontos": 26
         },
         {
-          "id": "5afb74658507",
-          "outrosIds": [],
-          "titulo": "Quase US$ 1 bilhão em JCP: confira os detalhes dos proventos da B3 (B3SA3)",
-          "resumo": "O montante foi aprovado pelo conselho de administração da companhia e contempla duas parcelas The post Quase US$ 1 bilhão em JCP: confira os detalhes dos proventos da B3 (B3SA3) appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/empresas/quase-us-1-bilhao-em-jcp-confira-os-detalhes-dos-proventos-da-b3-b3sa3/",
-          "fonte": "Seu Dinheiro",
+          "id": "7a95830e0cf0",
+          "outrosIds": [
+            "e0edfc6f3126",
+            "2ee0971258db",
+            "89448b4daa77",
+            "16f368a8ba37",
+            "76e1fdf96c3e",
+            "fa9443c0a352",
+            "414a880bf376"
+          ],
+          "titulo": "Movida (MOVI3) aprova R$ 300 milhões em JCP e sinaliza aumento de capital; veja quem recebe",
+          "resumo": "A Movida (MOVI3) aprovou ontem (18) a distribuição de R$ 300,15 milhões em juros sobre capital próprio (JCP), equivalentes ao valor bruto estimado de R$ 0,7076 por ação. A decisão foi tomada pelo conselho de administração da locadora. Segundo fato relevante divulgado pela companhia, terão direito aos proventos os…",
+          "link": "https://www.moneytimes.com.br/movida-movi3-aprova-r-300-milhoes-em-jcp-e-sinaliza-aumento-de-capital-veja-quem-recebe/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T22:02:38.000Z",
+          "data": "2026-12-19T11:16:32.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F03%2FImagens-Larissa-1200x675-54.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 24
         },
         {
           "id": "1d754731aac9",
@@ -287,24 +294,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
-          "id": "6d0f4d5af23f",
+          "id": "62d5991340ff",
           "outrosIds": [],
-          "titulo": "BB Seguridade (BBSE3) vai despejar 100% do lucro de 2026 em dividendos; veja quando",
-          "resumo": "A BB Seguridade (BBSE3) anunciou nesta sexta-feira (18) que seu Conselho de Administração aprovou a distribuição de 100% do lucro líquido de 2026 em dividendos aos acionistas. Segundo a companhia, o montante será calculado após a dedução dos dividendos intercalares referentes ao primeiro semestre de 2026, pagos em 3…",
-          "link": "https://www.moneytimes.com.br/bb-seguridade-bbse3-vai-despejar-100-do-lucro-de-2026-em-dividendos-veja-quando/",
-          "fonte": "Money Times",
+          "titulo": "Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário?",
+          "resumo": "Após reação negativa do mercado, FII RECR11 cancelou captação de R$ 280 milhões, mas riscos na carteira de crédito seguem no radar The post Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T21:33:43.000Z",
+          "data": "2026-12-18T15:51:51.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fbb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -347,23 +354,6 @@
           "pontos": 28
         },
         {
-          "id": "fe0478466f42",
-          "outrosIds": [],
-          "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
-          "resumo": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T22:38:55.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "3aeade938fba",
           "outrosIds": [],
           "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -379,6 +369,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F6ovMGFKAgBbIuf1Mm3ScD0%2F1df26d1f3c8dad304b3451ec3dee6e3f%2Fchatgpt-voice-cup-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "fe0478466f42",
+          "outrosIds": [],
+          "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
+          "resumo": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-18T22:38:55.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "0f9ad6f46abe",
