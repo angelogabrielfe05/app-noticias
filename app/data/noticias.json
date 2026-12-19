@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T12:17:29.335Z",
+  "geradoEm": "2026-12-19T15:17:31.282Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -109,27 +109,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "74f2d72feb14",
-          "outrosIds": [
-            "b910b2119d23"
-          ],
-          "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-          "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T14:52:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "d515ef951663",
           "outrosIds": [],
           "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
@@ -161,7 +140,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdolar.jpg%3Ffit%3D1104%252C615%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fdolar.jpg%3Ffit%3D1104%252C615%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
+        },
+        {
+          "id": "74f2d72feb14",
+          "outrosIds": [
+            "b910b2119d23"
+          ],
+          "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+          "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T14:52:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         },
         {
           "id": "9ac6f666979f",
@@ -184,24 +184,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGF-n7EFk-mkpWaoA9OjBMjPKh9I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2Fdolar_16.jpg%3Fitok%3DZIFgY_m3&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGF-n7EFk-mkpWaoA9OjBMjPKh9I%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fatoms%2Fimage%2Fdolar_16.jpg%3Fitok%3DZIFgY_m3&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 21
         },
         {
-          "id": "f09c63119036",
+          "id": "74b55a39bfbc",
           "outrosIds": [],
-          "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
-          "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esforço necessário para estabilizar a…",
-          "link": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/",
-          "fonte": "Money Times",
+          "titulo": "Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?",
+          "resumo": "Marca deve ser batida nesta terça-feira (22), 85 dias após chegar aos R$ 3 trilhões; Inflação, emprego, juros e mudanças nas leis explicam a alta, diz economista da ACSP The post Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta? appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T14:32:09.000Z",
+          "data": "2026-12-18T18:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fdivida-publica-gasto-governo-federal-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F11%2Fimpostometro-acsp.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -276,6 +276,23 @@
           "pontos": 24
         },
         {
+          "id": "9c94b176a36c",
+          "outrosIds": [],
+          "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
+          "resumo": "A Terra Investimentos não realizou alterações na sua carteira recomendada semanal de ações, para o período de 18 a 23 de dezembro. Dessa maneira, seguem compondo o portfólio os papéis da Axia Energia (AXIA3), Itaú Unibanco (ITUB4), Hypera (HYPE3), Sabesp (SBSP3) e Copel (CPLE3). Na última semana, a seleção da…",
+          "link": "https://www.moneytimes.com.br/itau-itub4-axia-energia-axia3-e-mais-3-acoes-para-bater-o-ibovespa-no-curto-prazo-segundo-a-terra-investimentos-lmrs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T14:50:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "1d754731aac9",
           "outrosIds": [
             "f221ae269549"
@@ -295,23 +312,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "62d5991340ff",
-          "outrosIds": [],
-          "titulo": "Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário?",
-          "resumo": "Após reação negativa do mercado, FII RECR11 cancelou captação de R$ 280 milhões, mas riscos na carteira de crédito seguem no radar The post Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-18T15:51:51.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F09%2Fbear-market-ibovespa-queda-mercado-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -322,12 +322,12 @@
         {
           "id": "912ddfd8da8f",
           "outrosIds": [
+            "b150dc3fcd1e",
             "0461bc11724d",
             "0027b35e77fd",
             "747622647465",
             "61e9d338a058",
             "4ddc5a45fc65",
-            "b150dc3fcd1e",
             "f28f749df296",
             "b9a4ec08e692",
             "b964640dbedd",
@@ -345,13 +345,13 @@
             "Olhar Digital",
             "G1",
             "Folha de S.Paulo",
-            "O GLOBO",
             "InfoMoney",
             "Estadão",
+            "O GLOBO",
             "Valor Econômico"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "3aeade938fba",
@@ -513,7 +513,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 14,
+      "itens": 11,
       "erro": null
     },
     {
@@ -625,7 +625,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 30,
       "erro": null
     }
   ]
