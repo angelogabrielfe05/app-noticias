@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T21:17:31.660Z",
+  "geradoEm": "2026-12-19T23:53:55.698Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -42,7 +42,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "382602d59439",
@@ -62,25 +62,6 @@
           "pontos": 21
         },
         {
-          "id": "aaae2195df9d",
-          "outrosIds": [
-            "c0b6b50a0508"
-          ],
-          "titulo": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU",
-          "resumo": "O Congresso Nacional derrubou nesta quinta-feira (17) quatro vetos presidenciais que atingem reajustes salariais e benefícios de servidores do Judiciário (VET 45/2025), do Ministério Público da União (VET 17/2026), do Senado (VET 12/2026) e do Tribunal de Contas da União (VET 13/2026). Para os servidores do Judiciário…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-17T22:51:23.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu%2F20261217_02216t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
           "id": "d2090a80ff9f",
           "outrosIds": [],
           "titulo": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
@@ -96,6 +77,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165629790-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "2ec72bf222ee",
+          "outrosIds": [],
+          "titulo": "Congresso mantém vetos sobre Auxílio Gás, saúde e turismo",
+          "resumo": "O Congresso Nacional analisou 36 vetos do presidente Luiz Inácio Lula da Silva nesta quinta-feira (17), na última sessão conjunta do ano, e manteve integralmente 17 deles. Os parlamentares derrubaram dispositivos de outros 12 vetos e rejeitaram totalmente 7. A votação de quatro vetos previstos na pauta foi adiada.…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-18T00:13:54.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fvetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso%2F20261217_03716t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fvetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso%2F20261217_03716t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -104,10 +102,27 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "db6a4f0ea161",
+          "outrosIds": [],
+          "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+          "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias . “Um gesto responsável e de atenção às…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-19T21:20:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FhOVaqSEKf0kfzYI9qhLH8_qUF5k%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F_mg_8269.jpg%3Fitok%3DNPtc1wBv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FhOVaqSEKf0kfzYI9qhLH8_qUF5k%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F_mg_8269.jpg%3Fitok%3DNPtc1wBv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "c536ab2ce4f5",
           "outrosIds": [],
-          "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
-          "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária, marcado para 1º de janeiro de 2027. A decisão…",
+          "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+          "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027. A decisão…",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
           "fonte": "Agência Brasil",
           "oficial": true,
@@ -173,28 +188,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "74f2d72feb14",
-          "outrosIds": [
-            "b910b2119d23"
-          ],
-          "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-          "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta sexta-feira (18) pela Receita Federal. No…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T14:52:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3AqdyueG0EXRdkxNyN5ASx15IfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmcam20022020-2.jpg%3Fitok%3DEz1uyv94&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -203,38 +197,33 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "ed1fe83d6fb7",
+          "id": "68f3da061ff2",
           "outrosIds": [
             "3c1b7234b548",
-            "68f3da061ff2",
             "0729327c865b"
           ],
-          "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quinta-feira (17) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567/",
+          "titulo": "Ibovespa B3 fecha praticamente estável no dia e na semana; dólar cai a R$ 5,65",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta sexta-feira (18) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-17T21:23:41.000Z",
+          "data": "2026-12-18T22:02:08.000Z",
           "tambemEm": [
             "Agência Brasil",
             "Exame Invest"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F17182125%2Fibovespa-b3-sobe-087-com-alta-de-acoes-ligadas-ao-petroleo-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
           "id": "7a95830e0cf0",
           "outrosIds": [
             "e0edfc6f3126",
-            "2ee0971258db",
-            "89448b4daa77",
-            "16f368a8ba37",
-            "76e1fdf96c3e",
-            "fa9443c0a352"
+            "2ee0971258db"
           ],
           "titulo": "Movida (MOVI3) aprova R$ 300 milhões em JCP e sinaliza aumento de capital; veja quem recebe",
           "resumo": "A Movida (MOVI3) aprovou ontem (18) a distribuição de R$ 300,15 milhões em juros sobre capital próprio (JCP), equivalentes ao valor bruto estimado de R$ 0,7076 por ação. A decisão foi tomada pelo conselho de administração da locadora. Segundo fato relevante divulgado pela companhia, terão direito aos proventos os…",
@@ -248,7 +237,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F04%2Fmovida.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
+        },
+        {
+          "id": "9c94b176a36c",
+          "outrosIds": [],
+          "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
+          "resumo": "A Terra Investimentos não realizou alterações na sua carteira recomendada semanal de ações, para o período de 18 a 23 de dezembro. Dessa maneira, seguem compondo o portfólio os papéis da Axia Energia (AXIA3), Itaú Unibanco (ITUB4), Hypera (HYPE3), Sabesp (SBSP3) e Copel (CPLE3). Na última semana, a seleção da…",
+          "link": "https://www.moneytimes.com.br/itau-itub4-axia-energia-axia3-e-mais-3-acoes-para-bater-o-ibovespa-no-curto-prazo-segundo-a-terra-investimentos-lmrs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T14:50:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
         },
         {
           "id": "1d754731aac9",
@@ -269,24 +275,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "9c94b176a36c",
-          "outrosIds": [],
-          "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
-          "resumo": "A Terra Investimentos não realizou alterações na sua carteira recomendada semanal de ações, para o período de 18 a 23 de dezembro. Dessa maneira, seguem compondo o portfólio os papéis da Axia Energia (AXIA3), Itaú Unibanco (ITUB4), Hypera (HYPE3), Sabesp (SBSP3) e Copel (CPLE3). Na última semana, a seleção da…",
-          "link": "https://www.moneytimes.com.br/itau-itub4-axia-energia-axia3-e-mais-3-acoes-para-bater-o-ibovespa-no-curto-prazo-segundo-a-terra-investimentos-lmrs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-19T14:50:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "d7ad2a34fe81",
@@ -312,28 +301,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "63ab55d6915b",
-          "outrosIds": [
-            "b50de9d3c57c",
-            "e97c5f5881be"
-          ],
-          "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-          "resumo": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem The post Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-19T16:18:00.000Z",
-          "tambemEm": [
-            "Estadão"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "912ddfd8da8f",
           "outrosIds": [
             "b150dc3fcd1e",
@@ -355,6 +322,28 @@
           ],
           "foto": null,
           "pontos": 26
+        },
+        {
+          "id": "63ab55d6915b",
+          "outrosIds": [
+            "b50de9d3c57c",
+            "e97c5f5881be"
+          ],
+          "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
+          "resumo": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem The post Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T16:18:00.000Z",
+          "tambemEm": [
+            "Estadão"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "3aeade938fba",
@@ -388,7 +377,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-18T213111Z_1_LYNXNPEMBH200_RTROPTP_4_USA-AI-MATH.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "0f9ad6f46abe",
@@ -499,7 +488,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 10,
       "erro": null
     },
     {
