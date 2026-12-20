@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-20T17:19:37.532Z",
+  "geradoEm": "2026-12-20T18:17:46.622Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "eef9d63afc39",
@@ -243,15 +243,17 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "69313073bfe5",
-          "outrosIds": [],
-          "titulo": "O teclado se tornou a parte mais lenta de trabalhar com IA. A Anthropic tem uma solução: não o use",
+          "id": "dd1b7eb55a89",
+          "outrosIds": [
+            "1bb922f8bc8a"
+          ],
+          "titulo": "Anthropic amplia bloqueios no Claude e enfrenta onda de críticas",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYm1zUVZWMWVXeU40TDZJX1g5T1lwVnNlc1FPalJxc0hSZUdCVV91Qk92MXFGMnlPVU5zemYzZVIzTVltRTZsSXV2SlFiUUlXSUVzVmNtUEUxQ09qeTJ3amtKcGFodllNeS1RWEVTRnFxQy1DMnJwUzBVOXdWckRDTjFSZWZOOGRRclhiV0didG9IRGxWZXdYX0pWRUtTMGVUN1lnMDlSc2g4ZmdBamtnVkJQVmVoVWtIOXBQakwwdllYUl9YdGdYcm9CZEtaOWIxYldGZ25uMmhQQVVUeV9tMWlnc1M1N2FNZVpaRkM3b2RrMVFWOUNJRUF4ZHFESTh0cXc?oc=5",
-          "fonte": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-20T15:06:00.000Z",
+          "data": "2026-12-20T17:55:54.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
@@ -313,19 +315,19 @@
           "pontos": 21
         },
         {
-          "id": "0f9ad6f46abe",
+          "id": "a8637311d2fd",
           "outrosIds": [],
-          "titulo": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
-          "resumo": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
-          "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
-          "fonte": "Tecnoblog",
+          "titulo": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
+          "resumo": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA O post Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-18T18:59:33.000Z",
+          "data": "2026-12-20T18:04:20.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-helium-1060x596.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fgemini-helium-1060x596.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgta-vi.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgta-vi.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -343,30 +345,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -413,9 +415,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
@@ -427,9 +429,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -533,7 +535,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 28,
+      "itens": 29,
       "erro": null
     }
   ]
