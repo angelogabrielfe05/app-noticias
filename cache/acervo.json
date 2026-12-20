@@ -181,17 +181,6 @@
   },
   {
     "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-20T09:11:29.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "- Anthropic",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
     "resumo": "",
     "data": "2026-12-20T09:09:29.000Z",
@@ -261,6 +250,17 @@
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2026-12-20T06:11:15.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "Loteria Federal: confira o resultado do concurso 6127 sorteado neste sábado (19)",
@@ -12553,26 +12553,6 @@
     "imagemFeed": "https://tl.ctcdn.com.br/QOe4M84ZOSXVPTFB9ou-iOaQvec=/1200x675/smart/filters:format(webp):quality(85)/2457327d-b253-4aad-9cdf-b83f5831f011.jpg",
     "fonteId": "canaltech",
     "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula defende que instituições internacionais tenham força maior para mediar visões particulares",
-    "link": "https://agenciagov.ebc.com.br/noticias/202612/lula-defende-que-instituicoes-internacionais-tenham-forca-maior-para-mediar-visoes-particulares",
-    "resumo": "Em entrevista concedida após o encerramento da Cúpula do G20, presidente diz que multilateralismo deve guiar consenso. \"Nós temos que ter coisas da humanidade tão sérias que tem instituições para cuidar disso. Quer mude presidente {de um país} ou não, a instituição vai cuidar daquilo em benefício de todos\"",
-    "data": "2026-12-16T12:15:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-gov",
-    "fonte": "Agência Gov",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027",
-    "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-hoje-abertura-fechamento-16122026/",
-    "resumo": "Preocupações com o setor de inteligência artificial e a perspectiva de juros mais altos em 2027 pressionam os mercados, enquanto investidores acompanham o vencimento de opções e a agenda política em Brasília The post Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027 appeared first on…",
-    "data": "2026-12-16T12:14:26.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/CAPA_B3_INFOMONEY_1200x675_MENOS_2000KB.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
     "categoria": "imprensa"
   }
 ]
