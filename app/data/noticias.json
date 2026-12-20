@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-12-20T18:17:46.622Z",
+  "geradoEm": "2026-12-20T21:17:27.791Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "b851e244e3ac",
+          "outrosIds": [],
+          "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+          "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB). Assinada pelo presidente…",
+          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-20T20:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "60c5903a77ca",
           "outrosIds": [],
@@ -21,23 +38,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "eef9d63afc39",
-          "outrosIds": [],
-          "titulo": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
-          "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos. Um dos maiores desastres ambientais do país, o colapso das barragens do…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-19T16:16:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FjnfUaafBhtnGoUOa7Z66bcL_wGg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2019-01-27t181006z_176473375_rc1369917d20_rtrmadp_3_vale-sa-disaster.jpg%3Fitok%3DKOUieqVG&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FjnfUaafBhtnGoUOa7Z66bcL_wGg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2019-01-27t181006z_176473375_rc1369917d20_rtrmadp_3_vale-sa-disaster.jpg%3Fitok%3DKOUieqVG&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -46,29 +46,13 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "c536ab2ce4f5",
-          "outrosIds": [
-            "c04f3b44e528"
-          ],
-          "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-          "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para 1º de janeiro de 2027. A decisão…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-19T20:26:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCa9X2xV2_Vws-2ASRWzhLXmLvQE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F11%2F12%2F_d6a9016.jpg%3Fitok%3DPgmo3HEP&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCa9X2xV2_Vws-2ASRWzhLXmLvQE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F11%2F12%2F_d6a9016.jpg%3Fitok%3DPgmo3HEP&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
-        {
           "id": "db6a4f0ea161",
-          "outrosIds": [],
+          "outrosIds": [
+            "b2e78f3e01fb",
+            "ad652e0b4a8a",
+            "8a13b905b9ed",
+            "dea976695a68"
+          ],
           "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
           "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60 dias . “Um gesto responsável e de atenção às…",
           "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
@@ -76,29 +60,15 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-19T21:20:00.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FhOVaqSEKf0kfzYI9qhLH8_qUF5k%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F_mg_8269.jpg%3Fitok%3DNPtc1wBv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FhOVaqSEKf0kfzYI9qhLH8_qUF5k%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F_mg_8269.jpg%3Fitok%3DNPtc1wBv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
-        },
-        {
-          "id": "900d41ada51d",
-          "outrosIds": [],
-          "titulo": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
-          "resumo": "Texto prevê ajuste de 2,3% do PIB em 2027, ante 4% no projeto original; especialistas dizem que é insuficiente para conter a dívida The post Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-19T18:29:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2Fbandeira-da-colombia-alexandre-cerqueira-pixabay.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2Fbandeira-da-colombia-alexandre-cerqueira-pixabay.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 32
         },
         {
           "id": "b0d88a10f989",
@@ -118,6 +88,23 @@
           "pontos": 21
         },
         {
+          "id": "7903e5a783cc",
+          "outrosIds": [],
+          "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
+          "resumo": "\"Fomos pegos de surpresa\", disse o deputado Luiz Carlos Hauly, que é um dos idealizadores da Reforma The post Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T23:09:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2023%2F06%2Fimg20230524200141442MED.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2023%2F06%2Fimg20230524200141442MED.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
           "id": "d515ef951663",
           "outrosIds": [],
           "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
@@ -133,6 +120,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Fbruno-moretti.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "317660b794f1",
+          "outrosIds": [],
+          "titulo": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
+          "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, neste domingo (20), que o Brasil precisa alcançar uma taxa de investimento equivalente a 20% a 21% do Produto Interno Bruto (PIB) para impulsionar o crescimento econômico, com recursos destinados a novas fábricas, inteligência artificial, economia digital e transição…",
+          "link": "https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-20T15:39:22.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 17
         }
       ]
     },
@@ -176,7 +180,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "fb7c2f84200c",
@@ -217,9 +221,7 @@
         },
         {
           "id": "1d754731aac9",
-          "outrosIds": [
-            "f221ae269549"
-          ],
+          "outrosIds": [],
           "titulo": "Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs",
           "resumo": "Após um ano de desempenho superior ao das ações em mercados europeus, os dividendos devem enfrentar uma mudança na dinâmica em 2027 – e dois setores entram na berlinda The post Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs appeared first on Seu Dinheiro .",
           "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-venceram-as-acoes-em-2026-mas-o-jogo-pode-mudar-no-proximo-ano-segundo-o-goldman-sachs/",
@@ -227,14 +229,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-18T21:39:41.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FDividendos-Europa.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 18
         }
       ]
     },
@@ -243,19 +243,57 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "dd1b7eb55a89",
+          "id": "7073b88d6db9",
           "outrosIds": [
-            "1bb922f8bc8a"
+            "b150dc3fcd1e",
+            "8e7f77eb5000"
           ],
-          "titulo": "Anthropic amplia bloqueios no Claude e enfrenta onda de críticas",
+          "titulo": "Anthropic aposta 100 milhões de dólares que Claude pode fazer com a biologia o que já fez com a matemática",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONmJuSU5NQkt2Ujd4ZlBGbzFGYTV4ay05U1NJaF8wMFoxRERhSzRLS2JKMzByNUloMEdWdHlSOGZhZE9mUVFDQ21EVEZUMlRvQW9SYjFHeXFCRnd6OE1SR00ybzVab3JuTUliSGwzQWdLVFQtc1haN2ZiZVp5TlNDUzlOYllPQk9KSkFmR2ZVRTdRRGd2OXYwaWpVZTZLbFVrRWxhQmFuZVd0ekpRS29feEZuanh3U19rSWZiWHFfT1pMcmxvb1owZG5lUXY4dDY1OFVUOGFlMVFRMHo1S0JZVWtsRGRoa0hLdHkxOUcyQkMxQ0J5TzVIUDFUalVLYjRaZkZsTERwTXRkOHRscHUw?oc=5",
+          "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-20T17:55:54.000Z",
-          "tambemEm": [],
+          "data": "2026-12-20T19:05:00.000Z",
+          "tambemEm": [
+            "Metrópoles",
+            "Estadão"
+          ],
           "foto": null,
+          "pontos": 28
+        },
+        {
+          "id": "69763ff6771c",
+          "outrosIds": [],
+          "titulo": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
+          "resumo": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente. O post IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-20T19:57:03.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "f8f205872349",
+          "outrosIds": [],
+          "titulo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
+          "resumo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor? O Claude Duet pode come&ccedil;ar o dia com um resumo das mensagens que precisam de resposta e das reuni&otilde;es previstas na agenda. J&aacute; um Dot do ChatGPT pode acompanhar as not&iacute;cias de tecnologia e avisar quando surgir uma novidade…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-20T19:30:04.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         },
         {
@@ -296,40 +334,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "51812d545e9f",
-          "outrosIds": [],
-          "titulo": "Viagem de última hora? Veja 4 prompts de IA para buscar passagens mais baratas",
-          "resumo": "Flexibilidade de datas e horários é o que mais pesa no preço final; inteligência artificial ajuda a comparar destinos, aeroportos e meios de transporte The post Viagem de última hora? Veja 4 prompts de IA para buscar passagens mais baratas appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/consumo/viagem-de-ultima-hora-confira-dicas-e-4-prompts-para-buscar-passagens-mais-baratas/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-20T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2022%2F02%2Fpexels-torsten-dettlaff-69866.jpg%3Ffit%3D1280%252C901%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2022%2F02%2Fpexels-torsten-dettlaff-69866.jpg%3Ffit%3D1280%252C901%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "a8637311d2fd",
-          "outrosIds": [],
-          "titulo": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
-          "resumo": "Fãs adaptaram uma versão de desenvolvimento vazada de GTA VI e conseguiram executar o jogo em computadores com ajuda de ferramentas de IA O post Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/20/games-e-consoles/fas-usam-ia-para-rodar-gta-vi-no-pc-antes-do-lancamento-oficial/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-20T18:04:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgta-vi.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fgta-vi.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     }
@@ -345,30 +349,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -415,23 +419,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 7,
+      "itens": 6,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -535,7 +539,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 28,
       "erro": null
     }
   ]
