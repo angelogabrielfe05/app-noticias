@@ -1,32 +1,10 @@
 {
-  "geradoEm": "2026-12-20T00:17:36.882Z",
+  "geradoEm": "2026-12-20T03:17:36.239Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "eb0811b27055",
-          "outrosIds": [
-            "d228d74f88db",
-            "fb74ba3af986"
-          ],
-          "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-          "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17), em sessão conjunta, o Projeto de Lei Orçamentária Anual (PLOA) de 2027 (PLN 24/26). A proposta será encaminhada à sanção presidencial. O texto prevê despesas de R$ 7,5 trilhões e fixa o salário mínimo no valor atualizado de R$ 1.743. Notícias relacionadas:…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T01:41:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F0HwSJDWP9yfuky1zHDjXlq9LgBQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F17%2Fimg20261217165636513.jpg%3Fitok%3DfXaQqfU7&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
         {
           "id": "60c5903a77ca",
           "outrosIds": [],
@@ -45,6 +23,23 @@
           "pontos": 23
         },
         {
+          "id": "eef9d63afc39",
+          "outrosIds": [],
+          "titulo": "STF fará audiência para discutir reparação a vítimas de Brumadinho",
+          "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou uma audiência sobre a reparação às vítimas do rompimento de barragens de rejeitos da Vale, em Brumadinho (MG), para 25 de janeiro, quando o crime ambiental completa oito anos. Um dos maiores desastres ambientais do país, o colapso das barragens do…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-19T16:16:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FjnfUaafBhtnGoUOa7Z66bcL_wGg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2019-01-27t181006z_176473375_rc1369917d20_rtrmadp_3_vale-sa-disaster.jpg%3Fitok%3DKOUieqVG&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FjnfUaafBhtnGoUOa7Z66bcL_wGg%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2019-01-27t181006z_176473375_rc1369917d20_rtrmadp_3_vale-sa-disaster.jpg%3Fitok%3DKOUieqVG&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "382602d59439",
           "outrosIds": [],
           "titulo": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
@@ -60,40 +55,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F18%2Fizalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df%2F20261218_00516cc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "d2090a80ff9f",
-          "outrosIds": [],
-          "titulo": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
-          "resumo": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego",
-          "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T00:54:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165629790-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165629790-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "f597152e267c",
-          "outrosIds": [],
-          "titulo": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
-          "resumo": "Senadores e deputados aprovaram, nesta quinta-feira (17), seis projetos de lei do Congresso Nacional (PLNs) que abrem créditos no total de R$ 27,9 milhões para ministérios, tribunais, empresas estatais e outros órgãos da administração federal. As propostas, todas apresentadas Presidência da República, destinam…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-18T01:53:47.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais%2F20261217_03701t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F17%2Fcongresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais%2F20261217_03701t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
         }
       ]
     },
@@ -133,14 +94,13 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCa9X2xV2_Vws-2ASRWzhLXmLvQE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F11%2F12%2F_d6a9016.jpg%3Fitok%3DPgmo3HEP&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCa9X2xV2_Vws-2ASRWzhLXmLvQE%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F11%2F12%2F_d6a9016.jpg%3Fitok%3DPgmo3HEP&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "dea976695a68",
           "outrosIds": [
             "8a13b905b9ed",
-            "62e63659d2f2",
-            "50863387d14b"
+            "62e63659d2f2"
           ],
           "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
           "resumo": "Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney .",
@@ -154,7 +114,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F09%2F2025-09-22T213747Z_1_LYNXNPEL8L0X7_RTROPTP_4_MACRO-TRIBUTARIA-ALIQUOTA.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F09%2F2025-09-22T213747Z_1_LYNXNPEL8L0X7_RTROPTP_4_MACRO-TRIBUTARIA-ALIQUOTA.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "900d41ada51d",
@@ -171,7 +131,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2Fbandeira-da-colombia-alexandre-cerqueira-pixabay.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2Fbandeira-da-colombia-alexandre-cerqueira-pixabay.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "d515ef951663",
@@ -254,7 +214,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fita.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "1d754731aac9",
@@ -410,30 +370,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -480,9 +440,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
@@ -494,9 +454,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -600,7 +560,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 30,
+      "itens": 29,
       "erro": null
     }
   ]
