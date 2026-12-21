@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T06:17:28.931Z",
+  "geradoEm": "2026-12-21T09:17:27.239Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "60c5903a77ca",
@@ -48,6 +48,7 @@
         {
           "id": "db6a4f0ea161",
           "outrosIds": [
+            "ddde01f1903a",
             "b2e78f3e01fb",
             "ad652e0b4a8a",
             "8a13b905b9ed",
@@ -61,8 +62,8 @@
           "categoria": "oficial",
           "data": "2026-12-19T21:20:00.000Z",
           "tambemEm": [
-            "InfoMoney",
-            "Money Times"
+            "Money Times",
+            "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FhOVaqSEKf0kfzYI9qhLH8_qUF5k%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F20%2F_mg_8269.jpg%3Fitok%3DNPtc1wBv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
@@ -145,6 +146,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "b3f37468c4cc",
+          "outrosIds": [],
+          "titulo": "Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação",
+          "resumo": "Quem tinha PETR3 ou PETR4 em 21 de agosto recebe nesta segunda, que também é a data de corte para os pagamentos de fevereiro e março de 2027",
+          "link": "https://exame.com/invest/mercados/petrobras-dividendos-jcp-21-dezembro-2026/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T05:58:29.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fmg_1446_0.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fmg_1446_0.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "f44a9b1e874c",
           "outrosIds": [],
           "titulo": "Dividendos da BB Seguridade (BBSE3) e Sanepar (SAPR11) e FII despachando agência do BB (BBSA3); o que bombou na semana?",
@@ -219,7 +237,7 @@
             "Estadão"
           ],
           "foto": null,
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "69763ff6771c",
@@ -236,7 +254,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "f8f205872349",
@@ -253,7 +271,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "f2891ee40b17",
@@ -386,7 +404,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 6,
+      "itens": 5,
       "erro": null
     },
     {
@@ -498,7 +516,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 28,
+      "itens": 31,
       "erro": null
     }
   ]
