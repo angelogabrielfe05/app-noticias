@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T00:17:29.003Z",
+  "geradoEm": "2026-12-21T03:17:24.769Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "60c5903a77ca",
@@ -159,7 +159,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "fb7c2f84200c",
@@ -219,7 +219,7 @@
             "Estadão"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "69763ff6771c",
@@ -236,7 +236,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "f8f205872349",
@@ -253,7 +253,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "e51c0bcd0f87",
@@ -499,7 +499,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 28,
       "erro": null
     }
   ]

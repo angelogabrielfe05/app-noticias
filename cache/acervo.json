@@ -1,5 +1,48 @@
 [
   {
+    "titulo": "Apple vai aplicar marca d’água em fotos editadas com IA",
+    "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+    "resumo": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
+    "data": "2026-12-21T00:28:58.000Z",
+    "imagemFeed": null,
+    "fonteId": "olhar-digital-ia",
+    "fonte": "Olhar Digital",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2026-12-21T00:20:33.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-21T00:18:32.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
+    "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjZIS1UzOVFLWk5EVzI0WFZWWG1UcUY4allCV0p2a1dtUW96SWVrUGZFRmFSbnVTUHNDaFdvOUZLQVRvVTBZNy1GaEZIYWd4Z0hyeGV0YU1Ea0IzQWt1RE9RNW9HbURhcFNteHdNc2lTeXJIbWUzWDN5b3l4R3R1eU55dnZpN0dMaGVnVVpaOUlvbUZPeVJnbGp2LXhQUXJGZXg1WjllNUIwdEpMZk4xbmpJMUl1RnpwX2NVYzhrMTVYTWRkNDVkZk5iU2VtZUxqSmJz?oc=5",
+    "resumo": "",
+    "data": "2026-12-20T23:25:33.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
     "link": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
     "resumo": "Na nota, Mauro Vieira diz que participou do \"exitoso esforço de tirar o Brasil do isolamento internacional\" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .",
@@ -69,28 +112,6 @@
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-20T21:17:53.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-    "resumo": "",
-    "data": "2026-12-20T21:15:53.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
@@ -2599,17 +2620,6 @@
     "imagemFeed": null,
     "fonteId": "google-news-claude",
     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjZIS1UzOVFLWk5EVzI0WFZWWG1UcUY4allCV0p2a1dtUW96SWVrUGZFRmFSbnVTUHNDaFdvOUZLQVRvVTBZNy1GaEZIYWd4Z0hyeGV0YU1Ea0IzQWt1RE9RNW9HbURhcFNteHdNc2lTeXJIbWUzWDN5b3l4R3R1eU55dnZpN0dMaGVnVVpaOUlvbUZPeVJnbGp2LXhQUXJGZXg1WjllNUIwdEpMZk4xbmpJMUl1RnpwX2NVYzhrMTVYTWRkNDVkZk5iU2VtZUxqSmJz?oc=5",
-    "resumo": "",
-    "data": "2026-12-19T03:56:11.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
@@ -10041,361 +10051,6 @@
     "imagemFeed": "https://www.camara.leg.br/internet/bancoimagem/banco/2026/12/img20261216230208318.jpg",
     "fonteId": "camara-politica",
     "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
-    "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in natura para outras empresas. O projeto…",
-    "data": "2026-12-17T03:15:25.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Cooperativas poderão usar crédito rural para pequenas usinas de energia solar",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cooperativas-poderao-usar-credito-rural-para-pequenas-usinas-de-energia-solar",
-    "resumo": "Cooperativas formadas por agricultores familiares atendidos pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) poderão usar crédito rural para financiar a construção de pequenas usinas de energia solar (microgeração ou minigeração). É o que estabelece o PL 1.707/2024, aprovado nesta quarta-feira…",
-    "data": "2026-12-17T03:11:38.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Senado aprova reajuste para servidores da Câmara; texto vai à sanção",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao",
-    "resumo": "Os servidores da Câmara dos Deputados poderão ter reajuste nas tabelas de remuneração, dividido em quatro parcelas de 5%. O Senado aprovou projeto de que atualiza a estrutura salarial dos funcionários da Casa e cria nova tabela de remuneração para os ocupantes de cargos de natureza especial. O PL 6.339/2026 altera a…",
-    "data": "2026-12-17T03:09:24.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Aneel reduz tarifa de Itaipu em 27,7% para 2027, e conta de luz pode cair",
-    "link": "https://www.infomoney.com.br/minhas-financas/aneel-reduz-tarifa-de-itaipu-em-277-para-2027-e-conta-de-luz-pode-cair/",
-    "resumo": "Valor provisório de US$ 12,76/kW.mês vale até acordo com o Paraguai; consultoria estima queda de até 2,4% nas contas de luz no Sul, Sudeste e Centro-Oeste The post Aneel reduz tarifa de Itaipu em 27,7% para 2027, e conta de luz pode cair appeared first on InfoMoney .",
-    "data": "2026-12-17T03:04:30.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Itaipu.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Reajuste dos servidores da Defensoria Pública da União avança à sanção",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reajuste-dos-servidores-da-defensoria-publica-da-uniao-avanca-a-sancao",
-    "resumo": "Os servidores da Defensoria Pública da União (DPU) poderão ter reajuste salarial em três parcelas, a partir de setembro de 2027, e novas regras de carreira. O Senado aprovou na noite desta quarta-feira (16) o Projeto de Lei (PL) 6.275/2026, que segue para sanção. Relatada no Plenário pelo senador Izalci Lucas (PL-DF),…",
-    "data": "2026-12-17T03:03:26.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova regras para colaboração de provedores de internet com investigações criminais",
-    "link": "https://www.camara.leg.br/noticias/1330766-camara-aprova-regras-para-colaboracao-de-provedores-de-internet-com-investigacoes-criminais",
-    "resumo": "Provedores deverão fornecer emergencialmente dados sobre conteúdos relacionados a crimes contra a vida, sexuais e de maus-tratos contra animais",
-    "data": "2026-12-17T03:02:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20251216224745652-768x474.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Áudio: Senadores autorizam circulação de tratores em acostamentos",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senadores-autorizam-circulacao-de-tratores-em-acostamentos",
-    "resumo": "O Senado aprovou projeto que autoriza, em algumas situações, a circulação de tratores e maquinários agrícolas pelos acostamentos de rodovias (PL 6.124/2026). A medida será detalhada em regulamento do Conselho Nacional de Trânsito (Contran). Como foi alterada pelos senadores, a proposta volta para a análise da Câmara.",
-    "data": "2026-12-17T02:59:21.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Lorival Luz assume comando da Raízen em nova etapa da recuperação extrajudicial",
-    "link": "https://www.infomoney.com.br/business/lorival-luz-assume-comando-da-raizen-em-nova-etapa-da-recuperacao-extrajudicial/",
-    "resumo": "Mudanças fazem parte do plano de recuperação extrajudicial; Samuel Aguirre preside o novo conselho, que tem quatro nomes indicados pelos credores e três pela Shell e já aprovou o plano de negócios de 2027 The post Lorival Luz assume comando da Raízen em nova etapa da recuperação extrajudicial appeared first on…",
-    "data": "2026-12-17T02:59:04.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2021/10/985a34ca-raizen1-1024x681-1.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Senado autoriza emissão de até US$ 35 bilhões por ano em títulos no exterior",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-autoriza-emissao-de-ate-us-35-bilhoes-por-ano-em-titulos-no-exterior",
-    "resumo": "O Senado aprovou nesta quarta-feira (16) proposta que permite ao Tesouro Nacional captar até US$ 35 bilhões por ano no exterior por meio da emissão de títulos da dívida pública. O objetivo é ampliar as opções de financiamento do governo federal e reduzir os gastos com juros. O texto segue para promulgação. Atualmente,…",
-    "data": "2026-12-17T02:57:11.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Volta à Câmara proibição de termos como 'leite' para alimentos sem origem animal",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/volta-a-camara-proibicao-de-termos-como-leite-para-alimentos-sem-origem-animal",
-    "resumo": "Bebidas e alimentos de origem vegetal não poderão usar nomes como “leite”, “queijo”, “manteiga”, “iogurte” e “requeijão”, reservados aos produtos lácteos. É o que prevê o Projeto de Lei (PL) 1.030/2026, aprovado pelo Senado nesta quarta-feira (16). Como foi alterado, o texto volta à Câmara dos Deputados. A proposta…",
-    "data": "2026-12-17T02:56:47.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Senado aprova política nacional de economia circular; texto vai à sanção",
-    "link": "https://www.infomoney.com.br/politica/senado-aprova-politica-nacional-de-economia-circular-texto-vai-a-sancao/",
-    "resumo": "Lei prevê incentivos fiscais, compras públicas sustentáveis e margem de preferência em licitações para bens reciclados, reutilizados ou remanufaturados; CNI vê \"passo histórico\" The post Senado aprova política nacional de economia circular; texto vai à sanção appeared first on InfoMoney .",
-    "data": "2026-12-17T02:55:52.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/coopcatadoresdfrecicleavida.webp?fit=300%2C179&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Senado aprova Desenrola 3 com compra de dívidas pela União; texto volta à Câmara",
-    "link": "https://www.infomoney.com.br/politica/senado-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-texto-volta-a-camara/",
-    "resumo": "Governo poderá gastar até R$ 15 bilhões na compra de dívidas atrasadas há mais de dois anos; texto também aumenta multas por alta abusiva de combustíveis e prorroga Gás do Povo até 2031 The post Senado aprova Desenrola 3 com compra de dívidas pela União; texto volta à Câmara appeared first on InfoMoney .",
-    "data": "2026-12-17T02:48:30.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/55506572338_3b797c556b_z.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Simples: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação fiscal",
-    "link": "https://www.infomoney.com.br/politica/simples-governo-ameaca-vetar-aumento-do-teto-para-r-7-mi-sem-compensacao-fiscal/",
-    "resumo": "Relator deve propor elevar limite de R$ 4,8 milhões para R$ 7 milhões em três anos; governo diz que nova emenda constitucional exige compensação para renúncias de receita The post Simples: governo ameaça vetar aumento do teto para R$ 7 mi sem compensação fiscal appeared first on InfoMoney .",
-    "data": "2026-12-17T02:45:15.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/img20260903160826323MED.jpg?fit=300%2C185&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Áudio: Trabalhadores do setor de refeições coletivas terão novas normas de proteção",
-    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/trabalhadores-do-setor-de-refeicoes-coletivas-terao-novas-normas-de-protecao",
-    "resumo": "O Senado aprovou o projeto que define regras a serem cumpridas por quem emprega trabalhadores em unidades de fornecimento de refeições coletivas, como hospitais, presídios e escolas (PL 6.601/2025). O texto, que segue para sanção presidencial, define regras para garantir condições adequadas de trabalho e trata de…",
-    "data": "2026-12-17T02:36:58.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível?",
-    "link": "https://olhardigital.com.br/2026/12/16/colunistas/olhar-do-amanha-brasil-quer-regular-ia-e-treinar-modelo-nacional-e-possivel/",
-    "resumo": "Álvaro Machado Dias, colunista do Olhar Digital News, analisa os planos do Brasil para o futuro da IA O post Olhar do Amanhã: Brasil quer regular IA e treinar modelo nacional; é possível? apareceu primeiro em Olhar Digital .",
-    "data": "2026-12-17T02:28:28.000Z",
-    "imagemFeed": null,
-    "fonteId": "olhar-digital-ia",
-    "fonte": "Olhar Digital",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Câmara aprova projeto que institui em lei a Política Nacional de Educação Especial Inclusiva",
-    "link": "https://www.camara.leg.br/noticias/1330762-camara-aprova-projeto-que-institui-em-lei-a-politica-nacional-de-educacao-especial-inclusiva",
-    "resumo": "Tema atualmente é regulamentado por decreto; texto será enviado ao Senado",
-    "data": "2026-12-17T02:23:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261216173105255-1-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Política Nacional de Bioeconomia vai à sanção",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/politica-nacional-de-bioeconomia-vai-a-sancao",
-    "resumo": "Por unanimidade, o Plenário do Senado aprovou nesta quarta-feira (16) o projeto de lei complementar que institui a Política Nacional de Bioeconomia. A política busca estimular o desenvolvimento econômico do país a partir do uso sustentável da biodiversidade, unindo inovação tecnológica aos conhecimentos tradicionais.…",
-    "data": "2026-12-17T02:19:32.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova projeto que assegura condição de contribuinte previdenciário a ministros de confissões religiosas",
-    "link": "https://www.camara.leg.br/noticias/1330740-camara-aprova-projeto-que-assegura-condicao-de-contribuinte-previdenciario-a-ministros-de-confissoes-religiosas",
-    "resumo": "Texto será enviado ao Senado",
-    "data": "2026-12-17T02:13:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261216201122121-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "“Quem será o próximo?”: disputa pela Casa Branca em 2028 começa sem favorito claro",
-    "link": "https://www.infomoney.com.br/business/global/quem-sera-o-proximo-disputa-pela-casa-branca-em-2028-comeca-sem-favorito-claro/",
-    "resumo": "Pela primeira vez em décadas, nem republicanos nem democratas têm um nome dominante; Vance aparece atrás de Rubio em pesquisa, e dezenas de democratas avaliam concorrer The post “Quem será o próximo?”: disputa pela Casa Branca em 2028 começa sem favorito claro appeared first on InfoMoney .",
-    "data": "2026-12-17T02:11:31.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2028-PRESIDENCY-ASSESS-3-1.jpg?fit=300%2C202&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Meta lança travas para adolescentes no Instagram e cobra o mesmo de TikTok e YouTube",
-    "link": "https://www.infomoney.com.br/business/global/meta-lanca-travas-para-adolescentes-no-instagram-e-cobra-o-mesmo-de-tiktok-e-youtube/",
-    "resumo": "Mudanças são as primeiras exigidas pelo acordo de US$ 17,1 bilhões com estados americanos; em fevereiro, chegam limite diário de duas horas e bloqueio durante a madrugada The post Meta lança travas para adolescentes no Instagram e cobra o mesmo de TikTok e YouTube appeared first on InfoMoney .",
-    "data": "2026-12-17T02:07:56.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/META-TEENS-SAFETY-1.jpg?fit=300%2C261&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Senado aprova redução da área mínima para parcelamento de imóveis rurais",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-reducao-da-area-minima-para-parcelamento-de-imoveis-rurais",
-    "resumo": "A área mínima para o parcelamento de imóveis rurais poderá ser reduzida para 5 mil metros quadrados, o equivalente a meio hectare, em todo o país. É o que prevê o Projeto de Lei (PL) 6.088/2023, aprovado pelo Senado nesta quarta-feira (16). O texto retornará à Câmara dos Deputados, onde teve origem, em razão de uma…",
-    "data": "2026-12-17T02:01:52.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova punição a bancos que negarem conta a políticos; texto vai à sanção",
-    "link": "https://www.infomoney.com.br/politica/camara-aprova-punicao-a-bancos-que-negarem-conta-a-politicos-texto-vai-a-sancao/",
-    "resumo": "Relator retomou trecho retirado pelo Senado que estende a proteção a pessoas sob investigação; Febraban diz que medida dificulta o combate a fraudes e à lavagem de dinheiro The post Câmara aprova punição a bancos que negarem conta a políticos; texto vai à sanção appeared first on InfoMoney .",
-    "data": "2026-12-17T01:55:24.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/img20261211110124930MED.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin",
-    "link": "https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/",
-    "resumo": "Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney .",
-    "data": "2026-12-17T01:51:38.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/10/deltan-dallagnol.jpg?fit=300%2C179&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Justiça do Trabalho no Ceará pode ganhar 5 novos juízes e 46 outros cargos",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/justica-do-trabalho-no-ceara-pode-ganhar-5-novos-juizes-e-46-outros-cargos",
-    "resumo": "O Tribunal Regional do Trabalho da 7ª Região (TRT-7), com sede no Ceará, poderá ganhar 51 novos cargos: 5 de juiz do trabalho substituto, 31 de analista judiciário e 15 de técnico judiciário. É o que prevê o Projeto de Lei (PL) 5.987/2026, aprovado pelo Senado nesta quarta-feira (16). O texto segue para sanção. A…",
-    "data": "2026-12-17T01:50:32.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Atualização da lei que regula engenheiros e engenheiros-agrônomos vai à sanção",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/atualizacao-da-lei-que-regula-engenheiros-e-engenheiros-agronomos-vai-a-sancao",
-    "resumo": "O Plenário aprovou nesta quarta-feira (16), em regime de urgência, o projeto de lei que atualiza a regulamentação das profissões de engenheiro, engenheiro-agrônomo e o funcionamento do Sistema Confea/Crea (Conselhos Federal e Regionais de Engenharia e Agronomia). Relatado pelo senador Esperidião Amin (PP-SC), o…",
-    "data": "2026-12-17T01:45:55.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Famílias de jovens com câncer terão prioridade no Minha Casa, Minha Vida",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/familias-de-jovens-com-cancer-terao-prioridade-no-minha-casa-minha-vida",
-    "resumo": "Famílias de crianças ou adolescentes com câncer poderão passar à frente na fila do programa Minha Casa, Minha Vida para receber subsídio na compra da casa própria. O Senado aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 5.621/2023, que segue para sanção. A mudança passará a valer 180 dias após a publicação da…",
-    "data": "2026-12-17T01:35:23.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate",
-    "link": "https://olhardigital.com.br/2026/12/16/seguranca/hackers-usam-ia-para-encontrar-fotos-intimas-em-ataque-a-hospital-e-exigir-resgate/",
-    "resumo": "Grupo criminoso analisou milhares de prontuários com ferramentas como ChatGPT, Claude e DeepSeek; dados de 5.468 pessoas foram comprometidos O post Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate apareceu primeiro em Olhar Digital .",
-    "data": "2026-12-17T01:33:57.000Z",
-    "imagemFeed": "https://olhardigital.com.br/wp-content/uploads/2026/12/ataque-hacker-2-1024x684.jpg",
-    "fonteId": "olhar-digital-ia",
-    "fonte": "Olhar Digital",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Senado aprova política de diagnóstico e novas regras de compras no SUS",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-politica-de-diagnostico-e-novas-regras-de-compras-no-sus",
-    "resumo": "O Senado aprovou nesta quarta-feira (16) um projeto de lei que busca ampliar o acesso a exames laboratoriais no Sistema Único de Saúde (SUS) e autoriza o Ministério da Saúde a centralizar licitações para atender às demandas de estados e municípios. O PL 5.478/2025 recebeu parecer favorável da senadora Dra. Eudócia…",
-    "data": "2026-12-17T01:29:46.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "TRT do RS ganhará 16 juízes e 165 funções comissionadas, aprova Senado",
-    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/trt-do-rs-ganhara-16-juizes-e-165-funcoes-comissionadas-aprova-senado",
-    "resumo": "O Tribunal Regional do Trabalho da 4ª Região (TRT-4), no Rio Grande do Sul, poderá ganhar 16 novos juízes do trabalho substitutos e reforçar a estrutura dos gabinetes. O Senado aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 5.989/2026, que cria e transforma cargos e funções no tribunal. O texto segue para…",
-    "data": "2026-12-17T01:28:17.000Z",
-    "origem": "Senado Federal",
-    "imagemFeed": null,
-    "fonteId": "senado",
-    "fonte": "Agência Senado",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova regras sobre cobrança por custos de armazenamento de energia em baterias",
-    "link": "https://www.camara.leg.br/noticias/1330737-camara-aprova-regras-sobre-cobranca-por-custos-de-armazenamento-de-energia-em-baterias",
-    "resumo": "Projeto remete esses custos a todos os usuários finais de energia elétrica; texto vai ao Senado",
-    "data": "2026-12-17T01:28:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261215191916351-1-768x473.jpg",
-    "fonteId": "camara-economia",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova projeto que cria o Dia Nacional do Ceará, do Cearense e da Cearense",
-    "link": "https://www.camara.leg.br/noticias/1330715-camara-aprova-projeto-que-cria-o-dia-nacional-do-ceara-do-cearense-e-da-cearense",
-    "resumo": "Data será celebrada anualmente em 25 de março; texto segue para o Senado",
-    "data": "2026-12-17T01:20:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261216205207546-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Câmara aprova multa para quem discriminar profissionais de limpeza pública",
-    "link": "https://www.camara.leg.br/noticias/1330711-camara-aprova-multa-para-quem-discriminar-profissionais-de-limpeza-publica",
-    "resumo": "Texto será enviado ao Senado",
-    "data": "2026-12-17T00:35:00.000Z",
-    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20261216205134830-768x473.jpg",
-    "fonteId": "camara",
-    "fonte": "Agência Câmara",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "EUA e Colômbia fecham acordo comercial que reduz tarifas sobre exportações",
-    "link": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/",
-    "resumo": "Acordo visa atualizar os laços comerciais entre os dois aliados, indo além do Acordo de Promoção Comercial EUA-Colômbia The post EUA e Colômbia fecham acordo comercial que reduz tarifas sobre exportações appeared first on InfoMoney .",
-    "data": "2026-12-17T00:34:14.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2024/08/2024-08-09T120806Z_1_LYNXMPEK780GB_RTROPTP_3_VAREJO-EUA-IMPORTACOES-ANTECIPAM.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "17.12.2026 (Mídia Gratuita) Campanha de Alistamento no Serviço Militar 2027. mp4. Período: do dia 01 de janeiro a 30 de junho de 2027",
-    "link": "https://agenciagov.ebc.com.br/distribuicao/midia-gratuita/261216213335_min-defesa-alistamento-mulheres",
-    "resumo": "",
-    "data": "2026-12-17T00:33:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-gov",
-    "fonte": "Agência Gov",
     "categoria": "oficial"
   }
 ]
