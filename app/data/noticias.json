@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T03:17:24.769Z",
+  "geradoEm": "2026-12-21T05:37:04.371Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -136,7 +136,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 15
         }
       ]
     },
@@ -256,29 +256,6 @@
           "pontos": 23
         },
         {
-          "id": "e51c0bcd0f87",
-          "outrosIds": [
-            "7e56743a3bba",
-            "6d1b852f5b5c",
-            "281d8c990f97"
-          ],
-          "titulo": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
-          "resumo": "Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-20T22:11:00.000Z",
-          "tambemEm": [
-            "Valor Econômico"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-24T111444Z_248514283_RC21ROAKH5A0_RTRMADP_3_ANTHROPIC-STOCKS.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-11-24T111444Z_248514283_RC21ROAKH5A0_RTRMADP_3_ANTHROPIC-STOCKS.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "f2891ee40b17",
           "outrosIds": [],
           "titulo": "2026 em retrospectiva: agentes de IA, dinheiro em escala e uma conta de segurança que chegou junto",
@@ -292,6 +269,28 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fia-seguranca-cibernetica.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimg.odcdn.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fia-seguranca-cibernetica.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "63ab55d6915b",
+          "outrosIds": [
+            "b50de9d3c57c",
+            "e97c5f5881be"
+          ],
+          "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
+          "resumo": "A empresa bloqueará pesquisas relacionadas ao pré-treinamento de modelos de linguagem The post Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-19T16:18:00.000Z",
+          "tambemEm": [
+            "Estadão"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FCaptura-de-tela-2026-11-19-091238.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -499,7 +498,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 28,
+      "itens": 27,
       "erro": null
     }
   ]
