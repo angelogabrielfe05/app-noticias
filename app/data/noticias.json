@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T15:17:39.118Z",
+  "geradoEm": "2026-12-21T18:17:27.109Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -23,6 +23,63 @@
           "pontos": 29
         },
         {
+          "id": "107115cf4af9",
+          "outrosIds": [
+            "28a298a30b8b"
+          ],
+          "titulo": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
+          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Plenário da Câmara O presidente da Câmara dos Deputados, Hugo Motta, informou na abertura da sessão do Plenário desta segunda-feira (21) que a votação do projeto de Lei Geral da Inteligência Artificial, que estava prevista para hoje, ficou para o início de fevereiro.…",
+          "link": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T16:31:00.000Z",
+          "tambemEm": [
+            "Agência Brasil"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216175116441-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216175116441-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "b08effc57e80",
+          "outrosIds": [
+            "ecfd719a1278"
+          ],
+          "titulo": "Aprovada urgência para projeto que proíbe a redução proposital da vida útil dos produtos; acompanhe",
+          "resumo": "Kayo Magalhães / Câmara dos Deputados Sessão do Plenário da Câmara A Câmara dos Deputados aprovou o regime de urgência para o Projeto de Lei 805/24, do Senado, que proíbe a chamada “obsolescência programada” — a redução proposital da vida útil dos produtos — e regulamenta o direito do consumidor ao reparo. Os projetos…",
+          "link": "https://www.camara.leg.br/noticias/1331912-aprovada-urgencia-para-projeto-que-proibe-a-reducao-proposital-da-vida-util-dos-produtos-acompanhe",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T16:53:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216175116441-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216175116441-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "c6fae1e12256",
+          "outrosIds": [],
+          "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+          "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T15:16:47.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fsancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais%2Faviao_26518524510_a1fe437682_o.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fsancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais%2Faviao_26518524510_a1fe437682_o.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "7ce328cdee71",
           "outrosIds": [],
           "titulo": "Girão defende retomada da PEC do fim da reeleição",
@@ -37,24 +94,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fgirao-defende-retomada-da-pec-do-fim-da-reeleicao%2F20261218_00276g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fgirao-defende-retomada-da-pec-do-fim-da-reeleicao%2F20261218_00276g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "b851e244e3ac",
-          "outrosIds": [],
-          "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
-          "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB). Assinada pelo presidente…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-20T20:19:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 23
         }
       ]
     },
@@ -86,11 +126,16 @@
         {
           "id": "db6a4f0ea161",
           "outrosIds": [
+            "f43ebd7c4bf6",
+            "7207e5b7c8c5",
+            "a1ce6185ff1c",
             "b17c35760c78",
+            "6d9b5815e6f9",
             "ddde01f1903a",
             "b2e78f3e01fb",
             "ad652e0b4a8a",
             "c04f3b44e528",
+            "7903e5a783cc",
             "c536ab2ce4f5",
             "8a13b905b9ed",
             "dea976695a68"
@@ -131,7 +176,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "bcd13acb551a",
@@ -192,7 +237,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "a38083d6bd56",
+          "outrosIds": [
+            "866ae2fa0127"
+          ],
+          "titulo": "CDB, um dos queridinhos dos investidores brasileiros, supera marca de R$ 3 trilhões",
+          "resumo": "Um dos investimentos de renda fixa mais tradicionais do Brasil, o Certificado de Depósito Bancário (CDB) atingiu uma nova marca em novembro. O estoque desses títulos registrados na B3 chegou a R$ 3,1 trilhões, um crescimento de 10,6% em relação ao mesmo mês de 2025. Em 12 meses, o volume aumentou quase R$ 300 bilhões.…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/cdb/noticia/2026/12/21/cdb-um-dos-queridinhos-dos-investidores-brasileiros-supera-marca-de-r-3-trilhoes.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T18:01:03.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F7UExRAj8XjAjVd_vdq97px9OeZY%3D%2F2068x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fk%2Fi%2FyjePIZSO6z5gdBhBAnxQ%2Fcdb.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F7UExRAj8XjAjVd_vdq97px9OeZY%3D%2F2068x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fk%2Fi%2FyjePIZSO6z5gdBhBAnxQ%2Fcdb.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "78e394696f15",
@@ -213,7 +279,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Fcasas-bahia-bhia3-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F10%2Fcasas-bahia-bhia3-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "e699b6a9f397",
@@ -229,23 +295,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "b3f37468c4cc",
-          "outrosIds": [],
-          "titulo": "Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação",
-          "resumo": "Quem tinha PETR3 ou PETR4 em 21 de agosto recebe nesta segunda, que também é a data de corte para os pagamentos de fevereiro e março de 2027",
-          "link": "https://exame.com/invest/mercados/petrobras-dividendos-jcp-21-dezembro-2026/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T05:58:29.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fmg_1446_0.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fmg_1446_0.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -273,6 +322,27 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "6c6bf9729b70",
+          "outrosIds": [
+            "f62041cac20e"
+          ],
+          "titulo": "Introducing OpenAI Voyager",
+          "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "link": "https://openai.com/index/voyager",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-21T14:00:00.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
           "id": "7073b88d6db9",
           "outrosIds": [
             "b150dc3fcd1e",
@@ -293,21 +363,42 @@
           "pontos": 28
         },
         {
-          "id": "6c6bf9729b70",
-          "outrosIds": [],
-          "titulo": "Introducing OpenAI Voyager",
-          "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "link": "https://openai.com/index/voyager",
-          "fonte": "OpenAI (blog oficial)",
+          "id": "2aca88f26c73",
+          "outrosIds": [
+            "c5279ad4f32a"
+          ],
+          "titulo": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
+          "resumo": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador O post Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
+          "fonte": "Olhar Digital",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-21T14:00:00.000Z",
+          "categoria": "imprensa",
+          "data": "2026-12-21T11:22:39.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "32834e5f88c2",
+          "outrosIds": [],
+          "titulo": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+          "resumo": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde. ChatGPT repete Gemini e ganha vídeo no modo Live",
+          "link": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T16:51:56.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcaptura-de-tela-2026-12-21-095902-1060x593.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fcaptura-de-tela-2026-12-21-095902-1060x593.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 24
         },
         {
           "id": "7d869088f830",
@@ -325,40 +416,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "2aca88f26c73",
-          "outrosIds": [],
-          "titulo": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
-          "resumo": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador O post Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T11:22:39.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "b425cbb04a9d",
-          "outrosIds": [],
-          "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
-          "resumo": "Sessão está marcada para as 10 horas, com 14 itens na pauta de votação",
-          "link": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T12:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165635637-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165635637-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -374,30 +431,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -444,23 +501,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 503"
+      "ok": true,
+      "itens": 1,
+      "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -556,16 +613,16 @@
     {
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 503"
+      "ok": true,
+      "itens": 100,
+      "erro": null
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 503"
+      "ok": true,
+      "itens": 32,
+      "erro": null
     }
   ]
 }
