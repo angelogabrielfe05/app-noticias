@@ -1,19 +1,9 @@
 [
   {
-    "titulo": "Apple vai aplicar marca d’água em fotos editadas com IA",
-    "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
-    "resumo": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
-    "data": "2026-12-21T00:28:58.000Z",
-    "imagemFeed": null,
-    "fonteId": "olhar-digital-ia",
-    "fonte": "Olhar Digital",
-    "categoria": "imprensa"
-  },
-  {
     "titulo": "- Anthropic",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
     "resumo": "",
-    "data": "2026-12-21T00:20:33.000Z",
+    "data": "2026-12-21T03:21:07.000Z",
     "origem": "Anthropic",
     "imagemFeed": null,
     "fonteId": "anthropic",
@@ -24,12 +14,22 @@
     "titulo": "- Anthropic",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
     "resumo": "",
-    "data": "2026-12-21T00:18:32.000Z",
+    "data": "2026-12-21T03:21:07.000Z",
     "origem": "Anthropic",
     "imagemFeed": null,
     "fonteId": "anthropic",
     "fonte": "Anthropic (site oficial)",
     "categoria": "empresa"
+  },
+  {
+    "titulo": "Apple vai aplicar marca d’água em fotos editadas com IA",
+    "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
+    "resumo": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
+    "data": "2026-12-21T00:28:58.000Z",
+    "imagemFeed": null,
+    "fonteId": "olhar-digital-ia",
+    "fonte": "Olhar Digital",
+    "categoria": "imprensa"
   },
   {
     "titulo": "Anthropic revela que tem muito mais agentes de IA ‘empregados’ do que humanos",
@@ -231,6 +231,17 @@
     "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-20T175619Z_1_LYNXMPEMBJ0CS_RTROPTP_4_FILM-AVENGERS-DOOMSDAY-PREMIERE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Como os operadores russos usam IA para atrair estrangeiros para a guerra",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1N1T0JDN2ppZ2tkMmVjRExKZmdDcUtNQTczM2liRzNhd05fbDZsS2s3Q0tCZVdoNVVWR2Y3dFM5YTc4b1QxUnc1TTNuZTVUVFFtc2FzX0JiVG9WWHBvendCT0pJOWl3TURLM3FJeTZqemRueUlLT0FxY08zVzBIMnVvYWFvQkhHaUFKdHlaaFZKUlJWN3p6LUhzcndEQWdtaGx5OGo4QVh2azdVWm0xVFEzbEbSAboBQVVfeXFMT1U1ZzhJRjM2c3dycDc1TVpKNFB3WVYwYTFFVk9iX1c2VHNSVDZWNV9oNUZNTUYxUDJDdUVHWnRucmM0TkZHOUhIREc1TktOTXFqQ1Nsd0hLSHd2Uk1PczlLRGhTVUw0Z0pOMDlUMklIRU9lQ0VKeVR2c3F1NEJUcHFUaFktdTREdDFVakQ0Ukw5UGFUalhhQVpvSTV3SGpTdzBraGthTm9XeHU1WDhXaGFIYmFBcjlwemRn?oc=5",
+    "resumo": "",
+    "data": "2026-12-20T19:41:00.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
