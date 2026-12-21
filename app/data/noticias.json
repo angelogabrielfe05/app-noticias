@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T15:14:19.631Z",
+  "geradoEm": "2026-12-21T15:17:39.118Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -374,30 +374,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -444,23 +444,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 1,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -556,16 +556,16 @@
     {
       "id": "anthropic",
       "nome": "Anthropic (site oficial)",
-      "ok": true,
-      "itens": 100,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     },
     {
       "id": "google-news-claude",
       "nome": "{veiculo}",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 503"
     }
   ]
 }
