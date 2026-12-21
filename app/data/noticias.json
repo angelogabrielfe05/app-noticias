@@ -1,10 +1,44 @@
 {
-  "geradoEm": "2026-12-21T12:17:30.429Z",
+  "geradoEm": "2026-12-21T15:14:19.631Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "fb990d275c53",
+          "outrosIds": [],
+          "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T14:07:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
+          "id": "7ce328cdee71",
+          "outrosIds": [],
+          "titulo": "Girão defende retomada da PEC do fim da reeleição",
+          "resumo": "Em pronunciamento no Plenário na sexta-feira (18), o senador Eduardo Girão (Novo-CE) defendeu a retomada da análise da Proposta de Emenda à Constituição (PEC 12/2022), que acaba com a reeleição para cargos do Executivo e estabelece mandatos de cinco anos, em vez dos atuais quatro. O parlamentar pediu a manutenção do…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-defende-retomada-da-pec-do-fim-da-reeleicao",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T11:24:49.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fgirao-defende-retomada-da-pec-do-fim-da-reeleicao%2F20261218_00276g.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fgirao-defende-retomada-da-pec-do-fim-da-reeleicao%2F20261218_00276g.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "b851e244e3ac",
           "outrosIds": [],
@@ -21,23 +55,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "60c5903a77ca",
-          "outrosIds": [],
-          "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-          "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações judiciais sigilosas. O ex-assessor foi condenado por quatro crimes: violação de sigilo funcional,…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-19T17:51:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FWZyA0MQT3lwX3L3Vz5dLRzEJFvQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F09%2F11%2Fjulgamento-trama-golpista-mc_abr_11092025-17.jpg%3Fitok%3DDCtwcsVw&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     },
@@ -45,6 +62,27 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ca0be7a972b8",
+          "outrosIds": [
+            "9d5acdfeb6fd"
+          ],
+          "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+          "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T13:45:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
         {
           "id": "db6a4f0ea161",
           "outrosIds": [
@@ -75,25 +113,10 @@
           "pontos": 30
         },
         {
-          "id": "881f3b80554c",
-          "outrosIds": [],
-          "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-          "resumo": "Os mercados internacionais davam novos sinais de recuperação após as turbulências recentes, embora persistissem dúvidas sobre o boom da IA The post Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-com-inflacao-dos-eua-e-reforma-tributaria-no-radar/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T12:07:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fb3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fb3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "5d16da545967",
-          "outrosIds": [],
+          "outrosIds": [
+            "89f7764d21ae"
+          ],
           "titulo": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
           "resumo": "Os economistas ouvidos pelo Banco Central (BC) aumentaram as expectativas para a inflação de 2027, mostrou o Relatório Focus divulgado nesta segunda-feira (21). A projeção mediana para o Índice de Preços ao Consumidor Amplo (IPCA) do ano que vem subiu de 5,32% para 5,38%, em uma piora que se espalhou à frente. Isso…",
           "link": "https://www.moneytimes.com.br/economistas-pioram-projecoes-para-inflacao-e-pib-de-2027-veja-o-focus-desta-segunda-feira-21-igdl/",
@@ -101,46 +124,48 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-21T11:41:03.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Valor Investe"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
-          "id": "9d5acdfeb6fd",
+          "id": "bcd13acb551a",
           "outrosIds": [],
-          "titulo": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
-          "resumo": "Mercado também reduz estimativa de crescimento do PIB em 2027 pela décima semana consecutiva e eleva projeção para o dólar The post Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+          "titulo": "Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços",
+          "resumo": "Projeto aprovado no Congresso dobra parcela da Receita na arrecadação pelo Sistema S; Sesc e Senac dizem que haverá redução dos serviços em 664 unidades em todo o país The post Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/brasil/sesc-e-senac-estimam-perda-de-r-589-mi-com-ajuste-fiscal-e-vao-reduzir-servicos/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T11:34:39.000Z",
+          "data": "2026-12-21T14:42:05.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2F20231025_150126-3-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "317660b794f1",
+          "id": "6ee9fbbac3ee",
           "outrosIds": [],
-          "titulo": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
-          "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, neste domingo (20), que o Brasil precisa alcançar uma taxa de investimento equivalente a 20% a 21% do Produto Interno Bruto (PIB) para impulsionar o crescimento econômico, com recursos destinados a novas fábricas, inteligência artificial, economia digital e transição…",
-          "link": "https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/",
-          "fonte": "Money Times",
+          "titulo": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar",
+          "resumo": "Todos os prefixados e IPCA+ pagam mais que na sexta; IPCA+ 2040 lidera alta, a IPCA + 7,20% The post Tesouro Direto: taxas sobem com Focus e reforma tributária no radar appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-20T15:39:22.000Z",
+          "data": "2026-12-21T14:28:16.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Flula.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fimg_7625_1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2Fimg_7625_1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 15
+          "pontos": 24
         }
       ]
     },
@@ -148,6 +173,27 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "9d92778f3a4c",
+          "outrosIds": [
+            "d11e202ec16c"
+          ],
+          "titulo": "Fundo imobiliário renova contrato com a Renault por 20 anos, mas com corte no valor do aluguel; IFIX recua em dezembro",
+          "resumo": "O fundo imobiliário Zagros Renda (GGRC11) renovou o contrato de locação com a Renault Brasil referente a um centro de distribuição localizado em Quatro Barras, no Paraná, mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo terá prazo de 20 anos, com início em 1º de janeiro de 2027 e…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-renault-por-20-anos-mas-com-corte-no-valor-do-aluguel-ifix-cai-em-dezembro-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T10:59:41.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
         {
           "id": "78e394696f15",
           "outrosIds": [
@@ -170,23 +216,6 @@
           "pontos": 25
         },
         {
-          "id": "9d92778f3a4c",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário renova contrato com a Renault por 20 anos, mas com corte no valor do aluguel; IFIX recua em dezembro",
-          "resumo": "O fundo imobiliário Zagros Renda (GGRC11) renovou o contrato de locação com a Renault Brasil referente a um centro de distribuição localizado em Quatro Barras, no Paraná, mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo terá prazo de 20 anos, com início em 1º de janeiro de 2027 e…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-renault-por-20-anos-mas-com-corte-no-valor-do-aluguel-ifix-cai-em-dezembro-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T10:59:41.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "e699b6a9f397",
           "outrosIds": [],
           "titulo": "Dona do Claude estreia no Nasdaq-100 com ações mais de 80% acima do preço do IPO",
@@ -201,7 +230,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "b3f37468c4cc",
@@ -219,6 +248,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fmg_1446_0.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "04510cd416bd",
+          "outrosIds": [],
+          "titulo": "Estrangeiros dobram entradas na renda fixa e aceleram retirada de recursos da bolsa",
+          "resumo": "Os investidores estrangeiros praticamente dobraram o volume de recursos destinados aos títulos de renda fixa negociados no Brasil em novembro, na comparação com o mesmo mês do ano passado. Enquanto o saldo dessas aplicações voltou a ser positivo na comparação anual, a retirada de recursos do mercado acionário…",
+          "link": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/12/21/estrangeiros-dobram-entradas-na-renda-fixa-e-aceleram-retirada-de-recursos-da-bolsa.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T13:04:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FRaldlSqGYPBWtwwRLkHamXMTmGs%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2022%2FV%2Fo%2FSMxOWXTwm8uYperkddQQ%2Fgettyimages-1326621950.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FRaldlSqGYPBWtwwRLkHamXMTmGs%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2022%2FV%2Fo%2FSMxOWXTwm8uYperkddQQ%2Fgettyimages-1326621950.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -238,13 +284,47 @@
           "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-20T19:05:00.000Z",
+          "data": "2026-12-21T13:08:00.000Z",
           "tambemEm": [
             "Metrópoles",
             "Estadão"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 28
+        },
+        {
+          "id": "6c6bf9729b70",
+          "outrosIds": [],
+          "titulo": "Introducing OpenAI Voyager",
+          "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "link": "https://openai.com/index/voyager",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-21T14:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
+          "id": "7d869088f830",
+          "outrosIds": [],
+          "titulo": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si",
+          "resumo": "OpenAI pausa teste após agentes de IA organizarem casamento coletivo entre si A OpenAI suspendeu os testes com um modelo experimental de intelig&ecirc;ncia artificial ap&oacute;s um grupo de agentes aut&ocirc;nomos abandonar suas tarefas originais para desenvolver atividades pr&oacute;prias, segundo reportagem da…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/openai-pausa-teste-apos-agentes-de-ia-organizarem-casamento-coletivo-entre-si/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T14:02:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F7TmHXMqgJ8rSOBvceBpD144e4oQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fc0894921-89f1-4bcc-a078-5f7449ea56f6.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "2aca88f26c73",
@@ -264,53 +344,19 @@
           "pontos": 24
         },
         {
-          "id": "df2c33d9b3c3",
+          "id": "b425cbb04a9d",
           "outrosIds": [],
-          "titulo": "Da inteligência artificial aos saberes ancestrais, ministério fortalece proteção dos direitos de quem cria",
-          "resumo": "Balanço da Secretaria de Direitos Autorais e Intelectuais reúne entregas de 2026 e avanços desde 2023, com destaque para a gestão coletiva, a participação social e a proteção da diversidade cultural brasileira",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/da-inteligencia-artificial-aos-saberes-ancestrais-minc-fortalece-a-protecao-dos-direitos-de-quem-cria",
-          "fonte": "Agência Gov",
+          "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
+          "resumo": "Sessão está marcada para as 10 horas, com 14 itens na pauta de votação",
+          "link": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T11:14:00.000Z",
+          "data": "2026-12-21T12:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fda-inteligencia-artificial-aos-saberes-ancestrais-minc-fortalece-a-protecao-dos-direitos-de-quem-cria%2F%40%40download%2Fimage%2F52d8e055-3b3b-4a8f-be3d-cbebd6c944b5.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fda-inteligencia-artificial-aos-saberes-ancestrais-minc-fortalece-a-protecao-dos-direitos-de-quem-cria%2F%40%40download%2Fimage%2F52d8e055-3b3b-4a8f-be3d-cbebd6c944b5.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "69763ff6771c",
-          "outrosIds": [],
-          "titulo": "IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática",
-          "resumo": "A conjectura de Birch e Swinnerton-Dyer está em aberto há cerca de 60 anos, mas a suposta solução ainda precisa passar por verificação independente. O post IA da OpenAI pode ter resolvido mais um problema do Prêmio do Milênio na matemática apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-20T19:57:03.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmatemtica-inteligncia-artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "f8f205872349",
-          "outrosIds": [],
-          "titulo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
-          "resumo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor? O Claude Duet pode come&ccedil;ar o dia com um resumo das mensagens que precisam de resposta e das reuni&otilde;es previstas na agenda. J&aacute; um Dot do ChatGPT pode acompanhar as not&iacute;cias de tecnologia e avisar quando surgir uma novidade…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-20T19:30:04.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F9GDr4a7G6zw7bX9F2V5EpDTkdc4%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fa9427696-e2fc-47ee-9e96-cfb31dfc5f2f.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165635637-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261217165635637-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -328,30 +374,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -398,23 +444,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 4,
+      "itens": 1,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -490,7 +536,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1481,
+      "itens": 1484,
       "erro": null
     },
     {
@@ -518,7 +564,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 30,
       "erro": null
     }
   ]
