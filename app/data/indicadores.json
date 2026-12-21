@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T09:17:27.239Z",
+  "geradoEm": "2026-12-21T12:17:30.429Z",
   "paineis": {
     "economia": [
       {
@@ -16,7 +16,7 @@
           "data": "2026-09-16"
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -33,7 +33,7 @@
           "valor": 4.63
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -50,7 +50,7 @@
           "valor": 5.7256
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -68,7 +68,7 @@
         },
         "fonte": "IBGE",
         "atualizadoEm": "2026-12-21T09:17:27.239Z",
-        "desatualizado": false
+        "desatualizado": true
       }
     ],
     "mercado": [
@@ -86,7 +86,7 @@
           "valor": 165026.19
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -96,14 +96,14 @@
         "formato": "percentual",
         "variacao": "pontos",
         "valor": 13.65,
-        "data": "2026-12-17",
-        "referencia": "17/12/2026",
+        "data": "2026-12-18",
+        "referencia": "18/12/2026",
         "anterior": {
-          "data": "2026-12-16",
+          "data": "2026-12-17",
           "valor": 13.65
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -120,7 +120,7 @@
           "valor": 3425.42
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       },
       {
@@ -137,7 +137,7 @@
           "valor": 7196.6
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-21T09:17:27.239Z",
+        "atualizadoEm": "2026-12-21T12:17:30.429Z",
         "desatualizado": false
       }
     ]
