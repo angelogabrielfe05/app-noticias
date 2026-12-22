@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T15:17:31.503Z",
+  "geradoEm": "2026-12-22T18:17:53.101Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -108,6 +108,27 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "e121f6c2b4ed",
+          "outrosIds": [
+            "9ff69c967e84"
+          ],
+          "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+          "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores. Ao todo,…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-22T09:54:00.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 31
+        },
+        {
           "id": "7207e5b7c8c5",
           "outrosIds": [
             "abf302eeedc1",
@@ -133,23 +154,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
-        },
-        {
-          "id": "e121f6c2b4ed",
-          "outrosIds": [],
-          "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
-          "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores. Ao todo,…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-22T09:54:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 30
         },
         {
@@ -167,7 +171,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "5d16da545967",
@@ -252,23 +256,6 @@
           "pontos": 26
         },
         {
-          "id": "cc8770158a7e",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação",
-          "resumo": "O fundo imobiliário Bresco Logística (BRCO11) renovou o contrato de aluguel com a Azul Linhas Aéreas (AZUL3) referente a um imóvel localizado no complexo aeroportuário de Viracopos, em Campinas (SP), mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo prevê a prorrogação do prazo de locação…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-azul-azul3-ate-2031-e-eleva-aluguel-em-185-ifix-ensaia-recuperacao-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-22T11:47:47.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "677f6f038741",
           "outrosIds": [
             "9648c3c59a95",
@@ -292,6 +279,23 @@
           "pontos": 24
         },
         {
+          "id": "cc8770158a7e",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação",
+          "resumo": "O fundo imobiliário Bresco Logística (BRCO11) renovou o contrato de aluguel com a Azul Linhas Aéreas (AZUL3) referente a um imóvel localizado no complexo aeroportuário de Viracopos, em Campinas (SP), mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo prevê a prorrogação do prazo de locação…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-azul-azul3-ate-2031-e-eleva-aluguel-em-185-ifix-ensaia-recuperacao-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-22T11:47:47.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "c4c05e5d3af9",
           "outrosIds": [],
           "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
@@ -306,7 +310,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -345,6 +349,24 @@
           ],
           "foto": null,
           "pontos": 31
+        },
+        {
+          "id": "fec5c877a55d",
+          "outrosIds": [
+            "0f3ab3a2fd8b"
+          ],
+          "titulo": "Anthropic atualiza regras de IA para controlar trabalho em grupo de agentes - IT Forum",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZmtwT3FjXzVJbl9ER3k4RUJVWXg2S2o0QjN2NDE5Snowa0MySzl0ZnNtenZyQjE1MUNSQ2M5emNnSVUxWVdpVkJXd2dTU3FqUXlWb0lBUzg5ZGJrcDFNVk1vOG5IRTcxaGhRTG9NT3hzc0h6T2fSAXtBVV95cUxOaG5UWEx5VHZHQU96U25tby1YaEVZdlVNVHpJSUJXY0NEQktlS1B0cEowZkxtWFlQWHBSOGxUMVNFdFg4Ui1QTUpod1RsLUlIXzlVNVcyeE5PWkdJSmcyS0RLUTZtSUhxOV9SZkYybG1Qei1jWEF2MHVxX2s?oc=5",
+          "fonte": "IT Forum",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-22T15:59:59.000Z",
+          "tambemEm": [
+            "UOL"
+          ],
+          "foto": null,
+          "pontos": 26
         },
         {
           "id": "6c6bf9729b70",
@@ -402,20 +424,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "3a300478e1a2",
-          "outrosIds": [],
-          "titulo": "Anthropic atualiza modelos Claude e adiciona ferramenta para criar objetos 3D",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmJNWnp1SVBtRWxQYkpzU25wcnM3Q0dKamVHNVY0QVg0QjJheVhZUW03a1ZTbjY0M1BXbFNHNVp4R1E3QjMwY2JFbWMxRS1pWDdTZlhzbzBzZXV6TEJDU3hZZFZ1ZmFjVkRtdl9HcENMMjhOZjNBcldZVU5VcXZSdDMtanNMSnNqWmZuR21yT0JEcmF0bzhESUVZZ1BESkxQaEx4X3AyOFdyeHpLbEdzWUNPcTd5SnpadkxKVC1JbF9vbG5xX2p6ZHRpNlJSYlczczZ4ZA?oc=5",
-          "fonte": "UOL",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-22T13:32:10.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 24
         }
       ]
     }
@@ -431,30 +439,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -501,9 +509,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
@@ -515,9 +523,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -621,7 +629,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 39,
       "erro": null
     }
   ]
