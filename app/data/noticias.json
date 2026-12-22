@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T03:17:25.539Z",
+  "geradoEm": "2026-12-22T06:17:26.283Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -83,21 +83,21 @@
           "pontos": 20
         },
         {
-          "id": "99dd5405da06",
+          "id": "830ce80db58a",
           "outrosIds": [],
-          "titulo": "Câmara aprova regras para associações civis de assistência mútua",
-          "resumo": "Projeto evita que essas associações sejam enquadradas como operadoras de planos privados de saúde",
-          "link": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua",
+          "titulo": "Câmara aprova projeto que exige profissional de educação física em academias",
+          "resumo": "Texto será enviado ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T18:11:00.000Z",
+          "data": "2026-12-21T18:21:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         }
       ]
     },
@@ -133,7 +133,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 32
         },
         {
           "id": "ca0be7a972b8",
@@ -249,7 +249,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "677f6f038741",
@@ -272,7 +272,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
+        },
+        {
+          "id": "9d92778f3a4c",
+          "outrosIds": [
+            "d11e202ec16c"
+          ],
+          "titulo": "Fundo imobiliário renova contrato com a Renault por 20 anos, mas com corte no valor do aluguel; IFIX recua em dezembro",
+          "resumo": "O fundo imobiliário Zagros Renda (GGRC11) renovou o contrato de locação com a Renault Brasil referente a um centro de distribuição localizado em Quatro Barras, no Paraná, mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo terá prazo de 20 anos, com início em 1º de janeiro de 2027 e…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-renault-por-20-anos-mas-com-corte-no-valor-do-aluguel-ifix-cai-em-dezembro-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T10:59:41.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "abd79fb6aeef",
@@ -289,24 +310,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FScjRby4QSMioz0mZ3EJM3YJAEJo%3D%2F2116x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FN%2FL%2FYZYYYqTt2oRYYao2DxUQ%2Fgettyimages-72983838.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FScjRby4QSMioz0mZ3EJM3YJAEJo%3D%2F2116x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FN%2FL%2FYZYYYqTt2oRYYao2DxUQ%2Fgettyimages-72983838.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "ce2890c92f2c",
-          "outrosIds": [],
-          "titulo": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda?",
-          "resumo": "Títulos hoje isentos de IR passarão a ser tributados a partir de 2027; vale a pena correr para comprar esses papéis ainda neste ano e garantir a isenção? The post Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda? appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/renda-fixa/renda-fixa-isenta-vai-mudar-vale-investir-em-lci-lca-cri-e-cra-antes-do-imposto-de-renda/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T22:09:17.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FSD-Explica-Fim-dos-Isentos-e1797622609284.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FSD-Explica-Fim-dos-Isentos-e1797622609284.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -368,33 +372,20 @@
           "pontos": 27
         },
         {
-          "id": "11fac4ae2650",
-          "outrosIds": [],
-          "titulo": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
-          "resumo": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios sistemas em desenvolvimento com empresas selecionadas. A…",
-          "link": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T23:38:43.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "056b248bf1ef",
-          "outrosIds": [],
-          "titulo": "Claude Opus 5.6 estreia com desempenho superior e restrições à pesquisa de IA",
+          "id": "7073b88d6db9",
+          "outrosIds": [
+            "b150dc3fcd1e"
+          ],
+          "titulo": "Anthropic aposta 100 milhões de dólares que Claude pode fazer com a biologia o que já fez com a matemática",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdy1xOXBma3M5endXVXROM2ljS1IwRUdtanc4alRlRW1qWGJVSWE1dkFXWVlEZnJMUHpjbGVzX1RZR1JmdThKSzRvT3VsT2EyMUZlc0NiamJlSlNTeld6bU5ydWZERjNpSDFzSmZmeWs1aUowX0E3akRMLXpnWGUxeDRzMjE2cTlnNGNDaXZBM0lqcE9vYzFKMlhQRlZpT3VkbjNLYWFvNkxkYk85MVBuSFgxTkNCc3NZZTRXZ1pOSmtmb3FBV2w4WmZpek05SThNQlMw0gHYAUFVX3lxTE1ndllSSUU2Z2ZaNWlhMi1XOXFvUzRNWVVnU0xoeHROd1NyRjVxMUxta0djWi15dHkySXlfZ3pvbzJ3UHVwV0k0b0JGbUFaVU1YVXI3a2JnVWc3S2R5U3ZIWjZVYm9oUUNlR2JaM3JEODdtRHNTVGdOQUtja2VUdnV4MHhNMXV6RWdHbWVNUFFFSnRWcmFHRW5hNU0wRjhVVHQ1b2NaQnBOdkNvNGt2SkoxSmIyNHF2TjZJSWUwa2xGc3JsTkxFN000TmF0aXk2VkY4UVQ1YUt0cw?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONmJuSU5NQkt2Ujd4ZlBGbzFGYTV4ay05U1NJaF8wMFoxRERhSzRLS2JKMzByNUloMEdWdHlSOGZhZE9mUVFDQ21EVEZUMlRvQW9SYjFHeXFCRnd6OE1SR00ybzVab3JuTUliSGwzQWdLVFQtc1haN2ZiZVp5TlNDUzlOYllPQk9KSkFmR2ZVRTdRRGd2OXYwaWpVZTZLbFVrRWxhQmFuZVd0ekpRS29feEZuanh3U19rSWZiWHFfT1pMcmxvb1owZG5lUXY4dDY1OFVUOGFlMVFRMHo1S0JZVWtsRGRoa0hLdHkxOUcyQkMxQ0J5TzVIUDFUalVLYjRaZkZsTERwTXRkOHRscHUw?oc=5",
+          "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T21:45:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-21T13:08:00.000Z",
+          "tambemEm": [
+            "Estadão"
+          ],
           "foto": null,
           "pontos": 24
         },
@@ -418,6 +409,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "11fac4ae2650",
+          "outrosIds": [],
+          "titulo": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
+          "resumo": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios sistemas em desenvolvimento com empresas selecionadas. A…",
+          "link": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T23:38:43.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         }
       ]
     }
@@ -623,7 +631,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 39,
       "erro": null
     }
   ]
