@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T06:17:26.283Z",
+  "geradoEm": "2026-12-22T09:17:29.442Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -29,7 +29,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Freajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao%2F20261221_00385w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Freajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao%2F20261221_00385w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "697a6d0dba92",
@@ -46,7 +46,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fmedida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb%2Flrf_brb_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fmedida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb%2Flrf_brb_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "4d84569c53f8",
@@ -63,7 +63,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "b851e244e3ac",
@@ -83,19 +83,19 @@
           "pontos": 20
         },
         {
-          "id": "830ce80db58a",
+          "id": "99dd5405da06",
           "outrosIds": [],
-          "titulo": "Câmara aprova projeto que exige profissional de educação física em academias",
-          "resumo": "Texto será enviado ao Senado",
-          "link": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
+          "titulo": "Câmara aprova regras para associações civis de assistência mútua",
+          "resumo": "Projeto evita que essas associações sejam enquadradas como operadoras de planos privados de saúde",
+          "link": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T18:21:00.000Z",
+          "data": "2026-12-21T18:11:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -108,6 +108,7 @@
         {
           "id": "7207e5b7c8c5",
           "outrosIds": [
+            "abf302eeedc1",
             "41bbb2972014",
             "f43ebd7c4bf6",
             "a1ce6185ff1c",
@@ -232,7 +233,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "9e0c354164f7",
@@ -348,7 +349,7 @@
             "VEJA"
           ],
           "foto": null,
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "6c6bf9729b70",
@@ -519,7 +520,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 1,
+      "itens": 0,
       "erro": null
     },
     {
@@ -631,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 36,
       "erro": null
     }
   ]
