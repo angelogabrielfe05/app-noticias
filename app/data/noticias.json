@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T12:17:29.041Z",
+  "geradoEm": "2026-12-22T15:17:31.503Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -66,36 +66,38 @@
           "pontos": 27
         },
         {
-          "id": "b851e244e3ac",
-          "outrosIds": [],
-          "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
-          "resumo": "O governo federal publicou uma Medida Provisória (MP) que estabelece um plano de emergência para proteger e garantir a disponibilidade do dinheiro oriundo de processos judiciais, órgãos públicos, dívidas com precatórios e requisições de pequeno valor (RPVs) mantido no Banco de Brasília (BRB). Assinada pelo presidente…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+          "id": "fb990d275c53",
+          "outrosIds": [
+            "85fb29688cee"
+          ],
+          "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-20T20:19:00.000Z",
+          "data": "2026-12-21T14:07:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 25
         },
         {
-          "id": "99dd5405da06",
+          "id": "754972184e7b",
           "outrosIds": [],
-          "titulo": "Câmara aprova regras para associações civis de assistência mútua",
-          "resumo": "Projeto evita que essas associações sejam enquadradas como operadoras de planos privados de saúde",
-          "link": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua",
+          "titulo": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
+          "resumo": "Ao todo, 202 deputados da atual legislatura não retornam na próxima",
+          "link": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T18:11:00.000Z",
+          "data": "2026-12-22T13:02:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -114,8 +116,7 @@
             "a1ce6185ff1c",
             "b17c35760c78",
             "6d9b5815e6f9",
-            "ddde01f1903a",
-            "b2e78f3e01fb"
+            "ddde01f1903a"
           ],
           "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
           "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário…",
@@ -169,23 +170,6 @@
           "pontos": 24
         },
         {
-          "id": "bcd13acb551a",
-          "outrosIds": [],
-          "titulo": "Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços",
-          "resumo": "Projeto aprovado no Congresso dobra parcela da Receita na arrecadação pelo Sistema S; Sesc e Senac dizem que haverá redução dos serviços em 664 unidades em todo o país The post Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/brasil/sesc-e-senac-estimam-perda-de-r-589-mi-com-ajuste-fiscal-e-vao-reduzir-servicos/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T14:42:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "5d16da545967",
           "outrosIds": [
             "89f7764d21ae"
@@ -205,6 +189,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "bcd13acb551a",
+          "outrosIds": [],
+          "titulo": "Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços",
+          "resumo": "Projeto aprovado no Congresso dobra parcela da Receita na arrecadação pelo Sistema S; Sesc e Senac dizem que haverá redução dos serviços em 664 unidades em todo o país The post Sesc e Senac estimam perda de R$ 589 mi com ajuste fiscal e vão reduzir serviços appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/brasil/sesc-e-senac-estimam-perda-de-r-589-mi-com-ajuste-fiscal-e-vao-reduzir-servicos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T14:42:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FSenac-Sao-Paulo.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -291,21 +292,21 @@
           "pontos": 24
         },
         {
-          "id": "2e79f2dfc83e",
+          "id": "c4c05e5d3af9",
           "outrosIds": [],
-          "titulo": "Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais",
-          "resumo": "Levantamento da Elos Ayta mostra que Aura, Embraer, Copasa e Caixa Seguridade acumularam ganhos de até 1.454%, ante 62,74% do CDI The post Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/",
-          "fonte": "InfoMoney",
+          "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
+          "resumo": "Bolsa brasileira ameaça interromper quatro pregões de ganhos, enquanto investidores aguardam dados de inflação",
+          "link": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-22T08:00:00.000Z",
+          "data": "2026-12-22T06:12:44.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F05%2F2024-05-29T141042Z_1_LYNXMPEK4S0MF_RTROPTP_4_BOLSA-IBOVESPA-ABRE.jpg%3Ffit%3D1911%252C1274%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F05%2F2024-05-29T141042Z_1_LYNXMPEK4S0MF_RTROPTP_4_BOLSA-IBOVESPA-ABRE.jpg%3Ffit%3D1911%252C1274%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 23
         }
       ]
     },
@@ -364,55 +365,57 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 25
         },
         {
-          "id": "436c5f302885",
+          "id": "4f357d4bf52a",
           "outrosIds": [],
-          "titulo": "Anthropic alerta que IA em excesso pode prejudicar raciocínio e aprendizagem",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUjhkai1ieE1lT1EzU3ptdFFyVXVOSFBPTzVMTF9EdGF1QXJsODRkbG13WTdGeDBGNmdsY0c4R1RMNVgtX1p0dnB3djg0QUFJQl9Lck1PTTZXV2tiTDFnZ2lCd1NaVGpBaGo3bU54Wk5DYVlzbzB2TWpoSjN3LUI5di1VcW5vdnVacDI2UU9ac2dleXVod1lHdWFHS1YtT3E0VW5OZUFWdkwwbTlrMEZ0cm1RaTVYVnVoZmE4dzdiTjcwVnMxbS0weVZJeUUxbGFYMUFZV0NfRWhNV0p2dGc?oc=5",
-          "fonte": "Estadão",
+          "titulo": "Marco legal da IA: adiar votação não significa adiar o futuro",
+          "resumo": "O novo substitutivo, apresentado pelo deputado Aguinaldo Ribeiro, relator da Comissão Especial de Inteligência Artificial, em 16 de dezembro, introduziu mudanças significativas em relação ao texto aprovado pelo Senado Federal The post Marco legal da IA: adiar votação não significa adiar o futuro appeared first on…",
+          "link": "https://www.infomoney.com.br/colunistas/convidados/marco-legal-da-ia-adiar-votacao-nao-significa-adiar-o-futuro/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-22T12:08:14.000Z",
+          "data": "2026-12-22T14:13:51.000Z",
           "tambemEm": [],
-          "foto": null,
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         },
         {
-          "id": "996a2b0ffaad",
-          "outrosIds": [],
-          "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-21T00:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5C62B5WttiYAEpHKVDuw3C%2Ff6a54e387803ef737a81d1465a9a0cbd%2Fgpt-6-2-cyber-open-graph.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5C62B5WttiYAEpHKVDuw3C%2Ff6a54e387803ef737a81d1465a9a0cbd%2Fgpt-6-2-cyber-open-graph.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "dd316e59e1c2",
-          "outrosIds": [],
-          "titulo": "Índia investiga Meta por bloquear agentes rivais de IA no WhatsApp",
-          "resumo": "O bloqueio de agentes rivais no WhatsApp é questionado na Índia; a denúncia aponta efeitos para startups e vantagem ao agente Muse, da Meta O post Índia investiga Meta por bloquear agentes rivais de IA no WhatsApp apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/india-investiga-meta-por-bloquear-agentes-rivais-de-ia-no-whatsapp/",
-          "fonte": "Olhar Digital",
+          "id": "0615ed2145e1",
+          "outrosIds": [
+            "a2613057bf51"
+          ],
+          "titulo": "Anthropic turbina Claude com modelos que entendem melhor imagens",
+          "resumo": "Opus 5.6 e Sonnet 5.6 melhoram o raciocínio visual e modelagem 3D, sem aumentar os preços da API. Anthropic turbina Claude com modelos que entendem melhor imagens",
+          "link": "https://tecnoblog.net/noticias/anthropic-turbina-claude-com-modelos-que-entendem-melhor-imagens/",
+          "fonte": "Tecnoblog",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-22T11:54:29.000Z",
+          "data": "2026-12-22T14:09:38.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmuse-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmuse-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 24
+        },
+        {
+          "id": "3a300478e1a2",
+          "outrosIds": [],
+          "titulo": "Anthropic atualiza modelos Claude e adiciona ferramenta para criar objetos 3D",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmJNWnp1SVBtRWxQYkpzU25wcnM3Q0dKamVHNVY0QVg0QjJheVhZUW03a1ZTbjY0M1BXbFNHNVp4R1E3QjMwY2JFbWMxRS1pWDdTZlhzbzBzZXV6TEJDU3hZZFZ1ZmFjVkRtdl9HcENMMjhOZjNBcldZVU5VcXZSdDMtanNMSnNqWmZuR21yT0JEcmF0bzhESUVZZ1BESkxQaEx4X3AyOFdyeHpLbEdzWUNPcTd5SnpadkxKVC1JbF9vbG5xX2p6ZHRpNlJSYlczczZ4ZA?oc=5",
+          "fonte": "UOL",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-22T13:32:10.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
         }
       ]
     }
@@ -590,7 +593,7 @@
       "id": "openai",
       "nome": "OpenAI (blog oficial)",
       "ok": true,
-      "itens": 1487,
+      "itens": 1488,
       "erro": null
     },
     {
@@ -618,7 +621,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 38,
       "erro": null
     }
   ]
