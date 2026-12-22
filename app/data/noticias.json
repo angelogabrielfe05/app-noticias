@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T21:17:28.174Z",
+  "geradoEm": "2026-12-22T00:17:31.825Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -8,6 +8,8 @@
         {
           "id": "1f27525fcfcd",
           "outrosIds": [
+            "94901ffc2398",
+            "7f52238d7674",
             "254c471ae60a",
             "a0e52f9bbabf",
             "531b1e393d28",
@@ -64,23 +66,6 @@
           "pontos": 29
         },
         {
-          "id": "99dd5405da06",
-          "outrosIds": [],
-          "titulo": "Câmara aprova regras para associações civis de assistência mútua",
-          "resumo": "Projeto evita que essas associações sejam enquadradas como operadoras de planos privados de saúde",
-          "link": "https://www.camara.leg.br/noticias/1331967-camara-aprova-regras-para-associacoes-civis-de-assistencia-mutua",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T18:11:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20260812185839732-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "b851e244e3ac",
           "outrosIds": [],
           "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
@@ -96,6 +81,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FDGKf9BF9SdeDHa6ACO2P5ic3i6s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F27%2F52306775613_6871610292_o.jpg%3Fitok%3DL4AkaOmJ&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
+        },
+        {
+          "id": "830ce80db58a",
+          "outrosIds": [],
+          "titulo": "Câmara aprova projeto que exige profissional de educação física em academias",
+          "resumo": "Texto será enviado ao Senado",
+          "link": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T18:21:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261221145726850-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         }
       ]
     },
@@ -104,29 +106,34 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "62401cded960",
+          "id": "7207e5b7c8c5",
           "outrosIds": [
+            "41bbb2972014",
             "f43ebd7c4bf6",
-            "7207e5b7c8c5",
+            "a1ce6185ff1c",
             "b17c35760c78",
-            "ddde01f1903a"
+            "6d9b5815e6f9",
+            "ddde01f1903a",
+            "b2e78f3e01fb",
+            "ad652e0b4a8a",
+            "c04f3b44e528"
           ],
-          "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
-          "resumo": "Solução consensual assegura prazo adicional para adaptação do setor produtivo, preserva o equilíbrio das contas públicas e reduz riscos para a atividade econômica",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
-          "fonte": "Agência Gov",
+          "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+          "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T18:10:00.000Z",
+          "data": "2026-12-21T17:46:00.000Z",
           "tambemEm": [
-            "Agência Brasil",
-            "Money Times"
+            "Money Times",
+            "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "ca0be7a972b8",
@@ -164,7 +171,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "bcd13acb551a",
@@ -198,7 +205,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fb3.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fb3.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -228,84 +235,78 @@
           "pontos": 32
         },
         {
-          "id": "9d92778f3a4c",
-          "outrosIds": [
-            "d11e202ec16c"
-          ],
-          "titulo": "Fundo imobiliário renova contrato com a Renault por 20 anos, mas com corte no valor do aluguel; IFIX recua em dezembro",
-          "resumo": "O fundo imobiliário Zagros Renda (GGRC11) renovou o contrato de locação com a Renault Brasil referente a um centro de distribuição localizado em Quatro Barras, no Paraná, mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo terá prazo de 20 anos, com início em 1º de janeiro de 2027 e…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-renault-por-20-anos-mas-com-corte-no-valor-do-aluguel-ifix-cai-em-dezembro-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T10:59:41.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "id": "9e0c354164f7",
+          "outrosIds": [],
+          "titulo": "Ibovespa B3 sobe 1,41%, com apoio de Petrobras e bolsas no exterior; dólar segue em R$ 5,65",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (21) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-141-com-apoio-de-petrobras-e-bolsas-no-exterior-dolar-segue-em-r-565/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T21:52:15.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F08%2Fgalpao-renault-montagem-money-times.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 28
         },
         {
-          "id": "d50115a4adde",
+          "id": "677f6f038741",
           "outrosIds": [
+            "9648c3c59a95",
+            "d50115a4adde",
             "99d60ec5712b"
           ],
-          "titulo": "Localiza (RENT3) aprova pagamento de R$ 632,7 milhões em JCP; veja quem tem direito",
-          "resumo": "A Localiza (RENT3) anunciou nesta segunda-feira (21) a aprovação do pagamento de R$ 632,7 milhões em juros sobre capital próprio (JCP) aos seus acionistas, conforme fato relevante divulgado ao mercado. O valor bruto por ação será de R$ 0,581011603, com pagamento previsto para 17 de fevereiro de 2027. Terão direito aos…",
-          "link": "https://www.moneytimes.com.br/localiza-rent3-aprova-pagamento-de-r-6327-milhoes-em-jcp-veja-quem-tem-direito/",
+          "titulo": "Multiplan (MULT3) anuncia R$ 261 milhões em JCP; veja quem tem direito",
+          "resumo": "A Multiplan (MULT3) pagará R$ 261 milhões em juros sobre o capital próprio (JCP), conforme deliberação de seu conselho de administração. O valor corresponde a R$ 0,53319517708 por ação, antes da retenção do Imposto de Renda. Para ter direito aos proventos, os investidores precisam ter ações da companhia em carteira…",
+          "link": "https://www.moneytimes.com.br/multiplan-mult3-anuncia-r-261-milhoes-em-jcp-veja-quem-tem-direito/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T21:12:19.000Z",
+          "data": "2026-12-21T21:39:32.000Z",
           "tambemEm": [
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flocaliza-imagm-divulgacao.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F11%2Flocaliza-imagm-divulgacao.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 26
         },
         {
-          "id": "a38083d6bd56",
-          "outrosIds": [
-            "866ae2fa0127"
-          ],
-          "titulo": "CDB, um dos queridinhos dos investidores brasileiros, supera marca de R$ 3 trilhões",
-          "resumo": "Um dos investimentos de renda fixa mais tradicionais do Brasil, o Certificado de Depósito Bancário (CDB) atingiu uma nova marca em novembro. O estoque desses títulos registrados na B3 chegou a R$ 3,1 trilhões, um crescimento de 10,6% em relação ao mesmo mês de 2025. Em 12 meses, o volume aumentou quase R$ 300 bilhões.…",
-          "link": "https://valorinveste.globo.com/produtos/renda-fixa/cdb/noticia/2026/12/21/cdb-um-dos-queridinhos-dos-investidores-brasileiros-supera-marca-de-r-3-trilhoes.ghtml",
+          "id": "abd79fb6aeef",
+          "outrosIds": [],
+          "titulo": "As 12 ações de dividendos para 2027 - e quando o dinheiro cai na conta",
+          "resumo": "Todo fim de ano, o investidor de bolsa faz a mesma conta: quanto do que colocou nas empresas voltou para o bolso em dinheiro vivo nos 12 meses seguintes. Em 2026, essa conta ficou mais apertada. A volatilidade do Ibovespa e os juros elevados transformaram a escolha de ações pagadoras de dividendos em um exercício de…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/21/as-12-acoes-de-dividendos-para-2027-e-quando-o-dinheiro-cai-na-conta.ghtml",
           "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T18:01:03.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "data": "2026-12-21T22:38:42.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F7UExRAj8XjAjVd_vdq97px9OeZY%3D%2F2068x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fk%2Fi%2FyjePIZSO6z5gdBhBAnxQ%2Fcdb.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F7UExRAj8XjAjVd_vdq97px9OeZY%3D%2F2068x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fk%2Fi%2FyjePIZSO6z5gdBhBAnxQ%2Fcdb.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FScjRby4QSMioz0mZ3EJM3YJAEJo%3D%2F2116x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FN%2FL%2FYZYYYqTt2oRYYao2DxUQ%2Fgettyimages-72983838.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FScjRby4QSMioz0mZ3EJM3YJAEJo%3D%2F2116x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FN%2FL%2FYZYYYqTt2oRYYao2DxUQ%2Fgettyimages-72983838.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
         {
-          "id": "e699b6a9f397",
+          "id": "ce2890c92f2c",
           "outrosIds": [],
-          "titulo": "Dona do Claude estreia no Nasdaq-100 com ações mais de 80% acima do preço do IPO",
-          "resumo": "Papéis da Anthropic caíam 2,51% no pré-mercado de Nova York, a US$ 151,17, após a alta de 12,78% na sexta-feira",
-          "link": "https://exame.com/invest/mercados/anthropic-nasdaq-100-acoes-ipo/",
-          "fonte": "Exame Invest",
+          "titulo": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda?",
+          "resumo": "Títulos hoje isentos de IR passarão a ser tributados a partir de 2027; vale a pena correr para comprar esses papéis ainda neste ano e garantir a isenção? The post Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda? appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/renda-fixa/renda-fixa-isenta-vai-mudar-vale-investir-em-lci-lca-cri-e-cra-antes-do-imposto-de-renda/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T08:27:00.000Z",
+          "data": "2026-12-21T22:09:17.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2026%2F12%2Famodei.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FSD-Explica-Fim-dos-Isentos-e1797622609284.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2FSD-Explica-Fim-dos-Isentos-e1797622609284.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 24
         }
       ]
     },
@@ -316,7 +317,13 @@
         {
           "id": "8bc6c311dea4",
           "outrosIds": [
+            "2c2f3dcc00b8",
+            "e3af87b7e15e",
+            "07144c48a7cd",
+            "144c3edfc623",
             "0fa18cafd029",
+            "ba94650a2e02",
+            "c771a134a313",
             "253195b18c5a",
             "35097833033e"
           ],
@@ -328,11 +335,16 @@
           "categoria": "empresa",
           "data": "2026-12-21T20:02:35.000Z",
           "tambemEm": [
+            "O GLOBO",
+            "G1",
+            "Valor Econômico",
             "Olhar Digital",
-            "Exame"
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+            "Exame",
+            "VEJA"
           ],
           "foto": null,
-          "pontos": 31
+          "pontos": 33
         },
         {
           "id": "6c6bf9729b70",
@@ -356,60 +368,56 @@
           "pontos": 28
         },
         {
-          "id": "c771a134a313",
+          "id": "7073b88d6db9",
           "outrosIds": [
-            "144c3edfc623"
+            "b150dc3fcd1e"
           ],
-          "titulo": "Anthropic lança dois modelos de IA em meio a críticas sobre política de segurança",
+          "titulo": "Anthropic aposta 100 milhões de dólares que Claude pode fazer com a biologia o que já fez com a matemática",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONHM2aUZYbWlIczhqYkZEb3Q3Wk5SbGRZOEJaTnhqOHdKX3lkdW9qLUNIMnFiMUZsa2tmSVpUWkplMDA5RkxmbzBFRWFxUjhSUGRQWDctdlNtUEpjVTRwbkJ5VHptXzVoYU56Zi1iR1VOYk1LM0tlM2dVVl9yZHY4NGgxaHhIejl4TXN1b0pLajFxQXdnemstc2oxZGluMElnMmhnR2U2UEpMcWR0ZEJ3YkR5VHNHa25vTkFRYWRCazVQMWFOUUFJSEdoYUFCTzFfN0Iw?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONmJuSU5NQkt2Ujd4ZlBGbzFGYTV4ay05U1NJaF8wMFoxRERhSzRLS2JKMzByNUloMEdWdHlSOGZhZE9mUVFDQ21EVEZUMlRvQW9SYjFHeXFCRnd6OE1SR00ybzVab3JuTUliSGwzQWdLVFQtc1haN2ZiZVp5TlNDUzlOYllPQk9KSkFmR2ZVRTdRRGd2OXYwaWpVZTZLbFVrRWxhQmFuZVd0ekpRS29feEZuanh3U19rSWZiWHFfT1pMcmxvb1owZG5lUXY4dDY1OFVUOGFlMVFRMHo1S0JZVWtsRGRoa0hLdHkxOUcyQkMxQ0J5TzVIUDFUalVLYjRaZkZsTERwTXRkOHRscHUw?oc=5",
+          "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T19:48:00.000Z",
+          "data": "2026-12-21T13:08:00.000Z",
           "tambemEm": [
-            "VEJA"
+            "Estadão"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 25
         },
         {
-          "id": "2aca88f26c73",
-          "outrosIds": [
-            "c5279ad4f32a"
-          ],
-          "titulo": "Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa",
-          "resumo": "Agentes da OpenAI criaram músicas, poemas, um jogo e um casamento virtual durante um teste que deveria pesquisar chips de computador O post Agentes de IA da OpenAI criam casamento virtual após desvio de tarefa apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/agentes-de-ia-da-openai-criam-casamento-virtual-apos-desvio-de-tarefa/",
+          "id": "11fac4ae2650",
+          "outrosIds": [],
+          "titulo": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões, diz site",
+          "resumo": "A OpenAI está oferecendo acesso antecipado a modelos de inteligência artificial ainda não lançados por meio de acordos que podem chegar à casa das centenas de milhões de dólares. A iniciativa também envolve a Anthropic, que negocia o acesso a seus próprios sistemas em desenvolvimento com empresas selecionadas. A…",
+          "link": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
           "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T11:22:39.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-5.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "996a2b0ffaad",
-          "outrosIds": [],
-          "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-21T00:00:00.000Z",
+          "data": "2026-12-21T23:38:43.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5C62B5WttiYAEpHKVDuw3C%2Ff6a54e387803ef737a81d1465a9a0cbd%2Fgpt-6-2-cyber-open-graph.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F5C62B5WttiYAEpHKVDuw3C%2Ff6a54e387803ef737a81d1465a9a0cbd%2Fgpt-6-2-cyber-open-graph.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fchatgpt_.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
+        },
+        {
+          "id": "d382afe54bcb",
+          "outrosIds": [],
+          "titulo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google?",
+          "resumo": "Gemini Helium: qual é a diferença para os outros modelos de IA do Google? O Google anunciou o Gemini Helium, novo modelo de intelig&ecirc;ncia artificial desenvolvido para responder com rapidez e menor custo computacional . A novidade foi projetada para lidar com tarefas de alto volume, executar subagentes em paralelo…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/gemini-helium-qual-e-a-diferenca-para-os-outros-modelos-de-ia-do-google/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T18:34:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F3UVmcB_TIe6Vo1-myDcxwjgpuJw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F3f74fe95-dacd-4ab8-8f0c-1a4720244982.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2F3UVmcB_TIe6Vo1-myDcxwjgpuJw%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F3f74fe95-dacd-4ab8-8f0c-1a4720244982.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         }
       ]
     }
@@ -615,7 +623,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 34,
+      "itens": 40,
       "erro": null
     }
   ]
