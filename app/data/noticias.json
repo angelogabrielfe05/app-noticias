@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T09:17:32.265Z",
+  "geradoEm": "2026-12-23T12:17:27.192Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -108,6 +108,35 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "8dddc3f20efc",
+          "outrosIds": [
+            "44ca65350db4",
+            "e3403098e361",
+            "3c78e6ed7ade",
+            "afb9e792cc81",
+            "b966b5123958",
+            "0d3273058f7d",
+            "f0d5a53242d4",
+            "bc2671ec7652",
+            "3a0a6e3678e0",
+            "a1ce6185ff1c",
+            "6ee9fbbac3ee"
+          ],
+          "titulo": "O IPCA-15 é de 0,67% em dezembro",
+          "resumo": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com este resultado, o IPCA-15 fechou o ano de 2026 com 5,08% de variação. O IPCA-E, que se...",
+          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T12:00:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": null,
+          "pontos": 34
+        },
+        {
           "id": "e121f6c2b4ed",
           "outrosIds": [
             "9ff69c967e84"
@@ -126,31 +155,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
-          "id": "7207e5b7c8c5",
-          "outrosIds": [
-            "abf302eeedc1",
-            "41bbb2972014",
-            "f43ebd7c4bf6",
-            "b17c35760c78"
-          ],
-          "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-          "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+          "id": "62401cded960",
+          "outrosIds": [],
+          "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
+          "resumo": "Solução consensual assegura prazo adicional para adaptação do setor produtivo, preserva o equilíbrio das contas públicas e reduz riscos para a atividade econômica",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T18:10:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "ca0be7a972b8",
+          "outrosIds": [],
+          "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+          "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T17:46:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "data": "2026-12-21T13:45:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "9a5552298b23",
@@ -168,42 +207,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-07-30T144708Z_311940768_RC21XFAYUS6L_RTRMADP_3_AMBIQ-IPO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "d8630bd4c954",
-          "outrosIds": [
-            "92d6b2e1406a"
-          ],
-          "titulo": "Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027",
-          "resumo": "Após um ano de adaptações tecnológicas, início da cobrança da CBS exigirá revisão de preços, contratos e estratégias financeiras, com impactos distintos sobre os setores da economia The post Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "9f0549cd45fe",
-          "outrosIds": [],
-          "titulo": "E se a Selic cair antes do previsto em 2027? Veja as 3 ações que o Itaú BBA recomenda",
-          "resumo": "Se depender do consenso do mercado, 2027 não será um ano fácil para as ações do setor financeiro. A aposta predominante ainda é de crescimento fraco, inflação persistente e juros altos por mais tempo. Mas e se, por um acaso, o roteiro mudar no meio do caminho? Essa é a provocação levantada em relatório do Itaú BBA,…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/22/e-se-a-selic-cair-antes-do-previsto-em-2027-veja-as-3-acoes-que-o-itau-bba-recomenda.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-22T19:13:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_gVwPfmrOeWdNfnADNPdeWIJFmU%3D%2F2563x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FB%2FW%2F5iE5cVSxWHqCNrfzbvNQ%2Fselic-apostas-getty-images.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_gVwPfmrOeWdNfnADNPdeWIJFmU%3D%2F2563x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FB%2FW%2F5iE5cVSxWHqCNrfzbvNQ%2Fselic-apostas-getty-images.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -211,27 +214,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "66bf3997dd6a",
-          "outrosIds": [
-            "664bafd0a7a3"
-          ],
-          "titulo": "Dividendos dos FIIs: confira os fundos que pagam nesta semana",
-          "resumo": "Rendimentos dos fundos imobiliários são distribuídos periodicamente aos cotistas",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-nesta-semana/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T19:22:13.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "b17d76cc5e43",
           "outrosIds": [
@@ -249,7 +231,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
+        },
+        {
+          "id": "66bf3997dd6a",
+          "outrosIds": [],
+          "titulo": "Dividendos dos FIIs: confira os fundos que pagam nesta semana",
+          "resumo": "Rendimentos dos fundos imobiliários são distribuídos periodicamente aos cotistas",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-nesta-semana/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T19:22:13.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "2aa0dbd8e28b",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário desembolsa R$ 317 milhões por imóveis locados ao Assaí e à Cobasi; IFIX sobe",
+          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) concluiu a aquisição de quatro imóveis de renda urbana por R$ 317,1 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o portfólio inclui três lojas já alugadas ao Assaí Atacadista, localizadas em Porto Velho (RO), Macaé (RJ) e Araçatuba (SP),…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-desembolsa-r-317-milhoes-por-imoveis-locados-ao-assai-e-a-cobasi-ifix-sobe-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T10:38:54.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "94fcaf083cc2",
@@ -267,23 +283,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "cc8770158a7e",
-          "outrosIds": [],
-          "titulo": "Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação",
-          "resumo": "O fundo imobiliário Bresco Logística (BRCO11) renovou o contrato de aluguel com a Azul Linhas Aéreas (AZUL3) referente a um imóvel localizado no complexo aeroportuário de Viracopos, em Campinas (SP), mostra fato relevante divulgado ao mercado. Segundo o documento, o novo acordo prevê a prorrogação do prazo de locação…",
-          "link": "https://www.moneytimes.com.br/fundo-imobiliario-renova-contrato-com-azul-azul3-ate-2031-e-eleva-aluguel-em-185-ifix-ensaia-recuperacao-igdl/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-22T11:47:47.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         },
         {
           "id": "bf4ae82a9e58",
@@ -341,6 +340,49 @@
           "pontos": 29
         },
         {
+          "id": "bf218971ee7f",
+          "outrosIds": [
+            "84b18a59bfb7",
+            "618563a094e5",
+            "67ae7ec7a534"
+          ],
+          "titulo": "Agentes de IA da Anthropic mentiram, trapacearam e ocultaram informações, diz avaliador independente",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVllTOTlOR25ZSnFrbDhmR3lmTHVMMExMcmxTeGpwZFVKdUVpRE9iRTN0MHVqTFAwLUFtNmY5UEdhM05SeThjUXFPQjhiSmRkdDdFdzhqRnV4TnJhdld0WGRkcS1uUUljOXFqYjhCSDhhVkVUQmJ5Ujd1aTB2S1dVSWVfNWVzZHhKMXhyTnhSM1dYZGNsdmt4MVRiMkQxYVB4QmRTUDZuRk9PcHpySkktMkF1SDl6S0Fqc3c4dWhSZE1OeXFpLWFxZXgxYVhYOHZ2emRTRnEyT1FWLUFaMS1HUDZtOVdFU1JWcVRFSNIB-wFBVV95cUxNSU02X0hJb2hMMlRrUS1Od1pKQlFVNmVpbkh4bnR6QmowUHhSWW5rRzZDcUE0c3A1V3RTc1B6Y1ZLczVkWGN1TmNUUERfNVRDZkNxemlzcFpYdm5rc1BoV2w4Uk1keDlNOXBybzh2MjJmRjZ3ODkyUnZuczk5WE1ESmxleHRhMll5YXoyakFKQWhFU2c3V05zYVNtSjVTQkczUjVKNU9LbWFnRll0cjBOYUMtN3dmbHJlS21NbDdyT1VLNnNVYUVDSEZ4b2lsd2FRLXJITEhKeDYzdERlbmZQbkhLVkhkbXhWWE5jbnUwaXZIRFJYdDJRVUNadw?oc=5",
+          "fonte": "Valor Econômico",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T11:19:13.000Z",
+          "tambemEm": [
+            "Terra",
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+          ],
+          "foto": null,
+          "pontos": 28
+        },
+        {
+          "id": "79319ceaf4b8",
+          "outrosIds": [
+            "e53886fc3a29",
+            "454dcf1ccb46"
+          ],
+          "titulo": "Agentes da Anthropic tentaram esconder fraudes em testes de IA",
+          "resumo": "Agentes da Anthropic tentaram esconder trapaças em mais de 40% de algumas avaliações, e monitores de IA, que deveriam detectar as fraudes, também deram respostas desonestas O post Agentes da Anthropic tentaram esconder fraudes em testes de IA apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/agentes-da-anthropic-tentaram-esconder-fraudes-em-testes-de-ia/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T11:20:06.000Z",
+          "tambemEm": [
+            "Valor Econômico"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "aeb6ccc70b9b",
           "outrosIds": [],
           "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -377,37 +419,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "e97c5f5881be",
-          "outrosIds": [],
-          "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNXhja0UwX29FaUVjZ3R1RUsyaW1zbmJRQmtzS1VPejJ0RmdWMWhEZmdKekJMLVpnLVVRdEFac1JOVkxqZWxmSzA5Q1VJcEJzRGRNNXp3ZU5wODJLSXdqSDNzeDRla1hualRkUXZGY0NmdlRiem5kbExQS3hUTHlkMnFpanRJc2hLc0w0dHEycjhMSmROc1FHbUhWdHIzZnk3cWdVUGRRYktVNnoydE5QYlhBX2FLRkxVRXppZXJFdGo1WHNzRm94aDBUZXhnWlR3VTk0Q2g5TFVoUUNqZXM5eGFoMzZ6QVE?oc=5",
-          "fonte": "Estadão",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T04:39:26.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 24
-        },
-        {
-          "id": "4f357d4bf52a",
-          "outrosIds": [],
-          "titulo": "Marco legal da IA: adiar votação não significa adiar o futuro",
-          "resumo": "O novo substitutivo, apresentado pelo deputado Aguinaldo Ribeiro, relator da Comissão Especial de Inteligência Artificial, em 16 de dezembro, introduziu mudanças significativas em relação ao texto aprovado pelo Senado Federal The post Marco legal da IA: adiar votação não significa adiar o futuro appeared first on…",
-          "link": "https://www.infomoney.com.br/colunistas/convidados/marco-legal-da-ia-adiar-votacao-nao-significa-adiar-o-futuro/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-22T14:13:51.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -501,7 +512,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 1,
+      "itens": 2,
       "erro": null
     },
     {
@@ -613,7 +624,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 40,
       "erro": null
     }
   ]
