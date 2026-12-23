@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T18:17:41.494Z",
+  "geradoEm": "2026-12-23T20:40:12.479Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -24,7 +24,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "0e128ca03650",
@@ -48,37 +48,12 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "1f27525fcfcd",
-          "outrosIds": [
-            "b88d67753552",
-            "7f52238d7674",
-            "254c471ae60a",
-            "a0e52f9bbabf"
-          ],
-          "titulo": "Reajuste das taxas da Justiça do Trabalho segue para sanção",
-          "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o reajuste das custas e emolumentos (taxas) da Justiça do Trabalho pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA). O projeto de lei que corrige os valores (PL 1.290/2022) é do Tribunal Superior do Trabalho (TST) e foi aprovado na Câmara dos Deputados no…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/reajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T20:33:15.000Z",
-          "tambemEm": [
-            "Agência Câmara"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Freajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao%2F20261221_00385w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Freajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao%2F20261221_00385w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "baf256759909",
           "outrosIds": [
-            "582b0b4aa096",
-            "d6ada4b4f59a"
+            "582b0b4aa096"
           ],
           "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
           "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A…",
@@ -110,6 +85,28 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fmedida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb%2Flrf_brb_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "254c471ae60a",
+          "outrosIds": [
+            "b88d67753552",
+            "7f52238d7674"
+          ],
+          "titulo": "Aprovada criação de 48 cargos de desembargador federal",
+          "resumo": "O Plenário do Senado aprovou, nesta segunda-feira (21), um projeto de lei que cria 48 cargos de desembargador federal nos Tribunais Regionais Federais (TRF) da 1ª à 5ª Região. A proposta (PL 6.502/2026) foi enviada ao Congresso Nacional pelo Superior Tribunal de Justiça (STJ) e aprovada na Câmara dos Deputados em…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/aprovada-criacao-de-48-cargos-de-desembargador-federal",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T21:15:08.000Z",
+          "tambemEm": [
+            "Agência Câmara"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Faprovada-criacao-de-48-cargos-de-desembargador-federal%2F20261221_00721w.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Faprovada-criacao-de-48-cargos-de-desembargador-federal%2F20261221_00721w.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         }
       ]
     },
@@ -139,7 +136,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "e121f6c2b4ed",
@@ -177,7 +174,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fmercosul-uniao-europeia-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fmercosul-uniao-europeia-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "9a5552298b23",
@@ -213,7 +210,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -237,23 +234,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "66bf3997dd6a",
-          "outrosIds": [],
-          "titulo": "Dividendos dos FIIs: confira os fundos que pagam nesta semana",
-          "resumo": "Rendimentos dos fundos imobiliários são distribuídos periodicamente aos cotistas",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/dividendos-dos-fiis-confira-os-fundos-que-pagam-nesta-semana/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T19:22:13.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F11%2F30115140%2Fdividendos-dos-fiis-confira-o-calendario-de-pagamento-da-primeira-semana-de-dezembro.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -284,7 +264,7 @@
         {
           "id": "b1db702ed10e",
           "outrosIds": [],
-          "titulo": "Bolsa vira para alta nesta quarta; Ibovespa renova máxima aos 166,5 mil pontos",
+          "titulo": "Bolsa opera em alta nesta quarta; Ibovespa renova máxima aos 166,7 mil pontos",
           "resumo": "Prévia da inflação subiu 0,67% em dezembro, enquanto petróleo recua quase 3% no exterior",
           "link": "https://exame.com/invest/mercados/ibovespa-hoje-23-12-2026/",
           "fonte": "Exame Invest",
@@ -311,6 +291,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "94fcaf083cc2",
+          "outrosIds": [],
+          "titulo": "Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA",
+          "resumo": "Resumo: O Ibovespa (IBOV) reage ao dados do IPCA-15 de dezembro, considerado a prévia da inflação oficial do Brasil. No exterior, os investidores acompanham a 3ª leitura do PIB do terceiro trimestre dos EUA. Amanhã (24), a Bolsa brasileira não opera e as negociações em Wall Street serão em horário reduzido. Os…",
+          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         }
       ]
     },
@@ -322,6 +319,7 @@
           "id": "bf218971ee7f",
           "outrosIds": [
             "84b18a59bfb7",
+            "83f87fa4ef6b",
             "618563a094e5",
             "67ae7ec7a534"
           ],
@@ -334,71 +332,11 @@
           "data": "2026-12-23T11:19:13.000Z",
           "tambemEm": [
             "Terra",
+            "UOL",
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 27
-        },
-        {
-          "id": "8bc6c311dea4",
-          "outrosIds": [
-            "0fa18cafd029",
-            "ba94650a2e02",
-            "253195b18c5a",
-            "35097833033e"
-          ],
-          "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-22T03:31:56.000Z",
-          "tambemEm": [
-            "Olhar Digital",
-            "Exame"
-          ],
-          "foto": null,
-          "pontos": 27
-        },
-        {
-          "id": "79319ceaf4b8",
-          "outrosIds": [
-            "e53886fc3a29",
-            "454dcf1ccb46"
-          ],
-          "titulo": "Agentes da Anthropic tentaram esconder fraudes em testes de IA",
-          "resumo": "Agentes da Anthropic tentaram esconder trapaças em mais de 40% de algumas avaliações, e monitores de IA, que deveriam detectar as fraudes, também deram respostas desonestas O post Agentes da Anthropic tentaram esconder fraudes em testes de IA apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/agentes-da-anthropic-tentaram-esconder-fraudes-em-testes-de-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T11:20:06.000Z",
-          "tambemEm": [
-            "Valor Econômico"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fanthropic-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "aeb6ccc70b9b",
-          "outrosIds": [],
-          "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "resumo": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "link": "https://openai.com/index/chatgpt-financial-services-updates",
-          "fonte": "OpenAI (blog oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-22T19:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
+          "pontos": 29
         },
         {
           "id": "00db5341e8a1",
@@ -418,6 +356,57 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Ffomula-matematica.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "56b1d37f0c55",
+          "outrosIds": [],
+          "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
+          "resumo": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente. Recurso estreia nos EUA. Claude copia ChatGPT e agora salva senhas de sites",
+          "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T14:28:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "aeb6ccc70b9b",
+          "outrosIds": [],
+          "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "resumo": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "fonte": "OpenAI (blog oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-22T19:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "ede6c8afb138",
+          "outrosIds": [],
+          "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+          "resumo": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T18:50:20.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     }
@@ -433,30 +422,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -503,9 +492,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
@@ -517,9 +506,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -623,7 +612,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 45,
+      "itens": 47,
       "erro": null
     }
   ]
