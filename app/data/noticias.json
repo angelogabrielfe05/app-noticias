@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T03:17:26.380Z",
+  "geradoEm": "2026-12-23T05:58:20.675Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -234,7 +234,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "66bf3997dd6a",
@@ -632,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 38,
+      "itens": 39,
       "erro": null
     }
   ]
