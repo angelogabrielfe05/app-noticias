@@ -1,30 +1,10 @@
 {
-  "geradoEm": "2026-12-23T00:17:29.120Z",
+  "geradoEm": "2026-12-23T03:17:26.380Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "baf256759909",
-          "outrosIds": [
-            "582b0b4aa096",
-            "d6ada4b4f59a"
-          ],
-          "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-          "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-22T00:41:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7R9Zfi64JVTFaVpNl2pPWsjYmRw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F03%2F17%2F0g0a0907.jpg%3Fitok%3DsJ0v_O2h&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F7R9Zfi64JVTFaVpNl2pPWsjYmRw%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F03%2F17%2F0g0a0907.jpg%3Fitok%3DsJ0v_O2h&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "1f27525fcfcd",
           "outrosIds": [
@@ -86,6 +66,25 @@
           "pontos": 25
         },
         {
+          "id": "fb990d275c53",
+          "outrosIds": [
+            "85fb29688cee"
+          ],
+          "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-21T14:07:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
           "id": "754972184e7b",
           "outrosIds": [],
           "titulo": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
@@ -100,7 +99,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 17
+          "pontos": 16
         }
       ]
     },
@@ -130,38 +129,29 @@
           "pontos": 30
         },
         {
-          "id": "62401cded960",
-          "outrosIds": [],
-          "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
-          "resumo": "Solução consensual assegura prazo adicional para adaptação do setor produtivo, preserva o equilíbrio das contas públicas e reduz riscos para a atividade econômica",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T18:10:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "ca0be7a972b8",
-          "outrosIds": [],
-          "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-          "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+          "id": "7207e5b7c8c5",
+          "outrosIds": [
+            "abf302eeedc1",
+            "41bbb2972014",
+            "f43ebd7c4bf6",
+            "b17c35760c78",
+            "ddde01f1903a"
+          ],
+          "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+          "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T13:45:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-21T17:46:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fyv7nekcHRSnPjGVI_BZ4Xr_XZ6w%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F08%2F07%2F0d9a7633_1.jpg%3Fitok%3DhuNFWthf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 28
         },
         {
           "id": "9f0549cd45fe",
@@ -178,7 +168,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_gVwPfmrOeWdNfnADNPdeWIJFmU%3D%2F2563x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FB%2FW%2F5iE5cVSxWHqCNrfzbvNQ%2Fselic-apostas-getty-images.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F_gVwPfmrOeWdNfnADNPdeWIJFmU%3D%2F2563x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2024%2FB%2FW%2F5iE5cVSxWHqCNrfzbvNQ%2Fselic-apostas-getty-images.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "696c3d42ce8f",
@@ -194,6 +184,27 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "5d16da545967",
+          "outrosIds": [
+            "89f7764d21ae"
+          ],
+          "titulo": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
+          "resumo": "Os economistas ouvidos pelo Banco Central (BC) aumentaram as expectativas para a inflação de 2027, mostrou o Relatório Focus divulgado nesta segunda-feira (21). A projeção mediana para o Índice de Preços ao Consumidor Amplo (IPCA) do ano que vem subiu de 5,32% para 5,38%, em uma piora que se espalhou à frente. Isso…",
+          "link": "https://www.moneytimes.com.br/economistas-pioram-projecoes-para-inflacao-e-pib-de-2027-veja-o-focus-desta-segunda-feira-21-igdl/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T11:41:03.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fbanco-central-bc-juros-selic-focus.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -358,7 +369,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "84b18a59bfb7",
@@ -377,7 +388,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "6c6bf9729b70",
@@ -415,7 +426,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2F2026-07-13T132429Z_1_LYNXMPEM6C0QG_RTROPTP_4_GLOBAL-AI-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -621,7 +632,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 37,
+      "itens": 38,
       "erro": null
     }
   ]
