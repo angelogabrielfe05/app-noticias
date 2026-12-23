@@ -22,28 +22,6 @@
     "categoria": "imprensa"
   },
   {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-    "resumo": "",
-    "data": "2026-12-23T00:45:35.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-23T00:35:33.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
     "titulo": "Quina hoje, concurso 7193: confira o resultado sorteado nesta 3ª feira (22)",
     "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7193-confira-o-resultado-sorteado-nesta-3a-feira-22/",
     "resumo": "Os números sorteados nesta segunda-feira foram: 55-57-79-78-21 The post Quina hoje, concurso 7193: confira o resultado sorteado nesta 3ª feira (22) appeared first on InfoMoney .",
@@ -288,6 +266,17 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-22T21:45:05.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Ibovespa B3 cai 0,86%, pressionado por Vale, bancos e exterior; dólar fica em R$ 5,65",
     "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-086-pressionado-por-vale-bancos-e-exterior-dolar-fica-em-r-565/",
     "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (22) e o que movimentou os ativos",
@@ -306,6 +295,17 @@
     "fonteId": "seudinheiro",
     "fonte": "Seu Dinheiro",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2026-12-22T21:35:01.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "Banrisul (BRSR6) aprova pagamento de JCP; veja quem recebe",

@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T05:58:20.675Z",
+  "geradoEm": "2026-12-23T06:17:32.771Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -258,31 +258,6 @@
           "pontos": 28
         },
         {
-          "id": "9648c3c59a95",
-          "outrosIds": [
-            "1c4af4431818",
-            "d50115a4adde",
-            "99d60ec5712b",
-            "b3f37468c4cc"
-          ],
-          "titulo": "Vamos (VAMO3) aprova pagamento de R$ 240 milhões em JCP; veja quem tem direito",
-          "resumo": "A Vamos (VAMO3) anunciou nesta segunda-feira (21) a aprovação do pagamento de R$ 240 milhões em juros sobre capital próprio (JCP) aos seus acionistas, conforme aviso divulgado ao mercado. O valor bruto por ação será de R$ 0,19642717547, com pagamento previsto para 1º de abril de 2027. Terão direito aos proventos os…",
-          "link": "https://www.moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-21T21:23:02.000Z",
-          "tambemEm": [
-            "Exame Invest",
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "cc8770158a7e",
           "outrosIds": [],
           "titulo": "Fundo imobiliário renova contrato com Azul (AZUL3) até 2031 e eleva aluguel em 18,5%; IFIX ensaia recuperação",
@@ -296,6 +271,29 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "9648c3c59a95",
+          "outrosIds": [
+            "1c4af4431818",
+            "d50115a4adde",
+            "99d60ec5712b"
+          ],
+          "titulo": "Vamos (VAMO3) aprova pagamento de R$ 240 milhões em JCP; veja quem tem direito",
+          "resumo": "A Vamos (VAMO3) anunciou nesta segunda-feira (21) a aprovação do pagamento de R$ 240 milhões em juros sobre capital próprio (JCP) aos seus acionistas, conforme aviso divulgado ao mercado. O valor bruto por ação será de R$ 0,19642717547, com pagamento previsto para 1º de abril de 2027. Terão direito aos proventos os…",
+          "link": "https://www.moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-21T21:23:02.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -632,7 +630,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 39,
+      "itens": 38,
       "erro": null
     }
   ]
