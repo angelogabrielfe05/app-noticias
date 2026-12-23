@@ -1,10 +1,55 @@
 {
-  "geradoEm": "2026-12-23T12:17:27.192Z",
+  "geradoEm": "2026-12-23T15:17:34.862Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "40d0bb1517c5",
+          "outrosIds": [
+            "b2c975c6c0b8",
+            "76f065673bfb",
+            "b089ff49b70d"
+          ],
+          "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+          "resumo": "Na área de legislação penal, Câmara também votou projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios",
+          "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T13:55:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
+          "id": "0e128ca03650",
+          "outrosIds": [
+            "a70121b979a6",
+            "d3c151b3fb89",
+            "c38c0ace8bf9",
+            "5d964466ee80"
+          ],
+          "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
+          "resumo": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos",
+          "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T13:15:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
         {
           "id": "1f27525fcfcd",
           "outrosIds": [
@@ -64,42 +109,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F_ySG1aHdaiHYYOOqRdSCtKACC3Y%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F11042023-pzzb9223.jpg%3Fitok%3DWHuCJnUV&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "fb990d275c53",
-          "outrosIds": [
-            "85fb29688cee"
-          ],
-          "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T14:07:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fb9_xkxo4I_xEfoAnk4g8PoAHQHI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Ffachada_supremo_stf.jpg%3Fitok%3D4V2WUiHX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
-          "id": "754972184e7b",
-          "outrosIds": [],
-          "titulo": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
-          "resumo": "Ao todo, 202 deputados da atual legislatura não retornam na próxima",
-          "link": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-22T13:02:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261209172916874-768x474.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         }
       ]
     },
@@ -108,33 +117,42 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "8dddc3f20efc",
+          "id": "0e5e899468c0",
           "outrosIds": [
+            "6fac37c88192",
+            "309df5644c5e",
             "44ca65350db4",
             "e3403098e361",
+            "52a2f98b5697",
+            "8dddc3f20efc",
             "3c78e6ed7ade",
             "afb9e792cc81",
             "b966b5123958",
             "0d3273058f7d",
+            "2b0b8909ef4d",
             "f0d5a53242d4",
             "bc2671ec7652",
             "3a0a6e3678e0",
-            "a1ce6185ff1c",
-            "6ee9fbbac3ee"
+            "a1ce6185ff1c"
           ],
-          "titulo": "O IPCA-15 é de 0,67% em dezembro",
-          "resumo": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com este resultado, o IPCA-15 fechou o ano de 2026 com 5,08% de variação. O IPCA-E, que se...",
-          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
-          "fonte": "IBGE",
+          "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+          "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-23T12:00:00.000Z",
+          "data": "2026-12-23T13:36:00.000Z",
           "tambemEm": [
+            "IBGE",
+            "Valor Investe",
             "InfoMoney",
             "Money Times"
           ],
-          "foto": null,
-          "pontos": 34
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 36
         },
         {
           "id": "e121f6c2b4ed",
@@ -158,6 +176,23 @@
           "pontos": 28
         },
         {
+          "id": "4410cb2d81c4",
+          "outrosIds": [],
+          "titulo": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
+          "resumo": "Balanço da economia reúne novas leis e projetos sobre MEIs, seguro à exportação, cacau no chocolate, farmácias em supermercados, reciclagem e combustíveis",
+          "link": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T13:13:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fmercosul-uniao-europeia-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fmercosul-uniao-europeia-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
           "id": "62401cded960",
           "outrosIds": [],
           "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
@@ -171,23 +206,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria%2F%40%40download%2Fimage%2F98ecc3bb-a410-4b7f-a925-16b6482a0b1b.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "ca0be7a972b8",
-          "outrosIds": [],
-          "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-          "resumo": "O mercado financeiro aumentou as projeções para a inflação e o dólar ao fim de 2027 e reduziu as estimativas de crescimento da economia e da taxa básica de juros. As previsões estão no penúltimo boletim Focus de 2026, divulgado nesta segunda-feira (21). O relatório é uma sondagem sobre os principais indicadores…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T13:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F3VXrOhYg0p-Bt2kaFhwd1s2UePI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_central_economia_0413202009.jpg%3Fitok%3DFonBpLQc&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -206,7 +224,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-07-30T144708Z_311940768_RC21XFAYUS6L_RTRMADP_3_AMBIQ-IPO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-07-30T144708Z_311940768_RC21XFAYUS6L_RTRMADP_3_AMBIQ-IPO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -282,23 +300,20 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "bf4ae82a9e58",
+          "id": "b1db702ed10e",
           "outrosIds": [],
-          "titulo": "Dividendos na conta: 3 empresas aprovam R$ 1,1 bilhão em JCP; veja como aproveitar",
-          "resumo": "Investidores têm até 28 de dezembro para garantir o direito aos pagamentos. The post Dividendos na conta: 3 empresas aprovam R$ 1,1 bilhão em JCP; veja como aproveitar appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/jcps-3-empresas-aprovam-r-11-bilhao-veja-como-aproveitar/",
-          "fonte": "Seu Dinheiro",
+          "titulo": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
+          "resumo": "Prévia da inflação subiu 0,67% em dezembro, enquanto petróleo recua quase 3% no exterior",
+          "link": "https://exame.com/invest/mercados/ibovespa-hoje-23-12-2026/",
+          "fonte": "Exame Invest",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T22:53:59.000Z",
+          "data": "2026-12-23T11:02:08.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-acao-bolsa-de-valores-torneira-de-pagamentos.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F06%2Fdividendos-acoes-acao-bolsa-de-valores-torneira-de-pagamentos.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
+          "foto": null,
           "pontos": 20
         }
       ]
@@ -400,25 +415,21 @@
           "pontos": 25
         },
         {
-          "id": "6c6bf9729b70",
-          "outrosIds": [
-            "f62041cac20e"
-          ],
-          "titulo": "Introducing OpenAI Voyager",
-          "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "link": "https://openai.com/index/voyager",
-          "fonte": "OpenAI (blog oficial)",
+          "id": "56b1d37f0c55",
+          "outrosIds": [],
+          "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
+          "resumo": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente. Recurso estreia nos EUA. Claude copia ChatGPT e agora salva senhas de sites",
+          "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+          "fonte": "Tecnoblog",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-21T14:00:00.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
+          "categoria": "imprensa",
+          "data": "2026-12-23T14:28:06.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2F1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-5-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
         }
       ]
     }
@@ -624,7 +635,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 40,
+      "itens": 42,
       "erro": null
     }
   ]
