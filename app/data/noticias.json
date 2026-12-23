@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T21:17:29.889Z",
+  "geradoEm": "2026-12-23T00:17:29.120Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -28,7 +28,7 @@
         {
           "id": "1f27525fcfcd",
           "outrosIds": [
-            "94901ffc2398",
+            "b88d67753552",
             "7f52238d7674",
             "254c471ae60a",
             "a0e52f9bbabf",
@@ -127,7 +127,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F1wTN4qRlB7JbG_ns2lmPUyfGpm8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6798.jpg%3Fitok%3DMmuA2t2H&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 31
+          "pontos": 30
         },
         {
           "id": "62401cded960",
@@ -195,7 +195,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Freforma-tributaria.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     },
@@ -203,6 +203,28 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "b17d76cc5e43",
+          "outrosIds": [
+            "9e0c354164f7",
+            "d5cbcb8fa419"
+          ],
+          "titulo": "Ibovespa B3 cai 0,86%, pressionado por Vale, bancos e exterior; dólar fica em R$ 5,65",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (22) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-086-pressionado-por-vale-bancos-e-exterior-dolar-fica-em-r-565/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-22T21:41:43.000Z",
+          "tambemEm": [
+            "Exame Invest"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "66bf3997dd6a",
           "outrosIds": [
@@ -225,42 +247,27 @@
           "pontos": 28
         },
         {
-          "id": "9e0c354164f7",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 sobe 1,41%, com apoio de Petrobras e bolsas no exterior; dólar segue em R$ 5,65",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (21) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-141-com-apoio-de-petrobras-e-bolsas-no-exterior-dolar-segue-em-r-565/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-21T21:52:15.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F18190045%2Fibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "677f6f038741",
+          "id": "9648c3c59a95",
           "outrosIds": [
-            "9648c3c59a95",
+            "1c4af4431818",
             "d50115a4adde",
-            "99d60ec5712b"
+            "99d60ec5712b",
+            "b3f37468c4cc"
           ],
-          "titulo": "Multiplan (MULT3) anuncia R$ 261 milhões em JCP; veja quem tem direito",
-          "resumo": "A Multiplan (MULT3) pagará R$ 261 milhões em juros sobre o capital próprio (JCP), conforme deliberação de seu conselho de administração. O valor corresponde a R$ 0,53319517708 por ação, antes da retenção do Imposto de Renda. Para ter direito aos proventos, os investidores precisam ter ações da companhia em carteira…",
-          "link": "https://www.moneytimes.com.br/multiplan-mult3-anuncia-r-261-milhoes-em-jcp-veja-quem-tem-direito/",
+          "titulo": "Vamos (VAMO3) aprova pagamento de R$ 240 milhões em JCP; veja quem tem direito",
+          "resumo": "A Vamos (VAMO3) anunciou nesta segunda-feira (21) a aprovação do pagamento de R$ 240 milhões em juros sobre capital próprio (JCP) aos seus acionistas, conforme aviso divulgado ao mercado. O valor bruto por ação será de R$ 0,19642717547, com pagamento previsto para 1º de abril de 2027. Terão direito aos proventos os…",
+          "link": "https://www.moneytimes.com.br/vamos-vamo3-aprova-pagamento-de-r-240-milhoes-em-jcp-veja-quem-tem-direito/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-21T21:39:32.000Z",
+          "data": "2026-12-21T21:23:02.000Z",
           "tambemEm": [
+            "Exame Invest",
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F06%2Fmultiplan-mult3-1.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fvamos-vamo3-empresas-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -279,24 +286,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F08%2Fazul.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
-          "id": "c4c05e5d3af9",
+          "id": "2e79f2dfc83e",
           "outrosIds": [],
-          "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
-          "resumo": "Bolsa brasileira ameaça interromper quatro pregões de ganhos, enquanto investidores aguardam dados de inflação",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/",
-          "fonte": "Exame Invest",
+          "titulo": "Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais",
+          "resumo": "Levantamento da Elos Ayta mostra que Aura, Embraer, Copasa e Caixa Seguridade acumularam ganhos de até 1.454%, ante 62,74% do CDI The post Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-22T06:12:44.000Z",
+          "data": "2026-12-22T08:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2021%2F05%2FDSC2685bx.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F05%2F2024-05-29T141042Z_1_LYNXMPEK4S0MF_RTROPTP_4_BOLSA-IBOVESPA-ABRE.jpg%3Ffit%3D1911%252C1274%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F05%2F2024-05-29T141042Z_1_LYNXMPEK4S0MF_RTROPTP_4_BOLSA-IBOVESPA-ABRE.jpg%3Ffit%3D1911%252C1274%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -356,6 +363,7 @@
         {
           "id": "84b18a59bfb7",
           "outrosIds": [
+            "618563a094e5",
             "67ae7ec7a534"
           ],
           "titulo": "Agentes de IA da Anthropic mentiram e trapacearam mais do que a empresa imaginava, diz avaliador independente",
@@ -613,7 +621,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 36,
+      "itens": 37,
       "erro": null
     }
   ]
