@@ -1,5 +1,46 @@
 [
   {
+    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+    "resumo": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no…",
+    "data": "2026-12-24T00:56:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-economia",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
+    "resumo": "",
+    "data": "2026-12-24T00:55:35.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
+    "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+    "resumo": "O Congresso Nacional promulgou, nesta quarta-feira (23), Decreto Legislativo que suspende resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) sobre o atendimento de crianças e adolescentes vítimas de violência sexual. Na prática, a medida torna-se um obstáculo para meninas possa fazer um…",
+    "data": "2026-12-24T00:38:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-politica",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Dia de Sorte hoje: confira o resultado do concurso 1380 sorteado nesta 4º feira (23)",
+    "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-concurso-1380/",
+    "resumo": "O prêmio estimado para este concurso era de R$ 1,5 milhão The post Dia de Sorte hoje: confira o resultado do concurso 1380 sorteado nesta 4º feira (23) appeared first on InfoMoney .",
+    "data": "2026-12-24T00:27:22.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "+Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23)",
     "link": "https://www.infomoney.com.br/consumo/milionaria-concurso-418/",
     "resumo": "O prêmio estimado para este concurso é de R$ 129 milhões The post +Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23) appeared first on InfoMoney .",
@@ -360,6 +401,17 @@
     "fonteId": "anthropic",
     "fonte": "Anthropic (site oficial)",
     "categoria": "empresa"
+  },
+  {
+    "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
+    "resumo": "",
+    "data": "2026-12-23T20:42:12.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
   },
   {
     "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
@@ -759,17 +811,6 @@
     "fonteId": "olhar-digital-ia",
     "fonte": "Olhar Digital",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-    "resumo": "",
-    "data": "2026-12-23T18:52:46.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Nuuvem passa a oferecer aluguel de PC gamer por hora com até 16 GB de GPU",
@@ -2931,6 +2972,16 @@
     "categoria": "empresa"
   },
   {
+    "titulo": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "resumo": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "data": "2026-12-23T00:00:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "openai",
+    "fonte": "OpenAI (blog oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1ZwNDY3OUdwQmlTYnRPVkJDb1BDcUI2WTExR2VsMnR6WlBRajFfMk1ycFdjZUtYVTA3QV9HeHk5eUFCSjlvY0pVV3l1SmExQ0lsUlNJY1J5dHRSdjFNTGN0YmRtYmhOUktDNTd2cFgyaXdEV3E0VUxybi1tdnVhNmR1QUtWdEpLOEdVWGlsOHBhNTZNQTZLckhsS3psODkxUDk3NkplQzFUY1hf?oc=5",
     "resumo": "",
@@ -2970,17 +3021,6 @@
     "fonteId": "agencia-brasil-economia",
     "fonte": "Agência Brasil",
     "categoria": "oficial"
-  },
-  {
-    "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV01fQnowMnpJOWYwRHZxbEd3RnF4X2JMMkFSeldvX0lrTnlpTDJfUG9NMTFpYVItb1I4UUxvUEhmWGZ1b3NVMzZDb2pjY1ZxN1YyTjY5OGxxSXh5NDF4M3pxWkVUZGJyaUQ2QUFsNlBmXzZJVV9kYXdUZmhDb3ZrMEVzakl3cFFndTdnM0JVRE8teWQtNnAwWVN4emRJNm1Cd1Z5Q0FJck5BREtnOTNuOGMtc2hTVExla0EzM3VyQ2FIMXVPcDN0cVkza3NJdDVwQVFkUEQ4TVpFX0ZMbUR3eGxGdUJsUdIB6wFBVV95cUxPamJNdUdfQjBHVGNTdUFqa2hGNENpbGFDZ3BBNEtObkVFVXdYMm1jMjRIVWd0bVhqYlEwWi1wLWYyYnZiNUxIdUFHWktyOVM0Q2hwaHptWEFBb25XUlJOT1FSdE02elhWczR5MVNvcGc4Rmp5bzdjbVpaMGlCZGYyUncxeGx0THF3cWZWTW9ZbFV6Vk9UdHNOM19ocFBWSHZlcFltcnR5X3g5OEFjNjVtc3g5U2JPeEpoYi11cEZUcGNCNW9heUFnbmNqZkRxTE0weExpRl9kbDk3TkdZcGtPRlkteERKYmR3dFJB?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T23:05:34.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
-    "categoria": "imprensa"
   },
   {
     "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
@@ -4813,6 +4853,17 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "Anthropic alerta que IA em excesso pode prejudicar raciocínio e aprendizagem",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONjNwbXFXcmEwNUk0RzBIcDBTczZhcGM5S0h0ZUdyWXFqMVlNZGxPS2M2clRBanMxMU1XUHc0M1paMmtpb0xfakJxckt4S1dCNGQtaGp4VmhTMXo5TVBJS2s5ZzYtZ081YUhNZVdWdzFXUHk4N2M4YWdUcVR2Q01EWktILTA2RmRIajk1ZVhZT3V4YTVHZC1rdlpoYjF6UDNtSzhRNlZYVUFoZW9zTmZSdUc5am1STWlWdlU0allRaXBSZHFuZlpWSkpOMW11ZVpDV0lr0gHYAUFVX3lxTE11Q1BfQlhZVFBUMEhhajM3ZEpnbzl2b0h1ZHVzeFM0bkZmeTVfUzBHSXhrdFlMaWhHTzA2LVdpcU9KOEE2dGN3Rm1aUkNuaU5hNGdYLUZVc3Mwbk9JUjdjRlVHV2tiWVZNSXp2UUxXMlQ4YUdhZFEzTWtlVlBRaGRvOVF2X2FkV2w0QmpmYjhNLUIzb1I1dGJ4SU1pZlg5UGZpWnpSOHZZUDhNUGY2a2FzNE5QYUtlcThIMy0tNEFaeGw2cEpJNjlXOFRMRHNtTkpZOVhnRUR2LQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-22T13:25:28.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "9 presentes que você pode retirar no Magalu antes do Natal",
     "link": "https://canaltech.com.br/produtos/9-presentes-do-magalu-que-voce-pode-retirar-antes-do-natal/",
     "resumo": "9 presentes que você pode retirar no Magalu antes do Natal Quem deixou os presentes de Natal para a &uacute;ltima hora ainda pode encontrar alternativas para comprar pela internet e buscar pessoalmente. O Magalu oferece a modalidade Retira Loja para produtos eleg&iacute;veis, permitindo evitar a espera pela entrega em…",
@@ -5038,17 +5089,6 @@
     "categoria": "oficial"
   },
   {
-    "titulo": "Anthropic amplia bloqueios no Claude e enfrenta onda de críticas",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T12:30:14.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
-    "categoria": "imprensa"
-  },
-  {
     "titulo": "Chip do Galaxy S27 chega sem tecnologia que deixa celular mais rápido",
     "link": "https://canaltech.com.br/smartphone/chip-do-galaxy-s27-chega-sem-tecnologia-que-deixa-celular-mais-rapido/",
     "resumo": "Chip do Galaxy S27 chega sem tecnologia que deixa celular mais rápido A Samsung lan&ccedil;ou oficialmente, nesta ter&ccedil;a-feira (22), o E xynos 2700 , processador que deve equipar parte da linha Galaxy S27, com previs&atilde;o de chegada em 2027. Apesar das melhorias em desempenho e efici&ecirc;ncia, o componente…",
@@ -5209,17 +5249,6 @@
     "imagemFeed": "https://s2-valorinveste.glbimg.com/ma36HB1FAYdbrp8nWBslFaav9mA=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/m/f/Pm5i4ZQwCVcZBxIogscg/carros-estrada-ebc.jpg",
     "fonteId": "valor-investe",
     "fonte": "Valor Investe",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Anthropic alerta que IA em excesso pode prejudicar raciocínio e aprendizagem",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONjNwbXFXcmEwNUk0RzBIcDBTczZhcGM5S0h0ZUdyWXFqMVlNZGxPS2M2clRBanMxMU1XUHc0M1paMmtpb0xfakJxckt4S1dCNGQtaGp4VmhTMXo5TVBJS2s5ZzYtZ081YUhNZVdWdzFXUHk4N2M4YWdUcVR2Q01EWktILTA2RmRIajk1ZVhZT3V4YTVHZC1rdlpoYjF6UDNtSzhRNlZYVUFoZW9zTmZSdUc5am1STWlWdlU0allRaXBSZHFuZlpWSkpOMW11ZVpDV0lr0gHYAUFVX3lxTE11Q1BfQlhZVFBUMEhhajM3ZEpnbzl2b0h1ZHVzeFM0bkZmeTVfUzBHSXhrdFlMaWhHTzA2LVdpcU9KOEE2dGN3Rm1aUkNuaU5hNGdYLUZVc3Mwbk9JUjdjRlVHV2tiWVZNSXp2UUxXMlQ4YUdhZFEzTWtlVlBRaGRvOVF2X2FkV2w0QmpmYjhNLUIzb1I1dGJ4SU1pZlg5UGZpWnpSOHZZUDhNUGY2a2FzNE5QYUtlcThIMy0tNEFaeGw2cEpJNjlXOFRMRHNtTkpZOVhnRUR2LQ?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T12:00:00.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
@@ -5752,6 +5781,17 @@
     "imagemFeed": null,
     "fonteId": "moneytimes",
     "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV01fQnowMnpJOWYwRHZxbEd3RnF4X2JMMkFSeldvX0lrTnlpTDJfUG9NMTFpYVItb1I4UUxvUEhmWGZ1b3NVMzZDb2pjY1ZxN1YyTjY5OGxxSXh5NDF4M3pxWkVUZGJyaUQ2QUFsNlBmXzZJVV9kYXdUZmhDb3ZrMEVzakl3cFFndTdnM0JVRE8teWQtNnAwWVN4emRJNm1Cd1Z5Q0FJck5BREtnOTNuOGMtc2hTVExla0EzM3VyQ2FIMXVPcDN0cVkza3NJdDVwQVFkUEQ4TVpFX0ZMbUR3eGxGdUJsUdIB6wFBVV95cUxPamJNdUdfQjBHVGNTdUFqa2hGNENpbGFDZ3BBNEtObkVFVXdYMm1jMjRIVWd0bVhqYlEwWi1wLWYyYnZiNUxIdUFHWktyOVM0Q2hwaHptWEFBb25XUlJOT1FSdE02elhWczR5MVNvcGc4Rmp5bzdjbVpaMGlCZGYyUncxeGx0THF3cWZWTW9ZbFV6Vk9UdHNOM19ocFBWSHZlcFltcnR5X3g5OEFjNjVtc3g5U2JPeEpoYi11cEZUcGNCNW9heUFnbmNqZkRxTE0weExpRl9kbDk3TkdZcGtPRlkteERKYmR3dFJB?oc=5",
+    "resumo": "",
+    "data": "2026-12-22T08:00:00.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
@@ -10550,17 +10590,6 @@
     "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/loteria-federal-2.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "‘Complexa e imprevisível’: CEO da Anthropic reforça alertas sobre riscos da IA",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdDT2F3cDJJaWxXX0VrNmlCR0ZCd042dkZ2Ri12ZHpJdGhrcExzWXh4dk4zenE1d3FkTHp3VUR3YnM0UXZYa3NjQ08xRGZyYmw3X0VRTy1iYTZUdGtUa3VtalhHM1V0WWxwMVQ3azJVMC01cVZnWm5lenJ3Q0lqT2ktOGxkNzlheENFa3k2YmV6cFFWMG5yeEdlUkFnSGRzVi1tQ3pWV3NmemNKNUcwUkR0TjJpWnItaDBwaFFvX0FfQkVkZENRYV9TYnJodDgtS1RkYW5ucEZHYXdx?oc=5",
-    "resumo": "",
-    "data": "2026-12-20T02:09:47.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   }
 ]
