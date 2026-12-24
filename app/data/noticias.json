@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T06:17:29.994Z",
+  "geradoEm": "2026-12-24T09:17:28.300Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -191,7 +191,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-07-30T144708Z_311940768_RC21XFAYUS6L_RTRMADP_3_AMBIQ-IPO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F08%2F2025-07-30T144708Z_311940768_RC21XFAYUS6L_RTRMADP_3_AMBIQ-IPO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "d8630bd4c954",
@@ -210,7 +210,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FReforma-tributaria.png%3Ffit%3D1169%252C780%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     },
@@ -620,7 +620,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 44,
+      "itens": 46,
       "erro": null
     }
   ]
