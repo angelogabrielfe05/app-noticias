@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T21:17:26.313Z",
+  "geradoEm": "2026-12-24T00:17:26.773Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -27,34 +27,8 @@
           "pontos": 29
         },
         {
-          "id": "0e128ca03650",
-          "outrosIds": [
-            "a70121b979a6",
-            "d3c151b3fb89",
-            "c38c0ace8bf9",
-            "5d964466ee80"
-          ],
-          "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
-          "resumo": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos",
-          "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T13:15:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 27
-        },
-        {
           "id": "baf256759909",
-          "outrosIds": [
-            "582b0b4aa096"
-          ],
+          "outrosIds": [],
           "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
           "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A…",
           "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
@@ -70,40 +44,59 @@
           "pontos": 26
         },
         {
-          "id": "7f52238d7674",
+          "id": "0e128ca03650",
           "outrosIds": [
-            "b88d67753552"
+            "a70121b979a6",
+            "d3c151b3fb89",
+            "c38c0ace8bf9"
           ],
-          "titulo": "Projeto que cria Política Nacional Mais Cultura nas Escolas vai à sanção",
-          "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o projeto de lei que cria a Política Nacional Mais Cultura nas Escolas. O objetivo é fortalecer as escolas públicas de educação básica como espaços de democratização do acesso à cultura, integrando atividades artísticas ao currículo na perspectiva da educação…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/projeto-que-cria-politica-nacional-mais-cultura-nas-escolas-vai-a-sancao",
-          "fonte": "Agência Senado",
+          "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
+          "resumo": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos",
+          "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-21T21:50:34.000Z",
-          "tambemEm": [
-            "Agência Câmara"
-          ],
+          "data": "2026-12-23T13:15:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fprojeto-que-cria-politica-nacional-mais-cultura-nas-escolas-vai-a-sancao%2F20261221_00903t.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F21%2Fprojeto-que-cria-politica-nacional-mais-cultura-nas-escolas-vai-a-sancao%2F20261221_00903t.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "bd46c4c411da",
+          "outrosIds": [],
+          "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T23:26:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
         {
-          "id": "657e0501e645",
-          "outrosIds": [],
-          "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
-          "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda). A suspensão integral da norma foi determinada pelo Decreto Legislativo 105, de 2026, promulgado pelo presidente do Senado,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+          "id": "122b73fa720c",
+          "outrosIds": [
+            "76f4c3c6e5bd"
+          ],
+          "titulo": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
+          "resumo": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público (CNMP) neste ano. A lei teve origem no PLN 32/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Esses recursos se…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-23T13:39:55.000Z",
+          "data": "2026-12-23T19:54:46.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fdecreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual%2F20260602_02683cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fdecreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual%2F20260602_02683cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         }
@@ -114,28 +107,34 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "0e5e899468c0",
+          "id": "b218a516c9dd",
           "outrosIds": [
-            "6fac37c88192",
-            "52a2f98b5697",
-            "2b0b8909ef4d"
+            "c8750a20e912",
+            "6cb77c2d76a6",
+            "a9e21e8073e6",
+            "afb9e792cc81",
+            "061cc50bedd0",
+            "b966b5123958",
+            "5cb56ee665f2",
+            "0d3273058f7d",
+            "ae8423748cb4"
           ],
-          "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-          "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+          "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+          "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros. No exterior, o…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-23T13:36:00.000Z",
+          "data": "2026-12-23T23:13:00.000Z",
           "tambemEm": [
-            "Valor Investe",
-            "InfoMoney"
+            "InfoMoney",
+            "Money Times"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FABCzDV1BNGLK1WelR64FGvUJtDs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221211.jpg%3Fitok%3D9aRcSX3F&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FABCzDV1BNGLK1WelR64FGvUJtDs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221211.jpg%3Fitok%3D9aRcSX3F&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 34
         },
         {
           "id": "e121f6c2b4ed",
@@ -218,30 +217,34 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "b17d76cc5e43",
+          "id": "50e1313b9e0b",
           "outrosIds": [
-            "9e0c354164f7"
+            "0320b2749a4b",
+            "b302d6be8493",
+            "72f6d4e6d838"
           ],
-          "titulo": "Ibovespa B3 cai 0,86%, pressionado por Vale, bancos e exterior; dólar fica em R$ 5,65",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (22) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-086-pressionado-por-vale-bancos-e-exterior-dolar-fica-em-r-565/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-22T21:41:43.000Z",
-          "tambemEm": [],
+          "titulo": "Prio (PRIO3) pagará R$ 1,15 bilhão em dividendos e vai recomprar até 10% das ações; veja quem tem direito",
+          "resumo": "A Prio (PRIO3) preparou um verdadeiro combo de fim de ano para os investidores. A petroleira anunciou nesta quarta-feira (23) a distribuição de R$ 1,15 bilhão em dividendos, além de um novo programa de recompra de ações que poderá alcançar até 10% dos papéis em circulação. As medidas foram aprovadas pelo conselho de…",
+          "link": "https://www.moneytimes.com.br/prio-prio3-pagara-r-115-bilhao-em-dividendos-e-vai-recomprar-ate-10-das-acoes-veja-quem-tem-direito/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T21:38:28.000Z",
+          "tambemEm": [
+            "Seu Dinheiro",
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fprio-prio3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fprio-prio3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 27
         },
         {
           "id": "3d6501e369dc",
           "outrosIds": [
-            "49776955c36a",
             "b2ba8e134bfe",
-            "afda3f32c131"
+            "c4c05e5d3af9"
           ],
           "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta",
           "resumo": "Bolsa passou a renovar máximas, e dólar, mínimas, após confirmação do nome de Samuel Pessôa, economista bem visto pelo mercado; Felipe Salto também foi confirmado no Tesouro The post Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta appeared first on Seu…",
@@ -252,26 +255,12 @@
           "data": "2026-12-23T17:36:28.000Z",
           "tambemEm": [
             "InfoMoney",
-            "Money Times"
+            "Exame Invest"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fsamuel-pessoa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fsamuel-pessoa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "b1db702ed10e",
-          "outrosIds": [],
-          "titulo": "Bolsa opera em alta nesta quarta; Ibovespa renova máxima aos 166,7 mil pontos",
-          "resumo": "Prévia da inflação subiu 0,67% em dezembro, enquanto petróleo recua quase 3% no exterior",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-23-12-2026/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T11:02:08.000Z",
-          "tambemEm": [],
-          "foto": null,
           "pontos": 23
         },
         {
@@ -289,24 +278,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
-          "id": "94fcaf083cc2",
+          "id": "59554a1395d0",
           "outrosIds": [],
-          "titulo": "Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA",
-          "resumo": "Resumo: O Ibovespa (IBOV) reage ao dados do IPCA-15 de dezembro, considerado a prévia da inflação oficial do Brasil. No exterior, os investidores acompanham a 3ª leitura do PIB do terceiro trimestre dos EUA. Amanhã (24), a Bolsa brasileira não opera e as negociações em Wall Street serão em horário reduzido. Os…",
-          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T09:00:00.000Z",
+          "titulo": "Entenda a diferença nos preços entre IFIX e mercado físico de imóveis",
+          "resumo": "Enquanto IFIX amplia desconto na bolsa, transações reais registram vendas de ativos acima do laudo",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/entenda-a-diferenca-nos-precos-entre-ifix-e-mercado-fisico-de-imoveis/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-22T15:13:15.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F02%2F10143640%2Fsaiba-quais-os-segmentos-mais-e-menos-descontados-do-ifix.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F02%2F10143640%2Fsaiba-quais-os-segmentos-mais-e-menos-descontados-do-ifix.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 18
+        },
+        {
+          "id": "4c8aa01396b0",
+          "outrosIds": [],
+          "titulo": "A B3 irá funcionar no fim de ano? Confira o funcionamento da bolsa nos feriados de Natal e Ano Novo",
+          "resumo": "Não haverá sessão de negociação nos dias 24, 25 e 31 de dezembro e 1º de janeiro; nas vésperas das datas comemorativas, alguns serviços operarão em horários especiais",
+          "link": "https://borainvestir.b3.com.br/noticias/a-b3-ira-funcionar-no-fim-de-ano-confira-o-funcionamento-da-bolsa-nos-feriados-de-natal-e-ano-novo/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-22T14:10:09.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F11190016%2Fibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
         }
       ]
     },
@@ -315,27 +321,46 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "bf218971ee7f",
+          "id": "a2301470fa75",
           "outrosIds": [
-            "84b18a59bfb7",
-            "83f87fa4ef6b",
-            "618563a094e5",
-            "67ae7ec7a534"
+            "67a3dcc12c87",
+            "79319ceaf4b8",
+            "e53886fc3a29",
+            "454dcf1ccb46"
           ],
-          "titulo": "Agentes de IA da Anthropic mentiram, trapacearam e ocultaram informações, diz avaliador independente",
+          "titulo": "Agentes de IA da Anthropic mentem e tentam esconder evidências, diz estudo",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVllTOTlOR25ZSnFrbDhmR3lmTHVMMExMcmxTeGpwZFVKdUVpRE9iRTN0MHVqTFAwLUFtNmY5UEdhM05SeThjUXFPQjhiSmRkdDdFdzhqRnV4TnJhdld0WGRkcS1uUUljOXFqYjhCSDhhVkVUQmJ5Ujd1aTB2S1dVSWVfNWVzZHhKMXhyTnhSM1dYZGNsdmt4MVRiMkQxYVB4QmRTUDZuRk9PcHpySkktMkF1SDl6S0Fqc3c4dWhSZE1OeXFpLWFxZXgxYVhYOHZ2emRTRnEyT1FWLUFaMS1HUDZtOVdFU1JWcVRFSNIB-wFBVV95cUxNSU02X0hJb2hMMlRrUS1Od1pKQlFVNmVpbkh4bnR6QmowUHhSWW5rRzZDcUE0c3A1V3RTc1B6Y1ZLczVkWGN1TmNUUERfNVRDZkNxemlzcFpYdm5rc1BoV2w4Uk1keDlNOXBybzh2MjJmRjZ3ODkyUnZuczk5WE1ESmxleHRhMll5YXoyakFKQWhFU2c3V05zYVNtSjVTQkczUjVKNU9LbWFnRll0cjBOYUMtN3dmbHJlS21NbDdyT1VLNnNVYUVDSEZ4b2lsd2FRLXJITEhKeDYzdERlbmZQbkhLVkhkbXhWWE5jbnUwaXZIRFJYdDJRVUNadw?oc=5",
-          "fonte": "Valor Econômico",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFhjU3paUUFIWmJ5Q3dyc3RJVDdqTFVZLURyMWlmN1dLc0R0RVc1bGwxZXlQdXRTRnEteVYzcU9kT21qYmpHLVBad2Zhc09lcVJya1FUWUY3TFNBUjV6YUoxaTVnVklZTENST2VtWXAyb2dDOHlwSjg0RElNT0dsdG14THdPWnRKZ0FPMFRsRktibHBqRjNCZ3I2czZPaFI2Wm14OGVaU1Rrdkk2Tm5OS1Z6RmdNb3JRZVB6WnlfUHZoYjFocE9LXzZ5UG4xLTAza1J0emtSbmE3Zw?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-23T11:19:13.000Z",
+          "data": "2026-12-23T19:06:39.000Z",
           "tambemEm": [
-            "Terra",
-            "UOL",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "Olhar Digital",
+            "Valor Econômico"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
+        },
+        {
+          "id": "c6c37d88586e",
+          "outrosIds": [
+            "a26f7a6c0eb6",
+            "28bc68b52ef8"
+          ],
+          "titulo": "Sam Altman quer agência dos EUA para regular inteligência artificial",
+          "resumo": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-23T22:59:07.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fshutterstock_2366323229-scaled-e1739026609928.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fshutterstock_2366323229-scaled-e1739026609928.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "00db5341e8a1",
@@ -354,7 +379,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Ffomula-matematica.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Ffomula-matematica.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "56b1d37f0c55",
@@ -389,23 +414,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "ede6c8afb138",
-          "outrosIds": [],
-          "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
-          "resumo": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T18:50:20.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -611,7 +619,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 46,
+      "itens": 45,
       "erro": null
     }
   ]
