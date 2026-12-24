@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T18:17:27.370Z",
+  "geradoEm": "2026-12-24T21:17:29.150Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -109,32 +109,27 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "b218a516c9dd",
+          "id": "0e5e899468c0",
           "outrosIds": [
-            "c8750a20e912",
-            "6cb77c2d76a6",
-            "a9e21e8073e6",
-            "afb9e792cc81",
-            "061cc50bedd0",
-            "b966b5123958",
-            "5cb56ee665f2"
+            "6fac37c88192",
+            "52a2f98b5697"
           ],
-          "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-          "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros. No exterior, o…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+          "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+          "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-23T23:13:00.000Z",
+          "data": "2026-12-23T13:36:00.000Z",
           "tambemEm": [
-            "InfoMoney",
-            "Money Times"
+            "Valor Investe",
+            "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FABCzDV1BNGLK1WelR64FGvUJtDs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221211.jpg%3Fitok%3D9aRcSX3F&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FABCzDV1BNGLK1WelR64FGvUJtDs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fdolar_moeda_0803221211.jpg%3Fitok%3D9aRcSX3F&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fj-4JD_wTps-Hwky88vv__RNPTzQ%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fbanco_de_imagens_vac_abr_2907221184.jpg%3Fitok%3DRyrB93eH&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 30
         },
         {
           "id": "694dbc9e04c9",
@@ -159,7 +154,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "4410cb2d81c4",
@@ -221,8 +216,33 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "cf931efeeeec",
+          "outrosIds": [
+            "b4d909635000",
+            "b1db702ed10e",
+            "b17d76cc5e43"
+          ],
+          "titulo": "Ibovespa B3 sobe 0,63%, com anúncio de equipe econômica e dados de inflação; dólar cai a R$ 5,64",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta quarta-feira (23) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-063-com-anuncio-de-equipe-economica-e-dados-de-inflacao-dolar-cai-a-r-564/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T22:25:17.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Exame Invest"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F16185157%2Fibovespa-b3-sobe-070-com-apoio-do-exterior-e-petrobras-dolar-fica-em-r-577-novamente.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
           "id": "50e1313b9e0b",
           "outrosIds": [
+            "e20446e802aa",
             "0320b2749a4b",
             "b302d6be8493",
             "72f6d4e6d838"
@@ -243,28 +263,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F02%2Fprio-prio3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
-        },
-        {
-          "id": "a1ff79ff9c7d",
-          "outrosIds": [
-            "55cb2da8cd82",
-            "21edae454468"
-          ],
-          "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
-          "resumo": "O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T21:52:09.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-20T201522Z_1_LYNXMPEL4J0ZT_RTROPTP_4_USA-STOCKS-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-20T201522Z_1_LYNXMPEL4J0ZT_RTROPTP_4_USA-STOCKS-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
         },
         {
           "id": "53b42b3d91e4",
@@ -298,7 +296,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "2aa0dbd8e28b",
@@ -342,47 +340,21 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
-        },
-        {
-          "id": "bf218971ee7f",
-          "outrosIds": [
-            "84b18a59bfb7",
-            "83f87fa4ef6b",
-            "618563a094e5",
-            "67ae7ec7a534"
-          ],
-          "titulo": "Agentes de IA da Anthropic mentiram, trapacearam e ocultaram informações, diz avaliador independente",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVllTOTlOR25ZSnFrbDhmR3lmTHVMMExMcmxTeGpwZFVKdUVpRE9iRTN0MHVqTFAwLUFtNmY5UEdhM05SeThjUXFPQjhiSmRkdDdFdzhqRnV4TnJhdld0WGRkcS1uUUljOXFqYjhCSDhhVkVUQmJ5Ujd1aTB2S1dVSWVfNWVzZHhKMXhyTnhSM1dYZGNsdmt4MVRiMkQxYVB4QmRTUDZuRk9PcHpySkktMkF1SDl6S0Fqc3c4dWhSZE1OeXFpLWFxZXgxYVhYOHZ2emRTRnEyT1FWLUFaMS1HUDZtOVdFU1JWcVRFSNIB-wFBVV95cUxNSU02X0hJb2hMMlRrUS1Od1pKQlFVNmVpbkh4bnR6QmowUHhSWW5rRzZDcUE0c3A1V3RTc1B6Y1ZLczVkWGN1TmNUUERfNVRDZkNxemlzcFpYdm5rc1BoV2w4Uk1keDlNOXBybzh2MjJmRjZ3ODkyUnZuczk5WE1ESmxleHRhMll5YXoyakFKQWhFU2c3V05zYVNtSjVTQkczUjVKNU9LbWFnRll0cjBOYUMtN3dmbHJlS21NbDdyT1VLNnNVYUVDSEZ4b2lsd2FRLXJITEhKeDYzdERlbmZQbkhLVkhkbXhWWE5jbnUwaXZIRFJYdDJRVUNadw?oc=5",
-          "fonte": "Valor Econômico",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T11:19:13.000Z",
-          "tambemEm": [
-            "Terra",
-            "UOL",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-          ],
-          "foto": null,
           "pontos": 26
         },
         {
-          "id": "aeb6ccc70b9b",
+          "id": "7d9a95d1c260",
           "outrosIds": [],
-          "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "resumo": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-          "link": "https://openai.com/index/chatgpt-financial-services-updates",
-          "fonte": "OpenAI (blog oficial)",
+          "titulo": "Ações da Anthropic superam US$ 2 trilhões com agentes de IA trabalhando entre si",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYWpwb19WbXBLM3NmWjgybGozS0NGaTZlR1dPRk5HUk9BM3FYejBfa3BmbGk0dHJHTG9fYTZ1bm5DLUU2eGFDcGZXekh1aGhzU09TZHo4SmFsSzdvTHJSZmtlc1hwemhHRlVtZEVxUE1UaFhYUDlUOEt2RUFkeWMzY1FGTmk4MFVDREFuOUlyVkRQel9oV1RFTVpIU0hIOWVkOV85N2I0YmhrUExBVndVbUpqN2lHRkswUFgxZkFxbXNKTE1Pdl9WbE9FSzR5NzRu?oc=5",
+          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-22T19:00:00.000Z",
+          "categoria": "imprensa",
+          "data": "2026-12-24T16:32:00.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2Fkftzwdyauwt9%2F7grEDs8TbEn0oohKk5BL6v%2F557f45a869cbd24edbaeea72e960d4c0%2Fchatgpt-financial-services-updates-social.png%3Fw%3D1600%26h%3D900%26fit%3Dfill&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
+          "foto": null,
+          "pontos": 24
         },
         {
           "id": "c6c37d88586e",
@@ -402,6 +374,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2024%2F12%2Fshutterstock_2366323229-scaled-e1739026609928.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "d6ee4b1bb342",
+          "outrosIds": [],
+          "titulo": "O que é Vision AI Companion?",
+          "resumo": "O que é Vision AI Companion? O Vision AI Companion (VAC) &eacute; uma ferramenta de intelig&ecirc;ncia artificial (IA) generativa e conversacional presente nas smart TVs da Samsung. A tecnologia permite que os usu&aacute;rios fa&ccedil;am perguntas por voz diretamente &agrave; televis&atilde;o e recebam respostas sem…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-24T21:00:03.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtfVOldbNCIDZHQ3EZkDoOprutYg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2dfc8b1d-3d87-4342-89e1-43f111e9f8ff.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtfVOldbNCIDZHQ3EZkDoOprutYg%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2dfc8b1d-3d87-4342-89e1-43f111e9f8ff.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         },
         {
           "id": "00db5341e8a1",
@@ -514,7 +503,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 2,
+      "itens": 3,
       "erro": null
     },
     {
@@ -626,7 +615,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 45,
+      "itens": 40,
       "erro": null
     }
   ]
