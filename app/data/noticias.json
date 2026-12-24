@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-24T15:17:34.311Z",
+  "geradoEm": "2026-12-24T18:17:27.370Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -117,9 +117,7 @@
             "afb9e792cc81",
             "061cc50bedd0",
             "b966b5123958",
-            "5cb56ee665f2",
-            "0d3273058f7d",
-            "ae8423748cb4"
+            "5cb56ee665f2"
           ],
           "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
           "resumo": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros. No exterior, o…",
@@ -139,6 +137,31 @@
           "pontos": 32
         },
         {
+          "id": "694dbc9e04c9",
+          "outrosIds": [
+            "3052d9fcfd40",
+            "63d2a719ff08",
+            "d2a95cca08b7"
+          ],
+          "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+          "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Notícias relacionadas:…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-24T15:06:00.000Z",
+          "tambemEm": [
+            "Valor Investe",
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "4410cb2d81c4",
           "outrosIds": [],
           "titulo": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
@@ -154,29 +177,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fmercosul-uniao-europeia-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "694dbc9e04c9",
-          "outrosIds": [
-            "63d2a719ff08",
-            "d2a95cca08b7"
-          ],
-          "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-          "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Notícias relacionadas:…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-24T15:06:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         },
         {
           "id": "9a5552298b23",
@@ -245,23 +245,6 @@
           "pontos": 25
         },
         {
-          "id": "53b42b3d91e4",
-          "outrosIds": [],
-          "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
-          "resumo": "Levantamento da Quantum mostra as 10 maiores pagadoras do índice, mas quem lidera em bilhões não é quem deu o maior retorno ao acionista. The post Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-24T11:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-mVXPfYU0WRWN.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-mVXPfYU0WRWN.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "a1ff79ff9c7d",
           "outrosIds": [
             "55cb2da8cd82",
@@ -284,6 +267,23 @@
           "pontos": 24
         },
         {
+          "id": "53b42b3d91e4",
+          "outrosIds": [],
+          "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
+          "resumo": "Levantamento da Quantum mostra as 10 maiores pagadoras do índice, mas quem lidera em bilhões não é quem deu o maior retorno ao acionista. The post Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-24T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-mVXPfYU0WRWN.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-mVXPfYU0WRWN.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "7d94fb18ed22",
           "outrosIds": [],
           "titulo": "Dividendos em 2027: analistas esperam ano seletivo, mas com pagamentos maiores que em 2026",
@@ -301,23 +301,19 @@
           "pontos": 22
         },
         {
-          "id": "3d6501e369dc",
-          "outrosIds": [
-            "b2ba8e134bfe"
-          ],
-          "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta",
-          "resumo": "Bolsa passou a renovar máximas, e dólar, mínimas, após confirmação do nome de Samuel Pessôa, economista bem visto pelo mercado; Felipe Salto também foi confirmado no Tesouro The post Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta appeared first on Seu…",
-          "link": "https://www.seudinheiro.com/2026/economia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-equipe-economica-e-ibovespa-vira-para-alta-julw/",
-          "fonte": "Seu Dinheiro",
+          "id": "2aa0dbd8e28b",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário desembolsa R$ 317 milhões por imóveis locados ao Assaí e à Cobasi; IFIX sobe",
+          "resumo": "O fundo imobiliário Guardian Real Estate (GARE11) concluiu a aquisição de quatro imóveis de renda urbana por R$ 317,1 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o portfólio inclui três lojas já alugadas ao Assaí Atacadista, localizadas em Porto Velho (RO), Macaé (RJ) e Araçatuba (SP),…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-desembolsa-r-317-milhoes-por-imoveis-locados-ao-assai-e-a-cobasi-ifix-sobe-igdl/",
+          "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-23T17:36:28.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "data": "2026-12-23T10:38:54.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fsamuel-pessoa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fsamuel-pessoa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fassai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -391,8 +387,7 @@
         {
           "id": "c6c37d88586e",
           "outrosIds": [
-            "a26f7a6c0eb6",
-            "28bc68b52ef8"
+            "a26f7a6c0eb6"
           ],
           "titulo": "Sam Altman quer agência dos EUA para regular inteligência artificial",
           "resumo": "CEO da OpenAI defende a criação de um órgão nos EUA para supervisionar os laboratórios de IA mais avançados e estabelecer limites de segurança O post Sam Altman quer agência dos EUA para regular inteligência artificial apareceu primeiro em Olhar Digital .",
@@ -425,7 +420,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Ffomula-matematica.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Ffomula-matematica.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         }
       ]
     }
@@ -441,30 +436,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -511,23 +506,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 1,
+      "itens": 2,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -631,7 +626,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 44,
+      "itens": 45,
       "erro": null
     }
   ]
