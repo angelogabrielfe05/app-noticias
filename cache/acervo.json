@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2026-12-25T00:50:49.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
+    "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+    "resumo": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No discurso, o…",
+    "data": "2026-12-25T00:25:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-politica",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Lula defende Brasil democrático, soberano, desenvolvido e mais justo",
     "link": "https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026",
     "resumo": "Em pronunciamento às famílias brasileiras, presidente lembra conquistas recentes, como o fim da escala 6x1, a proibição das bets e a criação de 10 milhões de empregos. Em 2027, brasileiro terá mais saúde, segurança e cesta básica com imposto zero",
@@ -8,6 +29,17 @@
     "fonteId": "agencia-gov",
     "fonte": "Agência Gov",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "Anthropic alerta que IA em excesso pode prejudicar raciocínio e aprendizagem",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUjhkai1ieE1lT1EzU3ptdFFyVXVOSFBPTzVMTF9EdGF1QXJsODRkbG13WTdGeDBGNmdsY0c4R1RMNVgtX1p0dnB3djg0QUFJQl9Lck1PTTZXV2tiTDFnZ2lCd1NaVGpBaGo3bU54Wk5DYVlzbzB2TWpoSjN3LUI5di1VcW5vdnVacDI2UU9ac2dleXVod1lHdWFHS1YtT3E0VW5OZUFWdkwwbTlrMEZ0cm1RaTVYVnVoZmE4dzdiTjcwVnMxbS0weVZJeUUxbGFYMUFZV0NfRWhNV0p2dGc?oc=5",
+    "resumo": "",
+    "data": "2026-12-24T23:11:15.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
   },
   {
     "titulo": "12 gadgets de até R$ 30 que servem como lembrancinha de Natal",
@@ -30,17 +62,6 @@
     "categoria": "oficial"
   },
   {
-    "titulo": "Anthropic alerta que IA em excesso pode prejudicar raciocínio e aprendizagem",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUjhkai1ieE1lT1EzU3ptdFFyVXVOSFBPTzVMTF9EdGF1QXJsODRkbG13WTdGeDBGNmdsY0c4R1RMNVgtX1p0dnB3djg0QUFJQl9Lck1PTTZXV2tiTDFnZ2lCd1NaVGpBaGo3bU54Wk5DYVlzbzB2TWpoSjN3LUI5di1VcW5vdnVacDI2UU9ac2dleXVod1lHdWFHS1YtT3E0VW5OZUFWdkwwbTlrMEZ0cm1RaTVYVnVoZmE4dzdiTjcwVnMxbS0weVZJeUUxbGFYMUFZV0NfRWhNV0p2dGc?oc=5",
-    "resumo": "",
-    "data": "2026-12-24T22:01:09.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
-    "categoria": "imprensa"
-  },
-  {
     "titulo": "6 filmes não tão óbvios para assistir no Natal",
     "link": "https://canaltech.com.br/entretenimento/filmes-nao-tao-obvios-para-assistir-no-natal/",
     "resumo": "6 filmes não tão óbvios para assistir no Natal Quando pensamos em filmes natalinos , t&iacute;tulos como Esqueceram de Mim (1990) e O Grinch (2000) aparecem como figurinhas carimbadas em toda maratona tem&aacute;tica de fim de ano. Mas existem alguns filmes que, embora n&atilde;o sejam explicitamente sobre o Natal,…",
@@ -49,17 +70,6 @@
     "fonteId": "canaltech",
     "fonte": "Canaltech",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-24T21:48:42.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
@@ -10788,16 +10798,6 @@
     "imagemFeed": null,
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Apple vai aplicar marca d’água em fotos editadas com IA",
-    "link": "https://olhardigital.com.br/2026/12/20/pro/apple-vai-aplicar-marca-dagua-em-fotos-editadas-com-ia/",
-    "resumo": "Recurso do Google DeepMind começou a ser aplicado no iOS 27.2 e pode ser checado gratuitamente. O post Apple vai aplicar marca d’água em fotos editadas com IA apareceu primeiro em Olhar Digital .",
-    "data": "2026-12-21T00:28:58.000Z",
-    "imagemFeed": null,
-    "fonteId": "olhar-digital-ia",
-    "fonte": "Olhar Digital",
     "categoria": "imprensa"
   }
 ]
