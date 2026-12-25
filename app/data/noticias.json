@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T18:17:42.352Z",
+  "geradoEm": "2026-12-25T21:17:41.305Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -62,7 +62,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fpexels-steppewalker-41550561.jpg%3Ffit%3D1367%252C911%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fpexels-steppewalker-41550561.jpg%3Ffit%3D1367%252C911%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "694dbc9e04c9",
@@ -88,23 +88,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "82f1fa5d031d",
-          "outrosIds": [],
-          "titulo": "Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco",
-          "resumo": "O IPCA-15, considerado a prévia da inflação oficial, subiu 0,67% em dezembro, em linha com o esperado The post Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T20:24:41.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-f2thVOtCH0o-unsplash.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2Fdaniel-dan-f2thVOtCH0o-unsplash.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
         }
       ]
     },
@@ -181,9 +164,7 @@
         },
         {
           "id": "a1ff79ff9c7d",
-          "outrosIds": [
-            "55cb2da8cd82"
-          ],
+          "outrosIds": [],
           "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
           "resumo": "O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
@@ -191,35 +172,27 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-23T21:52:09.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-20T201522Z_1_LYNXMPEL4J0ZT_RTROPTP_4_USA-STOCKS-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-20T201522Z_1_LYNXMPEL4J0ZT_RTROPTP_4_USA-STOCKS-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
-          "id": "fd53ad31ac24",
-          "outrosIds": [
-            "fdcf767d94e9",
-            "be5e22abb623"
-          ],
-          "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-          "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-          "fonte": "Agência Brasil",
+          "id": "7d94fb18ed22",
+          "outrosIds": [],
+          "titulo": "Dividendos em 2027: analistas esperam ano seletivo, mas com pagamentos maiores que em 2026",
+          "resumo": "Mesmo com a economia volátil, setores perenes seguem na liderança, mas um segmento fora do padrão também ganha destaque",
+          "link": "https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/dividendos-em-2027-analistas-esperam-ano-seletivo-mas-com-pagamentos-maiores-que-em-2026/",
+          "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-24T20:38:00.000Z",
-          "tambemEm": [
-            "Seu Dinheiro",
-            "Exame Invest"
-          ],
+          "data": "2026-12-24T13:25:32.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5C5tIWKwLzqG6fBZvP8Z4ZkOzn4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F04%2F02%2F53627965394_380dd5f870_o.jpg%3Fitok%3DEzd0K5wE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5C5tIWKwLzqG6fBZvP8Z4ZkOzn4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F04%2F02%2F53627965394_380dd5f870_o.jpg%3Fitok%3DEzd0K5wE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -230,25 +203,25 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "ede6c8afb138",
+          "id": "c97124f607cd",
           "outrosIds": [
-            "fb6171795303"
+            "1791f499b5c3"
           ],
-          "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
-          "resumo": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T18:50:20.000Z",
+          "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
+          "resumo": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla O post Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na…",
+          "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-25T11:56:52.000Z",
           "tambemEm": [
             "InfoMoney"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fcongresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial%2Feduardo_gomes_02.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "efe25c319680",
@@ -279,7 +252,7 @@
           "data": "2026-12-25T15:15:12.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "f47e0f94222f",
@@ -296,24 +269,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "c97124f607cd",
+          "id": "fb6171795303",
           "outrosIds": [],
-          "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
-          "resumo": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla O post Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na…",
-          "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
-          "fonte": "Olhar Digital",
+          "titulo": "Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética",
+          "resumo": "A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) terá 22 integrantes The post Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/politica/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-25T11:56:52.000Z",
+          "data": "2026-12-24T11:19:16.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T175256Z_1792425485_RC2CCOAP5YDJ_RTRMADP_3_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T175256Z_1792425485_RC2CCOAP5YDJ_RTRMADP_3_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 18
         }
       ]
     }
@@ -329,30 +302,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -399,9 +372,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
@@ -413,9 +386,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -519,7 +492,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 34,
+      "itens": 32,
       "erro": null
     }
   ]
