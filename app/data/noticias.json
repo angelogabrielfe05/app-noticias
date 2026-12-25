@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T15:17:28.838Z",
+  "geradoEm": "2026-12-25T18:17:42.352Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -90,23 +90,6 @@
           "pontos": 20
         },
         {
-          "id": "272fc256ae32",
-          "outrosIds": [],
-          "titulo": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
-          "resumo": "O Federal Reserve (Banco Central dos Estados Unidos) deverá seguirá o aumento da taxa de juros deste mês com mais dois nos primeiros meses de 2027, segundo as apostas dos operadores nesta quarta-feira (23), depois que dados do governo mostraram que a inflação permaneceu alta no mês passado. O índice de preços de…",
-          "link": "https://www.moneytimes.com.br/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-23T15:25:19.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffederal-reserve-inteligencia-artificial-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Ffederal-reserve-inteligencia-artificial-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "82f1fa5d031d",
           "outrosIds": [],
           "titulo": "Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco",
@@ -169,7 +152,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-gqu0iuazsbgd.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-gqu0iuazsbgd.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "50e1313b9e0b",
@@ -218,19 +201,25 @@
           "pontos": 22
         },
         {
-          "id": "7d94fb18ed22",
-          "outrosIds": [],
-          "titulo": "Dividendos em 2027: analistas esperam ano seletivo, mas com pagamentos maiores que em 2026",
-          "resumo": "Mesmo com a economia volátil, setores perenes seguem na liderança, mas um segmento fora do padrão também ganha destaque",
-          "link": "https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/dividendos-em-2027-analistas-esperam-ano-seletivo-mas-com-pagamentos-maiores-que-em-2026/",
-          "fonte": "B3 Bora Investir",
+          "id": "fd53ad31ac24",
+          "outrosIds": [
+            "fdcf767d94e9",
+            "be5e22abb623"
+          ],
+          "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+          "resumo": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+          "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-24T13:25:32.000Z",
-          "tambemEm": [],
+          "data": "2026-12-24T20:38:00.000Z",
+          "tambemEm": [
+            "Seu Dinheiro",
+            "Exame Invest"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5C5tIWKwLzqG6fBZvP8Z4ZkOzn4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F04%2F02%2F53627965394_380dd5f870_o.jpg%3Fitok%3DEzd0K5wE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5C5tIWKwLzqG6fBZvP8Z4ZkOzn4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F04%2F02%2F53627965394_380dd5f870_o.jpg%3Fitok%3DEzd0K5wE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -262,6 +251,37 @@
           "pontos": 26
         },
         {
+          "id": "efe25c319680",
+          "outrosIds": [],
+          "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+          "resumo": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-25T15:27:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "fbc44f9fa635",
+          "outrosIds": [],
+          "titulo": "OpenAI e Anthropic vendem IAs ‘poderosas’ ainda não lançadas ao público para empresas selecionadas",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjR6OF9MT25IOXNSRl94bm1zYnUwOXdQX3liWEQ5MVJMWUY0VHIxa1A4a09uMFhVNDN2dlcyMV90dGJKNkE2cHBVZENxR2kwWWRsQkNLYkw2QURtOVU5dmdHUXk1X3VtTFZ0NnNTZ3NlSlNieWozNERIdklhWC1ETUc3NnY3d0pXN1hNQjNTZ2t3MnpheXFWWmFVejBybThDQjV3ZlNMWHZEOU84NjFtTlVfSDlVczFCS0Z4TmhHRE42ZmhlTmlhSmFydmp6bHBNQXVLNU1uQnVIR25YYnZidFB3MGNRR29YVkE?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-25T15:15:12.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 24
+        },
+        {
           "id": "f47e0f94222f",
           "outrosIds": [],
           "titulo": "Como agentes de IA da OpenAI criaram até um casamento virtual",
@@ -279,20 +299,6 @@
           "pontos": 24
         },
         {
-          "id": "95ec836d4a39",
-          "outrosIds": [],
-          "titulo": "Opinião | Boicote ao Claude cresce e lideranças da IA acusam Anthropic de concentrar poder",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0RZRFlfOEZWeTZxNllzQ2RzWkVSNDI5M0dZSl94UTNZTjVJOWV3eHJzRUU4dkpOS1VfeEZCakJYQV90dnlPUUVNTFdCV0FmOFR1MHh6c3JUQS1idkdVMGtmVk1Yd2haQkRncHh5WUpjSHBaVVlOUkRBSVl1MGFrbU85bkhRWEVUTWcxelhELVVUMTk0UVQ4bE4zOVEyeHVPMXZHOTNycUFoNFB3WkFjTjRpUzdQb3VxcGctajlUemtEYUNHem5iY3NMZlZZMmZaZTloc3RR?oc=5",
-          "fonte": "Estadão",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T13:01:13.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 24
-        },
-        {
           "id": "c97124f607cd",
           "outrosIds": [],
           "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
@@ -307,28 +313,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "b216fc94c3fb",
-          "outrosIds": [
-            "33e38df9e643"
-          ],
-          "titulo": "IA, lucro e dignidade humana: o alerta de Natal do papa Leão XIV",
-          "resumo": "Pontífice destacou os desafios impostos pelo avanço tecnológico, criticou a priorização dos interesses econômicos e pediu unidade diante das tensões geopolíticas The post IA, lucro e dignidade humana: o alerta de Natal do papa Leão XIV appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/papa-leao-xiv-natal-alerta-inteligencia-artificial/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T13:24:11.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-08T180300Z_619770102_RC2TDEAVP5R0_RTRMADP_3_POPE-SUCCESSION-LEO.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2025%2F05%2F2025-05-08T180300Z_619770102_RC2TDEAVP5R0_RTRMADP_3_POPE-SUCCESSION-LEO.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "pontos": 23
         }
       ]
     }
@@ -534,7 +519,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 34,
       "erro": null
     }
   ]
