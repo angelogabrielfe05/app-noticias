@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-26T00:17:27.320Z",
+  "geradoEm": "2026-12-26T03:17:26.922Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FeCCpNA4vV6fsJkvLzv6mD-Tsxrc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211141104_0376_d-18.jpg%3Fitok%3DkA-goT0A&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FeCCpNA4vV6fsJkvLzv6mD-Tsxrc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211141104_0376_d-18.jpg%3Fitok%3DkA-goT0A&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 15
         },
         {
           "id": "f3f62a161eb8",
@@ -277,30 +277,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -347,9 +347,9 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
@@ -361,9 +361,9 @@
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
@@ -467,7 +467,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 30,
+      "itens": 28,
       "erro": null
     }
   ]

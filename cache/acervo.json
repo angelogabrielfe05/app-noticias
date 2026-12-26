@@ -1,5 +1,16 @@
 [
   {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2026-12-26T00:56:48.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
+  },
+  {
     "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
     "resumo": "",
@@ -159,17 +170,6 @@
     "fonteId": "canaltech",
     "fonte": "Canaltech",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-25T18:57:43.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
@@ -8172,67 +8172,5 @@
     "fonteId": "anthropic",
     "fonte": "Anthropic (site oficial)",
     "categoria": "empresa"
-  },
-  {
-    "titulo": "Updating Claude’s constitution",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T01:52:35.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "Anthropic’s alignment evaluations",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWdncwOGF4dVh3TjNORElaeFBydG5MS3ZKVlBDWTBMWUhZRXVTeE92NzVWZ1JKMVdyV3dEV3hsdWtNN3ZzNWs1MkhDMTJTaGVNQnliSTY5QS0waDI3czFrQ1BUckNhY2VZWmI5cEJnazNUSnNDQmFWSQ?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T01:50:25.000Z",
-    "origem": "Anthropic Alignment Blog",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
-    "titulo": "Dia do Atleta celebra dedicação ao esporte e destaca a importância da atividade física",
-    "link": "https://agenciagov.ebc.com.br/noticias/202612/dia-do-atleta-celebra-dedicacao-ao-esporte-e-destaca-a-importancia-da-atividade-fisica",
-    "resumo": "Data homenageia esportistas de diferentes modalidades e níveis de desempenho, da prática amadora ao alto rendimento",
-    "data": "2026-12-22T01:50:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-gov",
-    "fonte": "Agência Gov",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-    "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro , ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes…",
-    "data": "2026-12-22T01:10:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-brasil-politica",
-    "fonte": "Agência Brasil",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-    "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A…",
-    "data": "2026-12-22T00:41:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-brasil-justica",
-    "fonte": "Agência Brasil",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Dia de Sorte: confira o resultado do concurso 1378 sorteado nesta 2ª feira (21)",
-    "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1378-sorteado-nesta-2a-feira-21/",
-    "resumo": "Os números sorteados foram: 14 - 13 - 03 - 27 - 15 - 18 - 29; a dezena do mês da sorte foi 11 (novembro) The post Dia de Sorte: confira o resultado do concurso 1378 sorteado nesta 2ª feira (21) appeared first on InfoMoney .",
-    "data": "2026-12-22T00:20:59.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Dia-de-Sorte-21-de-dezembro.jpeg?fit=300%2C168&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
   }
 ]
