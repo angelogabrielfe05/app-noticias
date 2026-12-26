@@ -3,12 +3,23 @@
     "titulo": "- Anthropic",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
     "resumo": "",
-    "data": "2026-12-26T00:56:48.000Z",
+    "data": "2026-12-26T03:57:10.000Z",
     "origem": "Anthropic",
     "imagemFeed": null,
     "fonteId": "anthropic",
     "fonte": "Anthropic (site oficial)",
     "categoria": "empresa"
+  },
+  {
+    "titulo": "OpenAI e Anthropic vendem IAs ‘poderosas’ ainda não lançadas ao público para empresas selecionadas",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjR6OF9MT25IOXNSRl94bm1zYnUwOXdQX3liWEQ5MVJMWUY0VHIxa1A4a09uMFhVNDN2dlcyMV90dGJKNkE2cHBVZENxR2kwWWRsQkNLYkw2QURtOVU5dmdHUXk1X3VtTFZ0NnNTZ3NlSlNieWozNERIdklhWC1ETUc3NnY3d0pXN1hNQjNTZ2t3MnpheXFWWmFVejBybThDQjV3ZlNMWHZEOU84NjFtTlVfSDlVczFCS0Z4TmhHRE42ZmhlTmlhSmFydmp6bHBNQXVLNU1uQnVIR25YYnZidFB3MGNRR29YVkE?oc=5",
+    "resumo": "",
+    "data": "2026-12-26T03:56:20.000Z",
+    "origem": "Estadão",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Estadão",
+    "categoria": "imprensa"
   },
   {
     "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
@@ -410,17 +421,6 @@
     "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Cinco-chips-e-um-retorno-dourado.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
     "fonteId": "infomoney-ia",
     "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "OpenAI e Anthropic vendem IAs ‘poderosas’ ainda não lançadas ao público para empresas selecionadas",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjR6OF9MT25IOXNSRl94bm1zYnUwOXdQX3liWEQ5MVJMWUY0VHIxa1A4a09uMFhVNDN2dlcyMV90dGJKNkE2cHBVZENxR2kwWWRsQkNLYkw2QURtOVU5dmdHUXk1X3VtTFZ0NnNTZ3NlSlNieWozNERIdklhWC1ETUc3NnY3d0pXN1hNQjNTZ2t3MnpheXFWWmFVejBybThDQjV3ZlNMWHZEOU84NjFtTlVfSDlVczFCS0Z4TmhHRE42ZmhlTmlhSmFydmp6bHBNQXVLNU1uQnVIR25YYnZidFB3MGNRR29YVkE?oc=5",
-    "resumo": "",
-    "data": "2026-12-25T15:15:12.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   },
   {
@@ -4592,6 +4592,28 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "O IPCA-15 é de 0,67% em dezembro",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUm9BaFRRM0QzaGxvR085UzNHV2hNVzFPaFl2cTBTcGxfT0ZBenE4VHhEZ3RvVUdCUHdqcHQ1WnROOVN4SGR1Skp2RGJGMmg4aVAtZ2dXSXBpTnpwQzFaRk1yT2lfTk5OYjh4eEVIZFlhSnFydXZUSUROa2N2bWxibWlwUzBvZ1o0aHcxS1MtZmUwLXhEUTlXXzNCYzBwWm5yYjV6N1I1THNscUQwWmlJNlN5NU5LS0FCS0hQcUxocERYM2MzZ2I2SmktbFd5RGM?oc=5",
+    "resumo": "",
+    "data": "2026-12-23T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "IPCA-15 is 0.67% in December",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd0ZzeUFHWXN6cVhrMWFlNThUbll1SVhjcG9aV205ZXY3WWYtVEpYUUYtNTF6c3hPalhfVW8tSUdfQXM5SXV1ekFZeFRENXNYVnFlTE16SFA4bGNubFY0cHIyX1lRTGhXbktWeWE3ajhVcElTRzZZdU5sX2FpeDVXRS1WTzBSbU9NMThxZTFBdFpwMEI0OTlwbnotZGJZTDF2VnlXZzNyY2tPRnRWOURRNmdVd09NWkhUU2hJR1RtTQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-23T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe, matando duas pessoas",
     "link": "https://www.infomoney.com.br/mundo/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe-matando-duas-pessoas/",
     "resumo": "O Comando Sul dos EUA disse na rede social X que “executou um ataque letal e cinético contra uma embarcação veloz que operava ao longo de rotas estabelecidas de narcotráfico no Caribe” The post Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe, matando duas pessoas appeared first on InfoMoney .",
@@ -8121,56 +8143,5 @@
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "INSS começa a pagar aposentadorias de dezembro nesta terça; confira as datas",
-    "link": "https://exame.com/invest/minhas-financas/inss-comeca-a-pagar-aposentadorias-de-dezembro-nesta-terca-confira-as-datas/",
-    "resumo": "Primeiros depósitos serão feitos a segurados que recebem até um salário mínimo e têm benefício com final 1; pagamentos seguem até 8 de janeiro",
-    "data": "2026-12-22T06:16:57.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Receita libera consulta a R$ 498,5 milhões em restituições do IR nesta terça",
-    "link": "https://exame.com/invest/minhas-financas/receita-libera-consulta-a-r-4985-milhoes-em-restituicoes-do-ir-nesta-terca/",
-    "resumo": "Mais de 141 mil restituições serão pagas em 30 de dezembro; lote inclui contribuintes que regularizaram pendências com o Fisco",
-    "data": "2026-12-22T06:15:18.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Ibovespa chega a cair 1,67%, mas reduz perdas com notícias sobre a equipe de Trabuco",
-    "link": "https://exame.com/invest/mercados/ibovespa-hoje-22-12-2026/",
-    "resumo": "Vale e bancos pesam; Petrobras sobe com petróleo e dólar fica estável",
-    "data": "2026-12-22T06:12:44.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Fui demitido: como não perder o plano de saúde da empresa?",
-    "link": "https://exame.com/invest/minhas-financas/fui-demitido-como-nao-perder-o-plano-de-saude-da-empresa/",
-    "resumo": "Demitido sem justa causa pode manter o convênio por até dois anos; veja regras",
-    "data": "2026-12-22T05:00:12.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-    "resumo": "",
-    "data": "2026-12-22T03:31:56.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   }
 ]

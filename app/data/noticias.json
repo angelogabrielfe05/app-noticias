@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-26T03:17:26.922Z",
+  "geradoEm": "2026-12-26T06:17:28.052Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -178,34 +178,17 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "dd1b7eb55a89",
+          "id": "fbc44f9fa635",
           "outrosIds": [],
-          "titulo": "Anthropic amplia bloqueios no Claude, admite ‘efeitos colaterais’ e enfrenta onda de críticas",
+          "titulo": "OpenAI e Anthropic vendem IAs ‘poderosas’ ainda não lançadas ao público para empresas selecionadas",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRGptR3B5OTFOZUwzM1lQSDhEbDltWXYxeWpNeHhYSVdXa3NmQi1TbDJGTnYyYmxKWURYY2ZhN3JjWURWRjBWUEtiWUZoYTRfRnNWYmZ2eXRhamdIQVRJV3FuTWpFa3laMWQ4bDNYaE4xTHh4VGhJU0U4b0ZDYVhkdGtrRmY2cXJtZ2kzQW9Pd1dOZ3YxNURGNk1RdnhaYW5NbFJsME1idGFFUVBuckhSMVo5Mk5ROVNnTWszQ1R0cFBuRVJFc09iNWV2VlJUd0xFZnVLaS1Oc3RVTXVUOUU1bXFLbkRkUnd3LW5XT3c5SXc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjR6OF9MT25IOXNSRl94bm1zYnUwOXdQX3liWEQ5MVJMWUY0VHIxa1A4a09uMFhVNDN2dlcyMV90dGJKNkE2cHBVZENxR2kwWWRsQkNLYkw2QURtOVU5dmdHUXk1X3VtTFZ0NnNTZ3NlSlNieWozNERIdklhWC1ETUc3NnY3d0pXN1hNQjNTZ2t3MnpheXFWWmFVejBybThDQjV3ZlNMWHZEOU84NjFtTlVfSDlVczFCS0Z4TmhHRE42ZmhlTmlhSmFydmp6bHBNQXVLNU1uQnVIR25YYnZidFB3MGNRR29YVkE?oc=5",
           "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-25T22:11:43.000Z",
+          "data": "2026-12-26T03:56:20.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
-        },
-        {
-          "id": "ecff3ffb90a0",
-          "outrosIds": [],
-          "titulo": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
-          "resumo": "OpenAI planeja gastar US$ 750 bilhões até 2030, mas enfrenta receita abaixo da meta e dificuldades para captar novos recursos, e isso pode impactar diretamente a Oracle O post Oracle depende da OpenAI para recuperar bilhões investidos em IA apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T21:41:50.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 24
         },
         {
@@ -230,6 +213,23 @@
           "pontos": 24
         },
         {
+          "id": "ecff3ffb90a0",
+          "outrosIds": [],
+          "titulo": "Oracle depende da OpenAI para recuperar bilhões investidos em IA",
+          "resumo": "OpenAI planeja gastar US$ 750 bilhões até 2030, mas enfrenta receita abaixo da meta e dificuldades para captar novos recursos, e isso pode impactar diretamente a Oracle O post Oracle depende da OpenAI para recuperar bilhões investidos em IA apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/oracle-depende-da-openai-para-recuperar-bilhoes-investidos-em-ia/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-25T21:41:50.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "efe25c319680",
           "outrosIds": [],
           "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
@@ -244,7 +244,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "fb6171795303",
@@ -277,30 +277,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -347,23 +347,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 2,
+      "itens": 4,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
