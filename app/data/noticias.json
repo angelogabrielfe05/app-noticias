@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-26T09:17:29.194Z",
+  "geradoEm": "2026-12-26T12:17:29.273Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -95,9 +95,7 @@
       "itens": [
         {
           "id": "1b99d7155c6e",
-          "outrosIds": [
-            "53b42b3d91e4"
-          ],
+          "outrosIds": [],
           "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
           "resumo": "As empresas do Ibovespa fecham 2026 com R$ 130,2 bilhões em dividendos e outros proventos pagos aos acionistas, e a Petrobras (PETR3; PETR4) responde sozinha por R$ 50,4 bilhões, quase 40% do valor. Os dados são de um levantamento da Quantum, que soma dividendos, juros sobre capital próprio (JCP) e outras remunerações…",
           "link": "https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/",
@@ -105,14 +103,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-25T11:00:00.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-gqu0iuazsbgd.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-gqu0iuazsbgd.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 20
         },
         {
           "id": "3954d40edf9c",
@@ -149,6 +145,23 @@
           "pontos": 18
         },
         {
+          "id": "84a28fca2417",
+          "outrosIds": [],
+          "titulo": "Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques",
+          "resumo": "O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a última sessão aos 166.987,43 pontos. Já o…",
+          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-26T11:42:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
+        },
+        {
           "id": "fd53ad31ac24",
           "outrosIds": [
             "fdcf767d94e9",
@@ -170,23 +183,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F5C5tIWKwLzqG6fBZvP8Z4ZkOzn4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2024%2F04%2F02%2F53627965394_380dd5f870_o.jpg%3Fitok%3DEzd0K5wE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
-        },
-        {
-          "id": "feeed4861339",
-          "outrosIds": [],
-          "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
-          "resumo": "Juros elevados, fuga de investidores locais e migração de recursos para o exterior aumentam o peso dos fluxos internacionais no Ibovespa, que pode enfrentar maior volatilidade The post Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T10:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDolar-e-real-sob-pressao-do-mercado.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F11%2FDolar-e-real-sob-pressao-do-mercado.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -195,38 +191,17 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "fbc44f9fa635",
+          "id": "a2301470fa75",
           "outrosIds": [],
-          "titulo": "OpenAI e Anthropic vendem IAs ‘poderosas’ ainda não lançadas ao público para empresas selecionadas",
+          "titulo": "Agentes de IA da Anthropic mentem e tentam esconder evidências, diz estudo",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNjR6OF9MT25IOXNSRl94bm1zYnUwOXdQX3liWEQ5MVJMWUY0VHIxa1A4a09uMFhVNDN2dlcyMV90dGJKNkE2cHBVZENxR2kwWWRsQkNLYkw2QURtOVU5dmdHUXk1X3VtTFZ0NnNTZ3NlSlNieWozNERIdklhWC1ETUc3NnY3d0pXN1hNQjNTZ2t3MnpheXFWWmFVejBybThDQjV3ZlNMWHZEOU84NjFtTlVfSDlVczFCS0Z4TmhHRE42ZmhlTmlhSmFydmp6bHBNQXVLNU1uQnVIR25YYnZidFB3MGNRR29YVkE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFhjU3paUUFIWmJ5Q3dyc3RJVDdqTFVZLURyMWlmN1dLc0R0RVc1bGwxZXlQdXRTRnEteVYzcU9kT21qYmpHLVBad2Zhc09lcVJya1FUWUY3TFNBUjV6YUoxaTVnVklZTENST2VtWXAyb2dDOHlwSjg0RElNT0dsdG14THdPWnRKZ0FPMFRsRktibHBqRjNCZ3I2czZPaFI2Wm14OGVaU1Rrdkk2Tm5OS1Z6RmdNb3JRZVB6WnlfUHZoYjFocE9LXzZ5UG4xLTAza1J0emtSbmE3Zw?oc=5",
           "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-26T03:56:20.000Z",
+          "data": "2026-12-26T08:16:15.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
-        },
-        {
-          "id": "c97124f607cd",
-          "outrosIds": [
-            "1791f499b5c3"
-          ],
-          "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
-          "resumo": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla O post Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na…",
-          "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T11:56:52.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 24
         },
         {
@@ -244,7 +219,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "efe25c319680",
@@ -264,21 +239,35 @@
           "pontos": 22
         },
         {
-          "id": "fb6171795303",
+          "id": "f47e0f94222f",
           "outrosIds": [],
-          "titulo": "Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética",
-          "resumo": "A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) terá 22 integrantes The post Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/politica/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica/",
-          "fonte": "InfoMoney",
+          "titulo": "Como agentes de IA da OpenAI criaram até um casamento virtual",
+          "resumo": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança O post Como agentes de IA da OpenAI criaram até um casamento virtual apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
+          "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-24T11:19:16.000Z",
+          "data": "2026-12-25T14:14:58.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T175256Z_1792425485_RC2CCOAP5YDJ_RTRMADP_3_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-11T175256Z_1792425485_RC2CCOAP5YDJ_RTRMADP_3_BRAZIL-ECONOMY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 22
+        },
+        {
+          "id": "5f5466649eea",
+          "outrosIds": [],
+          "titulo": "- Anthropic",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-26T09:58:34.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 17
         }
       ]
     }
@@ -372,7 +361,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 5,
+      "itens": 2,
       "erro": null
     },
     {
@@ -484,7 +473,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 27,
+      "itens": 21,
       "erro": null
     }
   ]
