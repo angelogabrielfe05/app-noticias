@@ -1,27 +1,10 @@
 {
-  "geradoEm": "2026-12-26T12:17:29.273Z",
+  "geradoEm": "2026-12-26T15:17:27.917Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "a033a4001fd2",
-          "outrosIds": [],
-          "titulo": "GDF cria estatal para administrar reestruturação do BRB",
-          "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a Operação Compliance Zero , da Polícia Federal. Sancionada nesta…",
-          "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-25T15:01:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FeCCpNA4vV6fsJkvLzv6mD-Tsxrc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211141104_0376_d-18.jpg%3Fitok%3DkA-goT0A&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FeCCpNA4vV6fsJkvLzv6mD-Tsxrc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F11%2Fdji_20261211141104_0376_d-18.jpg%3Fitok%3DkA-goT0A&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
-        },
         {
           "id": "f3f62a161eb8",
           "outrosIds": [],
@@ -38,6 +21,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fl610bzbYOeJw0_H8LndxFre0Lik%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2025%2F12%2F09%2F54973808259_d312564208_o.jpg%3Fitok%3Dtxt0VMqf&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 15
+        },
+        {
+          "id": "b0938d9ec10a",
+          "outrosIds": [],
+          "titulo": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
+          "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta quinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023. Como relator das execuções penais, Moraes já revisou um total de 337 penas dos condenados pela invasão e depredação das sedes dos Três…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-24T20:32:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -45,31 +45,6 @@
       "nome": "Economia",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "694dbc9e04c9",
-          "outrosIds": [
-            "3052d9fcfd40",
-            "63d2a719ff08",
-            "d2a95cca08b7"
-          ],
-          "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-          "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%. Notícias relacionadas:…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-24T15:06:00.000Z",
-          "tambemEm": [
-            "Valor Investe",
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRi95VhHlfWyevyWkc1pFClTOTfs%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2F_raf1006_1.jpg%3Fitok%3DFU9aU424&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
         {
           "id": "fcdae4c83007",
           "outrosIds": [],
@@ -94,6 +69,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "76cda295c8ce",
+          "outrosIds": [],
+          "titulo": "As 10 ações que mais subiram no ano ainda valem a pena em 2027?",
+          "resumo": "Quem investiu nas 10 ações que mais subiram na bolsa em 2026 teve um ano bem acima da média. Enquanto o Ibovespa avançou 3,4% até 21 de dezembro, esse grupo rendeu em média 42,7%, já contando dividendos. Mas o que sobe forte em um ano nem sempre repete o resultado no seguinte, ainda mais quando parte desse ganho já…",
+          "link": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/26/as-10-acoes-que-mais-subiram-no-ano-ainda-valem-a-pena-em-2027.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-26T12:47:52.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "1b99d7155c6e",
           "outrosIds": [],
           "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
@@ -111,6 +103,27 @@
           "pontos": 20
         },
         {
+          "id": "ababf61cfa82",
+          "outrosIds": [
+            "84a28fca2417"
+          ],
+          "titulo": "Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro; Vamos (VAMO3) e Assaí (ASAI3) se destacam",
+          "resumo": "Ibovespa sobe 1,17% na semana do Natal, com dólar a R$ 5,64 e foco no fiscal, reforma tributária e no novo time econômico de Lula 4. The post Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro; Vamos (VAMO3) e Assaí (ASAI3) se destacam appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-26T12:48:34.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
+        },
+        {
           "id": "3954d40edf9c",
           "outrosIds": [],
           "titulo": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
@@ -125,41 +138,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F04%2Ffoto-169.jpg%3Ffit%3D1920%252C1080%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2024%2F04%2Ffoto-169.jpg%3Ffit%3D1920%252C1080%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
-        },
-        {
-          "id": "7d94fb18ed22",
-          "outrosIds": [],
-          "titulo": "Dividendos em 2027: analistas esperam ano seletivo, mas com pagamentos maiores que em 2026",
-          "resumo": "Mesmo com a economia volátil, setores perenes seguem na liderança, mas um segmento fora do padrão também ganha destaque",
-          "link": "https://borainvestir.b3.com.br/objetivos-financeiros/investir-melhor/dividendos-em-2027-analistas-esperam-ano-seletivo-mas-com-pagamentos-maiores-que-em-2026/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-24T13:25:32.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F05%2F21113013%2Fdividendos-stories.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "84a28fca2417",
-          "outrosIds": [],
-          "titulo": "Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques",
-          "resumo": "O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a última sessão aos 166.987,43 pontos. Já o…",
-          "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-26T11:42:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F10%2Fsmall-caps-carteira-recomendada-1-1-1-1-2.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
+          "pontos": 17
         },
         {
           "id": "fd53ad31ac24",
@@ -191,15 +170,15 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "a2301470fa75",
+          "id": "c3f6827d385b",
           "outrosIds": [],
-          "titulo": "Agentes de IA da Anthropic mentem e tentam esconder evidências, diz estudo",
+          "titulo": "Dois pesquisadores buscaram brechas nos agentes de IA da Anthropic. Encontraram o funcionário com todas as chaves do escritório",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFhjU3paUUFIWmJ5Q3dyc3RJVDdqTFVZLURyMWlmN1dLc0R0RVc1bGwxZXlQdXRTRnEteVYzcU9kT21qYmpHLVBad2Zhc09lcVJya1FUWUY3TFNBUjV6YUoxaTVnVklZTENST2VtWXAyb2dDOHlwSjg0RElNT0dsdG14THdPWnRKZ0FPMFRsRktibHBqRjNCZ3I2czZPaFI2Wm14OGVaU1Rrdkk2Tm5OS1Z6RmdNb3JRZVB6WnlfUHZoYjFocE9LXzZ5UG4xLTAza1J0emtSbmE3Zw?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTi02SWdEbHg5LUs2TEJtbVJDVWJaSko1UlhGbjl5cmYxQnM4Z1BZWlR1ZjVzUU0wU3ByOUVSX0Z4QjJhT2hoUUUyN2thVC1FOGhoT09TYnJIREo1TVVydno2aGxrSms5ZklQUDh4WVR2c3hQeklYVG5Ya2xlUFhKeG9NQk9vUmUwRnZtaG1CYnFDcTQyUE1OU3hPQmNGRFJGcVhMNU5rZ0dwZEMzVnJGS2tKMFlISkJOMW1JdG9FSGVSUGFaRTZqczJSWUFXVGgzZGhGaEZWNjc3elF0Y2JYa0RLQ0pNbHlCRS04NHYzWlZBZEwyd2F3YThxc2Vxbm5veVlGZmhhOWxvdVRiajhRSEI0WTBNclhCQkN6LXVZeHgtTlBkalY3aENn?oc=5",
+          "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-26T08:16:15.000Z",
+          "data": "2026-12-26T14:08:00.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
@@ -239,19 +218,23 @@
           "pontos": 22
         },
         {
-          "id": "f47e0f94222f",
-          "outrosIds": [],
-          "titulo": "Como agentes de IA da OpenAI criaram até um casamento virtual",
-          "resumo": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança O post Como agentes de IA da OpenAI criaram até um casamento virtual apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
+          "id": "c97124f607cd",
+          "outrosIds": [
+            "1791f499b5c3"
+          ],
+          "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul",
+          "resumo": "Especialistas alertam que os agentes de inteligência artificial, capazes de executar diferentes etapas de uma ofensiva cibernética com pouca intervenção humana, têm permitido que hackers realizem ataques com maior rapidez e em escala mais ampla O post Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na…",
+          "link": "https://olhardigital.com.br/2026/12/25/seguranca/mais-um-ataque-hacker-com-ia-expoe-dados-de-milhares-de-pessoas-na-coreia-do-sul/",
           "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-25T14:14:58.000Z",
-          "tambemEm": [],
+          "data": "2026-12-25T11:56:52.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Finteligencia_artificial.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -264,7 +247,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-26T09:58:34.000Z",
+          "data": "2026-12-26T13:00:55.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -361,7 +344,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 2,
+      "itens": 4,
       "erro": null
     },
     {
@@ -473,7 +456,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 21,
+      "itens": 17,
       "erro": null
     }
   ]
