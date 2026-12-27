@@ -101,6 +101,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "PMC de Março",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGt0Qk5CMF91b2d2X3F3ZVJHY3dDaFJubVFrQTVNTU9ydUVjb19RREJpbC1fVlE1LTAxNVZoZ19zMzNLNWoyQVBhVzRlemNkM3FUY1ZlUmtiOVhBMEZUa1hPb1NQRlIwdGtEOEQwVTk4cDEzcWFtczQ3SFM4VC10cVg3VlNLdlZZeWlVdDNIQlhFZjYybHJQQmxONlFxYWFRdTA5YXFCZkhRZDJleDJobEhjV25NQQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-26T20:03:47.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Cidade de São Paulo bate recorde de calor neste sábado com 37,2º",
     "link": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o/",
     "resumo": "Segundo o Climatempo, em Interlagos, na zona sul, termômetros marcaram 37,2º The post Cidade de São Paulo bate recorde de calor neste sábado com 37,2º appeared first on InfoMoney .",
@@ -6135,17 +6146,6 @@
     "imagemFeed": null,
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNXhja0UwX29FaUVjZ3R1RUsyaW1zbmJRQmtzS1VPejJ0RmdWMWhEZmdKekJMLVpnLVVRdEFac1JOVkxqZWxmSzA5Q1VJcEJzRGRNNXp3ZU5wODJLSXdqSDNzeDRla1hualRkUXZGY0NmdlRiem5kbExQS3hUTHlkMnFpanRJc2hLc0w0dHEycjhMSmROc1FHbUhWdHIzZnk3cWdVUGRRYktVNnoydE5QYlhBX2FLRkxVRXppZXJFdGo1WHNzRm94aDBUZXhnWlR3VTk0Q2g5TFVoUUNqZXM5eGFoMzZ6QVE?oc=5",
-    "resumo": "",
-    "data": "2026-12-23T04:39:26.000Z",
-    "origem": "Estadão",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Estadão",
     "categoria": "imprensa"
   }
 ]
