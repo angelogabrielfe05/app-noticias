@@ -1,73 +1,10 @@
 {
-  "geradoEm": "2026-12-27T12:17:27.402Z",
+  "geradoEm": "2026-12-27T15:17:27.867Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 96,
       "itens": [
-        {
-          "id": "40d0bb1517c5",
-          "outrosIds": [
-            "b2c975c6c0b8",
-            "76f065673bfb",
-            "b089ff49b70d"
-          ],
-          "titulo": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
-          "resumo": "Na área de legislação penal, Câmara também votou projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios",
-          "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T13:55:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230424103641691-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "0e128ca03650",
-          "outrosIds": [
-            "a70121b979a6",
-            "d3c151b3fb89",
-            "c38c0ace8bf9"
-          ],
-          "titulo": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
-          "resumo": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos",
-          "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T13:15:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210325142402993-768x576.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "657e0501e645",
-          "outrosIds": [
-            "ce6503070f1f"
-          ],
-          "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
-          "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda). A suspensão integral da norma foi determinada pelo Decreto Legislativo 105, de 2026, promulgado pelo presidente do Senado,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T13:39:55.000Z",
-          "tambemEm": [
-            "Agência Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fdecreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual%2F20260602_02683cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fdecreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual%2F20260602_02683cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
         {
           "id": "bd46c4c411da",
           "outrosIds": [],
@@ -103,13 +40,50 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fg60cSnCebfnM_IkGRwNKFLnoQN0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F11%2F11%2Fbdf-20250617-174010-a9abf5.jpg%3Fitok%3DFqUhwZWX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
+        },
+        {
+          "id": "122b73fa720c",
+          "outrosIds": [
+            "76f4c3c6e5bd"
+          ],
+          "titulo": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
+          "resumo": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público (CNMP) neste ano. A lei teve origem no PLN 32/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Esses recursos se…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T19:54:46.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 17
         }
       ]
     },
     "economia": {
       "nome": "Economia",
       "janelaHoras": 48,
-      "itens": []
+      "itens": [
+        {
+          "id": "948178b46a02",
+          "outrosIds": [],
+          "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+          "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em meio às…",
+          "link": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-27T14:45:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        }
+      ]
     },
     "mercado": {
       "nome": "Mercado e bolsa",
@@ -130,7 +104,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "f3be488f21d3",
@@ -152,27 +126,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-DwDRpxpNCxNB.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
-        },
-        {
-          "id": "ababf61cfa82",
-          "outrosIds": [
-            "84a28fca2417"
-          ],
-          "titulo": "Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro; Vamos (VAMO3) e Assaí (ASAI3) se destacam",
-          "resumo": "Ibovespa sobe 1,17% na semana do Natal, com dólar a R$ 5,64 e foco no fiscal, reforma tributária e no novo time econômico de Lula 4. The post Ibovespa sobe 1% na semana do Natal e encerra série de perdas em dezembro; Vamos (VAMO3) e Assaí (ASAI3) se destacam appeared first on Seu Dinheiro .",
-          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo/",
-          "fonte": "Seu Dinheiro",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-26T12:48:34.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         }
       ]
     },
@@ -181,15 +134,15 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "c3f6827d385b",
+          "id": "95ec836d4a39",
           "outrosIds": [],
-          "titulo": "Dois pesquisadores buscaram brechas nos agentes de IA da Anthropic. Encontraram o funcionário com todas as chaves do escritório",
+          "titulo": "Opinião | Boicote ao Claude cresce e lideranças da IA acusam Anthropic de concentrar poder",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTi02SWdEbHg5LUs2TEJtbVJDVWJaSko1UlhGbjl5cmYxQnM4Z1BZWlR1ZjVzUU0wU3ByOUVSX0Z4QjJhT2hoUUUyN2thVC1FOGhoT09TYnJIREo1TVVydno2aGxrSms5ZklQUDh4WVR2c3hQeklYVG5Ya2xlUFhKeG9NQk9vUmUwRnZtaG1CYnFDcTQyUE1OU3hPQmNGRFJGcVhMNU5rZ0dwZEMzVnJGS2tKMFlISkJOMW1JdG9FSGVSUGFaRTZqczJSWUFXVGgzZGhGaEZWNjc3elF0Y2JYa0RLQ0pNbHlCRS04NHYzWlZBZEwyd2F3YThxc2Vxbm5veVlGZmhhOWxvdVRiajhRSEI0WTBNclhCQkN6LXVZeHgtTlBkalY3aENn?oc=5",
-          "fonte": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0RZRFlfOEZWeTZxNllzQ2RzWkVSNDI5M0dZSl94UTNZTjVJOWV3eHJzRUU4dkpOS1VfeEZCakJYQV90dnlPUUVNTFdCV0FmOFR1MHh6c3JUQS1idkdVMGtmVk1Yd2haQkRncHh5WUpjSHBaVVlOUkRBSVl1MGFrbU85bkhRWEVUTWcxelhELVVUMTk0UVQ4bE4zOVEyeHVPMXZHOTNycUFoNFB3WkFjTjRpUzdQb3VxcGctajlUemtEYUNHem5iY3NMZlZZMmZaZTloc3RR?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-26T14:08:00.000Z",
+          "data": "2026-12-26T20:48:53.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 22
@@ -229,21 +182,18 @@
           "pontos": 20
         },
         {
-          "id": "f47e0f94222f",
+          "id": "7ae5d5093d75",
           "outrosIds": [],
-          "titulo": "Como agentes de IA da OpenAI criaram até um casamento virtual",
-          "resumo": "Em teste de funcionário na OpenAI, 17 agentes de IA criaram poesias, um modelo chamado \"filha\" e até um videogame de casamento após burla de segurança O post Como agentes de IA da OpenAI criaram até um casamento virtual apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/como-agentes-de-ia-da-openai-criaram-ate-um-casamento-virtual/",
-          "fonte": "Olhar Digital",
+          "titulo": "Dedicated cryptanalysis safeguards for Gemini",
+          "resumo": "",
+          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "fonte": "Google DeepMind",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T14:14:58.000Z",
+          "categoria": "empresa",
+          "data": "2026-12-27T14:50:31.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fcasamento-openai.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "foto": null,
+          "pontos": 17
         },
         {
           "id": "5f5466649eea",
@@ -254,7 +204,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-27T07:04:42.000Z",
+          "data": "2026-12-27T13:05:31.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -463,7 +413,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 11,
+      "itens": 10,
       "erro": null
     }
   ]
