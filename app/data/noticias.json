@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-27T15:17:27.867Z",
+  "geradoEm": "2026-12-27T18:17:40.468Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -90,6 +90,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "cdec7edb36ad",
+          "outrosIds": [],
+          "titulo": "Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana",
+          "resumo": "Ranking das maiores pagadoras de dividendos do Ibovespa, whiskies de até R$ 64 mil e a queda de um CEO também movimentaram a audiência na semana do Natal The post Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/economia/dividendos-bilionarios-da-prio-desafio-de-r-450-bilhoes-de-trabuco-e-hotel-de-luxo-as-mais-lidas-da-semana-rmjk/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-27T15:39:35.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F05%2FPrio-PRIO3-Foto-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F05%2FPrio-PRIO3-Foto-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "76cda295c8ce",
           "outrosIds": [],
           "titulo": "As 10 ações que mais subiram no ano ainda valem a pena em 2027?",
@@ -125,7 +142,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-DwDRpxpNCxNB.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-DwDRpxpNCxNB.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 15
         }
       ]
     },
@@ -161,23 +178,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai-oracle.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "efe25c319680",
-          "outrosIds": [],
-          "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-          "resumo": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-25T15:27:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCinco-chips-e-um-retorno-dourado.jpg%3Ffit%3D1672%252C941%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -301,7 +301,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 3,
+      "itens": 2,
       "erro": null
     },
     {
@@ -413,7 +413,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 10,
+      "itens": 8,
       "erro": null
     }
   ]
