@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-27T18:17:40.468Z",
+  "geradoEm": "2026-12-27T21:17:25.073Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -40,25 +40,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fg60cSnCebfnM_IkGRwNKFLnoQN0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F11%2F11%2Fbdf-20250617-174010-a9abf5.jpg%3Fitok%3DFqUhwZWX&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
-        },
-        {
-          "id": "122b73fa720c",
-          "outrosIds": [
-            "76f4c3c6e5bd"
-          ],
-          "titulo": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
-          "resumo": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público (CNMP) neste ano. A lei teve origem no PLN 32/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Esses recursos se…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T19:54:46.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F23%2Fconselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores%2Fwhatsapp-image-2026-12-23-at-16-57-28.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 17
         }
       ]
     },
@@ -81,7 +62,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
+        },
+        {
+          "id": "1a2457cbeb16",
+          "outrosIds": [],
+          "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+          "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-27T18:24:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FbvpvK8qG5DzyVL7DyAExVjIKpo4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_020120a84t47535212.jpg%3Fitok%3Dth9qNyMT&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FbvpvK8qG5DzyVL7DyAExVjIKpo4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_020120a84t47535212.jpg%3Fitok%3Dth9qNyMT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
         }
       ]
     },
@@ -162,7 +160,7 @@
           "data": "2026-12-26T20:48:53.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 22
+          "pontos": 20
         },
         {
           "id": "ecff3ffb90a0",
@@ -182,6 +180,37 @@
           "pontos": 20
         },
         {
+          "id": "5f5466649eea",
+          "outrosIds": [],
+          "titulo": "- Anthropic",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+          "fonte": "Anthropic (site oficial)",
+          "oficial": false,
+          "categoria": "empresa",
+          "data": "2026-12-27T16:05:54.000Z",
+          "tambemEm": [],
+          "foto": null,
+          "pontos": 17
+        },
+        {
+          "id": "d11c815504ee",
+          "outrosIds": [],
+          "titulo": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+          "resumo": "Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA coloca bancos em alerta appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-27T20:13:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-07-31T210155Z_1_LYNXMPEM6U20Y_RTROPTP_4_ANTHROPIC-AI.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2F2026-07-31T210155Z_1_LYNXMPEM6U20Y_RTROPTP_4_ANTHROPIC-AI.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
+        },
+        {
           "id": "7ae5d5093d75",
           "outrosIds": [],
           "titulo": "Dedicated cryptanalysis safeguards for Gemini",
@@ -193,21 +222,7 @@
           "data": "2026-12-27T14:50:31.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 17
-        },
-        {
-          "id": "5f5466649eea",
-          "outrosIds": [],
-          "titulo": "- Anthropic",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-27T13:05:31.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 17
+          "pontos": 16
         }
       ]
     }
@@ -413,7 +428,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 8,
+      "itens": 9,
       "erro": null
     }
   ]
