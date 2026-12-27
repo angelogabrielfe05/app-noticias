@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-27T00:17:30.334Z",
+  "geradoEm": "2026-12-27T03:17:28.459Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -69,6 +69,23 @@
           "pontos": 20
         },
         {
+          "id": "bd46c4c411da",
+          "outrosIds": [],
+          "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-23T23:26:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 19
+        },
+        {
           "id": "824f45e83c21",
           "outrosIds": [
             "f3f62a161eb8"
@@ -85,24 +102,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXfuQnwfXqYlkKvgtzxAK7UY-alI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F21%2F55603645624_ea872fc2f4_o.jpg%3Fitok%3DAXSGO_dE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXfuQnwfXqYlkKvgtzxAK7UY-alI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F21%2F55603645624_ea872fc2f4_o.jpg%3Fitok%3DAXSGO_dE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
-        },
-        {
-          "id": "bd46c4c411da",
-          "outrosIds": [],
-          "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
-          "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-23T23:26:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F00la0Znc8jkER1Fr-DFEPKE__fU%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F09%2Fpacto-feminicidio-mc_abr_09122026-8.jpg%3Fitok%3DGQqM95JE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
+          "pontos": 18
         }
       ]
     },
@@ -165,7 +165,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "1b99d7155c6e",
@@ -203,7 +203,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F11%2Fcriptomoedas-investimentos-bolsa-de-valores-ibovespa-acoes.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 17
+          "pontos": 16
         },
         {
           "id": "3954d40edf9c",
@@ -240,7 +240,7 @@
           "data": "2026-12-26T14:08:00.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "c97124f607cd",
@@ -306,7 +306,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-26T19:01:28.000Z",
+          "data": "2026-12-27T01:02:05.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -325,23 +325,23 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
