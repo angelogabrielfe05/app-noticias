@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T18:17:26.949Z",
+  "geradoEm": "2026-12-28T21:17:26.554Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,7 +20,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "15e2f2a10c4c",
@@ -37,7 +37,28 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
+        },
+        {
+          "id": "e37e8bc3424b",
+          "outrosIds": [
+            "2ed7b1212904"
+          ],
+          "titulo": "Lei permite usar vale-cultura em eventos esportivos",
+          "resumo": "Mudança entrou em vigor após o Congresso derrubar o veto ao projeto",
+          "link": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T21:03:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "631a0fa1949a",
@@ -118,6 +139,23 @@
           "pontos": 30
         },
         {
+          "id": "a5cf731cffd9",
+          "outrosIds": [],
+          "titulo": "Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031",
+          "resumo": "O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A previsão anterior, de junho, apontava…",
+          "link": "https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T19:55:01.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "e56b0f4cb3de",
           "outrosIds": [],
           "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
@@ -131,23 +169,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "948178b46a02",
-          "outrosIds": [],
-          "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
-          "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em meio às…",
-          "link": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-27T14:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -213,27 +234,6 @@
           "pontos": 24
         },
         {
-          "id": "c68d1011163d",
-          "outrosIds": [
-            "ab046ad7fdae"
-          ],
-          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
-          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T12:25:35.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "6bc6b3e97f7b",
           "outrosIds": [],
           "titulo": "Ambev (ABEV3), Hypera (HYPE3), CPFL Energia (CPFL3) e mais 11 empresas pagam dividendos nesta semana",
@@ -266,6 +266,27 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F10%2Fdespedidas-b3-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "c68d1011163d",
+          "outrosIds": [
+            "ab046ad7fdae"
+          ],
+          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
+          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T12:25:35.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -273,6 +294,44 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "2d9c6a9d488a",
+          "outrosIds": [
+            "9a1d6677e619",
+            "3e463798f87c"
+          ],
+          "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzhobURaWWNYTWNxdWhZZmxPc3dDQUlkMWdxbUJFcnJ4WlJxZXc0ejdPczlWMEQzR1pLckhyMWZ6ZkdvUFNuUEd2amRjY2I1eEpfSE01aUpwQmtGLXlUN3VBQ3FTU2VSVnRsNGJfR0d0c3l6WHZFXzRCN0NYU3d0VGg1ZnZBYnI0LXJ5WXZIcUR0NU5zLTBXWHQtVFNDaWZUa1pBblYwWExMeUtYN3VCNVBvT2JkWHBpcUE0REEzZlZPYkQyZW11ejVqM3NFN19XaVo5WVVuc3dMYzJsSlEzNmxzVW1DdUp1Wng4?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T21:09:09.000Z",
+          "tambemEm": [
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+          ],
+          "foto": null,
+          "pontos": 26
+        },
+        {
+          "id": "9aa223afd039",
+          "outrosIds": [
+            "a72ab5ae379a"
+          ],
+          "titulo": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
+          "resumo": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos O post Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T19:14:49.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "ff4f9164f2b3",
           "outrosIds": [],
@@ -288,21 +347,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "95ec836d4a39",
+          "id": "df4c3251f81d",
           "outrosIds": [],
-          "titulo": "Opinião | Boicote ao Claude cresce e lideranças da IA acusam Anthropic de concentrar poder",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0RZRFlfOEZWeTZxNllzQ2RzWkVSNDI5M0dZSl94UTNZTjVJOWV3eHJzRUU4dkpOS1VfeEZCakJYQV90dnlPUUVNTFdCV0FmOFR1MHh6c3JUQS1idkdVMGtmVk1Yd2haQkRncHh5WUpjSHBaVVlOUkRBSVl1MGFrbU85bkhRWEVUTWcxelhELVVUMTk0UVQ4bE4zOVEyeHVPMXZHOTNycUFoNFB3WkFjTjRpUzdQb3VxcGctajlUemtEYUNHem5iY3NMZlZZMmZaZTloc3RR?oc=5",
-          "fonte": "Estadão",
+          "titulo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
+          "resumo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini O Google anunciou, neste domingo (27), que come&ccedil;ou a implementar restri&ccedil;&otilde;es no Gemini para impedir que a intelig&ecirc;ncia artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
+          "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-28T03:39:07.000Z",
+          "data": "2026-12-28T18:27:00.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 22
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         },
         {
           "id": "c4dba353c9e4",
@@ -320,40 +382,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fall-new-gallery-1024x654-1-767x490-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
-        },
-        {
-          "id": "4324532b8d7a",
-          "outrosIds": [],
-          "titulo": "SK Hynix antecipa produção de nova geração de chips de memória para IA",
-          "resumo": "O novo produto é uma evolução da memória de alta largura de banda (HBM, na sigla em inglês), tecnologia essencial para alimentar o processamento de grandes volumes de dados exigido pelos modelos de IA The post SK Hynix antecipa produção de nova geração de chips de memória para IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/sk-hynix-antecipa-producao-de-nova-geracao-de-chips-de-memoria-para-ia/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T17:32:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-11T135709Z_1_LYNXMPEM1A0VS_RTROPTP_4_TECH-BYTEDANCE-IA-SAMSUNG.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2F2026-02-11T135709Z_1_LYNXMPEM1A0VS_RTROPTP_4_TECH-BYTEDANCE-IA-SAMSUNG.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
-        },
-        {
-          "id": "340844982d21",
-          "outrosIds": [],
-          "titulo": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas",
-          "resumo": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas O CEO da Microsoft, Satya Nadella, afirmou neste domingo (27) que, apesar dos avan&ccedil;os da intelig&ecirc;ncia artificial (IA), ainda se questiona se a tecnologia vai realmente melhorar a vida das pessoas. &ldquo;Embora muitas vezes as…",
-          "link": "https://canaltech.com.br/mercado/ceo-da-microsoft-questiona-se-a-ia-vai-realmente-melhorar-a-vida-das-pessoas/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T12:35:24.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FY2kM5QYFoMxmh1NAMnuHju29U-s%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fabcfacc9-6548-48c7-85e4-92ff0b5af95d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FY2kM5QYFoMxmh1NAMnuHju29U-s%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fabcfacc9-6548-48c7-85e4-92ff0b5af95d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         }
       ]
     }
@@ -559,7 +587,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 9,
+      "itens": 14,
       "erro": null
     }
   ]
