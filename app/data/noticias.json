@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T11:26:25.373Z",
+  "geradoEm": "2026-12-28T12:17:46.543Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -48,6 +48,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "c390aadeb4dd",
+          "outrosIds": [],
+          "titulo": "Último Focus do ano mostra inflação mais alta e economia menor; veja o relatório desta segunda-feira (28)",
+          "resumo": "Os economistas ouvidos pelo Banco Central (BC) ajustaram as expectativas para economia brasileira, mostrou o Relatório Focus divulgado nesta segunda-feira (28). Para 2027, a estimativa do IPCA ficou estável em 5,38%, ainda em nível elevado. Já para 2028, a projeção subiu de 4,07% para 4,10%, na segunda semana…",
+          "link": "https://www.moneytimes.com.br/ultimo-focus-do-ano-mostra-inflacao-mais-alta-e-economia-menor-veja-o-relatorio-desta-segunda-feira-28-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T11:41:26.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F06%2Fbanco-central-focus-inflacao-ipca.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "948178b46a02",
           "outrosIds": [],
           "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
@@ -63,23 +80,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "e56b0f4cb3de",
-          "outrosIds": [],
-          "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
-          "resumo": "2026 foi marcado por reviravoltas. O dólar começou 2026 cotado na faixa R$ 5,50 e encontrou espaço para uma desvalorização expressiva nos primeiros meses do ano. Mas no segundo semestre, a pressão doméstica levou o câmbio a ultrapassar a marca de R$ 6. Entre o diferencial de juros, as decisões do Federal Reserve…",
-          "link": "https://www.moneytimes.com.br/o-que-aconteceu-com-o-dolar-em-2026-seis-fatores-explicam-a-montanha-russa-do-cambio-lils/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T10:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         },
         {
           "id": "1a2457cbeb16",
@@ -143,6 +143,27 @@
           "pontos": 24
         },
         {
+          "id": "47bdfa2c7b04",
+          "outrosIds": [
+            "28c1b0be876b"
+          ],
+          "titulo": "Ibovespa hoje: ataque a Cuba, lei dos chips e último Focus movem os mercados",
+          "resumo": "B3 volta do Natal com três pregões na semana; futuros de Nova York caem",
+          "link": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T07:56:16.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F10%2FDSC9952baixa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F10%2FDSC9952baixa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
           "id": "cdec7edb36ad",
           "outrosIds": [],
           "titulo": "Dividendos bilionários da Prio, desafio de R$ 450 bi de Trabuco e hotel de luxo: as mais lidas da semana",
@@ -175,23 +196,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "1baae5e42e11",
-          "outrosIds": [],
-          "titulo": "Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026",
-          "resumo": "Bolsa brasileira viveu ano de extremos, com recordes históricos, maior alta diária desde 2020, tombo após as eleições e recuperação impulsionada por mudanças na equipe econômica The post Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T09:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-27-180848.png%3Ffit%3D922%252C617%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FCaptura-de-tela-2026-12-27-180848.png%3Ffit%3D922%252C617%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -312,14 +316,14 @@
       "id": "bcb",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 10,
+      "itens": 0,
       "erro": null
     },
     {
       "id": "bcb-copom",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 10,
+      "itens": 0,
       "erro": null
     },
     {
@@ -333,7 +337,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 2,
+      "itens": 3,
       "erro": null
     },
     {
