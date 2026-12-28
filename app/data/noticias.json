@@ -1,15 +1,64 @@
 {
-  "geradoEm": "2026-12-28T12:17:46.543Z",
+  "geradoEm": "2026-12-28T15:17:30.275Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
-      "janelaHoras": 96,
+      "janelaHoras": 48,
       "itens": [
         {
+          "id": "87877baf8906",
+          "outrosIds": [],
+          "titulo": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+          "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, propôs nesta segunda-feira (28) mudanças no Regimento Interno da Corte para impedir que um ministro derrube decisão monocrática (individual) do outro, no que ficou conhecido como “guerra de liminares”. A proposta de emenda regimental propõe a criação de um…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T15:06:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 29
+        },
+        {
+          "id": "15e2f2a10c4c",
+          "outrosIds": [],
+          "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+          "resumo": "Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua publicação. A norma determina que o…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T14:19:01.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
+          "id": "e8bb4f5ab37c",
+          "outrosIds": [],
+          "titulo": "Medida provisória abre crédito de R$ 3 bilhões para precatórios do Fundef",
+          "resumo": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (Fundef). Esses precatórios decorrem…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T12:55:14.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fmedida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef%2F52888006738_a65dca975b_o.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fmedida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef%2F52888006738_a65dca975b_o.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
           "id": "824f45e83c21",
-          "outrosIds": [
-            "f3f62a161eb8"
-          ],
+          "outrosIds": [],
           "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
           "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso…",
           "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
@@ -21,23 +70,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXfuQnwfXqYlkKvgtzxAK7UY-alI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F21%2F55603645624_ea872fc2f4_o.jpg%3Fitok%3DAXSGO_dE&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FXfuQnwfXqYlkKvgtzxAK7UY-alI%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F10%2F21%2F55603645624_ea872fc2f4_o.jpg%3Fitok%3DAXSGO_dE&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
-        },
-        {
-          "id": "b0938d9ec10a",
-          "outrosIds": [],
-          "titulo": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
-          "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta quinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023. Como relator das execuções penais, Moraes já revisou um total de 337 penas dos condenados pela invasão e depredação das sedes dos Três…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-24T20:32:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F-16nGZpchrAn5nuOOp88c1ymj4M%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fstf_1908200973.jpg%3Fitok%3DFIGJWHNl&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 15
         }
@@ -65,21 +97,21 @@
           "pontos": 24
         },
         {
-          "id": "948178b46a02",
+          "id": "e56b0f4cb3de",
           "outrosIds": [],
-          "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
-          "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em meio às…",
-          "link": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+          "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+          "resumo": "2026 foi marcado por reviravoltas. O dólar começou 2026 cotado na faixa R$ 5,50 e encontrou espaço para uma desvalorização expressiva nos primeiros meses do ano. Mas no segundo semestre, a pressão doméstica levou o câmbio a ultrapassar a marca de R$ 6. Entre o diferencial de juros, as decisões do Federal Reserve…",
+          "link": "https://www.moneytimes.com.br/o-que-aconteceu-com-o-dolar-em-2026-seis-fatores-explicam-a-montanha-russa-do-cambio-lils/",
           "fonte": "Money Times",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-27T14:45:00.000Z",
+          "data": "2026-12-28T10:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "1a2457cbeb16",
@@ -101,6 +133,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FbvpvK8qG5DzyVL7DyAExVjIKpo4%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moeda_020120a84t47535212.jpg%3Fitok%3Dth9qNyMT&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
+        },
+        {
+          "id": "086ab9e782b4",
+          "outrosIds": [],
+          "titulo": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+          "resumo": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que desestabilizaram a economia mundial, do tarifaço dos Estados Unidos, das eleições gerais e de um dos maiores juros do planeta, o Senado…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T13:04:12.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fem-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia%2F20260826_00055pg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fem-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia%2F20260826_00055pg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -143,23 +192,44 @@
           "pontos": 24
         },
         {
-          "id": "47bdfa2c7b04",
+          "id": "c68d1011163d",
           "outrosIds": [
-            "28c1b0be876b"
+            "ab046ad7fdae"
           ],
-          "titulo": "Ibovespa hoje: ataque a Cuba, lei dos chips e último Focus movem os mercados",
-          "resumo": "B3 volta do Natal com três pregões na semana; futuros de Nova York caem",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T07:56:16.000Z",
+          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
+          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T12:25:35.000Z",
           "tambemEm": [
-            "Money Times"
+            "Valor Investe"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F10%2FDSC9952baixa.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2020%2F10%2FDSC9952baixa.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "dfc203201884",
+          "outrosIds": [
+            "1baae5e42e11"
+          ],
+          "titulo": "Do recorde ao circuit breaker: cinco fatores que ditaram o rumo do Ibovespa em 2026",
+          "resumo": "O Ibovespa (IBOV) começou 2026 em ritmo de euforia, embalado pela entrada de capital estrangeiro e por uma rotação global de investimentos que levou recursos para mercados emergentes. O principal índice da B3 chegou a superar os 199 mil pontos, mas a trajetória não foi linear: a guerra no Oriente Médio, a saída de…",
+          "link": "https://www.moneytimes.com.br/fluxo-estrangeiro-guerra-e-eleicao-os-cinco-fatores-que-ditaram-o-rumo-do-ibovespa-em-2026-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T15:00:00.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fmercado-mercados-wall-street-ibovespa-ibov-bolsas-morning.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fmercado-mercados-wall-street-ibovespa-ibov-bolsas-morning.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
         },
@@ -179,23 +249,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F05%2FPrio-PRIO3-Foto-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "76cda295c8ce",
-          "outrosIds": [],
-          "titulo": "As 10 ações que mais subiram no ano ainda valem a pena em 2027?",
-          "resumo": "Quem investiu nas 10 ações que mais subiram na bolsa em 2026 teve um ano bem acima da média. Enquanto o Ibovespa avançou 3,4% até 21 de dezembro, esse grupo rendeu em média 42,7%, já contando dividendos. Mas o que sobe forte em um ano nem sempre repete o resultado no seguinte, ainda mais quando parte desse ganho já…",
-          "link": "https://valorinveste.globo.com/mercados/renda-variavel/noticia/2026/12/26/as-10-acoes-que-mais-subiram-no-ano-ainda-valem-a-pena-em-2027.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-26T12:47:52.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     },
@@ -203,6 +256,23 @@
       "nome": "Inteligência artificial",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "ff4f9164f2b3",
+          "outrosIds": [],
+          "titulo": "OpenAI diz que sua IA desvendou enigma de US$ 1 milhão",
+          "resumo": "Empresa publicou oito artigos sobre um dos Problemas do Milênio da matemática, mas especialistas ainda precisam avaliar o resultado O post OpenAI diz que sua IA desvendou enigma de US$ 1 milhão apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/28/pro/openai-diz-que-sua-ia-desvendou-enigma-de-um-milhao-de-dolares/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T13:10:09.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "95ec836d4a39",
           "outrosIds": [],
@@ -226,24 +296,27 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-28T07:11:00.000Z",
+          "data": "2026-12-28T13:09:22.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
         },
         {
-          "id": "7ae5d5093d75",
+          "id": "340844982d21",
           "outrosIds": [],
-          "titulo": "Dedicated cryptanalysis safeguards for Gemini",
-          "resumo": "",
-          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "fonte": "Google DeepMind",
+          "titulo": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas",
+          "resumo": "CEO da Microsoft questiona se a IA vai realmente melhorar a vida das pessoas O CEO da Microsoft, Satya Nadella, afirmou neste domingo (27) que, apesar dos avan&ccedil;os da intelig&ecirc;ncia artificial (IA), ainda se questiona se a tecnologia vai realmente melhorar a vida das pessoas. &ldquo;Embora muitas vezes as…",
+          "link": "https://canaltech.com.br/mercado/ceo-da-microsoft-questiona-se-a-ia-vai-realmente-melhorar-a-vida-das-pessoas/",
+          "fonte": "Canaltech",
           "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-27T14:50:31.000Z",
+          "categoria": "imprensa",
+          "data": "2026-12-28T12:35:24.000Z",
           "tambemEm": [],
-          "foto": null,
-          "pontos": 15
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FY2kM5QYFoMxmh1NAMnuHju29U-s%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fabcfacc9-6548-48c7-85e4-92ff0b5af95d.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FY2kM5QYFoMxmh1NAMnuHju29U-s%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fabcfacc9-6548-48c7-85e4-92ff0b5af95d.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
         }
       ]
     }
@@ -316,14 +389,14 @@
       "id": "bcb",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 0,
+      "itens": 10,
       "erro": null
     },
     {
       "id": "bcb-copom",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 0,
+      "itens": 10,
       "erro": null
     },
     {
@@ -449,7 +522,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 9,
+      "itens": 10,
       "erro": null
     }
   ]
