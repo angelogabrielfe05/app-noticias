@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T09:17:44.561Z",
+  "geradoEm": "2026-12-28T11:26:25.373Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -65,6 +65,23 @@
           "pontos": 22
         },
         {
+          "id": "e56b0f4cb3de",
+          "outrosIds": [],
+          "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+          "resumo": "2026 foi marcado por reviravoltas. O dólar começou 2026 cotado na faixa R$ 5,50 e encontrou espaço para uma desvalorização expressiva nos primeiros meses do ano. Mas no segundo semestre, a pressão doméstica levou o câmbio a ultrapassar a marca de R$ 6. Entre o diferencial de juros, as decisões do Federal Reserve…",
+          "link": "https://www.moneytimes.com.br/o-que-aconteceu-com-o-dolar-em-2026-seis-fatores-explicam-a-montanha-russa-do-cambio-lils/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T10:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fdolar-estrangeiros-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 21
+        },
+        {
           "id": "1a2457cbeb16",
           "outrosIds": [
             "6b4e6fe45674"
@@ -91,6 +108,40 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "6bc6b3e97f7b",
+          "outrosIds": [],
+          "titulo": "Ambev (ABEV3), Hypera (HYPE3), CPFL Energia (CPFL3) e mais 11 empresas pagam dividendos nesta semana",
+          "resumo": "Ambev (ABEV3), Hypera (HYPE3), CPFL Energia (CPFL3) são algumas das empresas listadas no Ibovespa que distribuem dividendos ou juros sobre capital próprio (JCP) aos seus acionistas nesta semana. Na segunda-feira que encerra o ano (28), a JSL (JSLG3) distribui dividendos de R$ 0,7402 aos acionistas com posição…",
+          "link": "https://www.moneytimes.com.br/ambev-abev3-hypera-hype3-cpfl-energia-cpfl3-e-mais-onze-empresas-pagam-dividendos-nesta-semana-mlem/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T10:15:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "ead77f37f6ef",
+          "outrosIds": [],
+          "titulo": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026",
+          "resumo": "Enquanto a Compass rompeu um jejum de quase cinco anos sem estreias na bolsa, fusões, OPAs e recompras redesenharam o mercado acionário — e as perspectivas para 2027 seguem cercadas de cautela The post Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026 appeared first on…",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/um-ipo-solitario-e-a-onda-de-despedidas-na-b3-o-esvaziamento-que-marcou-a-bolsa-brasileira-em-2026-bdap/",
+          "fonte": "Seu Dinheiro",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T09:40:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F10%2Fdespedidas-b3-1-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2025%2F10%2Fdespedidas-b3-1-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
         {
           "id": "cdec7edb36ad",
           "outrosIds": [],
@@ -160,7 +211,7 @@
           "data": "2026-12-28T03:39:07.000Z",
           "tambemEm": [],
           "foto": null,
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "5f5466649eea",
@@ -171,7 +222,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-28T04:08:45.000Z",
+          "data": "2026-12-28T07:11:00.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
