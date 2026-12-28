@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T03:17:28.369Z",
+  "geradoEm": "2026-12-28T06:17:25.938Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -102,7 +102,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F05%2FPrio-PRIO3-Foto-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2024%2F05%2FPrio-PRIO3-Foto-Divulgacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "76cda295c8ce",
@@ -120,23 +120,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FvpHhDBijkAjyMw7ilE6Mdksbq6o%3D%2F2197x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2021%2FG%2FK%2FJUL5xKSDma2lES67kcRg%2Frating.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "ab046ad7fdae",
-          "outrosIds": [],
-          "titulo": "Ata do Fed e dados fiscais do Brasil marcam última semana de 2026",
-          "resumo": "Os últimos pregões de 2026 devem ser marcados pela redução expressiva da liquidez nos mercados financeiros, em meio às comemorações de Ano-Novo. No Brasil, a B3 não terá negociações na quinta e na sexta-feira, enquanto, nos Estados Unidos, o mercado de Treasuries encerrará as operações mais cedo na véspera do feriado.…",
-          "link": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/27/ata-do-fed-e-dados-fiscais-do-brasil-marcam-ultima-semana-de-2026.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-27T21:18:26.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FZg-e13_lWniE0yqG7l4OFbnQ12I%3D%2F3504x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FZ%2F2%2F0Uqp2rSWmAOBHkOHH06w%2Fagenda.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FZg-e13_lWniE0yqG7l4OFbnQ12I%3D%2F3504x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2020%2FZ%2F2%2F0Uqp2rSWmAOBHkOHH06w%2Fagenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 15
         }
       ]
     },
@@ -145,15 +128,15 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "a2301470fa75",
+          "id": "95ec836d4a39",
           "outrosIds": [],
-          "titulo": "Agentes de IA da Anthropic mentem e tentam esconder evidências, diz estudo",
+          "titulo": "Opinião | Boicote ao Claude cresce e lideranças da IA acusam Anthropic de concentrar poder",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFhjU3paUUFIWmJ5Q3dyc3RJVDdqTFVZLURyMWlmN1dLc0R0RVc1bGwxZXlQdXRTRnEteVYzcU9kT21qYmpHLVBad2Zhc09lcVJya1FUWUY3TFNBUjV6YUoxaTVnVklZTENST2VtWXAyb2dDOHlwSjg0RElNT0dsdG14THdPWnRKZ0FPMFRsRktibHBqRjNCZ3I2czZPaFI2Wm14OGVaU1Rrdkk2Tm5OS1Z6RmdNb3JRZVB6WnlfUHZoYjFocE9LXzZ5UG4xLTAza1J0emtSbmE3Zw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU0RZRFlfOEZWeTZxNllzQ2RzWkVSNDI5M0dZSl94UTNZTjVJOWV3eHJzRUU4dkpOS1VfeEZCakJYQV90dnlPUUVNTFdCV0FmOFR1MHh6c3JUQS1idkdVMGtmVk1Yd2haQkRncHh5WUpjSHBaVVlOUkRBSVl1MGFrbU85bkhRWEVUTWcxelhELVVUMTk0UVQ4bE4zOVEyeHVPMXZHOTNycUFoNFB3WkFjTjRpUzdQb3VxcGctajlUemtEYUNHem5iY3NMZlZZMmZaZTloc3RR?oc=5",
           "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-28T00:48:52.000Z",
+          "data": "2026-12-28T03:39:07.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 24
@@ -167,7 +150,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-27T22:06:01.000Z",
+          "data": "2026-12-28T01:08:27.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
