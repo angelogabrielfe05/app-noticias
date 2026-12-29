@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T12:17:28.931Z",
+  "geradoEm": "2026-12-29T15:17:29.952Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -20,11 +20,13 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FGy9oGZ4v2G7AggwmrHTpvMYDD1E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F02%2F02%2Fpzzb8472.jpg%3Fitok%3DxZN5GM1L&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 25
         },
         {
           "id": "15e2f2a10c4c",
-          "outrosIds": [],
+          "outrosIds": [
+            "cbfb25af0ccf"
+          ],
           "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
           "resumo": "Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua publicação. A norma determina que o…",
           "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
@@ -32,12 +34,31 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-28T14:19:01.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Agência Câmara"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Flei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular%2F20261217_03111cm.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 25
+        },
+        {
+          "id": "de3b9957133e",
+          "outrosIds": [],
+          "titulo": "Profissão de brigadista florestal tem regulamentação aprovada e texto vai à sanção presidencial",
+          "resumo": "Proposta reconhece a atividade profissional, estabelece direitos e garantias aos trabalhadores e fortalece as ações de prevenção e combate aos incêndios florestais no país",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T10:53:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "e37e8bc3424b",
@@ -76,26 +97,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fvetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus%2Fequoterapia-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
-        },
-        {
-          "id": "aeacb59eb7bd",
-          "outrosIds": [
-            "9023e96d5dd6",
-            "de5b8478c4e2"
-          ],
-          "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
-          "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta segunda-feira (28) negar a redução de pena pedida pelo ex-deputado Daniel Silveira, condenado por ameaças a ministros da Corte. A defesa de Silveira havia pedido a aplicação da recém-validada Lei da Dosimetria , que modificou os critérios…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T16:45:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRiHdjT5yRNPqzPsImQAalfHprjc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fimg20190424160335019_0.jpg%3Fitok%3DuiyPY0Ex&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FRiHdjT5yRNPqzPsImQAalfHprjc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fimg20190424160335019_0.jpg%3Fitok%3DuiyPY0Ex&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -142,6 +143,23 @@
           "pontos": 28
         },
         {
+          "id": "0eb9210b2d35",
+          "outrosIds": [],
+          "titulo": "LCI, LCA, CRI e CRA começam a cobrar Imposto de Renda nesta sexta-feira. Entenda",
+          "resumo": "Os Certificados de Recebíveis do Agronegócio e Imobiliários (CRAs e CRIs), as Letras de Crédito do Agronegócio e Imobiliário (LCAs e LCIs) e as Letras Imobiliárias Garantidas (LIGs) emitidos a partir de sexta-feira (1º) passarão a cobrar 5% de Imposto de Renda sobre os rendimentos, conforme determinou a lei do ajuste…",
+          "link": "https://valorinveste.globo.com/produtos/renda-fixa/lci-e-lca/noticia/2026/12/29/lci-lca-cri-e-cra-comecam-a-cobrar-imposto-de-renda-nesta-sexta-feira-entenda.ghtml",
+          "fonte": "Valor Investe",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T13:26:39.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "c26b13afe78f",
           "outrosIds": [],
           "titulo": "Tesouro eleva projeção da dívida para 92,1% do PIB em 2031 e cita juros mais altos",
@@ -174,26 +192,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "8d11404d14cb",
-          "outrosIds": [
-            "0c7eaf69835e",
-            "f14455c3d3f4",
-            "c441d91cc026"
-          ],
-          "titulo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
-          "resumo": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%). É a menor taxa da série histórica,...",
-          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
-          "fonte": "IBGE",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T12:00:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": null,
-          "pontos": 20
         }
       ]
     },
@@ -243,6 +241,40 @@
           "pontos": 26
         },
         {
+          "id": "d6cd3a24cb7c",
+          "outrosIds": [],
+          "titulo": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
+          "resumo": "Enquanto boa parte das atenções dos investidores está voltada para as ações que compõem o Ibovespa (IBOV), alguns papéis fora do principal índice da bolsa brasileira ganharam espaço nas negociações ao longo de 2026. Um levantamento da Elos Ayta Consultoria mostra que 32 ativos negociados na B3 (B3SA3) mais que…",
+          "link": "https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T14:50:38.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "56632564c3f9",
+          "outrosIds": [],
+          "titulo": "Fundo imobiliário tem valorização em imóveis e patrimônio sobe mais de 21%; Ifix recua",
+          "resumo": "O fundo de investimento imobiliário BB Renda Corporativa (BBRC11) informou, nesta terça-feira (29), a conclusão do laudo de avaliação dos ativos imobiliários que compõem sua carteira, com impacto positivo de 21,52% sobre seu patrimônio líquido. Segundo fato relevante divulgado pela Bem DTVM, administradora do fundo, a…",
+          "link": "https://www.moneytimes.com.br/fundo-imobiliario-tem-valorizacao-em-imoveis-e-patrimonio-sobe-2152-ifix-recua-jcav/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T12:46:39.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "c68d1011163d",
           "outrosIds": [
             "5000086b87a3",
@@ -264,45 +296,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
-        },
-        {
-          "id": "5c381d0dd3e9",
-          "outrosIds": [
-            "4d0e312aaffa"
-          ],
-          "titulo": "Crise entre EUA e Cuba chega à bolsa brasileira: entenda o impacto sobre o Ibovespa",
-          "resumo": "Os investidores mal voltaram do recesso do Natal e já sentem a pressão de novas tensões geopolíticas. Após os ataques dos EUA a Cuba nesta segunda-feira (28), o Ibovespa retornou ao campo negativo. Com o aumento da aversão ao risco nos mercados internacionais, o principal índice da bolsa brasileira chegou a ter apenas…",
-          "link": "https://www.moneytimes.com.br/crise-entre-eua-e-cuba-chega-a-bolsa-brasileira-entenda-o-impacto-sobre-o-ibovespa-davs/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T15:20:09.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fbandeira-de-cuba-e-dos-eua-pintada-em-uma-parede-de-concreto.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fbandeira-de-cuba-e-dos-eua-pintada-em-uma-parede-de-concreto.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 23
-        },
-        {
-          "id": "3dc8f79590d7",
-          "outrosIds": [],
-          "titulo": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
-          "resumo": "Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -311,18 +305,64 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "2d8ebf6383a2",
-          "outrosIds": [],
-          "titulo": "Nvidia vs. Anthropic: quem vai dominar o mercado de IA em 2027?",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZE5hUUZ6V3UwN3ZhNV9SYU5FVHFjUVFSLVVRUWxzMm1oNTMwNi1NbDRHdVRjaVVrR19OdWxva1RxNUFlZUgyS2lxTzNLYzBsZ0VWbVNhdVk4WXNRQk51dF9ZUnFER20xOGI1c3F0RDljR3E2b1NaSDE5NVZ6NTV6VktUWUlOblBpQk1ZN2l1VXJCWEd6WnYtOXYyV2g2cHYzUnJEdUZ4dTA2ZURNbW9WN1pFOGx4OFE?oc=5",
-          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "id": "cc89b2e904bb",
+          "outrosIds": [
+            "30e4948c587c",
+            "7cf5723212ab"
+          ],
+          "titulo": "Sete pesquisadores, um processo: o que ex-funcionários contam sobre a corrida da IA",
+          "resumo": "Ex-pesquisadores de OpenAI e Anthropic detalham esforços para redução de padrões de segurança The post Sete pesquisadores, um processo: o que ex-funcionários contam sobre a corrida da IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/sete-pesquisadores-um-processo-o-que-ex-funcionarios-contam-sobre-a-corrida-da-ia/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-29T11:58:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-29T13:00:42.000Z",
+          "tambemEm": [
+            "Valor Econômico"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fseguranca-digital-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fseguranca-digital-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "2d9c6a9d488a",
+          "outrosIds": [
+            "f2dada328594",
+            "9a1d6677e619",
+            "3e463798f87c"
+          ],
+          "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzhobURaWWNYTWNxdWhZZmxPc3dDQUlkMWdxbUJFcnJ4WlJxZXc0ejdPczlWMEQzR1pLckhyMWZ6ZkdvUFNuUEd2amRjY2I1eEpfSE01aUpwQmtGLXlUN3VBQ3FTU2VSVnRsNGJfR0d0c3l6WHZFXzRCN0NYU3d0VGg1ZnZBYnI0LXJ5WXZIcUR0NU5zLTBXWHQtVFNDaWZUa1pBblYwWExMeUtYN3VCNVBvT2JkWHBpcUE0REEzZlZPYkQyZW11ejVqM3NFN19XaVo5WVVuc3dMYzJsSlEzNmxzVW1DdUp1Wng4?oc=5",
+          "fonte": "Estadão",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-28T21:09:09.000Z",
+          "tambemEm": [
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+            "Canaltech"
+          ],
           "foto": null,
-          "pontos": 24
+          "pontos": 26
+        },
+        {
+          "id": "7321f16edb81",
+          "outrosIds": [],
+          "titulo": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
+          "resumo": "Texto ainda será analisado pelo Plenário da Câmara",
+          "link": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T12:51:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216201041448-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216201041448-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "9aa223afd039",
@@ -358,38 +398,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "df4c3251f81d",
-          "outrosIds": [],
-          "titulo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
-          "resumo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini O Google anunciou, neste domingo (27), que come&ccedil;ou a implementar restri&ccedil;&otilde;es no Gemini para impedir que a intelig&ecirc;ncia artificial (IA) seja utilizada para quebrar sistemas de criptografia que protegem…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T18:27:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "86b6ede8ccb4",
-          "outrosIds": [],
-          "titulo": "- Anthropic",
-          "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
-          "fonte": "Anthropic (site oficial)",
-          "oficial": false,
-          "categoria": "empresa",
-          "data": "2026-12-29T08:01:08.000Z",
-          "tambemEm": [],
-          "foto": null,
-          "pontos": 17
+          "pontos": 20
         }
       ]
     }
@@ -483,7 +492,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 11,
+      "itens": 15,
       "erro": null
     },
     {
@@ -595,7 +604,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 12,
+      "itens": 13,
       "erro": null
     }
   ]
