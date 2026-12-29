@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T18:17:31.145Z",
+  "geradoEm": "2026-12-29T21:17:29.685Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -176,7 +176,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "c26b13afe78f",
@@ -202,6 +202,34 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "c68d1011163d",
+          "outrosIds": [
+            "c69896121a80",
+            "aa8acaf59b89",
+            "e0e5b5480f85",
+            "216170414a87",
+            "ab046ad7fdae"
+          ],
+          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
+          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T12:25:35.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Exame Invest",
+            "Valor Investe",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
+        {
           "id": "4c1ab8eb5991",
           "outrosIds": [],
           "titulo": "“FIIs se provaram novamente em 2026”, afirma sócio do Clube FII",
@@ -219,46 +247,6 @@
           "pontos": 30
         },
         {
-          "id": "0e4a27607893",
-          "outrosIds": [],
-          "titulo": "Ibovespa B3 fecha estável, em dia de cautela com ataque à Cuba; dólar vai a R$ 5,68",
-          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta segunda-feira (28) e o que movimentou os ativos",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fecha-estavel-em-dia-de-cautela-com-ataque-a-cuba-dolar-vai-a-r-568/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T21:53:18.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F28185227%2Fibovespa-b3-fecha-estavel-em-dia-de-cautela-com-ataque-a-cuba-dolar-vai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F28185227%2Fibovespa-b3-fecha-estavel-em-dia-de-cautela-com-ataque-a-cuba-dolar-vai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "aa8acaf59b89",
-          "outrosIds": [
-            "1c20843ad28a",
-            "216170414a87"
-          ],
-          "titulo": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
-          "resumo": "Dow Jones, S&P 500 e Nasdaq recuaram, enquanto investidores acompanharam as tensões geopolíticas e as novas restrições à exportação de chips avançados The post Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T21:53:15.000Z",
-          "tambemEm": [
-            "Exame Invest",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-29T060934Z_964769431_RC25EKAJLMU1_RTRMADP_3_USA-MARKETS-IRAN-TRADING.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-29T060934Z_964769431_RC25EKAJLMU1_RTRMADP_3_USA-MARKETS-IRAN-TRADING.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "d6cd3a24cb7c",
           "outrosIds": [],
           "titulo": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
@@ -273,7 +261,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "56632564c3f9",
@@ -290,7 +278,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
+        },
+        {
+          "id": "3dc8f79590d7",
+          "outrosIds": [],
+          "titulo": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
+          "resumo": "Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -299,101 +304,100 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "cc89b2e904bb",
+          "id": "02456bcda855",
           "outrosIds": [
-            "87950286859b",
             "30e4948c587c",
-            "7cf5723212ab"
+            "7cf5723212ab",
+            "9aa223afd039",
+            "a72ab5ae379a"
           ],
-          "titulo": "Sete pesquisadores, um processo: o que ex-funcionários contam sobre a corrida da IA",
-          "resumo": "Ex-pesquisadores de OpenAI e Anthropic detalham esforços para redução de padrões de segurança The post Sete pesquisadores, um processo: o que ex-funcionários contam sobre a corrida da IA appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/sete-pesquisadores-um-processo-o-que-ex-funcionarios-contam-sobre-a-corrida-da-ia/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T13:00:42.000Z",
-          "tambemEm": [
-            "Valor Econômico"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fseguranca-digital-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fseguranca-digital-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "2d9c6a9d488a",
-          "outrosIds": [
-            "f2dada328594",
-            "9a1d6677e619",
-            "3e463798f87c"
-          ],
-          "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+          "titulo": "OpenAI e Anthropic negligenciam regras de segurança, dizem ex-funcionários",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzhobURaWWNYTWNxdWhZZmxPc3dDQUlkMWdxbUJFcnJ4WlJxZXc0ejdPczlWMEQzR1pLckhyMWZ6ZkdvUFNuUEd2amRjY2I1eEpfSE01aUpwQmtGLXlUN3VBQ3FTU2VSVnRsNGJfR0d0c3l6WHZFXzRCN0NYU3d0VGg1ZnZBYnI0LXJ5WXZIcUR0NU5zLTBXWHQtVFNDaWZUa1pBblYwWExMeUtYN3VCNVBvT2JkWHBpcUE0REEzZlZPYkQyZW11ejVqM3NFN19XaVo5WVVuc3dMYzJsSlEzNmxzVW1DdUp1Wng4?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYkEtSGc4aXZYckJaanplc2lfRVVTWGJqUG4yd1FFUjJqMTBJTU1wbGhvOWxqTE9yUHQ4Yzd0LWtEdElub1IwOWJlLThUWDFKbXdEbnViTVczWEpXUWY3aWxvSlhOTU9EbldKeFRDQk1CendjWlYxOHB6NmRNZlBTZXp0NlQ3aHJONlhXNXlwUEpWazM5SWZ1U0JjQjB2S0FiU25sYVRkNTlTRVBTX1ZRWmd4WHcydW5CYUhXVHJJTmxfeG5NRXA4YThraEZMeThtRFJkb2llbjIydw?oc=5",
           "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-28T21:09:09.000Z",
+          "data": "2026-12-29T19:07:24.000Z",
           "tambemEm": [
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-            "Canaltech"
+            "Valor Econômico",
+            "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 28
         },
         {
           "id": "2f0b302e531b",
-          "outrosIds": [],
-          "titulo": "Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro",
-          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro appeared first on InfoMoney .",
+          "outrosIds": [
+            "b6c46750a664"
+          ],
+          "titulo": "Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2",
+          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2 appeared first on InfoMoney .",
           "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-29T17:27:50.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Olhar Digital"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
+          "pontos": 25
+        },
+        {
+          "id": "5b672c53a43a",
+          "outrosIds": [],
+          "titulo": "Google testa modo offline no Gemini para conversar com IA sem internet",
+          "resumo": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitir&aacute; aos usu&aacute;rios conversar com a intelig&ecirc;ncia artificial (IA) mesmo quando o celular estiver sem acesso &agrave; internet . A ferramenta utilizar&aacute; um modelo de…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T20:03:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
           "pontos": 24
         },
         {
-          "id": "7321f16edb81",
+          "id": "32acb7473680",
           "outrosIds": [],
-          "titulo": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
-          "resumo": "Texto ainda será analisado pelo Plenário da Câmara",
-          "link": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T12:51:00.000Z",
+          "titulo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras na conversa",
+          "resumo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras na conversa A OpenAI trabalha em um player do Spotify que poder&aacute; permitir aos usu&aacute;rios do ChatGPT ouvir m&uacute;sicas inteiras diretamente nas conversas com a intelig&ecirc;ncia artificial (IA) , sem precisar abrir o aplicativo de…",
+          "link": "https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T18:28:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216201041448-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261216201041448-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FKniKeDfvUQSbniNpVh_rK28jmLY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c697a6b-8e12-4892-ae5d-0453134d9911.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FKniKeDfvUQSbniNpVh_rK28jmLY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c697a6b-8e12-4892-ae5d-0453134d9911.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 24
         },
         {
-          "id": "9aa223afd039",
+          "id": "f65600911639",
           "outrosIds": [
-            "a72ab5ae379a"
+            "150d6275f8ca"
           ],
-          "titulo": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
-          "resumo": "Declarações apresentadas à Justiça dos EUA apontam pressão para acelerar lançamentos de IA, reduzir avaliações de risco e contornar exigências internas; empresas contestam relatos O post Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+          "titulo": "Anthropic remove ferramenta que monitorava computadores de usuários do Claude",
+          "resumo": "Batizado de “Umber Finch”, o recurso provocou uma onda de críticas por permitir verificações remotas de dados do dispositivo e de atividades realizadas dentro do próprio chatbot O post Anthropic remove ferramenta que monitorava computadores de usuários do Claude apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
           "fonte": "Olhar Digital",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-28T19:14:49.000Z",
+          "data": "2026-12-29T18:25:31.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 24
         }
       ]
     }
@@ -487,7 +491,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 15,
+      "itens": 20,
       "erro": null
     },
     {
@@ -599,7 +603,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 12,
+      "itens": 15,
       "erro": null
     }
   ]
