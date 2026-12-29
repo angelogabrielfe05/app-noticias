@@ -1,10 +1,27 @@
 {
-  "geradoEm": "2026-12-29T15:17:29.952Z",
+  "geradoEm": "2026-12-29T18:17:31.145Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "e80c9ff0f765",
+          "outrosIds": [],
+          "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+          "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T17:12:42.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
         {
           "id": "87877baf8906",
           "outrosIds": [],
@@ -44,6 +61,23 @@
           "pontos": 25
         },
         {
+          "id": "1b9caf07bf4a",
+          "outrosIds": [],
+          "titulo": "Governo veta projeto que proíbe alterações no texto da Bíblia",
+          "resumo": "Deputados e senadores ainda podem derrubar o veto presidencial",
+          "link": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T15:26:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "de3b9957133e",
           "outrosIds": [],
           "titulo": "Profissão de brigadista florestal tem regulamentação aprovada e texto vai à sanção presidencial",
@@ -58,45 +92,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "e37e8bc3424b",
-          "outrosIds": [
-            "2ed7b1212904"
-          ],
-          "titulo": "Lei permite usar vale-cultura em eventos esportivos",
-          "resumo": "Mudança entrou em vigor após o Congresso derrubar o veto ao projeto",
-          "link": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T21:03:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "631a0fa1949a",
-          "outrosIds": [],
-          "titulo": "Vetada inclusão de equoterapia entre práticas terapêuticas do SUS",
-          "resumo": "O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). O PL 3.446/2029, aprovado no Senado em 2 de dezembro, permite que o Ministério da Saúde inclua a prática na…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T15:36:25.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fvetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus%2Fequoterapia-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fvetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus%2Fequoterapia-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "pontos": 23
         }
       ]
     },
@@ -123,24 +119,47 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9D8vazF_dWNGnCvoFkL0035XQ-E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7625_1.jpg%3Fitok%3Dv_yccTNK&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9D8vazF_dWNGnCvoFkL0035XQ-E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7625_1.jpg%3Fitok%3Dv_yccTNK&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 28
         },
         {
-          "id": "4964fba12d09",
-          "outrosIds": [],
-          "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-          "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma Tributária , da Receita Federal, 80,3% de um total de 6,03 bilhões de documentos especificavam o…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+          "id": "e0f53ae516aa",
+          "outrosIds": [
+            "253235c68587",
+            "80aba990371c"
+          ],
+          "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+          "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel.…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-28T15:27:00.000Z",
+          "data": "2026-12-29T16:25:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 27
+        },
+        {
+          "id": "be4be62e58ba",
+          "outrosIds": [],
+          "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+          "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T17:45:40.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwmbXKWzlT8lNt5mxDlD-XtzsHoM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F28%2F23875500810_b503179d56_4k.jpg%3Fitok%3DX7roMpXk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwmbXKWzlT8lNt5mxDlD-XtzsHoM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F28%2F23875500810_b503179d56_4k.jpg%3Fitok%3DX7roMpXk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 22
         },
         {
           "id": "0eb9210b2d35",
@@ -174,23 +193,6 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Ftesouro-nacional-01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Ftesouro-nacional-01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
-        },
-        {
-          "id": "a5cf731cffd9",
-          "outrosIds": [],
-          "titulo": "Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031",
-          "resumo": "O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A previsão anterior, de junho, apontava…",
-          "link": "https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T19:55:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
           "pontos": 21
         }
       ]
@@ -199,6 +201,23 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "4c1ab8eb5991",
+          "outrosIds": [],
+          "titulo": "“FIIs se provaram novamente em 2026”, afirma sócio do Clube FII",
+          "resumo": "Clube FII destaca renda distribuída, novos investidores e preços de entrada atrativos para 2027",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/fiis-se-provaram-novamente-em-2026-afirma-socio-do-clube-fii/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T18:04:23.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
         {
           "id": "0e4a27607893",
           "outrosIds": [],
@@ -220,7 +239,6 @@
           "id": "aa8acaf59b89",
           "outrosIds": [
             "1c20843ad28a",
-            "e0e5b5480f85",
             "216170414a87"
           ],
           "titulo": "Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips",
@@ -273,30 +291,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F01%2Ffiis-fundos-imobiliarios-imagem-lemon-tm-istockphoto.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
-        },
-        {
-          "id": "c68d1011163d",
-          "outrosIds": [
-            "5000086b87a3",
-            "28c1b0be876b",
-            "ab046ad7fdae"
-          ],
-          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
-          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T12:25:35.000Z",
-          "tambemEm": [
-            "Money Times",
-            "Valor Investe"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
         }
       ]
     },
@@ -307,6 +301,7 @@
         {
           "id": "cc89b2e904bb",
           "outrosIds": [
+            "87950286859b",
             "30e4948c587c",
             "7cf5723212ab"
           ],
@@ -348,6 +343,23 @@
           "pontos": 26
         },
         {
+          "id": "2f0b302e531b",
+          "outrosIds": [],
+          "titulo": "Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro",
+          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T17:27:50.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "7321f16edb81",
           "outrosIds": [],
           "titulo": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
@@ -382,23 +394,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "ff4f9164f2b3",
-          "outrosIds": [],
-          "titulo": "OpenAI diz que sua IA desvendou enigma de US$ 1 milhão",
-          "resumo": "Empresa publicou oito artigos sobre um dos Problemas do Milênio da matemática, mas especialistas ainda precisam avaliar o resultado O post OpenAI diz que sua IA desvendou enigma de US$ 1 milhão apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/28/pro/openai-diz-que-sua-ia-desvendou-enigma-de-um-milhao-de-dolares/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T13:10:09.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F08%2FDestaque-Livros-e-IA-18-de-agosto-de-2026-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     }
@@ -604,7 +599,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 13,
+      "itens": 12,
       "erro": null
     }
   ]
