@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T09:17:29.026Z",
+  "geradoEm": "2026-12-29T12:17:28.931Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -142,19 +142,19 @@
           "pontos": 28
         },
         {
-          "id": "708a148ac2de",
+          "id": "c26b13afe78f",
           "outrosIds": [],
-          "titulo": "Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho",
-          "resumo": "Resumo: Na reta final do ano, Ibovespa (IBOV) reage a novos dados econômicos. Entre eles, o IGP-M, considerado a “inflação do aluguel” de dezembro e a taxa de desemprego de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
-          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/",
-          "fonte": "Money Times",
+          "titulo": "Tesouro eleva projeção da dívida para 92,1% do PIB em 2031 e cita juros mais altos",
+          "resumo": "Estimativa subiu mais de 4 pontos em seis meses; em 2036, endividamento ainda estaria em 88% do PIB, mesmo com metas fiscais cumpridas e juros menores The post Tesouro eleva projeção da dívida para 92,1% do PIB em 2031 e cita juros mais altos appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/tesouro-eleva-projecao-da-divida-para-921-do-pib-em-2031-e-cita-juros-mais-altos/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-29T09:00:00.000Z",
+          "data": "2026-12-29T12:02:40.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Ftesouro-nacional-01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F06%2Ftesouro-nacional-01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         },
@@ -176,21 +176,24 @@
           "pontos": 21
         },
         {
-          "id": "b2980d1d6014",
-          "outrosIds": [],
-          "titulo": "Um espaço e três temas",
-          "resumo": "Vamos abordar temas distintos, a saber: o IPCA-3i; o Banco Nacional de Crédito Rural; e a meta de inflação. Temos outros temas, como reordenamento dos benefícios sociais, honestidade intelectual e juros reais, mas hoje ficaríamos com os três a seguir. Tema 1: O IPCA-3i Uma das questões apontadas na situação da…",
-          "link": "https://valorinveste.globo.com/blogs/jorge-simino/coluna/um-espaco-e-tres-temas.ghtml",
-          "fonte": "Valor Investe",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T08:00:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FCHRRGfF_iJJeLUGC17KEnPo8V3g%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fp%2FB%2FnkmPAjTZuxnImuNWEQRA%2Fjorge-simino-1-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FCHRRGfF_iJJeLUGC17KEnPo8V3g%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fp%2FB%2FnkmPAjTZuxnImuNWEQRA%2Fjorge-simino-1-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "id": "8d11404d14cb",
+          "outrosIds": [
+            "0c7eaf69835e",
+            "f14455c3d3f4",
+            "c441d91cc026"
+          ],
+          "titulo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
+          "resumo": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%). É a menor taxa da série histórica,...",
+          "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+          "fonte": "IBGE",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T12:00:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": null,
+          "pontos": 20
         }
       ]
     },
@@ -213,7 +216,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F28185227%2Fibovespa-b3-fecha-estavel-em-dia-de-cautela-com-ataque-a-cuba-dolar-vai-a-r-568.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F28185227%2Fibovespa-b3-fecha-estavel-em-dia-de-cautela-com-ataque-a-cuba-dolar-vai-a-r-568.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "aa8acaf59b89",
@@ -237,7 +240,31 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-29T060934Z_964769431_RC25EKAJLMU1_RTRMADP_3_USA-MARKETS-IRAN-TRADING.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F03%2F2026-03-29T060934Z_964769431_RC25EKAJLMU1_RTRMADP_3_USA-MARKETS-IRAN-TRADING.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
+        },
+        {
+          "id": "c68d1011163d",
+          "outrosIds": [
+            "5000086b87a3",
+            "28c1b0be876b",
+            "ab046ad7fdae"
+          ],
+          "titulo": "Mercados hoje: tensões entre EUA e China e ataque a Cuba marcam última semana do ano",
+          "resumo": "Investidores acompanham riscos geopolíticos no exterior e aguardam ata do Fed, enquanto agenda brasileira traz dados fiscais e do mercado de trabalho",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-tensoes-entre-eua-e-china-e-ataque-a-cuba-marcam-ultima-semana-do-ano/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-28T12:25:35.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2024%2F12%2F04081411%2Fbolsa0412.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "5c381d0dd3e9",
@@ -276,23 +303,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "c4f374c3da9e",
-          "outrosIds": [],
-          "titulo": "Dividendos de fim de ano: Cemig (CMIG4) e CSN Mineração (CMIN3) remuneram o investidor nesta semana",
-          "resumo": "Valores dos dividendos chegam a R$ 1,89 por ação; veja lista completa de pagadoras",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/acoes/dividendos-de-fim-de-ano-cemig-cmig4-e-csn-mineracao-cmin3-remuneram-o-investidor-nesta-semana/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T18:07:48.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     },
@@ -301,21 +311,16 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "2d9c6a9d488a",
-          "outrosIds": [
-            "9a1d6677e619",
-            "3e463798f87c"
-          ],
-          "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+          "id": "2d8ebf6383a2",
+          "outrosIds": [],
+          "titulo": "Nvidia vs. Anthropic: quem vai dominar o mercado de IA em 2027?",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzhobURaWWNYTWNxdWhZZmxPc3dDQUlkMWdxbUJFcnJ4WlJxZXc0ejdPczlWMEQzR1pLckhyMWZ6ZkdvUFNuUEd2amRjY2I1eEpfSE01aUpwQmtGLXlUN3VBQ3FTU2VSVnRsNGJfR0d0c3l6WHZFXzRCN0NYU3d0VGg1ZnZBYnI0LXJ5WXZIcUR0NU5zLTBXWHQtVFNDaWZUa1pBblYwWExMeUtYN3VCNVBvT2JkWHBpcUE0REEzZlZPYkQyZW11ejVqM3NFN19XaVo5WVVuc3dMYzJsSlEzNmxzVW1DdUp1Wng4?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZE5hUUZ6V3UwN3ZhNV9SYU5FVHFjUVFSLVVRUWxzMm1oNTMwNi1NbDRHdVRjaVVrR19OdWxva1RxNUFlZUgyS2lxTzNLYzBsZ0VWbVNhdVk4WXNRQk51dF9ZUnFER20xOGI1c3F0RDljR3E2b1NaSDE5NVZ6NTV6VktUWUlOblBpQk1ZN2l1VXJCWEd6WnYtOXYyV2g2cHYzUnJEdUZ4dTA2ZURNbW9WN1pFOGx4OFE?oc=5",
+          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-28T21:09:09.000Z",
-          "tambemEm": [
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-          ],
+          "data": "2026-12-29T11:58:00.000Z",
+          "tambemEm": [],
           "foto": null,
           "pontos": 24
         },
@@ -381,7 +386,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-29T04:56:33.000Z",
+          "data": "2026-12-29T08:01:08.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -478,7 +483,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 7,
+      "itens": 11,
       "erro": null
     },
     {
@@ -590,7 +595,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 11,
+      "itens": 12,
       "erro": null
     }
   ]
