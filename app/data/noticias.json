@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T06:17:25.723Z",
+  "geradoEm": "2026-12-29T09:17:29.026Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -58,7 +58,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20261215152642371-768x473.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "631a0fa1949a",
@@ -142,6 +142,23 @@
           "pontos": 28
         },
         {
+          "id": "708a148ac2de",
+          "outrosIds": [],
+          "titulo": "Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho",
+          "resumo": "Resumo: Na reta final do ano, Ibovespa (IBOV) reage a novos dados econômicos. Entre eles, o IGP-M, considerado a “inflação do aluguel” de dezembro e a taxa de desemprego de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
+          "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T09:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fibovespa-acoes.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "a5cf731cffd9",
           "outrosIds": [],
           "titulo": "Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031",
@@ -156,41 +173,24 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
-          "id": "948178b46a02",
+          "id": "b2980d1d6014",
           "outrosIds": [],
-          "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
-          "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em meio às…",
-          "link": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
-          "fonte": "Money Times",
+          "titulo": "Um espaço e três temas",
+          "resumo": "Vamos abordar temas distintos, a saber: o IPCA-3i; o Banco Nacional de Crédito Rural; e a meta de inflação. Temos outros temas, como reordenamento dos benefícios sociais, honestidade intelectual e juros reais, mas hoje ficaríamos com os três a seguir. Tema 1: O IPCA-3i Uma das questões apontadas na situação da…",
+          "link": "https://valorinveste.globo.com/blogs/jorge-simino/coluna/um-espaco-e-tres-temas.ghtml",
+          "fonte": "Valor Investe",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-27T14:45:00.000Z",
+          "data": "2026-12-29T08:00:01.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F05%2Femprego-desemprego-trabalho.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FCHRRGfF_iJJeLUGC17KEnPo8V3g%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fp%2FB%2FnkmPAjTZuxnImuNWEQRA%2Fjorge-simino-1-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2FCHRRGfF_iJJeLUGC17KEnPo8V3g%3D%2F1103x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2026%2Fp%2FB%2FnkmPAjTZuxnImuNWEQRA%2Fjorge-simino-1-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
-        },
-        {
-          "id": "089604bd7019",
-          "outrosIds": [],
-          "titulo": "Salário mínimo será de R$ 1.743 em 2027",
-          "resumo": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00. O decreto com o novo valor foi publicado em edição extra do Diário oficial da União, na quarta-feira (23). O valor corresponde a 7,53% de aumento em relação ao salário mínimo atual, de R$ 1.621,00. Além de beneficiar trabalhadores com carteira…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-28T16:52:31.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fsalario-minimo-sera-de-r-1-743-em-2027%2Fsalario-minimo-dinheiro-cedulas_001-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F28%2Fsalario-minimo-sera-de-r-1-743-em-2027%2Fsalario-minimo-dinheiro-cedulas_001-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
+          "pontos": 18
         }
       ]
     },
@@ -261,6 +261,23 @@
           "pontos": 23
         },
         {
+          "id": "3dc8f79590d7",
+          "outrosIds": [],
+          "titulo": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
+          "resumo": "Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "c4f374c3da9e",
           "outrosIds": [],
           "titulo": "Dividendos de fim de ano: Cemig (CMIG4) e CSN Mineração (CMIN3) remuneram o investidor nesta semana",
@@ -274,23 +291,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2025%2F01%2F10151758%2Franking-de-dividendos-as-acoes-com-maiores-dividend-yield-em-2024-.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "6bc6b3e97f7b",
-          "outrosIds": [],
-          "titulo": "Ambev (ABEV3), Hypera (HYPE3), CPFL Energia (CPFL3) e mais 11 empresas pagam dividendos nesta semana",
-          "resumo": "Ambev (ABEV3), Hypera (HYPE3), CPFL Energia (CPFL3) são algumas das empresas listadas no Ibovespa que distribuem dividendos ou juros sobre capital próprio (JCP) aos seus acionistas nesta semana. Na segunda-feira que encerra o ano (28), a JSL (JSLG3) distribui dividendos de R$ 0,7402 aos acionistas com posição…",
-          "link": "https://www.moneytimes.com.br/ambev-abev3-hypera-hype3-cpfl-energia-cpfl3-e-mais-onze-empresas-pagam-dividendos-nesta-semana-mlem/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T10:15:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Fjcps-dividendos-ambev-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -317,7 +317,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 25
+          "pontos": 24
         },
         {
           "id": "9aa223afd039",
@@ -336,7 +336,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fopenai_anthropic.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "ff4f9164f2b3",
@@ -370,18 +370,18 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FINLTqijMqsgSW2EsDI1p99DqQ4Q%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F2340ad69-4ca0-4b08-9744-f3aeaebc4b97.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 18
         },
         {
-          "id": "5f5466649eea",
+          "id": "86b6ede8ccb4",
           "outrosIds": [],
           "titulo": "- Anthropic",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5",
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2026-12-29T01:23:14.000Z",
+          "data": "2026-12-29T04:56:33.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
