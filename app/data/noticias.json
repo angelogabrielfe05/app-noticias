@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T03:17:44.837Z",
+  "geradoEm": "2026-12-30T06:17:26.977Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -58,7 +58,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "1b9caf07bf4a",
@@ -75,7 +75,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "de3b9957133e",
@@ -122,25 +122,19 @@
           "pontos": 28
         },
         {
-          "id": "e0f53ae516aa",
-          "outrosIds": [
-            "253235c68587",
-            "80aba990371c"
-          ],
-          "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-          "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel.…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+          "id": "4964fba12d09",
+          "outrosIds": [],
+          "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+          "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma Tributária , da Receita Federal, 80,3% de um total de 6,03 bilhões de documentos especificavam o…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-29T16:25:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
+          "data": "2026-12-28T15:27:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwmbXKWzlT8lNt5mxDlD-XtzsHoM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F28%2F23875500810_b503179d56_4k.jpg%3Fitok%3DX7roMpXk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FwmbXKWzlT8lNt5mxDlD-XtzsHoM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F28%2F23875500810_b503179d56_4k.jpg%3Fitok%3DX7roMpXk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -159,7 +153,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "0eb9210b2d35",
@@ -223,7 +217,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F29185323%2Fibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F29185323%2Fibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
           "id": "4c1ab8eb5991",
@@ -240,7 +234,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "747f35e9f4ea",
@@ -257,7 +251,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F06%2Fmercado-morning-ibovespa-wall-street-4.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "d6cd3a24cb7c",
@@ -277,21 +271,21 @@
           "pontos": 22
         },
         {
-          "id": "4e6d25d3ecaa",
+          "id": "3dc8f79590d7",
           "outrosIds": [],
-          "titulo": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
-          "resumo": "A queda das ações de tecnologia pressionou Wall Street, enquanto o Magalu devolveu com força a disparada da véspera após negar acordo com a gigante chinesa JD",
-          "link": "https://exame.com/invest/mercados/ibovespa-hoje-29-12-2026/",
-          "fonte": "Exame Invest",
+          "titulo": "Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027",
+          "resumo": "Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-29T05:03:10.000Z",
+          "data": "2026-12-29T08:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2022%2F03%2FBolsa-susto-filtro.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2022%2F03%2FBolsa-susto-filtro.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2FDesigner-24.png%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -302,6 +296,7 @@
         {
           "id": "02456bcda855",
           "outrosIds": [
+            "a8bd44d96985",
             "30e4948c587c",
             "7cf5723212ab",
             "9aa223afd039",
@@ -338,28 +333,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-3-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F07%2Fcapas_anthropic-claude-3-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "2f0b302e531b",
-          "outrosIds": [
-            "b6c46750a664"
-          ],
-          "titulo": "Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2",
-          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T17:27:50.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "5b672c53a43a",
@@ -394,6 +368,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FKniKeDfvUQSbniNpVh_rK28jmLY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c697a6b-8e12-4892-ae5d-0453134d9911.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "f65600911639",
+          "outrosIds": [
+            "150d6275f8ca"
+          ],
+          "titulo": "Anthropic remove ferramenta que monitorava computadores de usuários do Claude",
+          "resumo": "Batizado de “Umber Finch”, o recurso provocou uma onda de críticas por permitir verificações remotas de dados do dispositivo e de atividades realizadas dentro do próprio chatbot O post Anthropic remove ferramenta que monitorava computadores de usuários do Claude apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T18:25:31.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
         }
       ]
     }
@@ -409,30 +402,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "stf",
@@ -479,23 +472,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 28,
+      "itens": 34,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 30,
+      "erro": null
     },
     {
       "id": "b3",
