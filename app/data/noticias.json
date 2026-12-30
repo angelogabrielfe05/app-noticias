@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T00:17:25.766Z",
+  "geradoEm": "2026-12-30T03:17:44.837Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -176,7 +176,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fs2-valor-investe.glbimg.com%2F0lEvmwU7p3K08iUwk3P_8MuTz-Y%3D%2F2121x0%2Ffilters%3Aformat(jpeg)%2Fhttps%3A%2F%2Fi.s3.glbimg.com%2Fv1%2FAUTH_f035dd6fd91c438fa04ab718d608bbaa%2Finternal_photos%2Fbs%2F2019%2FI%2Fe%2FPwwAJjQYmrxcopoMAQ0A%2Fgettyimages-987591536.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "c26b13afe78f",
@@ -274,7 +274,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F07%2Fmercados-acoes-mercado-livre.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "4e6d25d3ecaa",
@@ -319,7 +319,7 @@
             "Olhar Digital"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 27
         },
         {
           "id": "00a8039c0f59",
@@ -341,6 +341,27 @@
           "pontos": 24
         },
         {
+          "id": "2f0b302e531b",
+          "outrosIds": [
+            "b6c46750a664"
+          ],
+          "titulo": "Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2",
+          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-29T17:27:50.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "5b672c53a43a",
           "outrosIds": [],
           "titulo": "Google testa modo offline no Gemini para conversar com IA sem internet",
@@ -355,7 +376,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "32acb7473680",
@@ -372,26 +393,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FKniKeDfvUQSbniNpVh_rK28jmLY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c697a6b-8e12-4892-ae5d-0453134d9911.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FKniKeDfvUQSbniNpVh_rK28jmLY%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F4c697a6b-8e12-4892-ae5d-0453134d9911.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
-        },
-        {
-          "id": "f65600911639",
-          "outrosIds": [
-            "150d6275f8ca"
-          ],
-          "titulo": "Anthropic remove ferramenta que monitorava computadores de usuários do Claude",
-          "resumo": "Batizado de “Umber Finch”, o recurso provocou uma onda de críticas por permitir verificações remotas de dados do dispositivo e de atividades realizadas dentro do próprio chatbot O post Anthropic remove ferramenta que monitorava computadores de usuários do Claude apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T18:25:31.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fclaude-3.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     }
@@ -407,30 +409,30 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": true,
-      "itens": 10,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "senado",
       "nome": "Agência Senado",
-      "ok": true,
-      "itens": 15,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "id": "stf",
@@ -477,23 +479,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": true,
-      "itens": 20,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "HTTP 403"
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 22,
+      "itens": 28,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": true,
-      "itens": 30,
-      "erro": null
+      "ok": false,
+      "itens": 0,
+      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
     },
     {
       "id": "b3",
@@ -597,7 +599,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 16,
+      "itens": 15,
       "erro": null
     }
   ]
