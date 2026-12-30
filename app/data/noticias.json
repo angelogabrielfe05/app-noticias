@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T15:17:26.884Z",
+  "geradoEm": "2026-12-30T18:17:42.461Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -37,24 +37,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
-        },
-        {
-          "id": "1b9caf07bf4a",
-          "outrosIds": [],
-          "titulo": "Governo veta projeto que proíbe alterações no texto da Bíblia",
-          "resumo": "Deputados e senadores ainda podem derrubar o veto presidencial",
-          "link": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T15:26:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F10%2Fgettyimages-543572244-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "cbfb25af0ccf",
@@ -74,19 +57,40 @@
           "pontos": 21
         },
         {
-          "id": "95a27b7f5f32",
-          "outrosIds": [],
-          "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
-          "resumo": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), deu prazo de 15 dias para que o Tribunal de Contas do Distrito Federal (TCDF) e o Ministério Público de Contas do DF (MPCDF) expliquem o pagamento de gratificações que podem ir contra a decisão que limita o pagamento dos chamados penduricalhos . O decano do…",
-          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos",
-          "fonte": "Agência Brasil",
+          "id": "e7e9d7d92932",
+          "outrosIds": [
+            "6e21069980fd"
+          ],
+          "titulo": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+          "resumo": "Medida foi sugerida pela Câmara dos Deputados e virou lei depois que os parlamentares derrubaram veto do governo",
+          "link": "https://www.camara.leg.br/noticias/1333317-sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-29T15:23:00.000Z",
+          "data": "2026-12-30T16:56:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-1588539387-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-1588539387-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "de3b9957133e",
+          "outrosIds": [],
+          "titulo": "Profissão de brigadista florestal tem regulamentação aprovada e texto vai à sanção presidencial",
+          "resumo": "Proposta reconhece a atividade profissional, estabelece direitos e garantias aos trabalhadores e fortalece as ações de prevenção e combate aos incêndios florestais no país",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T10:53:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi2u1ZKfk8IKEfV5j1riNaN1Ot4s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F29%2Ftc.jpg%3Fitok%3DGwdvCkAU&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2Fi2u1ZKfk8IKEfV5j1riNaN1Ot4s%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F12%2F29%2Ftc.jpg%3Fitok%3DGwdvCkAU&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
@@ -111,41 +115,64 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FCd0Lt2OOjMnw-SPgMmH75to6CfM%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F03%2F24%2F_mg_6811.jpg%3Fitok%3DVyatooZv&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
-          "id": "5ee4df6b4182",
+          "id": "f058a94e9a33",
           "outrosIds": [],
-          "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-          "resumo": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país,…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+          "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+          "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+          "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T16:52:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "0eae9bd10e18",
+          "outrosIds": [],
+          "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
+          "resumo": "Juros altos já reduzem a demanda por trabalho em quase todos os setores, e economistas esperam reflexo no desemprego nos próximos meses The post Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T17:56:49.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
+          "id": "e0f53ae516aa",
+          "outrosIds": [
+            "253235c68587",
+            "80aba990371c"
+          ],
+          "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+          "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel.…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-28T18:13:00.000Z",
-          "tambemEm": [],
+          "data": "2026-12-29T16:25:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9D8vazF_dWNGnCvoFkL0035XQ-E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7625_1.jpg%3Fitok%3Dv_yccTNK&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F9D8vazF_dWNGnCvoFkL0035XQ-E%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7625_1.jpg%3Fitok%3Dv_yccTNK&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "be4be62e58ba",
-          "outrosIds": [],
-          "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
-          "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T17:45:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs%2Freforma-tributaria-site-nova.jpg%2F%40%40images%2F6f979a08-f6de-4e63-b986-82d64f636c60.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
+          "pontos": 23
         },
         {
           "id": "8e7e9bd8c729",
@@ -161,23 +188,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fdivida-publica-federal-tesouiro-nacional.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fdivida-publica-federal-tesouiro-nacional.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
-        },
-        {
-          "id": "a5cf731cffd9",
-          "outrosIds": [],
-          "titulo": "Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031",
-          "resumo": "O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A previsão anterior, de junho, apontava…",
-          "link": "https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-28T19:55:01.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftarifa-de-trump-ministerio-da-fazenda.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
         }
@@ -209,7 +219,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 34
+          "pontos": 33
         },
         {
           "id": "f8c552f0a9e2",
@@ -230,7 +240,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNdkjXp5MVYic-6AxUEk5vbDLTA0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_21031913349.jpg%3Fitok%3DCoVdCaT2&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNdkjXp5MVYic-6AxUEk5vbDLTA0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_21031913349.jpg%3Fitok%3DCoVdCaT2&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "4c1ab8eb5991",
@@ -247,7 +257,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "ddd0ccf5bc1c",
@@ -287,7 +297,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2025%2F04%2Ffundos-imobiliarios-carteira-recomendada-.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         }
       ]
     },
@@ -314,22 +324,48 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 27
         },
         {
-          "id": "1dcbaf148b84",
-          "outrosIds": [],
-          "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+          "id": "e9a1ee2bc806",
+          "outrosIds": [
+            "b53829737a77"
+          ],
+          "titulo": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
+          "resumo": "A prática envolvia copiar respostas do Claude para treinar o sistema concorrente, em um processo conhecido como destilação O post Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T17:33:06.000Z",
+          "tambemEm": [
+            "Exame"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmusk_grok-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmusk_grok-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
+          "id": "684bbaa36ed4",
+          "outrosIds": [
+            "8cd06677f442",
+            "2368135901e7"
+          ],
+          "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+          "resumo": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+          "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
           "fonte": "Tecnoblog",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T15:09:22.000Z",
-          "tambemEm": [],
+          "data": "2026-12-30T16:21:06.000Z",
+          "tambemEm": [
+            "InfoMoney"
+          ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         },
@@ -347,27 +383,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "2f0b302e531b",
-          "outrosIds": [
-            "b6c46750a664"
-          ],
-          "titulo": "Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2",
-          "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Musk, Altman, Amodei, Pichai e Zuckerberg vão depor no Congresso dos EUA em 9/2 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T17:27:50.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-29T162926Z_1_LYNXMPEMBS159_RTROPTP_4_AI-COMPANIES.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
         },
@@ -459,14 +474,14 @@
       "id": "bcb",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 10,
+      "itens": 0,
       "erro": null
     },
     {
       "id": "bcb-copom",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 10,
+      "itens": 0,
       "erro": null
     },
     {
@@ -480,7 +495,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 40,
+      "itens": 48,
       "erro": null
     },
     {
@@ -592,7 +607,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 19,
+      "itens": 21,
       "erro": null
     }
   ]

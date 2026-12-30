@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T15:17:26.884Z",
+  "geradoEm": "2026-12-30T18:17:42.461Z",
   "paineis": {
     "economia": [
       {
@@ -17,7 +17,7 @@
         },
         "fonte": "Banco Central",
         "atualizadoEm": "2026-12-30T15:17:26.884Z",
-        "desatualizado": false
+        "desatualizado": true
       },
       {
         "id": "ipca12m",
@@ -34,7 +34,7 @@
         },
         "fonte": "Banco Central",
         "atualizadoEm": "2026-12-30T15:17:26.884Z",
-        "desatualizado": false
+        "desatualizado": true
       },
       {
         "id": "dolar",
@@ -51,7 +51,7 @@
         },
         "fonte": "Banco Central",
         "atualizadoEm": "2026-12-30T15:17:26.884Z",
-        "desatualizado": false
+        "desatualizado": true
       },
       {
         "id": "pib",
@@ -67,7 +67,7 @@
           "referencia": "2º tri 2026"
         },
         "fonte": "IBGE",
-        "atualizadoEm": "2026-12-30T15:17:26.884Z",
+        "atualizadoEm": "2026-12-30T18:17:42.461Z",
         "desatualizado": false
       }
     ],
@@ -86,7 +86,7 @@
           "valor": 166996.88
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-30T15:17:26.884Z",
+        "atualizadoEm": "2026-12-30T18:17:42.461Z",
         "desatualizado": false
       },
       {
@@ -104,7 +104,7 @@
         },
         "fonte": "Banco Central",
         "atualizadoEm": "2026-12-30T15:17:26.884Z",
-        "desatualizado": false
+        "desatualizado": true
       },
       {
         "id": "ifix",
@@ -120,7 +120,7 @@
           "valor": 3607.95
         },
         "fonte": "B3",
-        "atualizadoEm": "2026-12-30T15:17:26.884Z",
+        "atualizadoEm": "2026-12-30T18:17:42.461Z",
         "desatualizado": false
       },
       {
@@ -129,7 +129,7 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 7393.84,
+        "valor": 7326.99,
         "data": "2026-12-30",
         "referencia": "30/12/2026",
         "anterior": {
@@ -137,7 +137,7 @@
           "valor": 7393.4
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-30T15:17:26.884Z",
+        "atualizadoEm": "2026-12-30T18:17:42.461Z",
         "desatualizado": false
       }
     ]

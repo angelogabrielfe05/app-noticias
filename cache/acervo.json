@@ -1,5 +1,519 @@
 [
   {
+    "titulo": "Cielo adia para o fim de 2027 pagamento de R$ 3,4 bilhões em dividendos",
+    "link": "https://www.moneytimes.com.br/cielo-adia-para-o-fim-de-2027-pagamento-de-r-34-bilhoes-em-dividendos-jcav/",
+    "resumo": "A Cielo, empresa de adquirência controlada por Bradesco e Banco do Brasil, prorrogou por mais um ano o pagamento de R$ 3,415 bilhões em dividendos declarados em setembro de 2024. O adiamento foi aprovado em Assembleia Geral Extraordinária na terça-feira, 29, de acordo com a ata do encontro divulgada nesta…",
+    "data": "2026-12-30T18:16:51.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027",
+    "link": "https://www.infomoney.com.br/mercados/cielo-adia-de-novo-pagamento-de-r-34-bi-em-dividendos-agora-para-2027/",
+    "resumo": "Assembleia aprovou prorrogação por mais um ano; recursos declarados em 2024 serão desembolsados em 31 de dezembro de 2027 The post Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027 appeared first on InfoMoney .",
+    "data": "2026-12-30T18:15:55.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2019/07/cielo.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Novo dobrável da Motorola vaza às vésperas da CES 2027",
+    "link": "https://canaltech.com.br/smartphone/novo-dobravel-da-motorola-vaza-as-vesperas-da-ces-2027/",
+    "resumo": "Novo dobrável da Motorola vaza às vésperas da CES 2027 A Motorola pode apresentar mais de um celular dobr&aacute;vel durante a CES 2027. Al&eacute;m do Razr Flex 27, a marca deve anunciar o Motorola Razr 27, que teve seu design revelado em um novo vazamento a poucos dias do in&iacute;cio da feira de tecnologia. O…",
+    "data": "2026-12-30T18:10:29.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/k8hK8aXJt9dzVosIm2uwIh9nrYU=/1200x675/smart/filters:format(webp):quality(85)/2c7f4e75-0f55-4c1c-adfc-71e006653767.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "GPA fecha acordo e terá desconto de 75,9% em dívida tributária de R$ 10,3 bi",
+    "link": "https://www.infomoney.com.br/mercados/gpa-fecha-acordo-e-tera-desconto-de-759-em-divida-tributaria-de-r-103-bi/",
+    "resumo": "Companhia pagará R$ 2,47 bilhões parcelados; Assaí dará garantias de R$ 2,42 bilhões e GPA aceitou alienação fiduciária condicionada da marca Pão de Açúcar The post GPA fecha acordo e terá desconto de 75,9% em dívida tributária de R$ 10,3 bi appeared first on InfoMoney .",
+    "data": "2026-12-30T18:09:31.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2023/07/Sede-GPA.png?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+    "link": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+    "resumo": "Liquidez reduzida de fim de ano e cautela antes da ata do Fed limitaram os ganhos; Kering caiu 2% após declarações do CEO sobre clientes The post Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda appeared first on InfoMoney .",
+    "data": "2026-12-30T18:05:11.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-15T172346Z_1_LYNXMPEM9E1R7_RTROPTP_4_EUROPE-STOCKS.jpg?fit=300%2C201&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Putin liga para Trump e negociações sobre Ucrânia avançam para janeiro",
+    "link": "https://www.infomoney.com.br/mundo/putin-liga-para-trump-e-negociacoes-sobre-ucrania-avancam-para-janeiro/",
+    "resumo": "Conversa telefônica ocorreu por iniciativa da Rússia, segundo o Kremlin; Witkoff e Kushner organizarão encontro entre Moscou e Kiev em Abu Dhabi The post Putin liga para Trump e negociações sobre Ucrânia avançam para janeiro appeared first on InfoMoney .",
+    "data": "2026-12-30T18:01:09.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-30T154712Z_1_LYNXMPEMBT101_RTROPTP_4_UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg?fit=300%2C205&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Abastecer na onda de calor dá prejuízo? Entenda o que acontece com a gasolina e o etanol",
+    "link": "https://canaltech.com.br/carros/abastecer-na-onda-de-calor-da-prejuizo-entenda-o-que-acontece-com-a-gasolina-e-o-etanol/",
+    "resumo": "Abastecer na onda de calor dá prejuízo? Entenda o que acontece com a gasolina e o etanol Ser&aacute; que as altas temperaturas que v&ecirc;m atingindo as regi&otilde;es Nordeste, Sudeste e Centro-Oeste do Brasil neste fim de dezembro podem afetar o consumo de gasolina? Impulsionada pelas temperaturas de pelo menos 5…",
+    "data": "2026-12-30T18:00:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/fZsydBxtGtaarOMHjtHnziBFnyk=/1200x675/smart/filters:format(webp):quality(85)/822b36ab-5d85-4722-8ba0-5ea362568681.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+    "resumo": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características…",
+    "data": "2026-12-30T17:59:32.000Z",
+    "origem": "Senado Federal",
+    "imagemFeed": null,
+    "fonteId": "senado",
+    "fonte": "Agência Senado",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+    "link": "https://www.infomoney.com.br/politica/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
+    "resumo": "Ministro cita guerras, tarifas comerciais, juros e novas tecnologias The post Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil appeared first on InfoMoney .",
+    "data": "2026-12-30T17:59:02.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/pzzb1011.jpeg?fit=300%2C225&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
+    "link": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
+    "resumo": "Juros altos já reduzem a demanda por trabalho em quase todos os setores, e economistas esperam reflexo no desemprego nos próximos meses The post Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal appeared first on InfoMoney .",
+    "data": "2026-12-30T17:56:49.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/05/Carteira-de-trabalho-digital.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Moderna escapa de conta extra de US$ 1,3 bi em disputa de patentes sobre vacinas",
+    "link": "https://www.infomoney.com.br/business/moderna-escapa-de-conta-extra-de-us-13-bi-em-disputa-de-patentes-sobre-vacinas/",
+    "resumo": "Pelo acordo de março, a Moderna teria de pagar até US$ 1,3 bilhão adicional caso perdesse o recurso sobre a condição de contratada do governo The post Moderna escapa de conta extra de US$ 1,3 bi em disputa de patentes sobre vacinas appeared first on InfoMoney .",
+    "data": "2026-12-30T17:45:41.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/08/2026-08-04T150024Z_1783274554_RC2LCR9UK8N7_RTRMADP_3_MODERNA-STUDY-EBOLA.jpg?fit=300%2C179&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Investimento no exterior: o que esperar de ETFs e BDRs em 2027",
+    "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/etfs/investimento-no-exterior-o-que-esperar-de-etfs-e-bdrs-em-2027/",
+    "resumo": "Especialistas veem tendência estrutural no avanço de ETFs e BDRs, com atenção aos juros nos EUA e ao câmbio",
+    "data": "2026-12-30T17:43:26.000Z",
+    "imagemFeed": "https://cdn.borainvestir.b3.com.br/borainvestir/2022/07/28165132/empresas-estragengeiras-e-bdr-como-funciona.webp",
+    "fonteId": "b3",
+    "fonte": "B3 Bora Investir",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "SpaceX utilizou secretamente IA da Anthropic para treinar Grok, diz New York Times",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWGV1WFF6eVc5ZE5fZFdWVUZnN2IyTFZlMXd4VVAwZWUtaDJ0RXBlOHhjRW1UNkxXOFBTcFFFYXNMZjdYN191RkhPQk52VXlXTl9VODZSd0pKbU9hTUpLckliVldMLTV3S3A2QVdiNXRnanBPOUxZV2drLXMzVWxRZHRPZFpzMFFKdVlIMFlmdzBmdXo3VjJoMFlMZWU5N0RiaEszenpVVXgtNm9TSlZfTncwUGNreGlFcGVUaGl0TWk4YTlMZ3BKVzRzSFJLV0cyZU93NVRNN0ZlYzBXX3lWYW5hdm9TYUhIR29ONHdn?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T17:42:00.000Z",
+    "origem": "Terra",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Terra",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor",
+    "link": "https://www.infomoney.com.br/politica/ministerio-da-saude-aciona-forca-nacional-do-sus-no-rio-para-conter-impactos-do-calor/",
+    "resumo": "A atuação será concentrada na capital e na região metropolitana The post Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor appeared first on InfoMoney .",
+    "data": "2026-12-30T17:40:11.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/1280px-LuciolaVilella_Copacabana_Forte_de_Copacabana_Rio_de_Janeiro_RJ_26091819097.jpg?fit=300%2C185&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Brasil segue com alerta vermelho para onda de calor, segundo o Inmet; veja regiões",
+    "link": "https://www.infomoney.com.br/brasil/brasil-segue-com-alerta-vermelho-para-onda-de-calor-segundo-o-inmet-veja-regioes/",
+    "resumo": "Conforme o instituto, o alerta está em vigor desde domingo, 27, havendo risco à saúde em razão da temperatura 5ºC acima da média ao longo deste período The post Brasil segue com alerta vermelho para onda de calor, segundo o Inmet; veja regiões appeared first on InfoMoney .",
+    "data": "2026-12-30T17:37:20.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pint9886.jpeg?fit=300%2C225&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "GPA fecha acordo que prevê desconto de 76% em dívidas federais de R$ 10,3 bi",
+    "link": "https://www.moneytimes.com.br/gpa-faz-acordo-que-garante-desconto-de-76-em-dividas-federais-de-r103-bi-mazv/",
+    "resumo": "A rede de varejo GPA anunciou nesta quarta-feira (30) acordo com autoridades federais para obter desconto de 75,9% em dívidas e contingências tributárias federais de R$ 10,3 bilhões, segundo fato relevante ao mercado. Com o acordo, acertado com a Procuradoria-Geral da Fazenda Nacional e a Receita Federal, o GPA vai…",
+    "data": "2026-12-30T17:36:33.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários",
+    "link": "https://canaltech.com.br/smartphone/novo-virus-infecta-milhares-de-iphones-e-rouba-senhas-de-usuarios/",
+    "resumo": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários Um novo malware identificado por pesquisadores de seguran&ccedil;a da iVerify j&aacute; infectou milhares de dispositivos Apple em mais de 90 pa&iacute;ses e territ&oacute;rios. Batizado de P7, a amea&ccedil;a &eacute; capaz de roubar senhas salvas no…",
+    "data": "2026-12-30T17:35:15.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/4ACrYzdZTuXBDZqAWx5T-j9Xy6o=/1200x675/smart/filters:format(webp):quality(85)/fdba5942-3e31-49a0-a24b-c216f6f6f9b7.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Trump viola Constituição ao antecipar post na Truth Social a Wall Street, diz juiz",
+    "link": "https://www.infomoney.com.br/mundo/trump-viola-constituicao-ao-antecipar-post-na-truth-social-a-wall-street-diz-juiz/",
+    "resumo": "Juiz comparou o serviço exclusivo oferecido por Trump ao monopólio sobre a disseminação de informações públicas The post Trump viola Constituição ao antecipar post na Truth Social a Wall Street, diz juiz appeared first on InfoMoney .",
+    "data": "2026-12-30T17:34:12.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
+    "link": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+    "resumo": "A prática envolvia copiar respostas do Claude para treinar o sistema concorrente, em um processo conhecido como destilação O post Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização apareceu primeiro em Olhar Digital .",
+    "data": "2026-12-30T17:33:06.000Z",
+    "imagemFeed": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1024x681.jpg",
+    "fonteId": "olhar-digital-ia",
+    "fonte": "Olhar Digital",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "EBC terá programação especial para cobertura da posse e de shows",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
+    "resumo": "A Empresa Brasil de Comunicação (EBC) prepara uma programação especial para a próxima terça-feira (5), quando acontece a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. A partir das 8h, a TV Brasil abre a cobertura ao vivo, acompanhando as solenidades oficiais até por volta das…",
+    "data": "2026-12-30T17:26:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-politica",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed",
+    "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/",
+    "resumo": "As bolsas europeias fecharam em alta modesta nesta quarta-feira, 30, sustentadas pelo avanço das ações de tecnologia e pela queda dos preços do petróleo, que favorece setores intensivos em energia. Em pregão marcado pela liquidez reduzida típica do fim de ano, investidores mantiveram a cautela antes da divulgação da…",
+    "data": "2026-12-30T17:21:18.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+    "link": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+    "resumo": "O órgão estadunidense, por sua vez, não confirmou nem negou a existência de uma investigação O post FBI investiga roubo de código de dois modelos de IA do Google, diz site apareceu primeiro em Olhar Digital .",
+    "data": "2026-12-30T17:06:45.000Z",
+    "imagemFeed": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg",
+    "fonteId": "olhar-digital-ia",
+    "fonte": "Olhar Digital",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+    "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, apontou nesta quarta-feira (30) as guerras e as tarifas comerciais impostas pelo presidente dos Estados Unidos, Donald Trump, entre os fatores que influenciam o desempenho do mercado de trabalho brasileiro. Ao comentar os resultados do Cadastro Geral de Empregados e…",
+    "data": "2026-12-30T17:04:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-economia",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Como calcular o preço certo de um produto e evitar prejuízo nas vendas?",
+    "link": "https://www.seudinheiro.com/2026/seu-negocio/como-calcular-o-preco-certo-de-um-produto-e-evitar-prejuizo-nas-vendas-cbcb/",
+    "resumo": "Aprenda a precificar usando markup, margem de contribuição e custos fixos para cobrir despesas, pagar impostos e ter lucro The post Como calcular o preço certo de um produto e evitar prejuízo nas vendas? appeared first on Seu Dinheiro .",
+    "data": "2026-12-30T17:02:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "10 piores jogos lançados em 2026",
+    "link": "https://canaltech.com.br/games/piores-jogos-lancados-2026/",
+    "resumo": "10 piores jogos lançados em 2026 O ano de 2026 foi especialmente dedicado a jogos bons, o que trouxe aos jogadores obras como GTA 6 , The Legend of Zelda: Ocarina of Time e at&eacute; 007 First Light &mdash; como algumas das grandes surpresas vistas nos consoles e nos computadores. Por&eacute;m, n&atilde;o &eacute;…",
+    "data": "2026-12-30T17:00:04.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/TZ_iRfO9u8_V4T3eJJhT9roJjOw=/1200x675/smart/filters:format(webp):quality(85)/d3e791e7-62be-43d8-9bac-19c3a4932f95.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Cripto de rival do ChatGPT sobe mais de 2.000% e é a mais rentável de 2026; conheça",
+    "link": "https://www.infomoney.com.br/onde-investir/cripto-de-rival-do-chatgpt-sobe-mais-de-2-000-e-e-a-mais-rentavel-de-2026-conheca/",
+    "resumo": "Venice Token foi destaque entre as 50 principais criptomoedas, ao transformar R$ 1.000 em cerca de R$ 22,6 mil ao longo do ano; conheça o projeto por trás da moeda e os riscos de investir nela The post Cripto de rival do ChatGPT sobe mais de 2.000% e é a mais rentável de 2026; conheça appeared first on InfoMoney .",
+    "data": "2026-12-30T17:00:03.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/IMG_2493.jpeg?fit=300%2C169&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney-ia",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Anthropic bloqueia Elon Musk após uso secreto do Claude para treinar IA Grok, diz jornal",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUdibENHTlNWaWJrT2xUbVdyd21QNVh0Wnl5SHRfdVFyX1dqZ1pqX1Rkb3hXT1M1MWlfOVRsT1BGcFU5cWk4M2VLZVF4anlnOXUxcTFJaG16NG0yamRFSmpuUUE4eTRMb0NWaUhBZnp5REdaSlRkZ1NXYzVGSHFhUlRqeEVUandDb0NHWGZHYjI3N2V2MTFySktLdTItTE9LdzZiYndjVlhzbkt4LWJHX244Y3hnOFAxbUNwUnJiTQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T16:58:22.000Z",
+    "origem": "Exame",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Exame",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+    "link": "https://www.camara.leg.br/noticias/1333317-sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+    "resumo": "Medida foi sugerida pela Câmara dos Deputados e virou lei depois que os parlamentares derrubaram veto do governo",
+    "data": "2026-12-30T16:56:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-1588539387-768x512.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Lei que institui contrato de primeiro emprego já está em vigor",
+    "link": "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor",
+    "resumo": "Nessas contratações, a alíquota do FGTS paga pelo empregador será reduzida e a contribuição à Seguridade Social passará de 20% para 10% do salário",
+    "data": "2026-12-30T16:54:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-1210182430-768x512.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+    "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+    "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+    "data": "2026-12-30T16:52:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-2294388954-768x512.jpg",
+    "fonteId": "camara-economia",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "EBC terá programação especial em 5 de janeiro, com cobertura da posse e shows",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/ebc-tera-programacao-especial-5-de-janeiro-com-cobertura-da-posse-e-shows-do-festival-do-brasil",
+    "resumo": "Cobertura jornalística começa às 8h da manhã e à noite TV Brasil, Rádio Nacional e Rede Nacional de Comunicação Pública transmitem o festival a partir das 20h",
+    "data": "2026-12-30T16:30:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+    "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
+    "resumo": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+    "data": "2026-12-30T16:21:06.000Z",
+    "imagemFeed": "https://files.tecnoblog.net/wp-content/uploads/2025/10/alexandr-wang-meta-edited-1060x596.jpg",
+    "fonteId": "tecnoblog-ia",
+    "fonte": "Tecnoblog",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Casa Branca divulga declaração de países do Escudo das Américas que reconhece preocupação dos EUA com Cuba",
+    "link": "https://www.moneytimes.com.br/paises-do-escudo-das-americas-reconhecem-preocupacoes-dos-eua-com-cuba-em-declaracao-conjunta-mazv/",
+    "resumo": "O presidente dos Estados Unidos, Donald Trump, e representantes dos países integrantes do Escudo das Américas assinaram uma declaração conjunta na qual reconhecem as preocupações de Washington com o suposto desenvolvimento de capacidades militares por Cuba e reafirmam o compromisso de combater “ameaças à paz e à…",
+    "data": "2026-12-30T16:19:01.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "BC abre concurso e adota medida que amplia participação feminina",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+    "resumo": "O Banco Central (BC) anunciou novo concurso público com 150 vagas, além da formação de cadastro de reserva. São 100 vagas para auditor, cargo que exige nível superior em qualquer área de formação, e 50 para técnico, cargo destinado a candidatos com ensino médio completo. As inscrições poderão ser realizadas entre 4 de…",
+    "data": "2026-12-30T16:15:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-economia",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Israel levará adiante planos de expansão de assentamentos na Cisjordânia ocupada",
+    "link": "https://www.moneytimes.com.br/israel-levara-adiante-planos-de-expansao-de-assentamentos-na-cisjordania-ocupada-jcav/",
+    "resumo": "Espera-se que Israel decida nesta quarta-feira sobre o avanço dos planos para a construção de centenas de novas moradias nos assentamentos da Cisjordânia ocupada pelo país, o que ressalta o apoio do novo governo aos assentamentos, mesmo enquanto promete reprimir a violência dos colonos. O Conselho Superior de…",
+    "data": "2026-12-30T16:12:49.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Abrir a geladeira para refrescar a cozinha funciona? Ciência explica",
+    "link": "https://canaltech.com.br/eletro/abrir-a-geladeira-para-refrescar-a-cozinha-funciona-ciencia-explica/",
+    "resumo": "Abrir a geladeira para refrescar a cozinha funciona? Ciência explica Em dias de calor intenso , abrir a porta da geladeira pode parecer uma boa alternativa para refrescar a cozinha. No entanto, apesar da sensa&ccedil;&atilde;o de al&iacute;vio imediato, essa pr&aacute;tica tem o efeito contr&aacute;rio e pode deixar o…",
+    "data": "2026-12-30T16:08:12.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/FFdTkmndmqC1ZI1d0IoTe7_wpfM=/1200x675/smart/filters:format(webp):quality(85)/ced9f613-08f5-4957-bcc4-7af6b060f9c3.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Trump diz ter falado com Putin e ter ‘forte sensação’ de que ele quer fim da guerra na Ucrânia",
+    "link": "https://www.moneytimes.com.br/trump-diz-ter-falado-com-putin-e-ter-forte-sensacao-de-que-ele-quer-fim-da-guerra-na-ucrania-jcav/",
+    "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quarta-feira, 30, que conversou por telefone com o presidente da Rússia, Vladimir Putin, e manifestou otimismo em relação à possibilidade de encerramento da guerra na Ucrânia. “Tenho a forte sensação de que o presidente Putin gostaria de pôr fim à guerra e…",
+    "data": "2026-12-30T16:06:15.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "JPMorgan melhora projeções de Ebitda para JBS e MBRF em 2027 e cita ganhos com carne nos EUA",
+    "link": "https://www.moneytimes.com.br/jpmorgan-eleva-projecoes-de-ebitda-para-jbs-e-mbrf-em-2027-e-ve-ciclo-da-carne-em-fase-de-virada-mazv/",
+    "resumo": "Analistas do JPMorgan elevaram suas projeções para o resultado operacional medido pelo Ebitda da JBS e da MBRF no próximo ano, citando expectativas de ganhos com margens da carne bovina nos Estados Unidos, maior geração de caixa e desalavancagem em 2027. Em relatório a clientes com data de terça-feira (29), eles…",
+    "data": "2026-12-30T16:02:53.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Clientes do Banestes relatam instabilidade no Pix e dificuldades para acessar dinheiro",
+    "link": "https://www.moneytimes.com.br/clientes-do-banestes-relatam-instabilidade-no-pix-e-dificuldades-para-acessar-dinheiro-mlem/",
+    "resumo": "Clientes do Banestes relatam múltiplos problemas nos canais digitais do banco público do Espírito Santo desde pelo menos o último dia 20. As reclamações se concentram principalmente no Pix, que ficou indisponível em diversos momentos da temporada que costuma representar o pico de consumo no Brasil. A instituição…",
+    "data": "2026-12-30T16:00:49.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Farol amarelado no carro pode dar multa? Veja o que diz a lei",
+    "link": "https://canaltech.com.br/carros/farol-amarelado-no-carro-da-multa-veja-o-que-diz-a-lei/",
+    "resumo": "Farol amarelado no carro pode dar multa? Veja o que diz a lei Se voc&ecirc; est&aacute; se planejando para pegar a estrada nas f&eacute;rias, vale conferir como est&atilde;o os far&oacute;is do carro. Caso estes componentes estejam opacos, amarelados ou danificados , o motorista pode ser autuado em eventuais…",
+    "data": "2026-12-30T16:00:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/HCMdHlJUhLk4d5jsrcnrsLMtQ0I=/1200x675/smart/filters:format(webp):quality(85)/dc7f75e2-eaaa-4c0e-9722-4c40d7d0945e.png",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "A conta chegou? TRXF11 reduz dividendos após ano de compras e pressão na cota",
+    "link": "https://www.seudinheiro.com/2026/economia/conta-chegou-trxf11-reduz-dividendos-apos-ano-de-compras-pressao-cota-laml/",
+    "resumo": "Fundo imobiliário TRX Real Estate (TRXF11) expandiu atuação com entrada de novos segmentos e ampliação de portfólio de ativos da carteira The post A conta chegou? TRXF11 reduz dividendos após ano de compras e pressão na cota appeared first on Seu Dinheiro .",
+    "data": "2026-12-30T15:59:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "seudinheiro",
+    "fonte": "Seu Dinheiro",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Lei inclui educação financeira no currículo das escolas",
+    "link": "https://www.camara.leg.br/noticias/1333218-lei-inclui-educacao-financeira-no-curriculo-das-escolas",
+    "resumo": "Norma surgiu de projeto apresentado na Câmara dos Deputados",
+    "data": "2026-12-30T15:55:00.000Z",
+    "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/img20230614131447972-768x512.jpg",
+    "fonteId": "camara",
+    "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+    "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600 , publicada na última terça-feira (29) no Diário Oficial da União, que assegura ao trabalhador o direito de…",
+    "data": "2026-12-30T15:54:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-economia",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Ano-Novo: Veja quando as bolsas e os bancos abrem e fecham",
+    "link": "https://valorinveste.globo.com/objetivo/de-olho-no-mercado/noticia/2026/12/30/ano-novo-veja-quando-as-bolsas-e-os-bancos-abrem-e-fecham.ghtml",
+    "resumo": "O mercado financeiro também vai entrar no ritmo do Ano-Novo, com mudanças no funcionamento da B3 e das agências bancárias. Já os investidores que acompanham os mercados internacionais terão um dia a mais de negociação. Os bancos e a bolsa funcionam normalmente nesta quarta-feira (30). Na quinta-feira (31), véspera de…",
+    "data": "2026-12-30T15:53:31.000Z",
+    "imagemFeed": "https://s2-valorinveste.glbimg.com/pM2DE2W-xCRTSGkO4iuPJ3rN-eA=/i.s3.glbimg.com/v1/AUTH_f035dd6fd91c438fa04ab718d608bbaa/internal_photos/bs/2020/I/4/JBq4dVS9CnwX6qizfiQQ/gettyimages-1129203912.jpg",
+    "fonteId": "valor-investe",
+    "fonte": "Valor Investe",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Ações da SpaceX caem após relato de uso indevido de IA da Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1dDWF96MlpnVnZTR3VKNlNsbmUxYl9wY21MZUx4MjBtV3NiRzdoY0J1a0dMTVgxY2c3NzNjdTBZcWp2TmxicFVXaFFGYkNxWEZVX0dkdU1LbklKVmJiTW9jSm1vakFhWHI0M2NGemZTTFlxbDFkNmxaX25ZaUhIT2xGckJzcGl4emkxTk1XU1N6dEdLdVhodmtKYXE2N21TRW82Q3owT05DMUhxOFRpV0gtLThqcEptMnRHUzF6OHk?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T15:53:00.000Z",
+    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Monstro da Intel: vazamento mostra Core Ultra 9 4990X superando AMD Threadripper",
+    "link": "https://canaltech.com.br/hardware/monstro-da-intel-vazamento-mostra-core-ultra-9-4990x-superando-threadripper/",
+    "resumo": "Monstro da Intel: vazamento mostra Core Ultra 9 4990X superando AMD Threadripper A CES 2027 come&ccedil;a na pr&oacute;xima ter&ccedil;a-feira (5) com apresenta&ccedil;&otilde;es dos grandes nomes da ind&uacute;stria de hardware, revelando suas novidades. Entre eles est&aacute; a Intel, que j&aacute; garantiu que…",
+    "data": "2026-12-30T15:36:00.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/dCtrzKsAuDNoe46ZFsuXq7Zovv0=/1200x675/smart/filters:format(webp):quality(85)/ef72b3c5-14cd-44ce-a386-ac5e8820ebe5.jpg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Bancos reforçam defesas após onda de ataques cibernéticos no fim do ano",
+    "link": "https://www.moneytimes.com.br/bancos-reforcam-defesas-ciberneticas-em-meio-a-onda-de-ataques-de-fim-de-ano-mazv/",
+    "resumo": "Bancos em todo o mundo estão reforçando a segurança cibernética após uma onda de ataques que interrompeu os serviços financeiros durante os feriados de fim de ano. As medidas adotadas na Ásia e na Europa nesta semana vêm na esteira de um aumento nos riscos decorrentes do uso, por parte de hackers, de ferramentas…",
+    "data": "2026-12-30T15:27:08.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Prazo para cadastro biométrico de beneficiários de programas sociais é ampliado até junho de 2027",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-do-brasil-amplia-ate-junho-de-2027-prazo-para-cadastro-biometrico-de-beneficiarios-de-programas-sociais",
+    "resumo": "Nova portaria amplia o prazo para a população regularizar a biometria e estabelece novas regras para concessão, manutenção e renovação de benefícios",
+    "data": "2026-12-30T15:26:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Confira cinco dicas do Inmetro para economizar energia com o uso do ar-condicionado",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/confira-cinco-dicas-do-inmetro-para-economizar-energia-com-o-uso-do-ar-condicionado",
+    "resumo": "Medidas simples ajudam a reduzir o consumo de energia elétrica sem abrir mão do conforto nos dias mais quentes",
+    "data": "2026-12-30T15:24:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Edição Limitada: Box A Arte de Death Stranding 1 e 2 por 10x de R$ 57 na Amazon",
+    "link": "https://canaltech.com.br/games/edicao-limitada-box-a-arte-de-death-stranding-1-e-2-por-10x-de-r-57-na-amazon/",
+    "resumo": "Edição Limitada: Box A Arte de Death Stranding 1 e 2 por 10x de R$ 57 na Amazon Para os f&atilde;s do universo criado por Hideo Kojima e colecionadores de livros de arte de games, o box A Arte de Death Stranding 1 e 2 &ndash; Edi&ccedil;&atilde;o Limitada de Colecionador &eacute; uma pe&ccedil;a de destaque absoluto…",
+    "data": "2026-12-30T15:19:35.000Z",
+    "imagemFeed": "https://tl.ctcdn.com.br/GdfVKAj8EH0-O0KIu5i-8b46wTw=/1200x675/smart/filters:format(webp):quality(85)/098c487f-f82e-4ccf-9ccc-c6dcdffcc2f1.jpeg",
+    "fonteId": "canaltech",
+    "fonte": "Canaltech",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Wall Street opera sem direção única de olho na ata do Fed",
+    "link": "https://www.moneytimes.com.br/wall-street-caminha-sem-direcao-unica-de-olho-na-ata-do-fed-davs/",
+    "resumo": "As bolsas de Nova York operam mistas nesta quarta-feira (29), o último pregão do ano. O destaque do dia fica por conta da divulgação da ata da reunião de dezembro do Federal Reserve (Fed, banco central dos EUA), quando dirigentes optaram por subir os juros em 0,25 ponto percentual, para a faixa de 4% a […]",
+    "data": "2026-12-30T15:17:43.000Z",
+    "imagemFeed": null,
+    "fonteId": "moneytimes",
+    "fonte": "Money Times",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Cade aprova sem restrições compra da marca Nutrella pela Panco",
     "link": "https://www.infomoney.com.br/business/cade-aprova-sem-restricoes-compra-da-marca-nutrella-pela-panco/",
     "resumo": "Operação cumpre acordo firmado na aquisição da Wickbold pela Bimbo, que previa o desinvestimento da Nutrella The post Cade aprova sem restrições compra da marca Nutrella pela Panco appeared first on InfoMoney .",
@@ -42,6 +556,16 @@
   {
     "titulo": "Brasil perde 12,7 mil empregos formais em novembro",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-127-mil-empregos-formais-em-novembro",
+    "resumo": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026 . Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro. Os dados do Cadastro Geral de Empregados e Desempregados (Caged) foram divulgados nesta quarta-feira…",
+    "data": "2026-12-30T15:08:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-brasil-economia",
+    "fonte": "Agência Brasil",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
     "resumo": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026 . Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro. Os dados do Cadastro Geral de Empregados e Desempregados (Caged) foram divulgados nesta quarta-feira…",
     "data": "2026-12-30T15:08:00.000Z",
     "imagemFeed": null,
@@ -110,6 +634,16 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "Sistema Receitanet terá parada programada para manutenção",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao",
+    "resumo": "Transmissão de arquivos será suspensa entre 0h do dia 1º de janeiro e 8h do dia 4 de janeiro de 2027.",
+    "data": "2026-12-30T14:59:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "receita",
+    "fonte": "Receita Federal",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
     "link": "https://www.camara.leg.br/noticias/1333199-romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
     "resumo": "Nova lei teve origem em projeto da Câmara dos Deputados",
@@ -117,6 +651,16 @@
     "imagemFeed": "https://www.camara.leg.br/midias/image/2026/12/imagem-materia-768x509.jpg",
     "fonteId": "camara",
     "fonte": "Agência Câmara",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Ministério celebra termos de compromisso com 16 Pontões de Cultura",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/ministerio-da-cultura-celebra-termos-de-compromisso-cultural-com-16-pontoes-de-cultura",
+    "resumo": "Iniciativa conduzida pela Secretaria de Cidadania e Diversidade Cultural soma R$ 9,08 milhões em investimentos diretos e fortalece a Rede Cultura Viva em todo o País",
+    "data": "2026-12-30T14:56:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
     "categoria": "oficial"
   },
   {
@@ -168,6 +712,16 @@
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "Governo Federal intensifica combate aos incêndios no Pará com reforço aéreo",
+    "link": "https://agenciagov.ebc.com.br/noticias/202612/governo-federal-intensifica-combate-aos-incendios-no-para-com-reforco-aereo-2",
+    "resumo": "Medidas incluem reforço aéreo na Resex Verde para Sempre, assistência às comunidades afetadas e apoio às brigadas que atuam na região. Polícia Federal investiga incêndios em 17 municípios",
+    "data": "2026-12-30T14:35:00.000Z",
+    "imagemFeed": null,
+    "fonteId": "agencia-gov",
+    "fonte": "Agência Gov",
+    "categoria": "oficial"
   },
   {
     "titulo": "Juros empurram dívida do Brasil ao maior nível desde março de 2021",
@@ -272,6 +826,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "Como a IA ajuda a desenhar circuitos quânticos mais eficientes",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemFKY3BJb1FoYXZIeFRpd3hTcUlIa0dvNktzYXI3UHl6aDNoLU1mYTFJZldnZDh0VV9RSmpCMU13RDctWHdOWU5VYVQwR1lJQVBDRkh6UnZVQUZYejkwMzUzRWkwY3ViYmVKM3RaMzE3ci1ZT1FscUEzcHFRUk45NkpER0RrdUdaQlUxcg?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T14:05:45.000Z",
+    "origem": "Exame",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Exame",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Spotify testa proteção extra contra roubo de contas; veja o que mudou",
     "link": "https://canaltech.com.br/apps/spotify-testa-protecao-extra-contra-roubo-de-contas-veja-o-que-mudou/",
     "resumo": "Spotify testa proteção extra contra roubo de contas; veja o que mudou O Spotify come&ccedil;ou a testar novos m&eacute;todos de verifica&ccedil;&atilde;o em duas etapas para proteger as contas dos usu&aacute;rios contra acessos indevidos. A plataforma de streaming passou a permitir o uso de aplicativos autenticadores…",
@@ -282,14 +847,13 @@
     "categoria": "imprensa"
   },
   {
-    "titulo": "Como a IA ajuda a desenhar circuitos quânticos mais eficientes",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemFKY3BJb1FoYXZIeFRpd3hTcUlIa0dvNktzYXI3UHl6aDNoLU1mYTFJZldnZDh0VV9RSmpCMU13RDctWHdOWU5VYVQwR1lJQVBDRkh6UnZVQUZYejkwMzUzRWkwY3ViYmVKM3RaMzE3ci1ZT1FscUEzcHFRUk45NkpER0RrdUdaQlUxcg?oc=5",
-    "resumo": "",
-    "data": "2026-12-30T14:03:45.000Z",
-    "origem": "Exame",
+    "titulo": "Heineken conclui compra da dona da Baer Matte por cerca de R$ 400 milhões",
+    "link": "https://exame.com/invest/mercados/heineken-conclui-compra-da-dona-da-bear-matte-por-cerca-de-r-400-milhoes/",
+    "resumo": "Grupo assume o controle da Better Drinks, que também reúne Mamba Water e Praya; ações da cervejaria subiam cerca de 14% no ano até agosto",
+    "data": "2026-12-30T14:01:48.000Z",
     "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Exame",
+    "fonteId": "exame-invest",
+    "fonte": "Exame Invest",
     "categoria": "imprensa"
   },
   {
@@ -311,6 +875,26 @@
     "fonteId": "agencia-gov",
     "fonte": "Agência Gov",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "Anthropic bloqueia Elon Musk após uso secreto do Claude para treinar IA Grok, diz jornal",
+    "link": "https://exame.com/invest/mercados/anthropic-bloqueia-elon-musk-apos-uso-secreto-do-claude-para-treinar-ia-grok-diz-jornal/",
+    "resumo": "Anthropic teria identificado a operação e suspendido o acesso da SpaceX e da Tesla aos seus modelos; ações de tecnologia recuam em NY",
+    "data": "2026-12-30T13:57:13.000Z",
+    "imagemFeed": null,
+    "fonteId": "exame-invest",
+    "fonte": "Exame Invest",
+    "categoria": "imprensa"
+  },
+  {
+    "titulo": "Quem vai controlar os US$ 28 bilhões do bilionário George Soros?",
+    "link": "https://exame.com/invest/mercados/quem-vai-controlar-os-us-28-bilhoes-do-bilionario-george-soros/",
+    "resumo": "Family office será rebatizado como Quantum Fund Management, mas manterá a atual equipe de liderança",
+    "data": "2026-12-30T13:55:59.000Z",
+    "imagemFeed": null,
+    "fonteId": "exame-invest",
+    "fonte": "Exame Invest",
+    "categoria": "imprensa"
   },
   {
     "titulo": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
@@ -454,6 +1038,16 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "Chefe de IA da Meta pede desculpas após dizer que humanos são burros",
+    "link": "https://www.infomoney.com.br/business/chefe-de-ia-da-meta-pede-desculpas-apos-dizer-que-humanos-sao-burros/",
+    "resumo": "Alexandr Wang disse que suas declarações em evento privado foram tiradas de contexto, mas admitiu que a linguagem usada foi um erro, após reportagem do New York Times The post Chefe de IA da Meta pede desculpas após dizer que humanos são burros appeared first on InfoMoney .",
+    "data": "2026-12-30T13:15:23.000Z",
+    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/480501603.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+    "fonteId": "infomoney-ia",
+    "fonte": "InfoMoney",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "A faixa pode faltar, a assinatura, não: como a posse presidencial mudou desde 1891",
     "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/a-faixa-pode-faltar-a-assinatura-nao-como-a-posse-presidencial-mudou-desde-1891",
     "resumo": "",
@@ -463,6 +1057,16 @@
     "fonteId": "senado",
     "fonte": "Agência Senado",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "Mega da Virada 2026: quem ganhar prêmio de R$ 1 bilhão precisa pagar imposto? Veja as regras",
+    "link": "https://exame.com/invest/minhas-financas/mega-da-virada-2026-quem-ganhar-premio-de-r-1-bilhao-precisa-pagar-imposto-veja-as-regras/",
+    "resumo": "Premiação já considera o desconto do Imposto de Renda, mas bolões informais exigem cuidados na divisão do dinheiro.",
+    "data": "2026-12-30T13:11:48.000Z",
+    "imagemFeed": null,
+    "fonteId": "exame-invest",
+    "fonte": "Exame Invest",
+    "categoria": "imprensa"
   },
   {
     "titulo": "CSN (CSNA3) assina contrato para venda das ações da unidade de cimentos",
@@ -524,6 +1128,16 @@
     "fonteId": "senado",
     "fonte": "Agência Senado",
     "categoria": "oficial"
+  },
+  {
+    "titulo": "De Casas Bahia a Habib's: veja as empresas que entraram em recuperação judicial em 2026",
+    "link": "https://exame.com/invest/mercados/de-casas-bahia-a-habibs-veja-as-empresas-que-entraram-em-recuperacao-judicial-em-2026/",
+    "resumo": "Com dívidas bilionárias, empresas do varejo, energia e outros setores tentam reorganizar as finanças sem interromper as operações",
+    "data": "2026-12-30T12:38:57.000Z",
+    "imagemFeed": null,
+    "fonteId": "exame-invest",
+    "fonte": "Exame Invest",
+    "categoria": "imprensa"
   },
   {
     "titulo": "Moore Threads lança MTAGR, rival chinês do DLSS com upscaling por IA e geração de quadros",
@@ -903,6 +1517,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "Watch live the Seminar “My State, My Brazil, Our IBGE” in Rio Grande do Sul this Thursday (18) | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPeVZRSFdMazlZc3JtTlZkcnRfX3JpOFZldmthT1RiTm80NktveHFMVFRDRkFPVUFLcFRSVHRBendqYlNFUWRZeTNsSk9GOU9mQXNPaW5QbTlGM3ZOX3Jfd2VWY1NHLS15VnVuTkg3MFhabVY1cnU1X1hfZ2luTjdGMFAzdUk2blpfcFo5cHdQWk5tZVFGN3JXVERxcnh3N2I1akRRSlQxbUxCVjdDUVZZcTlIbkd1a2MybjZjLWNjREd4dENWNldVeWo1b0JpS2VXd2hUV0xFNWtpTmV5M3dzb1B0c0VHY0dQaWhETUpKOVNINkpGMmVhbHJ2R0VHNXNjLU5iT2E4elFlaWZ2bjhBbXFZbVdaRkltYTlvMFpTYXVPSDRKRHhvSVg3VkFGSkNvckRYMHJWMlBFb2t4b2NFN1dLaFNHSDJ3MVZFQTJlUm5VelFrVkpSSTRCSQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T11:21:54.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Sócias e irmãs, fundadoras do Café Por Elas contam como a história da mãe virou marca: “a gente deve muito a ela”",
     "link": "https://www.seudinheiro.com/2026/lifestyle/socias-e-irmas-fundadoras-do-cafe-por-elas-contam-como-a-historia-da-mae-virou-marca-a-gente-deve-muito-a-ela-edvl/",
     "resumo": "Filhas de uma cafeicultora do interior paulista, as irmãs Nadia e Julia Nasr deixaram a advocacia para criar uma torrefação que conta a história das mulheres que plantam o café. Oito anos depois, a história delas também merece ser contada The post Sócias e irmãs, fundadoras do Café Por Elas contam como a história da…",
@@ -1091,6 +1716,17 @@
     "fonteId": "seudinheiro",
     "fonte": "Seu Dinheiro",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "Watch Live this Tuesday (16) public hearing at ALEMT in honor of IBGE's 90th anniversary | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMFd3ekpmcnV2NElUcE9oSEtCd1pZNjFhZjMtcVVPWDIzWGlJQWVNeFR5RWxEbDNkZjM3Uk9sa0VUVEJRZ24wZ0NkaFlHNWpKc3dsdllhNkJRLWpvaHRHcmhIbmhSbFJWZzZpdVYtWXFvY1VDTGpwakMxQk1rTGdfeDNrdkc3UWllYjRYelZwXzFESUxTTHNPeDVQQS1lQXI5c2VKSGdQVW1PMzhXM3RzWE93RUo4cTFBdmMtQTFJV091NmgzN3U4SXdhYzhyc1d0Y1AzdnlZTWF2U1E0MEN1RFN5MnlEX1M5Z1Y2ZTU1T2ZCQXQ2cnNOLTIyNTVjWmh1ZnBuY28wdUN0dm9aaklib21ieVhzUFZORjlkX19JdjY2UTFLMmlNcGRFemd2NHIzR2dWSk1LQnJZcGUycTJYZ0NLYTZoMlZjSFZmaGRIUEJBdw?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T09:00:25.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
   },
   {
     "titulo": "Venda de títulos de inflação longos cai 58% em 2026, e Tesouro encurta prazos",
@@ -1306,6 +1942,17 @@
     "categoria": "oficial"
   },
   {
+    "titulo": "Watch Live this Thursday (11) the Launch of the First Pilot Test of the 1st National Census of the Population Experiencing Homelessness - GO | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOdFhqME1Sa2Vrb1ptN3cwTk4xaG1XUWRBNnR0S1ZOVC1hdVVDYnRRNzQzR3p0YmlSZXhpSUV3WVRKNzNzRWU0TE1lbFU3NGRHOUJXMF9HMC02d1Y3eEUtNF9hRGlVUHdjNlp5SFZlMWNRSXowNV9qM3JjeG9IZjZNMEJtSWgtRm50S1d2ekxlZ3U4YWxMcFpQYk9JM3dRMWJlWlJnLU54eUppM3p6UW9tQThNQ1RBZk0yYk9MNEFrQ2VGZHU1WjVXWGdXMjFFRFdobXhYeWNrdDhCNUdfSTNSMjZvbFFfVnlXX2xqd0NONHlwdEtzbVdJM1hER0VEZGtWR0JNaXVMamZUaTAtQWYzcUltTkQ2akJkNTdjOGpwYWgyU0tTWV9wMkgzX0pjMkRZV085Z3J5WS05S0VJUFFlRy15UHowTTZ3T19nZWdjendlUGdTbjdYZnZMREN6WjU0TENPOVlCUmh1d0tiMVZhd0JEeUp4S3ZSMUdQdHZPZw?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T05:33:55.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Watch live this Tuesday (9) Seminar My Bahia, My Brazil, Our IBGE | News Agency",
     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOU2ZneXVyREdNRHhVTDFmYVZJT09yVGxISi1Oc2JsTW1MdHZXNHVMeEdYbUlDSnh1RUZlMHlOZWFBbm9kdnNGV2VRdmVlTnltRFljWW5xMDNhdUpwTmN0QktaeGJHUVRyajFsVUp5ZDV6U21sd1l4VklwOWFRS0gxbVJKRy1LX2hLNnAxS1hFNDJEcjI0dUZQQVN1Mm00eDF1YlhlZDN0bDVmOWRXakpzTHR2TTh5M045TGQtQk1HekJwZ1JoWTJQZ1Axcm5tSF82UmtkSzloWWRObXdSdk9xU05mTmFyUS1ZRGdUMno4MzE0LXpVYUZHWUdzSVROZTV6NTdWal9wTFNyWW5nMGZnWnQtQUJGbXB2QWlmdjV4Rmk?oc=5",
     "resumo": "",
@@ -1325,6 +1972,17 @@
     "fonteId": "exame-invest",
     "fonte": "Exame Invest",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "Watch Live this Tuesday (02) the Seminar \"My Partner, My Brazil, Our IBGE\" in SC | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNZkdXcmZuYUV5UlQtOEgtSFRCYzdBRVVTMDVrUlZEWXdsUzkwbFd4T1VxZ2g3U2VGVlMzRjI5YzQ5ZkE3ZmVYUnhFZ2NLQ3cwXzNXWDYwaGVYTDh6cXhpWEVaU2wxMmpROU90RjV0RU85amhMV1lQMGJhZGU2NUhFcmZ0VGtwblB5Z2FNclA1cmRRcGNQbHJjUktobXhfc1pyWjhrODdma2NyWDlZa0oyZzdRVzZGV25JemtnRUx2SnducGtZRU5uSXpOcWlNMVRfa1NXSlBwTVZLUVZfS1VYRGgxR1pfZUxpN0szRWRNTWZSTkFBNkM0Umdxbi12UzNva2dWeWFoaXk3VHB2N1VGcHRzMHJneTdNSFBYTnFfVy04MDMtYWI3TTRXdUQxckdFdHNnYTdxUDlkeVNVZzBUN2lnajI3c2RK?oc=5",
+    "resumo": "",
+    "data": "2026-12-30T04:51:36.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
   },
   {
     "titulo": "Watch live this Tuesday Launch of First Pilot Test of 1st National Census of Population Experiencing Homelessness - Bahia | News Agency",
@@ -1503,6 +2161,17 @@
     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQT25DVm1JU0N1cHF2TDF1aXhvNjg2akhyOWpULU5Cc1ZDZks3LUJsTzM3RzE2VGt3bFQ1VnVINGNqUmNKMVdyLXg3UDB1VVFZTWk2cFhyRjF3NjdWNlN4Rzh2R3A4emoyUVR3Q1BMbXRkU3kzNWNsNkljOVpHN2VKaEJOY2EwdVlMX3JmX0wzcTItU2Q0alBjSWpjN2V1TGZSVHdYckRGT1NQOG5pV2ExNWk1aWJLbnBNX0VnUmxhaWlzNzVDWjJkZWxfb3BHY1hsN1lzSTdJbmJBZzZwUjJlYTNVYTFqUHdRby1zdHFtc19jZDlEcjdNVG9VeEN6NXRaMDJhYUdHVU5TRDBDRW12clJmYk5kVEkzbVkyWnRpSTIxYkNxQXA3eDV2WnhlanRKMnlDQlhPXy1FMEhwMGp3Ulc5VmVDUTFiVE9RQkFMdkZlOXpMdUtGcmVuS19mQ3c?oc=5",
     "resumo": "",
     "data": "2026-12-29T23:27:08.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Watch Live this Thursday (25) the Seminar “My State, My Brazil, Our IBGE” in Rondônia | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSXA0a1pyRWxWdlVqWDdjVmh2ZUlFSHZGblZyUU91aV9CX3BPU3JySDBpYkkyaHlIaWhIM1hQdDEtWmxrWGJCbFF3QkZCZm1JbGNUeno5TFF2RU9CdU9hZm1YWHgzMFZ5RXNUSFFrNmo0OVZqNFdiRW1iN3FDSzBUdW9WRW11Y1hSNW5ETXlaQ3J0S0JOOTM0d0trQTI5bG5xZk9sMUNkUnV2MnlnNW1aSy1VMzBMS24xbmNUU0tBR1A3cl93dURhRks5ODVfTGxQekJ3QnpwMzBpcVNoQXozYm80XzNaRTBxWkt5ZlNzc0ZlRXVmclJuRWVHQlNsRnZLblFUeXdzcWRKblpia3ozOHhmVDlTc1diRklTZFEtS1RCQTdObTZxanM2elMzNmZZZlZGNGstdU4tZy1rUGRXT3hSUnozb3FjX2FacVJ4TQ?oc=5",
+    "resumo": "",
+    "data": "2026-12-29T23:26:09.000Z",
     "origem": "Agência de Notícias - IBGE",
     "imagemFeed": null,
     "fonteId": "ibge-google",
@@ -3822,6 +4491,17 @@
     "categoria": "imprensa"
   },
   {
+    "titulo": "Unemployment rate is 5.0%, underutilization rate is 12.7% in quarter ending in November",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPa2hTUmNzM3RlVHJXOHVtWk1LaGNWRkswME16RVZ4ektIb2piaWZHbUV6RUZZa3pYaEVNdVZMb0FfamxjZXRfV041REhRTFNnd2RDcVp2bnphUUpGV09HQWdndGx0U3Q1TXRCQUNwcWZDNFlwZGxJMUo3R1pvd0VlZ2tOcVIzSVliaVpBaVhzWDlzNzAybmg2eGRwQVhFRk56Z2ZpMEJrTmViUnFyWmFtYjNRSDBNRzRRNU9oaUtaQXdaNGtvU1R6SVpyTjVJQjVLS0NJV2tBUjdZbGUwV0wtTHR2UmtvbVlxdXY5eXNUUzRIMHBja3JSTFpfQ0xOTnh2Z2U3LTJkTldyekk?oc=5",
+    "resumo": "",
+    "data": "2026-12-29T12:00:00.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
     "titulo": "Nvidia vs Anthropic: quem vai dominar o mercado de IA em 2027?",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZE5hUUZ6V3UwN3ZhNV9SYU5FVHFjUVFSLVVRUWxzMm1oNTMwNi1NbDRHdVRjaVVrR19OdWxva1RxNUFlZUgyS2lxTzNLYzBsZ0VWbVNhdVk4WXNRQk51dF9ZUnFER20xOGI1c3F0RDljR3E2b1NaSDE5NVZ6NTV6VktUWUlOblBpQk1ZN2l1VXJCWEd6WnYtOXYyV2g2cHYzUnJEdUZ4dTA2ZURNbW9WN1pFOGx4OFE?oc=5",
     "resumo": "",
@@ -4443,6 +5123,17 @@
     "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQc3VQS3VFQ1dwbkdrbW1zelVoWU9idUVxZGdxUUFBQkI2OUJQN05abDRDYk5teHlvM1VreTRZeFl0UVg2RjA3QUpXYi0zRW5BcnlSeEJkWVJ1ZnhXRW10bXRveXByTkhCejQ0c2R0RnlMNS1YaVQ5bGwzaUdsNkFHaTEyWnd5NVJ3SHVubnhRZjd2TURIRUUwYmZicFMzQ2VOZUJvN05DVmJvLXFJYThmZFZWVFBiemR2SFg5TmIxVW5tTjNzWWJRUzNGdEtJZkswOFdPYk00cU12dXdRTENmYjF6Rld3ZjlxR0FrQ0J0WW5lVEhIVXhWLXc1YWszQWIxWTFqMVFfZFc1STJfenphMGlZTjVIS3lMOUx6Z3RLTTBRRjR0WVRENHZhelZXWk1SX0FWc010N3I0VUx0RW96MGZWTGVyZ3RvdGxGVXU2a0l2ZmFJRHVuaEZFUG53ZndRSU44ckVUN0tpQmhrSnZPR3NJZ3dVNkVMXzh4UGVLaw?oc=5",
     "resumo": "",
     "data": "2026-12-29T02:33:31.000Z",
+    "origem": "Agência de Notícias - IBGE",
+    "imagemFeed": null,
+    "fonteId": "ibge-google",
+    "fonte": "IBGE",
+    "categoria": "oficial"
+  },
+  {
+    "titulo": "Watch live this Thursday (22) the presentation of the IBGE Work Plan for 2026 in Paraná | News Agency",
+    "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZmxqUTNMSjVxaDd5enhHTVhVcXI4bTBGN1FrZkhhc1F3OUVRNzRRNTludFh5TWUzV1hGeFRuSmNnN0F6T2M1LVd1OG5rX0F2NWM2YWJYZDd4eWMyQUtBdHl4Y2lOS3ZXd0hNUzNvZ0xjek0tZ2ppX2dMblhESjBzTG9YU3RleVdfNFFwMHB4T1hVdVhHUE5jQ09TZmVYSTBpTlRwTGVZM0FQazIwa3Y5SmF2T1FpVGtCZUR0NWJOR0ppaVJXRzRFRmZwTjFlMm5hNWdMcmkxOTEteUJpQ1FmN3NDakxsQ2JjSjZXRk0xaUYwS3FTTVlnU0hzeGRqSm9McnZXV3BNZERrc3dZQmZDc2hGcE1pNW5WTk5GSk1VNktJZTUwRXI0bUIxUndMakh1aHNSTGxxckhHeDhpQ2tOV29tUjJTTEJjOThN?oc=5",
+    "resumo": "",
+    "data": "2026-12-29T02:33:08.000Z",
     "origem": "Agência de Notícias - IBGE",
     "imagemFeed": null,
     "fonteId": "ibge-google",
@@ -8269,279 +8960,6 @@
     "imagemFeed": null,
     "fonteId": "moneytimes",
     "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Banco do Brasil (BBAS3): Luiz Barsi vê recuperação em algum momento e diz: ‘não vai quebrar’",
-    "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-luiz-barsi-ve-recuperacao-em-algum-momento-e-diz-nao-vai-quebrar/",
-    "resumo": "Contra um mar de pessimismo que tomou o Banco do Brasil (BBAS3), Luiz Barsi, acionista histórico do papel, prefere adotar um tom mais cauteloso e menos catastrofista. Para ele, a instituição financeira ainda pode dar a volta por cima em algum momento, embora não tenha dito quando. Em vídeo publicado no YouTube, no…",
-    "data": "2026-12-26T18:15:30.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Maldivas tranquilizam turistas após críticas a proibição de símbolos de Natal",
-    "link": "https://www.infomoney.com.br/mundo/maldivas-tranquilizam-turistas-apos-criticas-a-proibicao-de-simbolos-de-natal/",
-    "resumo": "No dia 21, Ministério de Assuntos Islâmicos e Doações proibiu a exibição pública de símbolos e celebrações religiosas não islâmicas, incluindo árvores de Natal e o Papai Noel The post Maldivas tranquilizam turistas após críticas a proibição de símbolos de Natal appeared first on InfoMoney .",
-    "data": "2026-12-26T18:13:08.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Maldivas.jpg?fit=300%2C202&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Pesquisar",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWk00RHJlN2o4SlYzNHdnMEw4S3I4b1JGREY5R2VEVFZyeTJxSTA0bDRBZXZYSFloci02ZkYwX1ZGNkpvcGRIdDhZLXBITVAzd2pVXy1nVDlodTJUd2FWVWtINVppVmh2bjZHUk9lQ0pzaXNoWmR6VTBuNHJMOFp2SUEtNHJHVGViSS1GRE5LaWVmcGJ1UEMzdVp6TjBHSGRlSFdCYjYzVnF6V3JOSXZpZjBqQnFZZw?oc=5",
-    "resumo": "",
-    "data": "2026-12-26T18:01:33.000Z",
-    "origem": "Agência de Notícias - IBGE",
-    "imagemFeed": null,
-    "fonteId": "ibge-google",
-    "fonte": "IBGE",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Militantes do Boko Haram fugiram para o Níger após matar 56, diz presidente do Chade",
-    "link": "https://www.infomoney.com.br/mundo/militantes-do-boko-haram-fugiram-para-o-niger-apos-matar-56-diz-presidente-do-chade/",
-    "resumo": "O ataque, um dos mais mortíferos ataques transfronteiriços recentes perpetrados pelo grupo jihadista com base na Nigéria, ocorreu na quinta-feira ⁠na ‌região do Lago Chade The post Militantes do Boko Haram fugiram para o Níger após matar 56, diz presidente do Chade appeared first on InfoMoney .",
-    "data": "2026-12-26T18:01:12.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Ataque-do-Boko-Haram.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Quanto renderam R$ 10 mil investidos no Itaú (ITUB4) em janeiro de 2026?",
-    "link": "https://www.infomoney.com.br/mercados/quanto-renderam-r-10-mil-investidos-no-itau-itub4-em-janeiro-de-2026/",
-    "resumo": "O desempenho praticamente estável contrasta com a trajetória operacional do banco, que continuou apresentando lucros elevados The post Quanto renderam R$ 10 mil investidos no Itaú (ITUB4) em janeiro de 2026? appeared first on InfoMoney .",
-    "data": "2026-12-26T18:00:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/08/2026-08-17T222338Z_1_LYNXMPEM7G1IB_RTROPTP_4_BRAZIL-ECONOMY-BANKS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma",
-    "link": "https://canaltech.com.br/casa-conectada/7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma/",
-    "resumo": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais f&aacute;cil do que parece. Com alguns aparelhos simples, &eacute; poss&iacute;vel controlar l&acirc;mpadas pelo celular, ligar eletrodom&eacute;sticos &agrave; dist&acirc;ncia ou…",
-    "data": "2026-12-26T18:00:00.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/bYDjrMxliw-RpWUxH8pWkwgUu7E=/1200x675/smart/filters:format(webp):quality(85)/9a09ca8f-4c76-43c4-9667-9d32ca645f2e.jpeg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Avalanche e queda de pedregulho matam sete pessoas na Caxemira indiana após nevascas",
-    "link": "https://www.infomoney.com.br/mundo/avalanche-e-queda-de-pedregulho-matam-sete-pessoas-na-caxemira-indiana-apos-nevascas/",
-    "resumo": "Região ‌registrou as chuvas e nevascas ⁠mais intensas em dezembro em comparação com as últimas décadas The post Avalanche e queda de pedregulho matam sete pessoas na Caxemira indiana após nevascas appeared first on InfoMoney .",
-    "data": "2026-12-26T17:51:47.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Nevasca-na-India.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-    "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra…",
-    "data": "2026-12-26T17:51:00.000Z",
-    "imagemFeed": null,
-    "fonteId": "agencia-brasil-politica",
-    "fonte": "Agência Brasil",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Luiz Barsi abre estratégia para 2027 e cita uma empresa que voltou a investir",
-    "link": "https://www.moneytimes.com.br/luiz-barsi-abre-estrategia-para-2027-e-cita-uma-empresa-que-voltou-a-investir/",
-    "resumo": "Pouco afeito a entrevistas nos últimos anos, Luiz Barsi, o maior investidor pessoa física da Bolsa brasileira, abriu o jogo sobre 2027. Em vídeo publicado no YouTube, no Canal AGF, o megainvestidor aposta no mais do mesmo para o próximo ano, ao privilegiar setores que tradicionalmente pagam bons dividendos, como o…",
-    "data": "2026-12-26T17:37:22.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Reta final da montagem do governo: Lula confirma mais ministros e promete fechar equipe até 31 de dezembro",
-    "link": "https://www.seudinheiro.com/2026/economia/reta-final-da-montagem-do-governo-lula-confirma-mais-tres-ministros-e-promete-fechar-equipe-ate-31-de-dezembro-bdap/",
-    "resumo": "Lula também detalhou a criação de uma secretaria com status de ministério e prometeu concluir a formação do governo até 31 de dezembro; veja quem já foi confirmado para 2027 The post Reta final da montagem do governo: Lula confirma mais ministros e promete fechar equipe até 31 de dezembro appeared first on Seu…",
-    "data": "2026-12-26T17:31:12.000Z",
-    "imagemFeed": null,
-    "fonteId": "seudinheiro",
-    "fonte": "Seu Dinheiro",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Kindle Colorsoft: vale pagar mais por uma tela colorida?",
-    "link": "https://canaltech.com.br/produtos/kindle-colorsoft-vale-pagar-mais-por-uma-tela-colorida/",
-    "resumo": "Kindle Colorsoft: vale pagar mais por uma tela colorida? O Kindle Colorsoft chamou aten&ccedil;&atilde;o na Black Friday ao aparecer por R$ 999 . O desconto de R$ 500 colocou o e-reader colorido em uma faixa mais competitiva e levantou uma d&uacute;vida para quem pretende comprar um dispositivo do g&ecirc;nero: vale…",
-    "data": "2026-12-26T17:30:00.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/nAM1zuADiHSUYsafqoC2eWt6yh4=/1200x675/smart/filters:format(webp):quality(85)/88a8233b-32f0-46ea-9eb8-c4623332d998.jpg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "13 lançamentos mais marcantes de IA em 2026",
-    "link": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
-    "resumo": "13 lançamentos mais marcantes de IA em 2026 Se 2025 foi marcado pela populariza&ccedil;&atilde;o da intelig&ecirc;ncia artificial, 2026 ficou conhecido pelo avan&ccedil;o dos agentes de IA . Em vez de apenas responder a perguntas e executar comandos isolados, essas ferramentas come&ccedil;aram a assumir tarefas…",
-    "data": "2026-12-26T17:00:05.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/TwP1X3OrrO-MJsmeSjBqDhfixZo=/1200x675/smart/filters:format(webp):quality(85)/4756f8ae-246a-4398-8335-c0fdf6aa45c3.png",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Da guerra de preços à inovação: os bastidores da transformação da Seara",
-    "link": "https://www.infomoney.com.br/business/seara-jbs-transformacao-estrategia-inovacao/",
-    "resumo": "Diretora de marketing revela como a companhia buscou reconquistar a confiança dos consumidores após a aquisição pela JBS, em 2013 The post Da guerra de preços à inovação: os bastidores da transformação da Seara appeared first on InfoMoney .",
-    "data": "2026-12-26T16:22:05.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/tannia-1.jpg?fit=300%2C165&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Pesquisar",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDJjOHZ1bFZKenZScnhLS0JFek1zNWhTQlEzTVZCNGtwdC14U1dXVnBzV1kzT2kxd3JuT2Rld0tLaElSeEc1eG13U1RXNWJxUHFYczRfUkd2T2JsYW1JQk5kNUI4OWZOc0JhMGE0akRKUVZjSjFHMkdxdW0tU3l5VmtxRTBjd1NFOWtYX0xrbkRTMmNUanlFaGVoZF9IcFdYM0N6cnBDSDBMTFZrMWdwLTJHME5Xdw?oc=5",
-    "resumo": "",
-    "data": "2026-12-26T16:18:35.000Z",
-    "origem": "Agência de Notícias - IBGE",
-    "imagemFeed": null,
-    "fonteId": "ibge-google",
-    "fonte": "IBGE",
-    "categoria": "oficial"
-  },
-  {
-    "titulo": "Lula confirma Kassab e Fátima Bezerra e promete anunciar todos os ministros até dia 31; veja como ficou a equipe",
-    "link": "https://www.moneytimes.com.br/lula-confirma-kassab-domingos-neto-e-fatima-bezerra-e-promete-anunciar-todos-os-ministros-ate-dia-31-veja-como-ficou-a-equipe/",
-    "resumo": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste sábado (26) mais dois nomes para a Esplanada dos Ministérios de seu quarto governo, que terá início em janeiro de 2027. As novidades são Gilberto Kassab e Fátima Bezerra. Domingo Neto foi citado de maneira indireta e não teve o nome confirmado. Presidente…",
-    "data": "2026-12-26T16:17:03.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias para o banho",
-    "link": "https://www.infomoney.com.br/brasil/cetesb-aponta-que-308-das-praias-do-litoral-paulista-estao-improprias-para-o-banho/",
-    "resumo": "Segundo a Cetesb, 54 de 175 praias monitoras estão em condições impróprias para o banho; todos os locais na Praia Grande estão impróprios The post Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias para o banho appeared first on InfoMoney .",
-    "data": "2026-12-26T16:16:58.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/11/nick-monica-kthf1-F1-Xo-unsplash.jpg?fit=300%2C193&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Alckmin diz que Mercosul não morreu e defende fortalecimento do bloco",
-    "link": "https://www.infomoney.com.br/politica/alckmin-diz-que-mercosul-nao-morreu-e-defende-fortalecimento-do-bloco/",
-    "resumo": "Vice-presidente disse que Brasil deve insistir na integração regional, mesmo em meio a negociações de acordos comerciais individuais The post Alckmin diz que Mercosul não morreu e defende fortalecimento do bloco appeared first on InfoMoney .",
-    "data": "2026-12-26T16:15:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/05/plano-bioeconomia-mc_abr_01042026-2.webp?fit=300%2C225&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "O mais novo luxo nas pistas: neve feita com água de esgoto tratada",
-    "link": "https://www.infomoney.com.br/business/o-mais-novo-luxo-nas-pistas-neve-feita-com-agua-de-esgoto-tratada/",
-    "resumo": "Escassez hídrica tem levado espaços de sky a reaproveitarem água de banho e descarga The post O mais novo luxo nas pistas: neve feita com água de esgoto tratada appeared first on InfoMoney .",
-    "data": "2026-12-26T16:06:24.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2025/12/Captura-de-tela-2025-12-27-131703.png?fit=300%2C212&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas",
-    "link": "https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/",
-    "resumo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas O pre&ccedil;o de uma pe&ccedil;a feita em impressora 3D vai muito al&eacute;m do filamento. Para estimar o custo real, tamb&eacute;m &eacute; preciso considerar energia el&eacute;trica, tempo de m&aacute;quina, manuten&ccedil;&atilde;o e…",
-    "data": "2026-12-26T16:00:00.000Z",
-    "imagemFeed": "https://tl.ctcdn.com.br/LZbEBPqcaTp4ZAtHVdFc_raAkFE=/1200x675/smart/filters:format(webp):quality(85)/63dc3f1d-92f5-416d-b510-c4552e2e26bd.jpg",
-    "fonteId": "canaltech",
-    "fonte": "Canaltech",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula anuncia Kassab no Ministério das Cidades, mas guarda outros nomes",
-    "link": "https://www.infomoney.com.br/politica/lula-anuncia-kassab-no-ministerio-das-cidades-mas-guarda-outros-nomes/",
-    "resumo": "Presidente anunciou também Fátima Bezerra (PT-RN) para a pasta das Mulheres The post Lula anuncia Kassab no Ministério das Cidades, mas guarda outros nomes appeared first on InfoMoney .",
-    "data": "2026-12-26T15:58:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/lula.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento",
-    "link": "https://www.infomoney.com.br/politica/lula-quero-no-minimo-fazer-o-brasil-voltar-a-investir-21-do-pib-em-crescimento/",
-    "resumo": "Presidente afirmou que o País já investiu nessa porcentagem no passado em crescimento econômico industrial, mas hoje a proporção é de 16% The post Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento appeared first on InfoMoney .",
-    "data": "2026-12-26T15:53:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-12-124408.png?fit=300%2C152&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública",
-    "link": "https://www.infomoney.com.br/politica/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/",
-    "resumo": "Vice-presidente comandará pasta da Segurança a partir de 2027 The post Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública appeared first on InfoMoney .",
-    "data": "2026-12-26T15:50:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/07/Captura-de-tela-2026-07-25-143140.png?fit=300%2C210&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso",
-    "link": "https://www.infomoney.com.br/politica/incendio-em-sc-lula-diz-em-live-que-ministerio-do-idoso-fiscalizara-casas-de-repouso/",
-    "resumo": "\"Uma coisa que nós temos que começar a fazer é vistoriar todas as casas de repouso do Brasil para ver se elas estão atendendo aquilo que diz o Estatuto do Idoso\", disse o presidente em live neste sábado The post Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso appeared first on…",
-    "data": "2026-12-26T15:46:05.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Lula_live_26_12.jpeg?fit=300%2C167&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Lula confirma retorno ao Fórum de Davos após 20 anos: ‘estou voltando ao fórum dos grã-finos’",
-    "link": "https://www.moneytimes.com.br/lula-confirma-retorno-ao-forum-de-davos-apos-20-anos-estou-voltando-ao-forum-dos-gra-finos/",
-    "resumo": "O presidente Luiz Inácio Lula da Silva confirmou neste sábado (26) que voltará ao Fórum Econômico Mundial, em Davos, na Suíça, após 20 anos. O evento reúne líderes políticos, empresários e investidores para discutir os rumos da economia global. A confirmação ocorreu durante uma transmissão ao vivo com o deputado…",
-    "data": "2026-12-26T15:41:22.000Z",
-    "imagemFeed": null,
-    "fonteId": "moneytimes",
-    "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Roupa Nova anuncia fim da banda após quase 50 anos de carreira",
-    "link": "https://www.infomoney.com.br/consumo/roupa-nova-anuncia-fim-da-banda-apos-quase-50-anos-de-carreira/",
-    "resumo": "O anúncio oficial foi feito por meio de uma carta publicada nas redes sociais da banda; formação do grupo foi a mesma durante décadas, até a morte do vocalista Paulinho, em 2020 The post Roupa Nova anuncia fim da banda após quase 50 anos de carreira appeared first on InfoMoney .",
-    "data": "2026-12-26T15:33:20.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Roupa-Nova.jpeg?fit=300%2C128&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "De Anthropic a SpaceX: os 5 Maiores IPOs de 2026",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSjZ2REpxOHNhbXd5VkNNUDdnV08td0Z4dGY4bklsLUlLOG80VWZBLVpwOXByZlM4RDlmZ0l2c1dZTVF6U192M0NaNXdQcjdmNTExdXRNN194NkF3ZWxsV0RqVzJ4SzgzLXZsLV9sLUpPZ0xFTll3TElNdWhpYmJxVUR3VHowT2R1ZUow?oc=5",
-    "resumo": "",
-    "data": "2026-12-26T15:32:10.000Z",
-    "origem": "Forbes Brasil",
-    "imagemFeed": null,
-    "fonteId": "google-news-claude",
-    "fonte": "Forbes Brasil",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação",
-    "link": "https://www.infomoney.com.br/politica/master-fachin-nao-decide-sobre-afastamento-de-mendonca-e-da-prazo-para-manifestacao/",
-    "resumo": "Presidente do STF decidiu ouvir o ministro antes de analisar pedido da PGR The post Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação appeared first on InfoMoney .",
-    "data": "2026-12-26T15:23:00.000Z",
-    "imagemFeed": "https://www.infomoney.com.br/wp-content/uploads/2026/09/55505357682_7d18154f02_c.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-    "fonteId": "infomoney",
-    "fonte": "InfoMoney",
     "categoria": "imprensa"
   }
 ]
