@@ -1,10 +1,34 @@
 {
-  "geradoEm": "2026-12-30T18:17:42.461Z",
+  "geradoEm": "2026-12-30T21:17:36.082Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
       "janelaHoras": 48,
       "itens": [
+        {
+          "id": "584c8165b517",
+          "outrosIds": [
+            "aefc152ac6cd",
+            "ea64bae3d974",
+            "d7ddbba99162",
+            "664fca1550f9"
+          ],
+          "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+          "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
+          "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T18:18:00.000Z",
+          "tambemEm": [
+            "Agência Senado"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 32
+        },
         {
           "id": "b8b616a7c194",
           "outrosIds": [],
@@ -20,79 +44,67 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 30
+          "pontos": 29
         },
         {
-          "id": "e80c9ff0f765",
-          "outrosIds": [],
-          "titulo": "Promulgada lei que institui contrato de primeiro emprego",
-          "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T17:12:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "cbfb25af0ccf",
-          "outrosIds": [],
-          "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
-          "resumo": "Norma foi promulgada após Congresso derrubar o veto presidencial a projeto",
-          "link": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T14:03:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F03%2Fviso-monocular.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F03%2Fviso-monocular.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
-          "id": "e7e9d7d92932",
+          "id": "08631e81afda",
           "outrosIds": [
-            "6e21069980fd"
+            "4c73cc990010",
+            "4cfa00601c28",
+            "92d0effb3416",
+            "9023e96d5dd6"
           ],
-          "titulo": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
-          "resumo": "Medida foi sugerida pela Câmara dos Deputados e virou lei depois que os parlamentares derrubaram veto do governo",
-          "link": "https://www.camara.leg.br/noticias/1333317-sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+          "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+          "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista. Na decisão, o ministro rejeitou pedido dos advogados do ex-presidente para reduzir a condenação de 27 anos e três meses de…",
+          "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T18:48:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4jTjYuD8YIgItCEmt_8KcZXdLUc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fimg_2458.jpg%3Fitok%3DWgOg-wF8&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2F4jTjYuD8YIgItCEmt_8KcZXdLUc%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fimg_2458.jpg%3Fitok%3DWgOg-wF8&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
+        },
+        {
+          "id": "d134b2ccd632",
+          "outrosIds": [
+            "c7b909088be6"
+          ],
+          "titulo": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
+          "resumo": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo",
+          "link": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
           "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-30T16:56:00.000Z",
+          "data": "2026-12-30T20:02:00.000Z",
           "tambemEm": [
             "Agência Senado"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-1588539387-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-1588539387-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 24
         },
         {
-          "id": "de3b9957133e",
+          "id": "0cc0b32d1cfe",
           "outrosIds": [],
-          "titulo": "Profissão de brigadista florestal tem regulamentação aprovada e texto vai à sanção presidencial",
-          "resumo": "Proposta reconhece a atividade profissional, estabelece direitos e garantias aos trabalhadores e fortalece as ações de prevenção e combate aos incêndios florestais no país",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/congresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao",
-          "fonte": "Agência Gov",
+          "titulo": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+          "resumo": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU), a Lei 15.620, de 2026, que dá a essas famílias precedência no acesso ao programa. A Lei 14.620, de 2023, que regula o Minha Casa,…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+          "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-29T10:53:00.000Z",
+          "data": "2026-12-30T18:39:37.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fcongresso-aprova-regulamentacao-da-profissao-de-brigadista-florestal-texto-vai-a-sancao%2F%40%40download%2Fimage%2Fbrigadista%2520florestal.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 22
         }
       ]
     },
@@ -118,6 +130,23 @@
           "pontos": 29
         },
         {
+          "id": "7ed045c45711",
+          "outrosIds": [],
+          "titulo": "Saiba quais mudanças da Reforma Tributária no Simples Nacional foram adiadas para março",
+          "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+          "fonte": "Agência Gov",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T19:19:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsimples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027%2F%40%40download%2Fimage%2Fsimples.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsimples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027%2F%40%40download%2Fimage%2Fsimples.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
           "id": "f058a94e9a33",
           "outrosIds": [],
           "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
@@ -135,6 +164,23 @@
           "pontos": 24
         },
         {
+          "id": "028a7c30ee41",
+          "outrosIds": [],
+          "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+          "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida , divulgado pelo Tesouro Nacional nesta quarta-feira (30). O valor representa um acréscimo de R$ 173,20 bilhões em…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T19:51:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "0eae9bd10e18",
           "outrosIds": [],
           "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
@@ -150,46 +196,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "e0f53ae516aa",
-          "outrosIds": [
-            "253235c68587",
-            "80aba990371c"
-          ],
-          "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-          "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel.…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T16:25:00.000Z",
-          "tambemEm": [
-            "InfoMoney",
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
-          "id": "8e7e9bd8c729",
-          "outrosIds": [],
-          "titulo": "Juros empurram dívida do Brasil ao maior nível desde março de 2021",
-          "resumo": "A dívida bruta do Brasil avançou para 83,6% do Produto Interno Bruto (PIB) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. O patamar é o mais alto desde março de 2021, quando o governo…",
-          "link": "https://www.moneytimes.com.br/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021-jcav/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T14:33:40.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fdivida-publica-federal-tesouiro-nacional.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2024%2F12%2Fdivida-publica-federal-tesouiro-nacional.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
         }
       ]
     },
@@ -198,28 +204,37 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "08eb67dfbe53",
+          "id": "fee880b35f35",
           "outrosIds": [
-            "3802d8c29da8",
+            "8fed9a4e5976",
+            "767e05f0810f",
+            "c7dcc95837ba",
+            "25b20a106268",
+            "4db6e0e2a8d8",
             "4ae5dfb253f7",
-            "8cdc80ef8dfc"
+            "b061d2c7159d",
+            "5000086b87a3",
+            "0e4a27607893",
+            "18feeb8a3b7b"
           ],
-          "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
-          "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
-          "link": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-ata-do-fed-e-dados-fiscais-marcam-ultimo-pregao-do-ano/",
+          "titulo": "Ibovespa B3 sobe 0,74%, com altas de Petrobras e Banco do Brasil; dólar cai a R$ 5,67",
+          "resumo": "Veja como se comportaram o Ibovespa B3 e o dólar nesta terça-feira (29) e o que movimentou os ativos",
+          "link": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567/",
           "fonte": "B3 Bora Investir",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-30T12:11:25.000Z",
+          "data": "2026-12-29T21:54:54.000Z",
           "tambemEm": [
+            "Money Times",
             "Exame Invest",
-            "Money Times"
+            "InfoMoney",
+            "Seu Dinheiro"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F29185323%2Fibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F12%2F29185323%2Fibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 33
+          "pontos": 34
         },
         {
           "id": "f8c552f0a9e2",
@@ -280,7 +295,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F08%2Fbanco-do-brasil-bb-seguridade.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "c519aa737350",
@@ -306,29 +321,29 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "eea59bae9b5c",
+          "id": "97041cfd0909",
           "outrosIds": [
-            "2d9c6a9d488a",
-            "9a1d6677e619",
-            "3e463798f87c"
+            "abc090ef046e",
+            "e57b7a14e630"
           ],
-          "titulo": "Anthropic admite que Claude também coletava dados de celulares",
+          "titulo": "SpaceX utilizou secretamente IA da Anthropic para treinar Grok, diz New York Times | Inovação",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX21EWWkySl9BT21DME9YTzM0WlItdTR4MVJ2YTZIeHFySVBCa0h5aHAwZWJmc1lOWlZSWk9JTldRdURnSVhUYzJLQWFOZjhQV0h3VUN3ZzA0ZV9pTXN5WVJRRnR0b0dUVVhnUUZqd3ZzN1d2dHlaaW1wd19BZE5XWHRkaFBhcmtNbVlrSG1sRHJ2a3ZmTFRoazFR?oc=5",
-          "fonte": "Tecnoblog",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeXFtSE5YVXVvUHpiZnJJeklHcVZOVHZwbXRxZkQybWt0MDcyTnk0eXl2MVpINU4tTERaQWNta3p6RUJfLVJOX3hOWXpOT3Zhdlk3MG8zYjktWWlxRFcxSXN6RWF6Z0Q3RldWWElKTGYyWFAzdzhWNFdhWWFPUER1UVNMakJ4ek5ZNk1oMzBURjZFN2hRckQzSUlkaDV3NmpXWnE2SG1McGxwejVlbFNDeklIRmdScVcxeE45bl9YNHBMeHdRUDk0bDRJaEd1bElPZHFydmp3?oc=5",
+          "fonte": "Valor Econômico",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T12:16:45.000Z",
+          "data": "2026-12-30T19:26:01.000Z",
           "tambemEm": [
-            "Estadão",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "InfoMoney",
+            "Terra"
           ],
           "foto": null,
-          "pontos": 27
+          "pontos": 28
         },
         {
           "id": "e9a1ee2bc806",
           "outrosIds": [
+            "0221a30c41ab",
             "b53829737a77"
           ],
           "titulo": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
@@ -370,6 +385,23 @@
           "pontos": 24
         },
         {
+          "id": "1dcbaf148b84",
+          "outrosIds": [],
+          "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+          "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+          "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T15:09:22.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 23
+        },
+        {
           "id": "6b2893c23436",
           "outrosIds": [],
           "titulo": "Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI",
@@ -385,23 +417,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
-        },
-        {
-          "id": "5b672c53a43a",
-          "outrosIds": [],
-          "titulo": "Google testa modo offline no Gemini para conversar com IA sem internet",
-          "resumo": "Google testa modo offline no Gemini para conversar com IA sem internet O Google desenvolve um modo offline para o Gemini que permitir&aacute; aos usu&aacute;rios conversar com a intelig&ecirc;ncia artificial (IA) mesmo quando o celular estiver sem acesso &agrave; internet . A ferramenta utilizar&aacute; um modelo de…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-29T20:03:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FtEtk-Pmp2VblTuAML4TlLueN9l0%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2Fe10d6e86-c94e-420b-9d41-6956a6c5eb6a.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
         }
       ]
     }
@@ -474,14 +489,14 @@
       "id": "bcb",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 0,
+      "itens": 10,
       "erro": null
     },
     {
       "id": "bcb-copom",
       "nome": "Banco Central",
       "ok": true,
-      "itens": 0,
+      "itens": 10,
       "erro": null
     },
     {
@@ -495,7 +510,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 48,
+      "itens": 55,
       "erro": null
     },
     {
@@ -607,7 +622,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 21,
+      "itens": 24,
       "erro": null
     }
   ]
