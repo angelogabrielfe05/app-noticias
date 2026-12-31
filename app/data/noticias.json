@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T03:17:31.370Z",
+  "geradoEm": "2026-12-31T06:17:14.870Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -27,7 +27,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 32
+          "pontos": 31
         },
         {
           "id": "b8b616a7c194",
@@ -146,23 +146,6 @@
           "pontos": 27
         },
         {
-          "id": "f058a94e9a33",
-          "outrosIds": [],
-          "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
-          "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
-          "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T16:52:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "e0f53ae516aa",
           "outrosIds": [
             "253235c68587",
@@ -186,6 +169,23 @@
           "pontos": 23
         },
         {
+          "id": "f058a94e9a33",
+          "outrosIds": [],
+          "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+          "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+          "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+          "fonte": "Agência Câmara",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T16:52:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "0eae9bd10e18",
           "outrosIds": [],
           "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
@@ -200,7 +200,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         }
       ]
     },
@@ -227,8 +227,7 @@
             "747f35e9f4ea",
             "b061d2c7159d",
             "1a0dfab02cc9",
-            "8cdc80ef8dfc",
-            "4e6d25d3ecaa"
+            "8cdc80ef8dfc"
           ],
           "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
           "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
@@ -271,6 +270,23 @@
           "pontos": 30
         },
         {
+          "id": "4c1ab8eb5991",
+          "outrosIds": [],
+          "titulo": "“FIIs se provaram novamente em 2026”, afirma sócio do Clube FII",
+          "resumo": "Clube FII destaca renda distribuída, novos investidores e preços de entrada atrativos para 2027",
+          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/fiis-se-provaram-novamente-em-2026-afirma-socio-do-clube-fii/",
+          "fonte": "B3 Bora Investir",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-29T18:04:23.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 26
+        },
+        {
           "id": "517bd0dc943d",
           "outrosIds": [
             "47b9a6fbf722"
@@ -289,7 +305,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
+          "pontos": 25
         },
         {
           "id": "e01b01e81b38",
@@ -310,24 +326,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-tnwcbpq3xrsg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-tnwcbpq3xrsg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 26
-        },
-        {
-          "id": "4c1ab8eb5991",
-          "outrosIds": [],
-          "titulo": "“FIIs se provaram novamente em 2026”, afirma sócio do Clube FII",
-          "resumo": "Clube FII destaca renda distribuída, novos investidores e preços de entrada atrativos para 2027",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-variavel/fundos-investimento/fiis-se-provaram-novamente-em-2026-afirma-socio-do-clube-fii/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T18:04:23.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2026%2F10%2F28183711%2Fog-bora-investir-2026.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
+          "pontos": 25
         }
       ]
     },
@@ -361,6 +360,31 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 29
+        },
+        {
+          "id": "68d4cefd3b57",
+          "outrosIds": [
+            "a905e187fa7a",
+            "e9a1ee2bc806",
+            "0221a30c41ab",
+            "b53829737a77"
+          ],
+          "titulo": "Grok teria sido treinado indevidamente com IA da Anthropic",
+          "resumo": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano. Grok teria sido treinado indevidamente com IA da Anthropic",
+          "link": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+          "fonte": "Tecnoblog",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T05:58:59.000Z",
+          "tambemEm": [
+            "Olhar Digital",
+            "Exame"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F02%2FCapa-Grok-Musk-1060x596.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F02%2FCapa-Grok-Musk-1060x596.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
         },
         {
           "id": "2d9c6a9d488a",
@@ -412,28 +436,6 @@
           "pontos": 26
         },
         {
-          "id": "e9a1ee2bc806",
-          "outrosIds": [
-            "0221a30c41ab",
-            "b53829737a77"
-          ],
-          "titulo": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
-          "resumo": "A prática envolvia copiar respostas do Claude para treinar o sistema concorrente, em um processo conhecido como destilação O post Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
-          "fonte": "Olhar Digital",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T17:33:06.000Z",
-          "tambemEm": [
-            "Exame"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmusk_grok-1.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fmusk_grok-1.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 25
-        },
-        {
           "id": "684bbaa36ed4",
           "outrosIds": [
             "8cd06677f442",
@@ -453,7 +455,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         }
       ]
     }
@@ -547,7 +549,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 68,
+      "itens": 80,
       "erro": null
     },
     {
@@ -659,7 +661,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 30,
       "erro": null
     }
   ]
