@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T12:17:26.006Z",
+  "geradoEm": "2026-12-31T14:41:35.198Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -44,7 +44,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "08631e81afda",
@@ -112,6 +112,23 @@
       "janelaHoras": 48,
       "itens": [
         {
+          "id": "44ccb0d7ebf5",
+          "outrosIds": [],
+          "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+          "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.",
+          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+          "fonte": "Receita Federal",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-31T11:56:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 30
+        },
+        {
           "id": "87c498de7a8a",
           "outrosIds": [],
           "titulo": "Com ajuda de IA, Receita e Conselho de Contabilidade tiram dúvidas sobre Reforma Tributária",
@@ -178,23 +195,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
-        },
-        {
-          "id": "028a7c30ee41",
-          "outrosIds": [],
-          "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
-          "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida , divulgado pelo Tesouro Nacional nesta quarta-feira (30). O valor representa um acréscimo de R$ 173,20 bilhões em…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T19:51:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
         }
       ]
     },
@@ -221,8 +221,7 @@
             "4ae5dfb253f7",
             "747f35e9f4ea",
             "b061d2c7159d",
-            "1a0dfab02cc9",
-            "8cdc80ef8dfc"
+            "1a0dfab02cc9"
           ],
           "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
           "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
@@ -282,6 +281,23 @@
           "pontos": 26
         },
         {
+          "id": "e50612880027",
+          "outrosIds": [],
+          "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
+          "resumo": "Simulação considera os juros de cada dia do ano e já desconta imposto e custódia; equivalência entre LCI, LCA e CDB muda em 2027 The post Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T14:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
           "id": "daf02bf4597b",
           "outrosIds": [],
           "titulo": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
@@ -295,27 +311,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
-          "id": "517bd0dc943d",
-          "outrosIds": [
-            "47b9a6fbf722"
-          ],
-          "titulo": "JCP: Santander vai ajustar relação de troca na oferta por ações da operação brasileira",
-          "resumo": "O Santander ajustará a relação de troca da oferta pública de aquisição (OPA) de ações do Santander Brasil para refletir a distribuição de juros sobre capital próprio (JCP) pela subsidiária, segundo comunicado divulgado nesta quarta-feira (30). O banco brasileiro distribuirá R$ 0,1591 por ação ordinária, R$ 0,1750 por…",
-          "link": "https://www.moneytimes.com.br/santander-vai-ajustar-relacao-de-troca-na-oferta-por-acoes-da-operacao-brasileira-ccgg/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T22:42:42.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
         }
@@ -382,34 +377,6 @@
           "pontos": 28
         },
         {
-          "id": "6b2893c23436",
-          "outrosIds": [
-            "20905526a9e9",
-            "e6129d022732",
-            "ab3c3081ad5a",
-            "c5dbdbc4dc44",
-            "0e7bbda11166",
-            "60ad95114ac5",
-            "21dcac0e377c"
-          ],
-          "titulo": "Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI",
-          "resumo": "O invasor explorou uma vulnerabilidade ligada a credenciais de um funcionário para obter cópias de códigos das versões de dois modelos de inteligência artificial (IA) amplamente disponíveis The post Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/invasao-ao-gemini-no-natal-google-diz-ter-barrado-o-hacker-e-aciona-o-fbi/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T10:47:00.000Z",
-          "tambemEm": [
-            "Olhar Digital",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "684bbaa36ed4",
           "outrosIds": [
             "8cd06677f442",
@@ -445,6 +412,32 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "6b2893c23436",
+          "outrosIds": [
+            "20905526a9e9",
+            "e6129d022732",
+            "ab3c3081ad5a",
+            "c5dbdbc4dc44",
+            "60ad95114ac5",
+            "21dcac0e377c"
+          ],
+          "titulo": "Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI",
+          "resumo": "O invasor explorou uma vulnerabilidade ligada a credenciais de um funcionário para obter cópias de códigos das versões de dois modelos de inteligência artificial (IA) amplamente disponíveis The post Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/invasao-ao-gemini-no-natal-google-diz-ter-barrado-o-hacker-e-aciona-o-fbi/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T10:47:00.000Z",
+          "tambemEm": [
+            "Olhar Digital"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -540,7 +533,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 82,
+      "itens": 83,
       "erro": null
     },
     {
@@ -652,7 +645,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 32,
       "erro": null
     }
   ]
