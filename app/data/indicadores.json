@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T18:17:24.512Z",
+  "geradoEm": "2026-12-31T21:17:23.793Z",
   "paineis": {
     "economia": [
       {
@@ -16,7 +16,7 @@
           "data": "2026-09-16"
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       },
       {
@@ -33,7 +33,7 @@
           "valor": 4.63
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       },
       {
@@ -50,7 +50,7 @@
           "valor": 5.6768
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       },
       {
@@ -67,7 +67,7 @@
           "referencia": "2º tri 2026"
         },
         "fonte": "IBGE",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       }
     ],
@@ -78,15 +78,15 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 168104.04,
+        "valor": 168104,
         "data": "2026-12-30",
         "referencia": "30/12/2026",
         "anterior": {
           "data": "2026-12-29",
-          "valor": 168224.93
+          "valor": 168225
         },
-        "fonte": "B3",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "fonte": "Yahoo Finance",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       },
       {
@@ -103,7 +103,7 @@
           "valor": 13.65
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       },
       {
@@ -121,7 +121,7 @@
         },
         "fonte": "B3",
         "atualizadoEm": "2026-12-31T18:17:24.512Z",
-        "desatualizado": false
+        "desatualizado": true
       },
       {
         "id": "sp500",
@@ -129,7 +129,7 @@
         "unidade": "pts",
         "formato": "pontos",
         "variacao": "percentual",
-        "valor": 7226.46,
+        "valor": 7265.61,
         "data": "2026-12-31",
         "referencia": "31/12/2026",
         "anterior": {
@@ -137,7 +137,7 @@
           "valor": 7331.44
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2026-12-31T18:17:24.512Z",
+        "atualizadoEm": "2026-12-31T21:17:23.793Z",
         "desatualizado": false
       }
     ]
