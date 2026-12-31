@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T14:41:35.198Z",
+  "geradoEm": "2026-12-31T15:17:26.155Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -205,13 +205,9 @@
         {
           "id": "08eb67dfbe53",
           "outrosIds": [
-            "43ea2dc85881",
-            "0620162871e9",
-            "c3b6bf0dd99c",
-            "2d4966d8cf37",
+            "816b60aef18f",
             "1a35b92aac9f",
             "8fed9a4e5976",
-            "ff72e7e1ea65",
             "767e05f0810f",
             "3802d8c29da8",
             "c7dcc95837ba",
@@ -231,9 +227,9 @@
           "categoria": "oficial",
           "data": "2026-12-30T12:11:25.000Z",
           "tambemEm": [
-            "InfoMoney",
             "Money Times",
             "Exame Invest",
+            "InfoMoney",
             "Seu Dinheiro"
           ],
           "foto": {
@@ -321,28 +317,26 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "66c31d765637",
+          "id": "b00c93b32279",
           "outrosIds": [
-            "68d4cefd3b57",
-            "a905e187fa7a",
-            "268a2692f113",
-            "e9a1ee2bc806",
-            "0221a30c41ab",
-            "b53829737a77",
-            "71bc8f63a00d"
+            "2725b7a6dbb2",
+            "7dfbbf3a3b31",
+            "ab3c3081ad5a",
+            "c5dbdbc4dc44",
+            "0e7bbda11166",
+            "60ad95114ac5",
+            "21dcac0e377c"
           ],
-          "titulo": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
+          "titulo": "Anthropic diz que barrou ataque cibernético similar ao roubo de código do Google Gemini",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMnhCdENtbk84MURncnVZMjRMWDJvdFYzaHp1ZU5UVm1DSzktcGp5aUlBLWZTbnBBT1R4WDNXVGV0XzZfLU5RTFNuMmktSmMxaFRucXFPLTUtVHJOaFJCSThNX2xEMjg2N2NrajlPeXdsZEtTNmdwME1UdEYxRGlHOXpha09seDZOcmNSRFUzUno1T3lFb1BEcm1GNEhjajk2eWNwSWhyNllkUktwYnl4NXROWEgzQnZVdVhpaHFZTi0xZWZTUmFXdmlEYUhPUnhVZ1hhMjExeDIxMHJjaVpxV2M5RjNJdmdCUnRwa2FwVklJVDZQR0hVOVFR0gGIAkFVX3lxTFBJQ2VFcjU1OWdyQzFSZEJUN1FyS2M5T3BkOGVLYjVqUDliczY2Sy1zZ1pyZWdkdE54SzZXSDJsWmdyQUFGeUgtYVBESlJjcDNmSzlZNHMzLUZqUUFNZmZPR3h0UV92dFRtVFBYUnN6Tm9oRXhORnByRnZWUTIwbWZIZ2FtSl9IX2I4bzlZdU9LZFNpSmw3cm16bU5FdHd4SmU2VFhOeGFrYkJIb0dmcURSUmhMaUJiRW50ZWdWQkFvWXdzd0x0YjJBb0tiZTVpcHV0azZ2OG1HTnFJYWxuX0d6RXJEa0F0eXQzVWNZNEtLdHpPSWhyQ3Myc3p5c1NEbm51cUlCc2o0Rw?oc=5",
-          "fonte": "G1",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2RYdThrRFFSeGJTS2NSMi1wRVJGUnBRcGJXd1NNY2JPY1pmUGxBVV90bmlRZ2FBQjN0S0tsM1pwNWdDU0ROTDl1OFo2VkQ2dFJ1SDRMWU11Vkt0M09DYUFrR2hzZDBaRUFxQV9UVUhDdnFQdVZiamU3Mm8yMy1tYmR5WVF3QlBKVGtBcjBGRHFrbzdKcWJCUFBYVlk2Tjh1ZGdoZXNvTDUzbnVUb0xUOUp2WHlqSGxLNEloel9keEU1YkowY0VlRkxfQnNvMHVIbE9xNGhTSnUyRkg0aTJEZg?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-31T11:23:02.000Z",
+          "data": "2026-12-31T15:15:16.000Z",
           "tambemEm": [
-            "Tecnoblog",
             "Olhar Digital",
-            "Exame",
-            "Valor Econômico",
+            "O GLOBO",
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
@@ -399,47 +393,38 @@
           "pontos": 22
         },
         {
-          "id": "1dcbaf148b84",
+          "id": "f9347e80ca4f",
           "outrosIds": [],
-          "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T15:09:22.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
-          "id": "6b2893c23436",
-          "outrosIds": [
-            "20905526a9e9",
-            "e6129d022732",
-            "ab3c3081ad5a",
-            "c5dbdbc4dc44",
-            "60ad95114ac5",
-            "21dcac0e377c"
-          ],
-          "titulo": "Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI",
-          "resumo": "O invasor explorou uma vulnerabilidade ligada a credenciais de um funcionário para obter cópias de códigos das versões de dois modelos de inteligência artificial (IA) amplamente disponíveis The post Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/invasao-ao-gemini-no-natal-google-diz-ter-barrado-o-hacker-e-aciona-o-fbi/",
+          "titulo": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
+          "resumo": "Até onde os juros vão subir? A inteligência artificial vai virar de cabeça para baixo o mercado de trabalho e a segurança digital? Eis o que o DealBook estará observando The post Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T10:47:00.000Z",
-          "tambemEm": [
-            "Olhar Digital"
-          ],
+          "data": "2026-12-31T08:00:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
+        },
+        {
+          "id": "1fe42de416a3",
+          "outrosIds": [],
+          "titulo": "7 motivos para usar o agente de IA Muse",
+          "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde &agrave;s suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e at&eacute; cria pequenos aplicativos para facilitar sua rotina. Essa &eacute; a proposta do Muse , agente de intelig&ecirc;ncia artificial…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T14:00:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     }
@@ -645,7 +630,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 32,
+      "itens": 35,
       "erro": null
     }
   ]
