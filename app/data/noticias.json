@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-30T23:37:12.873Z",
+  "geradoEm": "2026-12-31T00:17:26.867Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -163,23 +163,6 @@
           "pontos": 23
         },
         {
-          "id": "0eae9bd10e18",
-          "outrosIds": [],
-          "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
-          "resumo": "Juros altos já reduzem a demanda por trabalho em quase todos os setores, e economistas esperam reflexo no desemprego nos próximos meses The post Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T17:56:49.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 23
-        },
-        {
           "id": "f058a94e9a33",
           "outrosIds": [],
           "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
@@ -195,6 +178,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 23
+        },
+        {
+          "id": "0eae9bd10e18",
+          "outrosIds": [],
+          "titulo": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
+          "resumo": "Juros altos já reduzem a demanda por trabalho em quase todos os setores, e economistas esperam reflexo no desemprego nos próximos meses The post Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T17:56:49.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F05%2FCarteira-de-trabalho-digital.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         }
       ]
     },
@@ -205,10 +205,12 @@
         {
           "id": "08eb67dfbe53",
           "outrosIds": [
+            "0620162871e9",
             "c3b6bf0dd99c",
             "2d4966d8cf37",
             "1a35b92aac9f",
             "8fed9a4e5976",
+            "ff72e7e1ea65",
             "767e05f0810f",
             "3802d8c29da8",
             "c7dcc95837ba",
@@ -230,16 +232,16 @@
           "categoria": "oficial",
           "data": "2026-12-30T12:11:25.000Z",
           "tambemEm": [
+            "InfoMoney",
             "Money Times",
             "Exame Invest",
-            "InfoMoney",
             "Seu Dinheiro"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F10%2F10092723%2F20221010_092355_0000.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 35
+          "pontos": 34
         },
         {
           "id": "f8c552f0a9e2",
@@ -539,7 +541,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 57,
+      "itens": 59,
       "erro": null
     },
     {
@@ -651,7 +653,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 29,
+      "itens": 28,
       "erro": null
     }
   ]
