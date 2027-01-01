@@ -1,5 +1,16 @@
 [
   {
+    "titulo": "Anthropic diz que Claude enviou dados de usuários a terceiros \"sem intenção\"",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalQzRW8tSWRRU3Y2T1hORG1tYUVmN3cwak1YSzk2VG5hUElHb3pCQW1QcWVVVTh4VlZYbExKYnZ4TFJJNmlfM3VGeWlTSm1JMm5KZDBLd3JsR0l4YzVfMERHaVVGYWF6Zkc0a2loWlVIM2JZRE1ldlBiWEZDTV9vZGI2X05JVnA4S1RlcXNKUEtYWndQakhnSmZvTGlGZzVKN0ZkZG9kTnBjbTREWDczbXZ0SHp6N1ViYnNaRi1jZDRFNExQa0ZOblpB?oc=5",
+    "resumo": "",
+    "data": "2027-01-01T04:11:00.000Z",
+    "origem": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "imagemFeed": null,
+    "fonteId": "google-news-claude",
+    "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "categoria": "imprensa"
+  },
+  {
     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1 bilhão",
     "link": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-ha-um-jeito-de-disputar-premio-rsgp/",
     "resumo": "O registro de jogos individuais na Mega da Virada de 2026 foi encerrado às 22h de quinta-feira (31), mas ainda é possível entrar em bolões já registrados nos sistemas da Caixa Econômica Federal The post Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1…",
@@ -38,6 +49,17 @@
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2027-01-01T00:18:01.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
@@ -89,17 +111,6 @@
     "fonteId": "infomoney",
     "fonte": "InfoMoney",
     "categoria": "imprensa"
-  },
-  {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2026-12-31T22:32:47.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
   },
   {
     "titulo": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
@@ -10540,16 +10551,6 @@
     "imagemFeed": null,
     "fonteId": "moneytimes",
     "fonte": "Money Times",
-    "categoria": "imprensa"
-  },
-  {
-    "titulo": "Trabalha como PJ? Seu pagamento pode cair na conta já com imposto descontado em 2027",
-    "link": "https://exame.com/invest/minhas-financas/trabalha-como-pj-seu-pagamento-pode-cair-na-conta-ja-com-imposto-descontado-em-2027/",
-    "resumo": "Split payment será opcional no início; em alguns casos, cliente é quem decide",
-    "data": "2026-12-28T05:00:58.000Z",
-    "imagemFeed": null,
-    "fonteId": "exame-invest",
-    "fonte": "Exame Invest",
     "categoria": "imprensa"
   }
 ]

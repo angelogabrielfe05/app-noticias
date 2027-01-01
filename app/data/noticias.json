@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T03:17:26.456Z",
+  "geradoEm": "2027-01-01T06:17:22.483Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -210,8 +210,7 @@
             "c7dcc95837ba",
             "25b20a106268",
             "4db6e0e2a8d8",
-            "d82cf609b187",
-            "4ae5dfb253f7"
+            "d82cf609b187"
           ],
           "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
           "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
@@ -270,7 +269,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "e50612880027",
@@ -313,26 +312,21 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "b00c93b32279",
+          "id": "3ead2181248f",
           "outrosIds": [
-            "2725b7a6dbb2",
-            "7dfbbf3a3b31",
-            "ab3c3081ad5a",
-            "c5dbdbc4dc44",
-            "0e7bbda11166",
-            "60ad95114ac5"
+            "2d9c6a9d488a",
+            "eea59bae9b5c"
           ],
-          "titulo": "Anthropic diz que barrou ataque cibernético similar ao roubo de código do Google Gemini",
+          "titulo": "Anthropic diz que Claude enviou dados de usuários a terceiros \"sem intenção\"",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2RYdThrRFFSeGJTS2NSMi1wRVJGUnBRcGJXd1NNY2JPY1pmUGxBVV90bmlRZ2FBQjN0S0tsM1pwNWdDU0ROTDl1OFo2VkQ2dFJ1SDRMWU11Vkt0M09DYUFrR2hzZDBaRUFxQV9UVUhDdnFQdVZiamU3Mm8yMy1tYmR5WVF3QlBKVGtBcjBGRHFrbzdKcWJCUFBYVlk2Tjh1ZGdoZXNvTDUzbnVUb0xUOUp2WHlqSGxLNEloel9keEU1YkowY0VlRkxfQnNvMHVIbE9xNGhTSnUyRkg0aTJEZg?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalQzRW8tSWRRU3Y2T1hORG1tYUVmN3cwak1YSzk2VG5hUElHb3pCQW1QcWVVVTh4VlZYbExKYnZ4TFJJNmlfM3VGeWlTSm1JMm5KZDBLd3JsR0l4YzVfMERHaVVGYWF6Zkc0a2loWlVIM2JZRE1ldlBiWEZDTV9vZGI2X05JVnA4S1RlcXNKUEtYWndQakhnSmZvTGlGZzVKN0ZkZG9kTnBjbTREWDczbXZ0SHp6N1ViYnNaRi1jZDRFNExQa0ZOblpB?oc=5",
+          "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-31T15:15:16.000Z",
+          "data": "2027-01-01T04:11:00.000Z",
           "tambemEm": [
-            "O GLOBO",
-            "Olhar Digital",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "Estadão",
+            "Tecnoblog"
           ],
           "foto": null,
           "pontos": 28
@@ -625,7 +619,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 34,
       "erro": null
     }
   ]
