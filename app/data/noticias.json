@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T00:17:23.202Z",
+  "geradoEm": "2027-01-01T03:17:26.456Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -287,7 +287,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 23
+          "pontos": 22
         },
         {
           "id": "daf02bf4597b",
@@ -335,7 +335,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "abc090ef046e",
@@ -513,7 +513,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 84,
+      "itens": 72,
       "erro": null
     },
     {
