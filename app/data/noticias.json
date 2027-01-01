@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-31T21:17:23.793Z",
+  "geradoEm": "2027-01-01T00:17:23.202Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -24,7 +24,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "b8b616a7c194",
@@ -119,7 +119,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 29
+          "pontos": 28
         },
         {
           "id": "87c498de7a8a",
@@ -136,7 +136,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Freceita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial%2F%40%40download%2Fimage%2Freforma_faq.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Freceita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial%2F%40%40download%2Fimage%2Freforma_faq.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 27
+          "pontos": 26
         },
         {
           "id": "5c273b9c1238",
@@ -211,9 +211,7 @@
             "25b20a106268",
             "4db6e0e2a8d8",
             "d82cf609b187",
-            "4ae5dfb253f7",
-            "747f35e9f4ea",
-            "b061d2c7159d"
+            "4ae5dfb253f7"
           ],
           "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
           "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
@@ -272,50 +270,41 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "517bd0dc943d",
-          "outrosIds": [
-            "47b9a6fbf722"
-          ],
-          "titulo": "JCP: Santander vai ajustar relação de troca na oferta por ações da operação brasileira",
-          "resumo": "O Santander ajustará a relação de troca da oferta pública de aquisição (OPA) de ações do Santander Brasil para refletir a distribuição de juros sobre capital próprio (JCP) pela subsidiária, segundo comunicado divulgado nesta quarta-feira (30). O banco brasileiro distribuirá R$ 0,1591 por ação ordinária, R$ 0,1750 por…",
-          "link": "https://www.moneytimes.com.br/santander-vai-ajustar-relacao-de-troca-na-oferta-por-acoes-da-operacao-brasileira-ccgg/",
-          "fonte": "Money Times",
+          "id": "e50612880027",
+          "outrosIds": [],
+          "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
+          "resumo": "Simulação considera os juros de cada dia do ano e já desconta imposto e custódia; equivalência entre LCI, LCA e CDB muda em 2027 The post Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T22:42:42.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
+          "data": "2026-12-31T14:00:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "e01b01e81b38",
-          "outrosIds": [
-            "78b98d347d2f",
-            "6194e052e3e1"
-          ],
-          "titulo": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
-          "resumo": "O Tesouro Selic 2031 foi o investimento mais rentável de 2026, com valorização acumulada de 14,09%, segundo levantamento do Money Times. O título público superou por pouco o CDI, que rendeu 13,93% até 29 de dezembro, e deixou para trás o Ibovespa, títulos prefixados e investimentos atrelados à inflação. O resultado…",
-          "link": "https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/",
-          "fonte": "Money Times",
+          "id": "daf02bf4597b",
+          "outrosIds": [],
+          "titulo": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
+          "resumo": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+          "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T22:01:56.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "data": "2026-12-31T11:00:00.000Z",
+          "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-tnwcbpq3xrsg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-tnwcbpq3xrsg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
         }
       ]
     },
@@ -524,14 +513,14 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 85,
+      "itens": 84,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
       "ok": true,
-      "itens": 30,
+      "itens": 15,
       "erro": null
     },
     {
