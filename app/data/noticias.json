@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T17:22:18.149Z",
+  "geradoEm": "2027-01-01T18:17:25.575Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -81,19 +81,19 @@
           "pontos": 18
         },
         {
-          "id": "a3f7ee254e8c",
+          "id": "d39da3e98d6a",
           "outrosIds": [],
-          "titulo": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
-          "resumo": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
-          "fonte": "Agência Senado",
+          "titulo": "Salário-paternidade pode ser pedido desde o primeiro dia de 2027",
+          "resumo": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial. Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
+          "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+          "fonte": "Agência Gov",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-30T17:59:32.000Z",
+          "data": "2027-01-01T18:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fnovos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor%2Fgttg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fnovos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor%2Fgttg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsalario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027%2F%40%40download%2Fimage%2F82000613-7ead-438f-8b35-2ba804a86167.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsalario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027%2F%40%40download%2Fimage%2F82000613-7ead-438f-8b35-2ba804a86167.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 15
         }
@@ -253,25 +253,6 @@
           "pontos": 25
         },
         {
-          "id": "544e87df9a32",
-          "outrosIds": [
-            "816b60aef18f"
-          ],
-          "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
-          "resumo": "Dow Jones e Nasdaq também acumulam ganhos no ano, apesar do recuo de Wall Street pressionada por juros e petróleo",
-          "link": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
-          "fonte": "Exame Invest",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-31T18:06:10.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "517bd0dc943d",
           "outrosIds": [
             "47b9a6fbf722"
@@ -312,6 +293,25 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-tnwcbpq3xrsg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
+        },
+        {
+          "id": "544e87df9a32",
+          "outrosIds": [
+            "816b60aef18f"
+          ],
+          "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
+          "resumo": "Dow Jones e Nasdaq também acumulam ganhos no ano, apesar do recuo de Wall Street pressionada por juros e petróleo",
+          "link": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
+          "fonte": "Exame Invest",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T18:06:10.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -344,34 +344,6 @@
           "pontos": 26
         },
         {
-          "id": "abc090ef046e",
-          "outrosIds": [
-            "099cb6668a61",
-            "6c1e481eeb4a",
-            "6ba6c8414438",
-            "3d27de062c3b",
-            "e57b7a14e630",
-            "8d9102b8c281"
-          ],
-          "titulo": "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
-          "resumo": "Engenheiros recorreram à “destilação”, prática proibida pela Anthropic; acesso foi bloqueado no mês passado após reclamação da empresa The post SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T18:31:45.000Z",
-          "tambemEm": [
-            "Terra",
-            "UOL",
-            "CNN Brasil"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
           "id": "292cc97dd7a5",
           "outrosIds": [
             "2f27277a69f6"
@@ -389,6 +361,30 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2Fclaude.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 24
+        },
+        {
+          "id": "abc090ef046e",
+          "outrosIds": [
+            "099cb6668a61",
+            "6c1e481eeb4a",
+            "6ba6c8414438",
+            "3d27de062c3b"
+          ],
+          "titulo": "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
+          "resumo": "Engenheiros recorreram à “destilação”, prática proibida pela Anthropic; acesso foi bloqueado no mês passado após reclamação da empresa The post SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T18:31:45.000Z",
+          "tambemEm": [
+            "CNN Brasil"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
         },
         {
           "id": "f9347e80ca4f",
@@ -513,7 +509,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 51,
+      "itens": 46,
       "erro": null
     },
     {
