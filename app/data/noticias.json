@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T12:17:23.750Z",
+  "geradoEm": "2027-01-01T15:17:22.284Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -9,8 +9,7 @@
           "id": "584c8165b517",
           "outrosIds": [
             "aefc152ac6cd",
-            "ea64bae3d974",
-            "d7ddbba99162"
+            "ea64bae3d974"
           ],
           "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
           "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
@@ -23,23 +22,6 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "b8b616a7c194",
-          "outrosIds": [],
-          "titulo": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
-          "resumo": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T14:16:06.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -97,6 +79,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
+        },
+        {
+          "id": "a3f7ee254e8c",
+          "outrosIds": [],
+          "titulo": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+          "resumo": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T17:59:32.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fnovos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor%2Fgttg.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fnovos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor%2Fgttg.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     },
@@ -156,38 +155,42 @@
           "pontos": 24
         },
         {
-          "id": "f058a94e9a33",
+          "id": "6c1f505d4619",
           "outrosIds": [],
-          "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
-          "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
-          "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T16:52:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fgettyimages-2294388954-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "028a7c30ee41",
-          "outrosIds": [],
-          "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
-          "resumo": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida , divulgado pelo Tesouro Nacional nesta quarta-feira (30). O valor representa um acréscimo de R$ 173,20 bilhões em…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
+          "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+          "resumo": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026 , a Emenda Constitucional 143/2026 e a Lei 15.888 . O conjunto de iniciativas prevê redução de benefícios…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
           "fonte": "Agência Brasil",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-30T19:51:00.000Z",
+          "data": "2027-01-01T12:31:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FAbfzFSG3vlCZz5MeKu3cWN1t4Ws%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Freal_moedadinheiro_jfcrz_abr_1701220045_1.jpg%3Fitok%3Dzk8i9xAS&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 19
+          "pontos": 21
+        },
+        {
+          "id": "78ef2ba76081",
+          "outrosIds": [
+            "3a6eedf7fef3"
+          ],
+          "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+          "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026,…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2027-01-01T14:17:00.000Z",
+          "tambemEm": [
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
         }
       ]
     },
@@ -195,28 +198,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "dffe67826b29",
-          "outrosIds": [
-            "389f20a02a74",
-            "e50612880027"
-          ],
-          "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-          "resumo": "Cobrança vale para títulos novos; aplicações antigas de LCI e LCA continuam isentas",
-          "link": "https://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/",
-          "fonte": "B3 Bora Investir",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T12:53:15.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13164810%2Fmilhoes-brasileiros-dois-anos-sem-trabalhar-8.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fcdn.borainvestir.b3.com.br%2F2022%2F12%2F13164810%2Fmilhoes-brasileiros-dois-anos-sem-trabalhar-8.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 28
-        },
         {
           "id": "0620162871e9",
           "outrosIds": [
@@ -226,8 +207,7 @@
             "1a35b92aac9f",
             "8fed9a4e5976",
             "ff72e7e1ea65",
-            "767e05f0810f",
-            "3802d8c29da8"
+            "767e05f0810f"
           ],
           "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
           "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
@@ -246,6 +226,30 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
+        },
+        {
+          "id": "389f20a02a74",
+          "outrosIds": [
+            "470062744fbe",
+            "e50612880027",
+            "886fa738ff00",
+            "bcaba3c8c91a"
+          ],
+          "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
+          "resumo": "Papéis emitidos até 31 de dezembro seguem isentos; veja quanto paga cada aplicação e o que pesa na hora de renovar, trocar ou resgatar The post Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-01T08:00:00.000Z",
+          "tambemEm": [
+            "Valor Investe"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 25
         },
         {
           "id": "544e87df9a32",
@@ -321,8 +325,7 @@
             "7dfbbf3a3b31",
             "ab3c3081ad5a",
             "c5dbdbc4dc44",
-            "0e7bbda11166",
-            "60ad95114ac5"
+            "0e7bbda11166"
           ],
           "titulo": "Anthropic diz que barrou ataque cibernético similar ao roubo de código do Google Gemini",
           "resumo": "",
@@ -337,7 +340,7 @@
             "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "abc090ef046e",
@@ -368,11 +371,42 @@
           "pontos": 26
         },
         {
+          "id": "292cc97dd7a5",
+          "outrosIds": [],
+          "titulo": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
+          "resumo": "Mesmo depois de desativar um dos mecanismos, a empresa foi associada a outros sistemas capazes de coletar informações sobre computadores e atividades dos usuários O post Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude apareceu primeiro em Olhar Digital .",
+          "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
+          "fonte": "Olhar Digital",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-01T13:59:08.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2Fclaude.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2Fclaude.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
+        },
+        {
+          "id": "f9347e80ca4f",
+          "outrosIds": [],
+          "titulo": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
+          "resumo": "Até onde os juros vão subir? A inteligência artificial vai virar de cabeça para baixo o mercado de trabalho e a segurança digital? Eis o que o DealBook estará observando The post Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T08:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
+        },
+        {
           "id": "684bbaa36ed4",
-          "outrosIds": [
-            "8cd06677f442",
-            "2368135901e7"
-          ],
+          "outrosIds": [],
           "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
           "resumo": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
           "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
@@ -380,46 +414,10 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2026-12-30T16:21:06.000Z",
-          "tambemEm": [
-            "InfoMoney"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "1dcbaf148b84",
-          "outrosIds": [],
-          "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-          "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
-          "fonte": "Tecnoblog",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T15:09:22.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
-          "id": "1fe42de416a3",
-          "outrosIds": [],
-          "titulo": "7 motivos para usar o agente de IA Muse",
-          "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde &agrave;s suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e at&eacute; cria pequenos aplicativos para facilitar sua rotina. Essa &eacute; a proposta do Muse , agente de intelig&ecirc;ncia artificial…",
-          "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-          "fonte": "Canaltech",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-31T14:00:05.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 18
         }
@@ -515,7 +513,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 56,
+      "itens": 53,
       "erro": null
     },
     {
@@ -627,7 +625,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 34,
+      "itens": 33,
       "erro": null
     }
   ]
