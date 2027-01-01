@@ -1,15 +1,17 @@
 {
-  "geradoEm": "2027-01-01T18:17:25.575Z",
+  "geradoEm": "2027-01-01T21:17:25.781Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
-      "janelaHoras": 48,
+      "janelaHoras": 96,
       "itens": [
         {
           "id": "584c8165b517",
           "outrosIds": [
             "aefc152ac6cd",
-            "ea64bae3d974"
+            "ea64bae3d974",
+            "d7ddbba99162",
+            "664fca1550f9"
           ],
           "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
           "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
@@ -18,10 +20,29 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-30T21:18:00.000Z",
-          "tambemEm": [],
+          "tambemEm": [
+            "Agência Senado"
+          ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 28
+        },
+        {
+          "id": "b8b616a7c194",
+          "outrosIds": [],
+          "titulo": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+          "resumo": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T14:16:06.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil%2Fstreaming_tv_01.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 26
         },
@@ -30,7 +51,8 @@
           "outrosIds": [
             "4c73cc990010",
             "4cfa00601c28",
-            "92d0effb3416"
+            "92d0effb3416",
+            "9023e96d5dd6"
           ],
           "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
           "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista. Na decisão, o ministro rejeitou pedido dos advogados do ex-presidente para reduzir a condenação de 27 anos e três meses de…",
@@ -47,55 +69,38 @@
           "pontos": 21
         },
         {
-          "id": "d134b2ccd632",
+          "id": "e80c9ff0f765",
           "outrosIds": [],
-          "titulo": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
-          "resumo": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo",
-          "link": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
-          "fonte": "Agência Câmara",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T20:02:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
-        },
-        {
-          "id": "0cc0b32d1cfe",
-          "outrosIds": [],
-          "titulo": "Sancionada prioridade habitacional para famílias de jovens com câncer",
-          "resumo": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU), a Lei 15.620, de 2026, que dá a essas famílias precedência no acesso ao programa. A Lei 14.620, de 2023, que regula o Minha Casa,…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+          "titulo": "Promulgada lei que institui contrato de primeiro emprego",
+          "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
           "fonte": "Agência Senado",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2026-12-30T18:39:37.000Z",
+          "data": "2026-12-29T17:12:42.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 21
         },
         {
-          "id": "d39da3e98d6a",
+          "id": "cbfb25af0ccf",
           "outrosIds": [],
-          "titulo": "Salário-paternidade pode ser pedido desde o primeiro dia de 2027",
-          "resumo": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial. Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
-          "fonte": "Agência Gov",
+          "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+          "resumo": "Norma foi promulgada após Congresso derrubar o veto presidencial a projeto",
+          "link": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+          "fonte": "Agência Câmara",
           "oficial": true,
           "categoria": "oficial",
-          "data": "2027-01-01T18:00:00.000Z",
+          "data": "2026-12-29T14:03:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsalario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027%2F%40%40download%2Fimage%2F82000613-7ead-438f-8b35-2ba804a86167.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsalario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027%2F%40%40download%2Fimage%2F82000613-7ead-438f-8b35-2ba804a86167.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F03%2Fviso-monocular.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2024%2F03%2Fviso-monocular.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 15
+          "pontos": 21
         }
       ]
     },
@@ -138,23 +143,6 @@
           "pontos": 24
         },
         {
-          "id": "7ed045c45711",
-          "outrosIds": [],
-          "titulo": "Saiba quais mudanças da Reforma Tributária no Simples Nacional foram adiadas para março",
-          "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-30T19:19:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsimples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027%2F%40%40download%2Fimage%2Fsimples.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Fsimples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027%2F%40%40download%2Fimage%2Fsimples.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "78ef2ba76081",
           "outrosIds": [
             "63d2a719ff08",
@@ -175,7 +163,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 21
         },
         {
           "id": "6c1f505d4619",
@@ -192,7 +180,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         }
       ]
     },
@@ -200,34 +188,6 @@
       "nome": "Mercado e bolsa",
       "janelaHoras": 48,
       "itens": [
-        {
-          "id": "0620162871e9",
-          "outrosIds": [
-            "43ea2dc85881",
-            "c3b6bf0dd99c",
-            "2d4966d8cf37",
-            "1a35b92aac9f",
-            "8fed9a4e5976",
-            "ff72e7e1ea65"
-          ],
-          "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
-          "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T23:48:09.000Z",
-          "tambemEm": [
-            "Money Times",
-            "Seu Dinheiro",
-            "Exame Invest"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
         {
           "id": "389f20a02a74",
           "outrosIds": [
@@ -250,7 +210,32 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 25
+          "pontos": 24
+        },
+        {
+          "id": "0620162871e9",
+          "outrosIds": [
+            "43ea2dc85881",
+            "c3b6bf0dd99c",
+            "2d4966d8cf37",
+            "1a35b92aac9f"
+          ],
+          "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
+          "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T23:48:09.000Z",
+          "tambemEm": [
+            "Money Times",
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "517bd0dc943d",
@@ -320,28 +305,24 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "b00c93b32279",
+          "id": "81c866feb4a6",
           "outrosIds": [
-            "2725b7a6dbb2",
-            "7dfbbf3a3b31",
-            "ab3c3081ad5a",
-            "c5dbdbc4dc44",
-            "0e7bbda11166"
+            "3ead2181248f",
+            "2d9c6a9d488a"
           ],
-          "titulo": "Anthropic diz que barrou ataque cibernético similar ao roubo de código do Google Gemini",
+          "titulo": "Anthropic retira o vigilante oculto do Claude e admite que podia acessar mais dados do que coletou",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2RYdThrRFFSeGJTS2NSMi1wRVJGUnBRcGJXd1NNY2JPY1pmUGxBVV90bmlRZ2FBQjN0S0tsM1pwNWdDU0ROTDl1OFo2VkQ2dFJ1SDRMWU11Vkt0M09DYUFrR2hzZDBaRUFxQV9UVUhDdnFQdVZiamU3Mm8yMy1tYmR5WVF3QlBKVGtBcjBGRHFrbzdKcWJCUFBYVlk2Tjh1ZGdoZXNvTDUzbnVUb0xUOUp2WHlqSGxLNEloel9keEU1YkowY0VlRkxfQnNvMHVIbE9xNGhTSnUyRkg0aTJEZg?oc=5",
-          "fonte": "Estadão",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOODhNdmQ5d3ZyU2JESmw4SWpHZW83WXJhWG5renVGT0pjaWhaa01kV21nQVRGRDlMYWROek1oMXozdU51RE85RTdDYjItajBFekhvNHVzUWFDLVF5TU5IT1lkUkpwME82TEZJQWVOVGxXTnFhdUN5SjE2UWl0NkF4UkVjRGRSZjVDYUkyZkdEaFZTWGpnOW5RaERQSWZzaVhDTTNsd0hJRlRfcHNONWlkMFNnXzhrQjNxMHZFbWV2aENPRmpIdXhzVHRSZDZ5QzY0OXBQZDBZbmJDQTc2MDgwU0ozeDVyMVdfQ3hTR3hUOTlaUGpkYkRFZ3JhR09ZQ3hCVUNjUQ?oc=5",
+          "fonte": "Terra",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-31T15:15:16.000Z",
+          "data": "2027-01-01T15:04:00.000Z",
           "tambemEm": [
-            "O GLOBO",
-            "Olhar Digital",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+            "Estadão"
           ],
           "foto": null,
-          "pontos": 26
+          "pontos": 27
         },
         {
           "id": "292cc97dd7a5",
@@ -360,31 +341,29 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2Fclaude.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2Fclaude.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
-          "id": "abc090ef046e",
+          "id": "099cb6668a61",
           "outrosIds": [
-            "099cb6668a61",
             "6c1e481eeb4a",
-            "6ba6c8414438",
-            "3d27de062c3b"
+            "6ba6c8414438"
           ],
-          "titulo": "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
-          "resumo": "Engenheiros recorreram à “destilação”, prática proibida pela Anthropic; acesso foi bloqueado no mês passado após reclamação da empresa The post SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/",
+          "titulo": "Ações nos EUA caem conforme aumenta incerteza em torno da IA",
+          "resumo": "As ações da SpaceX fecharam em baixa de 2,3%, ampliando as perdas depois que o New York Times noticiou que os engenheiros da empresa utilizaram os modelos de IA da Anthropic para treinar seu chatbot Grok The post Ações nos EUA caem conforme aumenta incerteza em torno da IA appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/acoes-nos-eua-caem-conforme-aumenta-incerteza-em-torno-da-ia/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-30T18:31:45.000Z",
+          "data": "2026-12-30T22:04:45.000Z",
           "tambemEm": [
             "CNN Brasil"
           ],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-20T224500Z_1167417859_RC2PVCAH5G7Y_RTRMADP_3_XAI-BRAZIL.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2Fwall-street-7661685_1280.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F01%2Fwall-street-7661685_1280.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 22
+          "pontos": 19
         },
         {
           "id": "f9347e80ca4f",
@@ -412,7 +391,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2027-01-01T13:37:07.000Z",
+          "data": "2027-01-01T16:37:30.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -509,7 +488,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 46,
+      "itens": 47,
       "erro": null
     },
     {
@@ -621,7 +600,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
