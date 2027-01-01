@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T06:17:22.483Z",
+  "geradoEm": "2027-01-01T09:17:22.063Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -209,8 +209,7 @@
             "3802d8c29da8",
             "c7dcc95837ba",
             "25b20a106268",
-            "4db6e0e2a8d8",
-            "d82cf609b187"
+            "4db6e0e2a8d8"
           ],
           "titulo": "Mercados hoje: ata do Fed e dados fiscais marcam último pregão do ano",
           "resumo": "Investidores aguardam sinais sobre os juros americanos em 2027, enquanto dados do mercado de trabalho e das contas públicas ficam no radar doméstico",
@@ -234,6 +233,8 @@
         {
           "id": "f8c552f0a9e2",
           "outrosIds": [
+            "389f20a02a74",
+            "e50612880027",
             "dffe67826b29"
           ],
           "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
@@ -244,13 +245,14 @@
           "categoria": "oficial",
           "data": "2026-12-30T11:06:00.000Z",
           "tambemEm": [
-            "B3 Bora Investir"
+            "B3 Bora Investir",
+            "InfoMoney"
           ],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNdkjXp5MVYic-6AxUEk5vbDLTA0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_21031913349.jpg%3Fitok%3DCoVdCaT2&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FNdkjXp5MVYic-6AxUEk5vbDLTA0%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2Fmca_abr_21031913349.jpg%3Fitok%3DCoVdCaT2&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 30
         },
         {
           "id": "544e87df9a32",
@@ -272,23 +274,6 @@
           "pontos": 22
         },
         {
-          "id": "e50612880027",
-          "outrosIds": [],
-          "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-          "resumo": "Simulação considera os juros de cada dia do ano e já desconta imposto e custódia; equivalência entre LCI, LCA e CDB muda em 2027 The post Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-31T14:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2Fandre-taissin-5OUMf1Mr5pU-unsplash.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "daf02bf4597b",
           "outrosIds": [],
           "titulo": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
@@ -302,6 +287,27 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
+          "id": "517bd0dc943d",
+          "outrosIds": [
+            "47b9a6fbf722"
+          ],
+          "titulo": "JCP: Santander vai ajustar relação de troca na oferta por ações da operação brasileira",
+          "resumo": "O Santander ajustará a relação de troca da oferta pública de aquisição (OPA) de ações do Santander Brasil para refletir a distribuição de juros sobre capital próprio (JCP) pela subsidiária, segundo comunicado divulgado nesta quarta-feira (30). O banco brasileiro distribuirá R$ 0,1591 por ação ordinária, R$ 0,1750 por…",
+          "link": "https://www.moneytimes.com.br/santander-vai-ajustar-relacao-de-troca-na-oferta-por-acoes-da-operacao-brasileira-ccgg/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T22:42:42.000Z",
+          "tambemEm": [
+            "Seu Dinheiro"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F07%2Ftim-brasil-1.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 22
         }
@@ -360,23 +366,6 @@
           "pontos": 26
         },
         {
-          "id": "f9347e80ca4f",
-          "outrosIds": [],
-          "titulo": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
-          "resumo": "Até onde os juros vão subir? A inteligência artificial vai virar de cabeça para baixo o mercado de trabalho e a segurança digital? Eis o que o DealBook estará observando The post Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-31T08:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F12%2F2027-BIG-QUESTIONS.jpg%3Ffit%3D1800%252C1236%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
-        },
-        {
           "id": "684bbaa36ed4",
           "outrosIds": [
             "8cd06677f442",
@@ -412,6 +401,26 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2026%2F12%2Fheart-of-the-lake-two-kisses-at-once.webp&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "6b2893c23436",
+          "outrosIds": [
+            "20905526a9e9",
+            "e6129d022732"
+          ],
+          "titulo": "Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI",
+          "resumo": "O invasor explorou uma vulnerabilidade ligada a credenciais de um funcionário para obter cópias de códigos das versões de dois modelos de inteligência artificial (IA) amplamente disponíveis The post Invasão ao Gemini no Natal: Google diz ter barrado o hacker e aciona o FBI appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/business/invasao-ao-gemini-no-natal-google-diz-ter-barrado-o-hacker-e-aciona-o-fbi/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-30T10:47:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F09%2F2026-09-08T141931Z_1_LYNXMPEM871DE_RTROPTP_4_CERAWEEK-ENERGY.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         }
