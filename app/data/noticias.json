@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T15:17:22.284Z",
+  "geradoEm": "2027-01-01T17:22:18.149Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -155,6 +155,29 @@
           "pontos": 24
         },
         {
+          "id": "78ef2ba76081",
+          "outrosIds": [
+            "63d2a719ff08",
+            "3a6eedf7fef3"
+          ],
+          "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+          "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026,…",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+          "fonte": "Agência Brasil",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2027-01-01T14:17:00.000Z",
+          "tambemEm": [
+            "InfoMoney",
+            "Money Times"
+          ],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 22
+        },
+        {
           "id": "6c1f505d4619",
           "outrosIds": [],
           "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
@@ -170,27 +193,6 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 21
-        },
-        {
-          "id": "78ef2ba76081",
-          "outrosIds": [
-            "3a6eedf7fef3"
-          ],
-          "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-          "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026,…",
-          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
-          "fonte": "Agência Brasil",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2027-01-01T14:17:00.000Z",
-          "tambemEm": [
-            "Money Times"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 20
         }
       ]
     },
@@ -206,8 +208,7 @@
             "2d4966d8cf37",
             "1a35b92aac9f",
             "8fed9a4e5976",
-            "ff72e7e1ea65",
-            "767e05f0810f"
+            "ff72e7e1ea65"
           ],
           "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
           "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
@@ -372,7 +373,9 @@
         },
         {
           "id": "292cc97dd7a5",
-          "outrosIds": [],
+          "outrosIds": [
+            "2f27277a69f6"
+          ],
           "titulo": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
           "resumo": "Mesmo depois de desativar um dos mecanismos, a empresa foi associada a outros sistemas capazes de coletar informações sobre computadores e atividades dos usuários O post Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude apareceu primeiro em Olhar Digital .",
           "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
@@ -405,21 +408,18 @@
           "pontos": 18
         },
         {
-          "id": "684bbaa36ed4",
+          "id": "5f5466649eea",
           "outrosIds": [],
-          "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
-          "resumo": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
-          "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
-          "fonte": "Tecnoblog",
+          "titulo": "- Anthropic",
+          "resumo": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+          "fonte": "Anthropic (site oficial)",
           "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T16:21:06.000Z",
+          "categoria": "empresa",
+          "data": "2027-01-01T13:37:07.000Z",
           "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ffiles.tecnoblog.net%2Fwp-content%2Fuploads%2F2025%2F10%2Falexandr-wang-meta-edited-1060x596.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 18
+          "foto": null,
+          "pontos": 17
         }
       ]
     }
@@ -513,7 +513,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 53,
+      "itens": 51,
       "erro": null
     },
     {
