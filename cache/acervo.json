@@ -40,17 +40,6 @@
     "categoria": "imprensa"
   },
   {
-    "titulo": "- Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-    "resumo": "",
-    "data": "2027-01-02T03:27:19.000Z",
-    "origem": "Anthropic",
-    "imagemFeed": null,
-    "fonteId": "anthropic",
-    "fonte": "Anthropic (site oficial)",
-    "categoria": "empresa"
-  },
-  {
     "titulo": "Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel",
     "link": "https://www.infomoney.com.br/mundo/ataques-ao-ira-o-que-se-sabe-ate-agora-sobre-a-nova-ofensiva-de-eua-e-israel/",
     "resumo": "Bombardeios mataram ao menos 14 pessoas, segundo a mídia iraniana; destino do líder supremo, Mojtaba Khamenei, é desconhecido The post Ataques ao Irã: o que se sabe até agora sobre a nova ofensiva de EUA e Israel appeared first on InfoMoney .",
@@ -220,6 +209,17 @@
     "fonteId": "canaltech",
     "fonte": "Canaltech",
     "categoria": "imprensa"
+  },
+  {
+    "titulo": "- Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
+    "resumo": "",
+    "data": "2027-01-01T22:38:31.000Z",
+    "origem": "Anthropic",
+    "imagemFeed": null,
+    "fonteId": "anthropic",
+    "fonte": "Anthropic (site oficial)",
+    "categoria": "empresa"
   },
   {
     "titulo": "8 apps e serviços que completam 10 anos em 2027",
