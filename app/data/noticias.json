@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T00:19:34.102Z",
+  "geradoEm": "2027-01-02T03:17:23.240Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -162,7 +162,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FJfLETLcCiIPi1TYmX2GUekXjdmY%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7612_1.jpg%3Fitok%3D0-i3hsAk&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 21
+          "pontos": 20
         },
         {
           "id": "6c1f505d4619",
@@ -179,7 +179,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 19
         }
       ]
     },
@@ -192,8 +192,7 @@
           "outrosIds": [
             "470062744fbe",
             "e50612880027",
-            "886fa738ff00",
-            "bcaba3c8c91a"
+            "886fa738ff00"
           ],
           "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
           "resumo": "Papéis emitidos até 31 de dezembro seguem isentos; veja quanto paga cada aplicação e o que pesa na hora de renovar, trocar ou resgatar The post Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027 appeared first on InfoMoney .",
@@ -202,14 +201,12 @@
           "oficial": false,
           "categoria": "imprensa",
           "data": "2027-01-01T08:00:00.000Z",
-          "tambemEm": [
-            "Valor Investe"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 22
         },
         {
           "id": "544e87df9a32",
@@ -290,6 +287,7 @@
         {
           "id": "01b0fccc57cf",
           "outrosIds": [
+            "d745319b68bc",
             "ae0fd666b4c7",
             "3aa8c9c6ede0",
             "81c866feb4a6",
@@ -340,27 +338,10 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2027-01-01T19:38:06.000Z",
+          "data": "2027-01-01T22:38:31.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
-        },
-        {
-          "id": "3a2f74937505",
-          "outrosIds": [],
-          "titulo": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
-          "resumo": "Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2027-01-01T20:36:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2F480711573.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2F480711573.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 16
         },
         {
           "id": "1fe42de416a3",
@@ -378,6 +359,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
+        },
+        {
+          "id": "3a2f74937505",
+          "outrosIds": [],
+          "titulo": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
+          "resumo": "Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-01T20:36:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2F480711573.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2F480711573.jpg%3Ffit%3D1920%252C1280%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 15
         }
       ]
     }
