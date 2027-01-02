@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T09:17:37.381Z",
+  "geradoEm": "2027-01-02T12:17:46.871Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -108,40 +108,6 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "44ccb0d7ebf5",
-          "outrosIds": [],
-          "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
-          "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.",
-          "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
-          "fonte": "Receita Federal",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-31T11:56:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.gov.br%2Freceitafederal%2Fpt-br%2Fassuntos%2Fnoticias%2F2026%2Fdezembro%2Freceita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria%2Freforma-tributaria-do-consumo-site.jpg%2F%40%40images%2F91975577-caf4-4747-9d17-01eac5334a87.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 26
-        },
-        {
-          "id": "87c498de7a8a",
-          "outrosIds": [],
-          "titulo": "Com ajuda de IA, Receita e Conselho de Contabilidade tiram dúvidas sobre Reforma Tributária",
-          "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.",
-          "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
-          "fonte": "Agência Gov",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-31T11:10:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Freceita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial%2F%40%40download%2Fimage%2Freforma_faq.jpeg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fagenciagov.ebc.com.br%2Fnoticias%2F202612%2Freceita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial%2F%40%40download%2Fimage%2Freforma_faq.jpeg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 24
-        },
-        {
           "id": "78ef2ba76081",
           "outrosIds": [
             "63d2a719ff08",
@@ -180,6 +146,23 @@
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fimagens.ebc.com.br%2FIGMvG2APbIN67PbUzRHVljUWkl8%3D%2F1600x800%2Fhttps%3A%2F%2Fagenciabrasil.ebc.com.br%2Fsites%2Fdefault%2Ffiles%2Fthumbnails%2Fimage%2F2026%2F07%2F10%2Fimg_7609_1.jpg%3Fitok%3DXaswPuJg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 19
+        },
+        {
+          "id": "4256b658ce0d",
+          "outrosIds": [],
+          "titulo": "2027 será um ano perdido? O que esperar do PIB, da inflação, dos juros e do dólar",
+          "resumo": "Se 2026 foi marcado pela expectativa de dias melhores para a economia brasileira, 2027 pode ser o ano em que o país terá de recalibrar suas ambições. A combinação de crescimento tímido, inflação persistente e juros elevados deve deixar pouco espaço para comemorações. O paradoxo é que, mesmo com a atividade econômica…",
+          "link": "https://www.moneytimes.com.br/2027-sera-um-ano-perdido-o-que-esperar-do-pib-da-inflacao-dos-juros-e-do-dolar/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-02T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Feconomia-mercados-dolar-inflacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Feconomia-mercados-dolar-inflacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
         }
       ]
     },
@@ -188,31 +171,46 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "389f20a02a74",
+          "id": "26465545266a",
           "outrosIds": [
             "470062744fbe",
-            "e50612880027",
-            "886fa738ff00"
+            "389f20a02a74",
+            "e50612880027"
           ],
-          "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
-          "resumo": "Papéis emitidos até 31 de dezembro seguem isentos; veja quanto paga cada aplicação e o que pesa na hora de renovar, trocar ou resgatar The post Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+          "titulo": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
+          "resumo": "A escolha entre fundos imobiliários (FIIs) e renda fixa em 2027 não precisa ser uma disputa para descobrir qual investimento oferece o maior retorno The post FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2027-01-01T08:00:00.000Z",
+          "data": "2027-01-02T11:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F06%2Fjuros-1.jpg%3Ffit%3D900%252C598%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1163027137-1-e1574365629287.jpg%3Ffit%3D6090%252C3775%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1163027137-1-e1574365629287.jpg%3Ffit%3D6090%252C3775%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 24
+        },
+        {
+          "id": "b088736a2496",
+          "outrosIds": [],
+          "titulo": "Mesmo com dividendos, FIIs do Ifix sangram até 88,6% no ano; veja os sobreviventes",
+          "resumo": "Com os juros elevados, a expectativa de um ano favorável para os Fundos Imobiliários (FIIs) perdeu força quando os cortes na Selic foram interrompidos, as projeções para os dados macroeconômicos do próximo ano pioraram e o cenário eleitoral esperado pelo mercado não se confirmou. O Ifix, principal índice da indústria…",
+          "link": "https://www.moneytimes.com.br/fundos-imobiliarios-2026-maiores-altas-quedas-ifix-laml/",
+          "fonte": "Money Times",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-02T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-lsiezrmwnbeh.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-lsiezrmwnbeh.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 24
         },
         {
           "id": "544e87df9a32",
-          "outrosIds": [
-            "816b60aef18f"
-          ],
+          "outrosIds": [],
           "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
           "resumo": "Dow Jones e Nasdaq também acumulam ganhos no ano, apesar do recuo de Wall Street pressionada por juros e petróleo",
           "link": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
@@ -228,38 +226,21 @@
           "pontos": 20
         },
         {
-          "id": "daf02bf4597b",
+          "id": "22cfd8cd2d5e",
           "outrosIds": [],
-          "titulo": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
-          "resumo": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+          "titulo": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
+          "resumo": "Novas regras de isenção e tributação das altas rendas terão impacto nos valores a pagar, nas restituições e no aproveitamento das deduções The post Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027 appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/mercados/isencao-para-r-5-mil-dividendos-e-irpfm-como-sera-a-declaracao-do-imposto-de-renda-2027/",
           "fonte": "InfoMoney",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-31T11:00:00.000Z",
+          "data": "2027-01-02T08:00:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2FImposto-de-Renda.jpg%3Ffit%3D1075%252C800%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F02%2FImposto-de-Renda.jpg%3Ffit%3D1075%252C800%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
-        },
-        {
-          "id": "71f1d56ff0b0",
-          "outrosIds": [],
-          "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-          "resumo": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a saltar quase 60%, outras viram seus valores de mercado encolherem pela metade. No acumulado do ano, a liderança entre as…",
-          "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
-          "fonte": "Money Times",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-31T10:00:00.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-ju4buy1gcpye.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-ju4buy1gcpye.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 19
+          "pontos": 16
         },
         {
           "id": "80406de44f5a",
@@ -276,7 +257,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8ZnSRz3Sc9OX.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8ZnSRz3Sc9OX.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 16
         }
       ]
     },
@@ -318,10 +299,27 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2027-01-02T03:27:19.000Z",
+          "data": "2027-01-02T09:32:53.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
+        },
+        {
+          "id": "4914e8533e33",
+          "outrosIds": [],
+          "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
+          "resumo": "Fiz um app com IA. Como colocá-lo no ar? Ferramentas de intelig&ecirc;ncia artificial permitem criar um aplicativo do zero em poucos minutos e sem dom&iacute;nio de programa&ccedil;&atilde;o. Por&eacute;m, o caminho &eacute; um pouco mais elaborado para colocar o software no ar , seja por uma vers&atilde;o web ou como…",
+          "link": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-02T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FbpFPJ9o-tny1CtQpYQCN7nqvdBs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29d67f88-4bd8-4526-b750-346ceef72c67.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FbpFPJ9o-tny1CtQpYQCN7nqvdBs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29d67f88-4bd8-4526-b750-346ceef72c67.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
         },
         {
           "id": "1fe42de416a3",
@@ -354,23 +352,23 @@
     {
       "id": "camara",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "camara-politica",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "camara-economia",
       "nome": "Agência Câmara",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+      "ok": true,
+      "itens": 10,
+      "erro": null
     },
     {
       "id": "senado",
@@ -424,23 +422,23 @@
     {
       "id": "ibge",
       "nome": "IBGE",
-      "ok": false,
-      "itens": 0,
-      "erro": "HTTP 403"
+      "ok": true,
+      "itens": 20,
+      "erro": null
     },
     {
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 29,
+      "itens": 20,
       "erro": null
     },
     {
       "id": "receita",
       "nome": "Receita Federal",
-      "ok": false,
-      "itens": 0,
-      "erro": "fetch failed (ETIMEDOUT); fetch failed (ETIMEDOUT)"
+      "ok": true,
+      "itens": 15,
+      "erro": null
     },
     {
       "id": "b3",
@@ -544,7 +542,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 31,
       "erro": null
     }
   ]
