@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T06:17:21.506Z",
+  "geradoEm": "2027-01-02T09:17:37.381Z",
   "paineis": {
     "economia": [
       {
@@ -16,7 +16,7 @@
           "data": "2026-09-16"
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       },
       {
@@ -33,7 +33,7 @@
           "valor": 4.63
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       },
       {
@@ -50,7 +50,7 @@
           "valor": 5.6768
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       },
       {
@@ -68,7 +68,7 @@
         },
         "fonte": "IBGE",
         "atualizadoEm": "2027-01-02T06:17:21.506Z",
-        "desatualizado": false
+        "desatualizado": true
       }
     ],
     "mercado": [
@@ -86,7 +86,7 @@
           "valor": 168225
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       },
       {
@@ -103,7 +103,7 @@
           "valor": 13.65
         },
         "fonte": "Banco Central",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       },
       {
@@ -137,7 +137,7 @@
           "valor": 7331.44
         },
         "fonte": "Yahoo Finance",
-        "atualizadoEm": "2027-01-02T06:17:21.506Z",
+        "atualizadoEm": "2027-01-02T09:17:37.381Z",
         "desatualizado": false
       }
     ]
