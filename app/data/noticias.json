@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T03:17:23.240Z",
+  "geradoEm": "2027-01-02T06:08:07.410Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -285,29 +285,26 @@
       "janelaHoras": 48,
       "itens": [
         {
-          "id": "01b0fccc57cf",
+          "id": "2d9c6a9d488a",
           "outrosIds": [
-            "d745319b68bc",
             "ae0fd666b4c7",
             "3aa8c9c6ede0",
             "81c866feb4a6",
             "292cc97dd7a5",
             "2f27277a69f6",
-            "3ead2181248f",
-            "2d9c6a9d488a"
+            "3ead2181248f"
           ],
-          "titulo": "Anthropic se desculpa por compartilhar dados de conversas e de localização do Claude",
+          "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
           "resumo": "",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDY0WkREYnY5UXotaHViT1V3LTlJOGJycWRUZ3Bic1lsYkRNTHZmVW5Rd2NLUVd4OHFLSnRUajF0Y2poVnlnQ0hvLUxibGdfckdjMzFGNTdaVmxiVlBXS3hSSzhUbWFiblcxM0I2bGxaVUtSTTlEUXQta2RGdHE4QVFkMGxDT1o0dFFFMzNHZTFtenVpMzFsQnBfaURVRFpkLTBFT1NsMHBVbzA5NklJcDZkSi03NUNoSGU0c1k2a3lUd9IB1gFBVV95cUxQU0VmcE9XODRpQS0tUUxTcUtoMGlOS0pBaldXQlkwQTg0X3FBSVJsdjZraDZ1THNsMHFYcklZTXJvZlZVVlZ4Z0xqRWpNYVlDbC1fMW5hamxJUlJyRzA0bUFENjlUeHVJRUk2SEh5eTF1bmNGNjdWT3V2eno2YXZJS3hpRENjS0xrMEdLbklQaG8teXB1bF9vdGhIazhQNjhJNkgxRzhfVXFIMkpmckFHNzdpNE9HenFGZGwtaUo1NTgySi0zV2M4TDZySjlUOEgtSnJOYTFn?oc=5",
-          "fonte": "Bloomberg Línea Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSzhobURaWWNYTWNxdWhZZmxPc3dDQUlkMWdxbUJFcnJ4WlJxZXc0ejdPczlWMEQzR1pLckhyMWZ6ZkdvUFNuUEd2amRjY2I1eEpfSE01aUpwQmtGLXlUN3VBQ3FTU2VSVnRsNGJfR0d0c3l6WHZFXzRCN0NYU3d0VGg1ZnZBYnI0LXJ5WXZIcUR0NU5zLTBXWHQtVFNDaWZUa1pBblYwWExMeUtYN3VCNVBvT2JkWHBpcUE0REEzZlZPYkQyZW11ejVqM3NFN19XaVo5WVVuc3dMYzJsSlEzNmxzVW1DdUp1Wng4?oc=5",
+          "fonte": "Estadão",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2027-01-01T21:57:29.000Z",
+          "data": "2027-01-02T01:23:09.000Z",
           "tambemEm": [
             "Olhar Digital",
             "Terra",
-            "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-            "Estadão"
+            "Investing.com Brasil - Finanças, Câmbio e Investimentos"
           ],
           "foto": null,
           "pontos": 30
@@ -338,7 +335,7 @@
           "fonte": "Anthropic (site oficial)",
           "oficial": false,
           "categoria": "empresa",
-          "data": "2027-01-01T22:38:31.000Z",
+          "data": "2027-01-02T03:27:19.000Z",
           "tambemEm": [],
           "foto": null,
           "pontos": 17
@@ -469,7 +466,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 38,
+      "itens": 30,
       "erro": null
     },
     {
