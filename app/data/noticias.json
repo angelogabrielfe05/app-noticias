@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-02T15:17:21.600Z",
+  "geradoEm": "2027-01-02T18:17:22.705Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -10,8 +10,7 @@
           "outrosIds": [
             "aefc152ac6cd",
             "ea64bae3d974",
-            "d7ddbba99162",
-            "664fca1550f9"
+            "d7ddbba99162"
           ],
           "titulo": "Nova lei garante fala da defesa no julgamento de habeas corpus",
           "resumo": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
@@ -20,14 +19,12 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-30T21:18:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20230124113755455-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 28
+          "pontos": 26
         },
         {
           "id": "b8b616a7c194",
@@ -68,27 +65,8 @@
           "pontos": 21
         },
         {
-          "id": "e80c9ff0f765",
-          "outrosIds": [],
-          "titulo": "Promulgada lei que institui contrato de primeiro emprego",
-          "resumo": "O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas…",
-          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
-          "fonte": "Agência Senado",
-          "oficial": true,
-          "categoria": "oficial",
-          "data": "2026-12-29T17:12:42.000Z",
-          "tambemEm": [],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F29%2Fpromulgada-lei-que-institui-contrato-de-primeiro-emprego%2Ftrabalho_jovem_05___20180427_00037.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 21
-        },
-        {
           "id": "d134b2ccd632",
-          "outrosIds": [
-            "c7b909088be6"
-          ],
+          "outrosIds": [],
           "titulo": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
           "resumo": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo",
           "link": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
@@ -96,14 +74,29 @@
           "oficial": true,
           "categoria": "oficial",
           "data": "2026-12-30T20:02:00.000Z",
-          "tambemEm": [
-            "Agência Senado"
-          ],
+          "tambemEm": [],
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.camara.leg.br%2Fmidias%2Fimage%2F2026%2F12%2Fimg20210831142436930-768x512.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 18
+        },
+        {
+          "id": "0cc0b32d1cfe",
+          "outrosIds": [],
+          "titulo": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+          "resumo": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU), a Lei 15.620, de 2026, que dá a essas famílias precedência no acesso ao programa. A Lei 14.620, de 2023, que regula o Minha Casa,…",
+          "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+          "fonte": "Agência Senado",
+          "oficial": true,
+          "categoria": "oficial",
+          "data": "2026-12-30T18:39:37.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww12.senado.leg.br%2Fnoticias%2Fmaterias%2F2026%2F12%2F30%2Fsancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer%2Fcasa_popular_01___20160128_00136.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 18
         }
       ]
     },
@@ -166,7 +159,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Feconomia-mercados-dolar-inflacao.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Feconomia-mercados-dolar-inflacao.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 15
         }
       ]
     },
@@ -209,7 +202,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1163027137-1-e1574365629287.jpg%3Ffit%3D6090%252C3775%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2019%2F11%2Fshutterstock_1163027137-1-e1574365629287.jpg%3Ffit%3D6090%252C3775%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "b088736a2496",
@@ -226,7 +219,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-lsiezrmwnbeh.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2026%2F12%2Fai-insights-lsiezrmwnbeh.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 24
+          "pontos": 23
         },
         {
           "id": "69652525fc75",
@@ -246,21 +239,21 @@
           "pontos": 22
         },
         {
-          "id": "544e87df9a32",
+          "id": "80406de44f5a",
           "outrosIds": [],
-          "titulo": "Bolsas dos EUA fecham último pregão de 2026 em queda; S&P 500 sobe 6,1% no ano",
-          "resumo": "Dow Jones e Nasdaq também acumulam ganhos no ano, apesar do recuo de Wall Street pressionada por juros e petróleo",
-          "link": "https://exame.com/invest/mercados/bolsas-dos-eua-fecham-ultimo-pregao-de-2026-em-queda-sp-500-sobe-61-no-ano/",
-          "fonte": "Exame Invest",
+          "titulo": "Quem ganhou do CDI em 2026? Veja os melhores e piores investimentos de renda fixa no ano",
+          "resumo": "Com juros elevados durante todo o ano, investimentos conservadores continuaram entregando bons retornos, mas nem toda renda fixa saiu ganhando na mesma proporção The post Quem ganhou do CDI em 2026? Veja os melhores e piores investimentos de renda fixa no ano appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2027/renda-fixa/quem-ganhou-do-cdi-em-2026-melhores-e-piores-investimentos-de-renda-fixa-mlim/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2026-12-31T18:06:10.000Z",
+          "data": "2027-01-01T10:03:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8ZnSRz3Sc9OX.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-8ZnSRz3Sc9OX.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 20
+          "pontos": 16
         }
       ]
     },
@@ -311,6 +304,23 @@
           "pontos": 17
         },
         {
+          "id": "cadb8ab1c86b",
+          "outrosIds": [],
+          "titulo": "Cadeia de pensamento (Chain-of-Thought): como pesquisadores monitoram as decisões de uma IA",
+          "resumo": "Cadeia de pensamento (Chain-of-Thought): como pesquisadores monitoram as decisões de uma IA A t&eacute;cnica de cadeia de pensamento (Chain-of-Thought, ou CoT, na sigla em ingl&ecirc;s) envolve fazer uma IA detalhar todo o processo usado para chegar a uma resposta espec&iacute;fica . O m&eacute;todo normalmente…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/cadeia-de-pensamento-chain-of-thought-como-pesquisadores-monitoram-as-decisoes-de-uma-ia/",
+          "fonte": "Canaltech",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2027-01-02T18:00:05.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FgUqUyANich0kk9tVm3ap--qYLNk%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0178f6ae-ed74-450a-ba0a-5251de1b0158.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FgUqUyANich0kk9tVm3ap--qYLNk%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F0178f6ae-ed74-450a-ba0a-5251de1b0158.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 16
+        },
+        {
           "id": "4914e8533e33",
           "outrosIds": [],
           "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
@@ -325,7 +335,7 @@
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FbpFPJ9o-tny1CtQpYQCN7nqvdBs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29d67f88-4bd8-4526-b750-346ceef72c67.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FbpFPJ9o-tny1CtQpYQCN7nqvdBs%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F29d67f88-4bd8-4526-b750-346ceef72c67.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 16
+          "pontos": 15
         }
       ]
     }
@@ -419,7 +429,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 19,
+      "itens": 18,
       "erro": null
     },
     {
@@ -531,7 +541,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 31,
+      "itens": 29,
       "erro": null
     }
   ]
