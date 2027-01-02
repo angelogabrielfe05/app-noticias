@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2027-01-01T23:35:22.306Z",
+  "geradoEm": "2027-01-02T00:19:34.102Z",
   "abas": {
     "politica": {
       "nome": "Política do Brasil",
@@ -212,27 +212,6 @@
           "pontos": 24
         },
         {
-          "id": "0620162871e9",
-          "outrosIds": [
-            "43ea2dc85881"
-          ],
-          "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
-          "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
-          "link": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
-          "fonte": "InfoMoney",
-          "oficial": false,
-          "categoria": "imprensa",
-          "data": "2026-12-30T23:48:09.000Z",
-          "tambemEm": [
-            "Seu Dinheiro"
-          ],
-          "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FCaptura-de-tela-2026-10-29-102427.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
-          },
-          "pontos": 22
-        },
-        {
           "id": "544e87df9a32",
           "outrosIds": [
             "816b60aef18f"
@@ -248,6 +227,23 @@
           "foto": {
             "grande": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
             "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fclassic.exame.com%2Fwp-content%2Fuploads%2F2025%2F12%2Fwall-street.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+          },
+          "pontos": 20
+        },
+        {
+          "id": "daf02bf4597b",
+          "outrosIds": [],
+          "titulo": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
+          "resumo": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta appeared first on InfoMoney .",
+          "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+          "fonte": "InfoMoney",
+          "oficial": false,
+          "categoria": "imprensa",
+          "data": "2026-12-31T11:00:00.000Z",
+          "tambemEm": [],
+          "foto": {
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.infomoney.com.br%2Fwp-content%2Fuploads%2F2026%2F07%2Ffiis-fundos-imobiliarios.jpg%3Ffit%3D1536%252C1024%26quality%3D70%26strip%3Dall&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 20
         },
@@ -269,21 +265,21 @@
           "pontos": 19
         },
         {
-          "id": "8e418ce8ba07",
+          "id": "43ea2dc85881",
           "outrosIds": [],
-          "titulo": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
-          "resumo": "Os principais índices de ações em Wall Street fecharam 2026 em baixa na quinta-feira (31), pela quarta sessão consecutiva, concluindo um ano marcado pela incerteza em torno da IA e pela política monetária mais restritiva nos EUA. O aumento dos rendimentos dos títulos do Tesouro dos EUA também pressionou o mercado…",
-          "link": "https://www.moneytimes.com.br/indices-de-acoes-caem-pelo-quarto-dia-em-wall-street-e-encerram-ano-com-menores-ganhos-desde-2022-mazv/",
-          "fonte": "Money Times",
+          "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 68% — e há uma ‘surpresa’ fora do radar do petróleo",
+          "resumo": "Resultados fortes e melhora operacional ajudaram a explicar o desempenho dos papéis; veja quem liderou os ganhos na B3 The post Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 68% — e há uma ‘surpresa’ fora do radar do petróleo appeared first on Seu Dinheiro .",
+          "link": "https://www.seudinheiro.com/2026/bolsa-dolar/nem-so-de-petrobras-viveu-a-bolsa-em-2026-estas-5-acoes-subiram-ate-59-e-ha-uma-surpresa-fora-do-radar-do-petroleo-miql/",
+          "fonte": "Seu Dinheiro",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2027-01-01T11:49:07.000Z",
+          "data": "2026-12-31T09:12:00.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2027%2F01%2Fai-insights-70abkzhm0zqc.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.moneytimes.com.br%2Fuploads%2F2027%2F01%2Fai-insights-70abkzhm0zqc.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-MKyXk2Vqaw1Q.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Fwww.seudinheiro.com%2Fuploads%2F2026%2F12%2Fai-insights-MKyXk2Vqaw1Q.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
-          "pontos": 18
+          "pontos": 19
         }
       ]
     },
@@ -367,19 +363,19 @@
           "pontos": 16
         },
         {
-          "id": "2d5fdb83631c",
+          "id": "1fe42de416a3",
           "outrosIds": [],
-          "titulo": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
-          "resumo": "Para Burke Holland, basta pedir um programa à IA; dias antes, o CEO da Microsoft se perguntou se a tecnologia vai mesmo melhorar vidas O post IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft apareceu primeiro em Olhar Digital .",
-          "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/",
-          "fonte": "Olhar Digital",
+          "titulo": "7 motivos para usar o agente de IA Muse",
+          "resumo": "7 motivos para usar o agente de IA Muse Imagine ter um assistente que responde &agrave;s suas perguntas, organiza sua agenda, resolve tarefas pela internet, cuida dos e-mails e at&eacute; cria pequenos aplicativos para facilitar sua rotina. Essa &eacute; a proposta do Muse , agente de intelig&ecirc;ncia artificial…",
+          "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+          "fonte": "Canaltech",
           "oficial": false,
           "categoria": "imprensa",
-          "data": "2027-01-01T18:15:13.000Z",
+          "data": "2026-12-31T14:00:05.000Z",
           "tambemEm": [],
           "foto": {
-            "grande": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2FDestaque-Programador-no-trabalho-em-escritorio-scaled.jpg&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
-            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Folhardigital.com.br%2Fwp-content%2Fuploads%2F2027%2F01%2FDestaque-Programador-no-trabalho-em-escritorio-scaled.jpg&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
+            "grande": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=800&h=450&q=72",
+            "miniatura": "https://wsrv.nl/?url=https%3A%2F%2Ftl.ctcdn.com.br%2FHqxsNTOCEZSYTZbkQJhd3NiB6RQ%3D%2F1200x675%2Fsmart%2Ffilters%3Aformat(webp)%3Aquality(85)%2F1a06d835-5d0d-4637-a37d-4bd1cf76a68c.png&fit=cover&a=attention&output=webp&w=192&h=192&q=70"
           },
           "pontos": 16
         }
@@ -475,7 +471,7 @@
       "id": "ibge-google",
       "nome": "IBGE",
       "ok": true,
-      "itens": 41,
+      "itens": 38,
       "erro": null
     },
     {
@@ -587,7 +583,7 @@
       "id": "google-news-claude",
       "nome": "{veiculo}",
       "ok": true,
-      "itens": 33,
+      "itens": 32,
       "erro": null
     }
   ]
